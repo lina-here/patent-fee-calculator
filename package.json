@@ -1,0 +1,20 @@
+{
+  "name": "patent-fee-calculator",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "python3 scripts/copy_data.py && esbuild site/src/main.ts --bundle --format=esm --platform=browser --minify --outdir=site/js",
+    "typecheck": "tsc --noEmit",
+    "check:built": "npm run build && test -z \"$(git status --porcelain site/js site/data)\"",
+    "test:unit": "playwright test --project unit",
+    "test:e2e": "playwright test --project e2e"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "typescript": "^5.7.0"
+  }
+}

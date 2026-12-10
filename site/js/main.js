@@ -1,0 +1,1 @@
+function a(e){return Array.isArray(e)?e.some(t=>!!t?.gate?.approved_on):!1}async function n(){let e=document.getElementById("preparation-notice"),t=!1;try{let o=await fetch("data/offices.json");o.ok&&(t=a(await o.json()))}catch{t=!1}e&&(e.hidden=t),document.body.dataset.state="ready"}n();
