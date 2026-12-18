@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "fee when names a European state that is not a validation state in offices.json (guards obsolete or misspelt state codes).",
+ "expect": "ep_states names 'ZZ', not a validation_state in offices.json",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.when",
+   "value": {
+    "fact": "ep_states",
+    "contains": "ZZ"
+   }
+  }
+ ]
+}

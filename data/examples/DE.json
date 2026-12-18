@@ -1,0 +1,308 @@
+[
+  {
+    "id": "DE-1",
+    "title": "Direct European filing validated in Germany, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "de-1",
+      "label": "Direct EP 20 years + validation DE",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "DE"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 210,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 280,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 350,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 430,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 540,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 680,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 830,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 980,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1130,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1310,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1490,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1670,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1840,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2030,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 22175
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-9 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first DE fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. Germany: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, Germany https://www.epo.org/en/legal/national-law/2026/iv/de.html: London Agreement Art. 1(1), 'No translation required under Art. 65(1) EPC'; translation still needed only for grants mentioned before 2008-05-01). Renewal fees: legal basis Art. II § 7 IntPatUeG with § 17 PatG (EPO National law 2026, table VI.A, Germany https://www.epo.org/en/legal/national-law/2026/via/de.html); due date 'Last day of the month containing the anniversary of the date of filing' (same table, item 2(a), §§ 3(2), 5(2) PatKostG), payable without surcharge to the end of the second month after due; grace 6 months with EUR 50 surcharge (§ 7(1) PatKostG). Due date = calculator's month-end date. Amounts: Patentkostengesetz Anlage (Gebuehrenverzeichnis) https://www.gesetze-im-internet.de/patkostg/anlage.html part A.I.2 'Jahresgebuehren gemaess § 17 Abs. 1 PatG' Nr. 312 060 (6th year) 150, 312 070 210, 312 080 280, 312 090 350, 312 100 430, 312 110 540, 312 120 680, 312 130 830, 312 140 980, 312 150 1 130, 312 160 1 310, 312 170 1 490, 312 180 1 670, 312 190 1 840, 312 200 (20th) 2 030; same amounts in EPO National law 2026 table VI.A Germany item 1 and in DPMA cost leaflet A 9510.1/7.26 https://www.dpma.de/fileadmin/user_upload/Dokumente/Formulare/%C3%9Cbersetzungen/allgemein/a9510_1.pdf. No later amounts published: today's schedule used for every future due date. Not applied: licence-of-right halving (§ 23(1) PatG; not a scenario fact); 312 205 combined 3rd-5th payment (years 3-5 are EPO years here).  Window: dues before filing 2026-06-01 + 20 years = 2046-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = EUR 150; year 7 due 2032-06-30 = EUR 210; year 8 due 2033-06-30 = EUR 280; year 9 due 2034-06-30 = EUR 350; year 10 due 2035-06-30 = EUR 430; year 11 due 2036-06-30 = EUR 540; year 12 due 2037-06-30 = EUR 680; year 13 due 2038-06-30 = EUR 830; year 14 due 2039-06-30 = EUR 980; year 15 due 2040-06-30 = EUR 1130; year 16 due 2041-06-30 = EUR 1310; year 17 due 2042-06-30 = EUR 1490; year 18 due 2043-06-30 = EUR 1670; year 19 due 2044-06-30 = EUR 1840; year 20 due 2045-06-30 = EUR 2030. Total: EPO lines EUR 8255 (verified example EP-9) + national 150 + 210 + 280 + 350 + 430 + 540 + 680 + 830 + 980 + 1130 + 1310 + 1490 + 1670 + 1840 + 2030 = 13920 -> EUR 22175.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "DE-2",
+    "title": "Direct European filing validated in Germany, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "de-2",
+      "label": "Direct EP 20 claims 40 pages + validation DE",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "DE"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 210,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 280,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 350,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 430,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 11210
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-7 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first DE fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. Germany: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, Germany https://www.epo.org/en/legal/national-law/2026/iv/de.html: London Agreement Art. 1(1), 'No translation required under Art. 65(1) EPC'; translation still needed only for grants mentioned before 2008-05-01). Renewal fees: legal basis Art. II § 7 IntPatUeG with § 17 PatG (EPO National law 2026, table VI.A, Germany https://www.epo.org/en/legal/national-law/2026/via/de.html); due date 'Last day of the month containing the anniversary of the date of filing' (same table, item 2(a), §§ 3(2), 5(2) PatKostG), payable without surcharge to the end of the second month after due; grace 6 months with EUR 50 surcharge (§ 7(1) PatKostG). Due date = calculator's month-end date. Amounts: Patentkostengesetz Anlage (Gebuehrenverzeichnis) https://www.gesetze-im-internet.de/patkostg/anlage.html part A.I.2 'Jahresgebuehren gemaess § 17 Abs. 1 PatG' Nr. 312 060 (6th year) 150, 312 070 210, 312 080 280, 312 090 350, 312 100 430, 312 110 540, 312 120 680, 312 130 830, 312 140 980, 312 150 1 130, 312 160 1 310, 312 170 1 490, 312 180 1 670, 312 190 1 840, 312 200 (20th) 2 030; same amounts in EPO National law 2026 table VI.A Germany item 1 and in DPMA cost leaflet A 9510.1/7.26 https://www.dpma.de/fileadmin/user_upload/Dokumente/Formulare/%C3%9Cbersetzungen/allgemein/a9510_1.pdf. No later amounts published: today's schedule used for every future due date. Not applied: licence-of-right halving (§ 23(1) PatG; not a scenario fact); 312 205 combined 3rd-5th payment (years 3-5 are EPO years here).  Window: dues before filing 2026-06-01 + 10 years = 2036-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = EUR 150; year 7 due 2032-06-30 = EUR 210; year 8 due 2033-06-30 = EUR 280; year 9 due 2034-06-30 = EUR 350; year 10 due 2035-06-30 = EUR 430. Total: EPO lines EUR 9790 (verified example EP-7) + national 150 + 210 + 280 + 350 + 430 = 1420 -> EUR 11210.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "timing months not whole: 24.9 would silently become 24.",
+ "expect": "timing: grant_after_months must be a whole number, 0 or more",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "timing.grant_after_months",
+   "value": 24.9
+  }
+ ]
+}

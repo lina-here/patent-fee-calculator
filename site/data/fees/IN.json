@@ -1,0 +1,1036 @@
+{
+  "office": "IN",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 38,
+    "grant_base": "examination_request",
+    "examination_request_months": 31,
+    "examination_request_base": "priority",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Time limits: PCT Article 22(3) and 39(1)(b), 31 months from the priority date; reinstatement under Rule 49.6 not available",
+        "page_updated": "2026-11-16"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (IN), IN.12 Request for examination (PA Sec. 11B, PR Rule 24B): within 31 months from the date of priority (if applicable) or from the date of filing, whichever is earlier",
+        "page_updated": "2026-11-16"
+      },
+      {
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+        "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 4: rule 24B(1) 'forty-eight months' replaced by 'thirty-one months'; applications filed before 15 March 2024 keep 48 months",
+        "page_updated": "2024-03-15"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/pubdocs/en/wipo-pub-941-2025-en-world-intellectual-property-indicators-2025.pdf",
+        "part": "World Intellectual Property Indicators 2025, figure A48 (p.50), Average pendency times for first office action and final decision at selected offices, 2024: India final decision 37.8 months (WIPO Statistics Database, September 2025). Counting start not stated in the figure; the same figure's Republic of Korea (23.1) and Japan (12.9) values equal their IP5 pendencies counted from the request for examination, so read as from the request. grant_after_months 38 = 37.8 rounded up; final decisions include refusals; an average, not a guarantee.",
+        "page_updated": "2025-09-30"
+      }
+    ],
+    "checked_on": "2026-12-17"
+  },
+  "rounding": {
+    "INR": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; every amount stated in whole rupees; no rounding rule stated; reduced amounts (one fifth) are whole rupees",
+          "page_updated": "2024-03-15"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "On application for a patent under sections 7, 54 or 135 and rule 20(1) accompanied by provisional or complete specification",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1, Form 1, e-filing, Other(s): 8000 (natural person or startup or small entity or educational institution: 1600); national phase application under rule 20(1)",
+          "page_updated": "2024-03-15",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, up to 30 sheets and 10 claims, Other(s), electronic: 8,000 (natural person(s) or startup(s) or small entit(y)(ies) or educational institution(s): 1,600)",
+          "page_updated": "2026-11-16",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_multiple_priority_fee",
+      "stage": "entry",
+      "name": "On application for a patent: multiple of the application fee in case of every multiple priority",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1: 'Multiple of 8000 in case of every multiple priority' (natural person etc.: multiple of 1600); read as one more application fee for each priority claimed beyond the first",
+          "page_updated": "2024-03-15",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, for each additional priority, multiple of: 8,000 (electronic, Other(s))",
+          "page_updated": "2026-11-16",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_extra_sheets_fee",
+      "stage": "entry",
+      "name": "For each sheet of specification in addition to 30",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1(i): for each sheet of specification in addition to 30, excluding sequence listing: 800 e-filing, Other(s) (natural person etc.: 160)",
+          "page_updated": "2024-03-15",
+          "amount": 800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, for each additional sheet in addition to 30: 800 (electronic, Other(s))",
+          "page_updated": "2026-11-16",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_extra_claims_fee",
+      "stage": "entry",
+      "name": "For each claim in addition to 10",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1(ii): for each claim in addition to 10: 1600 e-filing, Other(s) (natural person etc.: 320)",
+          "page_updated": "2024-03-15",
+          "amount": 1600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, for each claim in addition to 10: 1,600 (electronic, Other(s))",
+          "page_updated": "2026-11-16",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "On application for a patent under sections 7, 54 or 135 and rule 20(1) accompanied by provisional or complete specification",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1, Form 1, e-filing, Other(s): 8000 (natural person or startup or small entity or educational institution: 1600); application under section 7 with complete specification",
+          "page_updated": "2024-03-15",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, up to 30 sheets and 10 claims, Other(s), electronic: 8,000 (natural person(s) or startup(s) or small entit(y)(ies) or educational institution(s): 1,600)",
+          "page_updated": "2026-11-16",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "multiple_priority_fee",
+      "stage": "filing",
+      "name": "On application for a patent: multiple of the application fee in case of every multiple priority",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1: 'Multiple of 8000 in case of every multiple priority' (natural person etc.: multiple of 1600); read as one more application fee for each priority claimed beyond the first",
+          "page_updated": "2024-03-15",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, for each additional priority, multiple of: 8,000 (electronic, Other(s))",
+          "page_updated": "2026-11-16",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "extra_sheets_fee",
+      "stage": "filing",
+      "name": "For each sheet of specification in addition to 30",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1(i): for each sheet of specification in addition to 30, excluding sequence listing: 800 e-filing, Other(s) (natural person etc.: 160)",
+          "page_updated": "2024-03-15",
+          "amount": 800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, for each additional sheet in addition to 30: 800 (electronic, Other(s))",
+          "page_updated": "2026-11-16",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "extra_claims_fee",
+      "stage": "filing",
+      "name": "For each claim in addition to 10",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 1(ii): for each claim in addition to 10: 1600 e-filing, Other(s) (natural person etc.: 320)",
+          "page_updated": "2024-03-15",
+          "amount": 1600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary of requirements for entry into the national phase, Filing fee, for each claim in addition to 10: 1,600 (electronic, Other(s))",
+          "page_updated": "2026-11-16",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_request_fee",
+      "stage": "examination",
+      "name": "On request for examination of application for patent under section 11B and rule 24(1)",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 28(i), Form 18: request for examination under section 11B and rule 24(1): 20000 e-filing, Other(s) (natural person etc.: 4000); 28(ii) under rule 20(4)(ii): 28000 not included",
+          "page_updated": "2024-03-15",
+          "amount": 20000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, request for examination under section 11B (Form 18): 20,000 (electronic, Other(s)); IN.12 Request for examination",
+          "page_updated": "2026-11-16",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 3rd year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (i)-(iv): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 4000 e-filing, Other(s) (natural person etc.: 800)",
+          "page_updated": "2024-03-15",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 3rd, 4th, 5th and 6th year of the patent: 4,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 4th year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (i)-(iv): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 4000 e-filing, Other(s) (natural person etc.: 800)",
+          "page_updated": "2024-03-15",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 3rd, 4th, 5th and 6th year of the patent: 4,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 5th year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (i)-(iv): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 4000 e-filing, Other(s) (natural person etc.: 800)",
+          "page_updated": "2024-03-15",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 3rd, 4th, 5th and 6th year of the patent: 4,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 6th year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (i)-(iv): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 4000 e-filing, Other(s) (natural person etc.: 800)",
+          "page_updated": "2024-03-15",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 3rd, 4th, 5th and 6th year of the patent: 4,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 7th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (v)-(viii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 12000 e-filing, Other(s) (natural person etc.: 2400)",
+          "page_updated": "2024-03-15",
+          "amount": 12000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 7th, 8th, 9th, and 10th year of the patent: 12,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 8th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (v)-(viii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 12000 e-filing, Other(s) (natural person etc.: 2400)",
+          "page_updated": "2024-03-15",
+          "amount": 12000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 7th, 8th, 9th, and 10th year of the patent: 12,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 9th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (v)-(viii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 12000 e-filing, Other(s) (natural person etc.: 2400)",
+          "page_updated": "2024-03-15",
+          "amount": 12000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 7th, 8th, 9th, and 10th year of the patent: 12,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 10th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (v)-(viii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 12000 e-filing, Other(s) (natural person etc.: 2400)",
+          "page_updated": "2024-03-15",
+          "amount": 12000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 7th, 8th, 9th, and 10th year of the patent: 12,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 11th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (ix)-(xiii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 24000 e-filing, Other(s) (natural person etc.: 4800)",
+          "page_updated": "2024-03-15",
+          "amount": 24000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 11th, 12th, 13th, 14th and 15th year of the patent: 24,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 12th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (ix)-(xiii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 24000 e-filing, Other(s) (natural person etc.: 4800)",
+          "page_updated": "2024-03-15",
+          "amount": 24000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 11th, 12th, 13th, 14th and 15th year of the patent: 24,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 13th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (ix)-(xiii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 24000 e-filing, Other(s) (natural person etc.: 4800)",
+          "page_updated": "2024-03-15",
+          "amount": 24000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 11th, 12th, 13th, 14th and 15th year of the patent: 24,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 14th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (ix)-(xiii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 24000 e-filing, Other(s) (natural person etc.: 4800)",
+          "page_updated": "2024-03-15",
+          "amount": 24000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 11th, 12th, 13th, 14th and 15th year of the patent: 24,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 15th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (ix)-(xiii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 24000 e-filing, Other(s) (natural person etc.: 4800)",
+          "page_updated": "2024-03-15",
+          "amount": 24000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 11th, 12th, 13th, 14th and 15th year of the patent: 24,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 16th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (xiv)-(xviii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 40000 e-filing, Other(s) (natural person etc.: 8000)",
+          "page_updated": "2024-03-15",
+          "amount": 40000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 16th, 17th, 18th, 19th and 20th year of the patent: 40,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 17th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (xiv)-(xviii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 40000 e-filing, Other(s) (natural person etc.: 8000)",
+          "page_updated": "2024-03-15",
+          "amount": 40000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 16th, 17th, 18th, 19th and 20th year of the patent: 40,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 18th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (xiv)-(xviii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 40000 e-filing, Other(s) (natural person etc.: 8000)",
+          "page_updated": "2024-03-15",
+          "amount": 40000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 16th, 17th, 18th, 19th and 20th year of the patent: 40,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 19th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (xiv)-(xviii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 40000 e-filing, Other(s) (natural person etc.: 8000)",
+          "page_updated": "2024-03-15",
+          "amount": 40000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 16th, 17th, 18th, 19th and 20th year of the patent: 40,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "For renewal of a patent under section 53, in respect of the 20th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "INR",
+          "valid_from": "2024-03-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; entry 18 (xiv)-(xviii): renewal before the expiration of the (N-1)th year from the date of patent in respect of the Nth year: 40000 e-filing, Other(s) (natural person etc.: 8000)",
+          "page_updated": "2024-03-15",
+          "amount": 40000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I - Fees, Renewal fee under Section 53, for the 16th, 17th, 18th, 19th and 20th year of the patent: 40,000 (electronic, Other(s)); IN.06 Renewal fees: due at the expiry of the second year from the date of the patent, later fees before each succeeding year; patent granted later than two years after filing: fees already due paid within three months of grant",
+          "page_updated": "2026-11-16",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "natural_person",
+      "name": "Natural person fee",
+      "applies_to": [
+        "nat_filing_fee",
+        "nat_multiple_priority_fee",
+        "nat_extra_sheets_fee",
+        "nat_extra_claims_fee",
+        "filing_fee",
+        "multiple_priority_fee",
+        "extra_sheets_fee",
+        "extra_claims_fee",
+        "exam_request_fee",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 80,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Indian Patent Office: an application whose applicants are all natural persons pays the 'Natural person or startup or small entity or educational institution' column of the First Schedule, one fifth of the fee for others (e.g. application fee INR 1,600 instead of 8,000). Any other applicant alongside them -> fees for others.",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23105",
+          "part": "Patents (Amendment) Rules, 2024, G.S.R. 211(E), Gazette of India Extraordinary 15 March 2024 (WIPO Lex IN195, English text), rule 15: Table I of the First Schedule substituted; column 4 'Natural person or startup or small entity or educational institution' vs column 5 'Other(s), alone or with natural person or startup or small entity or educational institution' (e-filing): every column-4 amount in this file is 20% of column 5",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IN), Summary, Filing fee and Annex IN.I - Fees: categories 'Natural person(s) or startup(s) or small entit(y)(ies) or educational institution(s)' and 'Other(s), alone or with ...'",
+          "page_updated": "2026-11-16"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase (application under rule 20(1), fees at entry) and direct filing of an application with complete specification (fees at filing); request for examination and renewal fees on both routes.",
+    "Fees for electronic filing (the First Schedule's e-filing columns); physical filing costs more and is not modelled: the filing format chosen describes the international application, not the Indian filing.",
+    "Sheets of specification: all pages entered (description, claims, abstract, drawings); sequence listings are excluded by the Schedule and their page fee is not included.",
+    "Multiple priorities: the Schedule charges a multiple of the application fee 'in case of every multiple priority'; read as one more application fee for each priority claimed beyond the first.",
+    "Request for examination (Form 18) budgeted at the deadline: 31 months from the priority date or the filing date, whichever is earlier; PCT: not before entry. Applications filed before 15 March 2024: 48 months (not modelled). Higher fee for a request under rule 20(4)(ii) (early national phase entry with express request) not included.",
+    "not included: expedited or delayed examination (Form 18A), and conversion of a request to expedited examination.",
+    "No grant fee: the First Schedule has none.",
+    "Renewal fees for the 3rd to the 20th year, counted from the date of patent (filing date of the complete specification; PCT: international filing date), payable only once the patent is granted; fees already due at grant are shown at grant (the Rules allow three months from the recording of the grant). Patent term 20 years.",
+    "Discount for renewal fees paid in advance by electronic means (rule 80(3)): not applied.",
+    "Grant assumed 38 months after the request for examination: India's average time to final decision in 2024 (WIPO, World Intellectual Property Indicators 2025, 37.8 months), rounded up. WIPO does not state whether India's figure is counted from the request for examination or from filing; it is read here as from the request, as for the other offices in the same figure. Final decisions include refusals; change it per case.",
+    "Natural person fee: applied only when every applicant is a natural person; if the application is later transferred to another kind of applicant, the difference in fees is payable (not included).",
+    "Startup, small entity (MSME) and educational institution fees (same reduced column) not applied: eligibility cannot be shown from the applicant details asked here (startup recognition, MSME classification or foreign equivalent, educational institution under rule 2(ca), proved with Form 28).",
+    "not included: late fees, extensions of time (Form 4), restoration, amendments, statements under section 8, opposition, divisional applications, patent of addition reductions (section 54), working statements, agent fees.",
+    "Amounts valid from 15 March 2024 (Patents (Amendment) Rules, 2024, in force on publication); the Applicant's Guide (updated 16 November 2026) gives the same amounts. The office's own fee schedule page could not be read, so a later change on that page cannot be ruled out."
+  ]
+}

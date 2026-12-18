@@ -1,0 +1,787 @@
+[
+  {
+    "id": "NZ-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "nz-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 250,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 750,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_4",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_7",
+          "amount": 200,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "NZD": 1800
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01 (PCT Applicant's Guide NZ: the international filing date is the filing date of the complete specification in New Zealand, per the IPONZ apply page https://www.iponz.govt.nz/get-ip/patents/apply/, part 'Treaty applications'). National phase entry: PCT Applicant's Guide, New Zealand (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en; applicable from January 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01. Amounts NZD as an applicant outside New Zealand pays: IPONZ fees page https://www.iponz.govt.nz/about-ip/patents/fees/ (page text: 'All fees are in New Zealand Dollars (NZD)', 'The fees listed below do not include GST', 'GST (15%) applies to all fees where the applicant or requestor is in New Zealand'; PCT Applicant's Guide NZ, 'GST: payable by New Zealand residents on fees'). The applicant is outside New Zealand, so no GST is added. nat_entry_fee 250 NZD: fees page, table 'Application', row 'PCT: entry into national phase' $250 (Guide NZ 'National fees': 'Filing fee: 250 NZD (plus GST for New Zealand residents)'; Annex NZ.I, 'National fees'), due at entry 2029-01-01. exam_request_fee 750 NZD: fees page table 'Application' row 'Request for examination or re-examination' $750 (Guide NZ.06: 'Examination fee: 750 NZD'); request budgeted at its deadline, 5 years from the international filing date (Guide NZ.06 'within five years of the international filing date'; IPONZ apply page 'Examination must be requested within 5 years of the filing date of the complete specification'): 2027-06-01 + 5 years = 2032-06-01. Window: 2027-06-01 + 8 years = 2035-06-01, dues strictly before. Grant budgeted 40 months after the request (calculator convention): 2032-06-01 + 40 months = 2035-10-01. 20 claims: under 30, no excess claims fee, no line. Maintenance (application pending): fees page, table 'Application maintenance': 'Due on the 4th and each subsequent anniversary of the filing date of the complete specification', $200 if paid in the period of regulation 9(1)(a) (the three months up to the due date; $300 only in the later period of regulation 9(1)(b), not budgeted); IPONZ renewal page https://www.iponz.govt.nz/get-ip/patents/renewal/: 'If your patent application has not been granted you are required to pay an annual maintenance fee', payable up to three months before the due date; Guide NZ.11. Anniversaries of 2027-06-01 on or before grant 2035-10-01: 4th 2031-06-01, 5th 2032-06-01, 6th 2033-06-01, 7th 2034-06-01 -> maintenance_4..maintenance_7 at 200 NZD each = 800 NZD; no maintenance fee falls due before national entry. No anniversary after grant 2035-10-01 falls strictly before the window end 2035-06-01: no renewal lines. Total NZD = sum of the NZD lines = 1800 NZD; USD 4101. Conventions (calculator rules, not law): PCT entry 31 months from priority; examination requested at its 5-year deadline; grant 40 months after the request; excess claims fee at grant; annual fees on anniversaries of the (international) filing date, maintenance while pending, renewal after grant. No NZ fee reductions modelled; the fees page lists none by applicant type. Legislation (Patents Regulations 2014) could not be fetched; amounts taken from the IPONZ fees page and the Guide, which agree.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "NZ-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 30 claims, 12 years",
+    "scenario": {
+      "id": "nz-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 30 claims, 12 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 30,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 250,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 750,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "excess_claims_fee",
+          "amount": 120,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_4",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_7",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_8",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 450,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "NZD": 3220
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused from the verified example data/examples/ISA-EP.json (ISA-EP-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD (2,237 USD before 1.1.2027; search fee due 2027-07-01); 285 + 1,416 + 2,110 = 3,811 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01 (PCT Applicant's Guide NZ: the international filing date is the filing date of the complete specification in New Zealand, per the IPONZ apply page https://www.iponz.govt.nz/get-ip/patents/apply/, part 'Treaty applications'). National phase entry: PCT Applicant's Guide, New Zealand (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en; applicable from January 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01. Amounts NZD as an applicant outside New Zealand pays: IPONZ fees page https://www.iponz.govt.nz/about-ip/patents/fees/ (page text: 'All fees are in New Zealand Dollars (NZD)', 'The fees listed below do not include GST', 'GST (15%) applies to all fees where the applicant or requestor is in New Zealand'; PCT Applicant's Guide NZ, 'GST: payable by New Zealand residents on fees'). The applicant is outside New Zealand, so no GST is added. nat_entry_fee 250 NZD: fees page, table 'Application', row 'PCT: entry into national phase' $250 (Guide NZ 'National fees': 'Filing fee: 250 NZD (plus GST for New Zealand residents)'; Annex NZ.I, 'National fees'), due at entry 2029-01-01. exam_request_fee 750 NZD: fees page table 'Application' row 'Request for examination or re-examination' $750 (Guide NZ.06: 'Examination fee: 750 NZD'); request budgeted at its deadline, 5 years from the international filing date (Guide NZ.06 'within five years of the international filing date'; IPONZ apply page 'Examination must be requested within 5 years of the filing date of the complete specification'): 2027-06-01 + 5 years = 2032-06-01. Window: 2027-06-01 + 12 years = 2039-06-01, dues strictly before. Grant budgeted 40 months after the request (calculator convention): 2032-06-01 + 40 months = 2035-10-01. excess_claims_fee: fees page, table 'Excess Claims': 'Excess claims fee for examination of a patent application with 30 or more claims ... $120 for each 5th claim over 25', applies where examination is requested on or after 13 February 2020; 'charged when the patent application has been accepted, and must be paid before the application can proceed to grant' (Annex NZ.I 'Claims and excess claims fee': payable if the specification has 30 or more claims; 120 NZD for each 5th claim in excess of 25). 30 claims: claims 30, 35, ... are the 5th claims over 25, so floor((30 - 25) / 5) = 1 x 120 = 120 NZD; due at grant 2035-10-01 (inside the window). Maintenance (application pending): fees page, table 'Application maintenance': 'Due on the 4th and each subsequent anniversary of the filing date of the complete specification', $200 if paid in the period of regulation 9(1)(a) (the three months up to the due date; $300 only in the later period of regulation 9(1)(b), not budgeted); IPONZ renewal page https://www.iponz.govt.nz/get-ip/patents/renewal/: 'If your patent application has not been granted you are required to pay an annual maintenance fee', payable up to three months before the due date; Guide NZ.11. Anniversaries of 2027-06-01 on or before grant 2035-10-01: 4th 2031-06-01, 5th 2032-06-01, 6th 2033-06-01, 7th 2034-06-01, 8th 2035-06-01 -> maintenance_4..maintenance_8 at 200 NZD each = 1000 NZD; no maintenance fee falls due before national entry. Renewal (patent granted): fees page, table 'Renewal': 4th to 9th year $200, 10th to 14th $450, 15th to 19th $1,000 (late payment penalty $100 not budgeted; Guide NZ.11 same amounts); 'If your patent has been granted you will need to pay an annual renewal fee' (renewal page). Anniversaries after grant and strictly before the window end: 9th 2036-06-01 200, 10th 2037-06-01 450, 11th 2038-06-01 450 -> renewal_9..renewal_11, sum 1100 NZD. Total NZD = sum of the NZD lines = 3220 NZD; USD 3811. Conventions (calculator rules, not law): PCT entry 31 months from priority; examination requested at its 5-year deadline; grant 40 months after the request; excess claims fee at grant; annual fees on anniversaries of the (international) filing date, maintenance while pending, renewal after grant. No NZ fee reductions modelled; the fees page lists none by applicant type. Legislation (Patents Regulations 2014) could not be fetched; amounts taken from the IPONZ fees page and the Guide, which agree.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "NZ-3",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 41 claims, 20 years",
+    "scenario": {
+      "id": "nz-3",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 41 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 41,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 250,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 750,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "excess_claims_fee",
+          "amount": 360,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_4",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_7",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_8",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1000,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "NZD": 9810
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01 (PCT Applicant's Guide NZ: the international filing date is the filing date of the complete specification in New Zealand, per the IPONZ apply page https://www.iponz.govt.nz/get-ip/patents/apply/, part 'Treaty applications'). National phase entry: PCT Applicant's Guide, New Zealand (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en; applicable from January 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01. Amounts NZD as an applicant outside New Zealand pays: IPONZ fees page https://www.iponz.govt.nz/about-ip/patents/fees/ (page text: 'All fees are in New Zealand Dollars (NZD)', 'The fees listed below do not include GST', 'GST (15%) applies to all fees where the applicant or requestor is in New Zealand'; PCT Applicant's Guide NZ, 'GST: payable by New Zealand residents on fees'). The applicant is outside New Zealand, so no GST is added. nat_entry_fee 250 NZD: fees page, table 'Application', row 'PCT: entry into national phase' $250 (Guide NZ 'National fees': 'Filing fee: 250 NZD (plus GST for New Zealand residents)'; Annex NZ.I, 'National fees'), due at entry 2029-01-01. exam_request_fee 750 NZD: fees page table 'Application' row 'Request for examination or re-examination' $750 (Guide NZ.06: 'Examination fee: 750 NZD'); request budgeted at its deadline, 5 years from the international filing date (Guide NZ.06 'within five years of the international filing date'; IPONZ apply page 'Examination must be requested within 5 years of the filing date of the complete specification'): 2027-06-01 + 5 years = 2032-06-01. Window: 2027-06-01 + 20 years = 2047-06-01, dues strictly before. Grant budgeted 40 months after the request (calculator convention): 2032-06-01 + 40 months = 2035-10-01. excess_claims_fee: fees page, table 'Excess Claims': 'Excess claims fee for examination of a patent application with 30 or more claims ... $120 for each 5th claim over 25', applies where examination is requested on or after 13 February 2020; 'charged when the patent application has been accepted, and must be paid before the application can proceed to grant' (Annex NZ.I 'Claims and excess claims fee': payable if the specification has 30 or more claims; 120 NZD for each 5th claim in excess of 25). 41 claims: claims 30, 35, ... are the 5th claims over 25, so floor((41 - 25) / 5) = 3 x 120 = 360 NZD; due at grant 2035-10-01 (inside the window). Maintenance (application pending): fees page, table 'Application maintenance': 'Due on the 4th and each subsequent anniversary of the filing date of the complete specification', $200 if paid in the period of regulation 9(1)(a) (the three months up to the due date; $300 only in the later period of regulation 9(1)(b), not budgeted); IPONZ renewal page https://www.iponz.govt.nz/get-ip/patents/renewal/: 'If your patent application has not been granted you are required to pay an annual maintenance fee', payable up to three months before the due date; Guide NZ.11. Anniversaries of 2027-06-01 on or before grant 2035-10-01: 4th 2031-06-01, 5th 2032-06-01, 6th 2033-06-01, 7th 2034-06-01, 8th 2035-06-01 -> maintenance_4..maintenance_8 at 200 NZD each = 1000 NZD; no maintenance fee falls due before national entry. Renewal (patent granted): fees page, table 'Renewal': 4th to 9th year $200, 10th to 14th $450, 15th to 19th $1,000 (late payment penalty $100 not budgeted; Guide NZ.11 same amounts); 'If your patent has been granted you will need to pay an annual renewal fee' (renewal page). Anniversaries after grant and strictly before the window end: 9th 2036-06-01 200, 10th 2037-06-01 450, 11th 2038-06-01 450, 12th 2039-06-01 450, 13th 2040-06-01 450, 14th 2041-06-01 450, 15th 2042-06-01 1000, 16th 2043-06-01 1000, 17th 2044-06-01 1000, 18th 2045-06-01 1000, 19th 2046-06-01 1000 -> renewal_9..renewal_19, sum 7450 NZD. Total NZD = sum of the NZD lines = 9810 NZD; USD 4101. Conventions (calculator rules, not law): PCT entry 31 months from priority; examination requested at its 5-year deadline; grant 40 months after the request; excess claims fee at grant; annual fees on anniversaries of the (international) filing date, maintenance while pending, renewal after grant. No NZ fee reductions modelled; the fees page lists none by applicant type. Legislation (Patents Regulations 2014) could not be fetched; amounts taken from the IPONZ fees page and the Guide, which agree.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "NZ-4",
+    "title": "Direct New Zealand filing, AU company, 35 claims, no priority, 20 years",
+    "scenario": {
+      "id": "nz-4",
+      "label": "Direct New Zealand filing, AU company, 35 claims, no priority, 20 years",
+      "route": "direct",
+      "ro": "NZ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "AU company",
+          "kind": "company",
+          "nationality": "AU",
+          "residence": "AU",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 35,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 250,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 750,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "excess_claims_fee",
+          "amount": 240,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_4",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_7",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_8",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1000,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1000,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "NZD": 9690
+      }
+    },
+    "worked": "Direct New Zealand filing of a complete specification, no priority claim: filing date = priority date = 2026-06-01. No RO or ISA lines (no PCT route). Amounts NZD as an applicant outside New Zealand pays: IPONZ fees page https://www.iponz.govt.nz/about-ip/patents/fees/ (page text: 'All fees are in New Zealand Dollars (NZD)', 'The fees listed below do not include GST', 'GST (15%) applies to all fees where the applicant or requestor is in New Zealand'; PCT Applicant's Guide NZ, 'GST: payable by New Zealand residents on fees'). The applicant is outside New Zealand, so no GST is added. filing_fee 250 NZD: fees page, table 'Application', row 'Complete specification' $250, due at filing 2026-06-01. exam_request_fee 750 NZD: fees page table 'Application' row 'Request for examination or re-examination' $750 (Guide NZ.06: 'Examination fee: 750 NZD'); request budgeted at its deadline, 5 years from the filing date (Guide NZ.06 'within five years of the international filing date'; IPONZ apply page 'Examination must be requested within 5 years of the filing date of the complete specification'): 2026-06-01 + 5 years = 2031-06-01. Window: 2026-06-01 + 20 years = 2046-06-01, dues strictly before. Grant budgeted 40 months after the request (calculator convention): 2031-06-01 + 40 months = 2034-10-01. excess_claims_fee: fees page, table 'Excess Claims': 'Excess claims fee for examination of a patent application with 30 or more claims ... $120 for each 5th claim over 25', applies where examination is requested on or after 13 February 2020; 'charged when the patent application has been accepted, and must be paid before the application can proceed to grant' (Annex NZ.I 'Claims and excess claims fee': payable if the specification has 30 or more claims; 120 NZD for each 5th claim in excess of 25). 35 claims: claims 30, 35, ... are the 5th claims over 25, so floor((35 - 25) / 5) = 2 x 120 = 240 NZD; due at grant 2034-10-01 (inside the window). Maintenance (application pending): fees page, table 'Application maintenance': 'Due on the 4th and each subsequent anniversary of the filing date of the complete specification', $200 if paid in the period of regulation 9(1)(a) (the three months up to the due date; $300 only in the later period of regulation 9(1)(b), not budgeted); IPONZ renewal page https://www.iponz.govt.nz/get-ip/patents/renewal/: 'If your patent application has not been granted you are required to pay an annual maintenance fee', payable up to three months before the due date; Guide NZ.11. Anniversaries of 2026-06-01 on or before grant 2034-10-01: 4th 2030-06-01, 5th 2031-06-01, 6th 2032-06-01, 7th 2033-06-01, 8th 2034-06-01 -> maintenance_4..maintenance_8 at 200 NZD each = 1000 NZD; no maintenance fee falls due before national entry. Renewal (patent granted): fees page, table 'Renewal': 4th to 9th year $200, 10th to 14th $450, 15th to 19th $1,000 (late payment penalty $100 not budgeted; Guide NZ.11 same amounts); 'If your patent has been granted you will need to pay an annual renewal fee' (renewal page). Anniversaries after grant and strictly before the window end: 9th 2035-06-01 200, 10th 2036-06-01 450, 11th 2037-06-01 450, 12th 2038-06-01 450, 13th 2039-06-01 450, 14th 2040-06-01 450, 15th 2041-06-01 1000, 16th 2042-06-01 1000, 17th 2043-06-01 1000, 18th 2044-06-01 1000, 19th 2045-06-01 1000 -> renewal_9..renewal_19, sum 7450 NZD. Total NZD = sum of the NZD lines = 9690 NZD. Conventions (calculator rules, not law): PCT entry 31 months from priority; examination requested at its 5-year deadline; grant 40 months after the request; excess claims fee at grant; annual fees on anniversaries of the (international) filing date, maintenance while pending, renewal after grant. No NZ fee reductions modelled; the fees page lists none by applicant type. Legislation (Patents Regulations 2014) could not be fetched; amounts taken from the IPONZ fees page and the Guide, which agree.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "NZ-5",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 10 claims, 15 years",
+    "scenario": {
+      "id": "nz-5",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 10 claims, 15 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 15,
+      "include_renewals": true,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 250,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 750,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_4",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_7",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "maintenance_8",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 450,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 450,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "NZD": 4450
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused from the verified example data/examples/ISA-EP.json (ISA-EP-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD (2,237 USD before 1.1.2027; search fee due 2027-07-01); 285 + 1,416 + 2,110 = 3,811 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01 (PCT Applicant's Guide NZ: the international filing date is the filing date of the complete specification in New Zealand, per the IPONZ apply page https://www.iponz.govt.nz/get-ip/patents/apply/, part 'Treaty applications'). National phase entry: PCT Applicant's Guide, New Zealand (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en; applicable from January 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01. Amounts NZD as an applicant outside New Zealand pays: IPONZ fees page https://www.iponz.govt.nz/about-ip/patents/fees/ (page text: 'All fees are in New Zealand Dollars (NZD)', 'The fees listed below do not include GST', 'GST (15%) applies to all fees where the applicant or requestor is in New Zealand'; PCT Applicant's Guide NZ, 'GST: payable by New Zealand residents on fees'). The applicant is outside New Zealand, so no GST is added. nat_entry_fee 250 NZD: fees page, table 'Application', row 'PCT: entry into national phase' $250 (Guide NZ 'National fees': 'Filing fee: 250 NZD (plus GST for New Zealand residents)'; Annex NZ.I, 'National fees'), due at entry 2029-01-01. exam_request_fee 750 NZD: fees page table 'Application' row 'Request for examination or re-examination' $750 (Guide NZ.06: 'Examination fee: 750 NZD'); request budgeted at its deadline, 5 years from the international filing date (Guide NZ.06 'within five years of the international filing date'; IPONZ apply page 'Examination must be requested within 5 years of the filing date of the complete specification'): 2027-06-01 + 5 years = 2032-06-01. Window: 2027-06-01 + 15 years = 2042-06-01, dues strictly before. Grant budgeted 40 months after the request (calculator convention): 2032-06-01 + 40 months = 2035-10-01. 10 claims: under 30, no excess claims fee, no line. Maintenance (application pending): fees page, table 'Application maintenance': 'Due on the 4th and each subsequent anniversary of the filing date of the complete specification', $200 if paid in the period of regulation 9(1)(a) (the three months up to the due date; $300 only in the later period of regulation 9(1)(b), not budgeted); IPONZ renewal page https://www.iponz.govt.nz/get-ip/patents/renewal/: 'If your patent application has not been granted you are required to pay an annual maintenance fee', payable up to three months before the due date; Guide NZ.11. Anniversaries of 2027-06-01 on or before grant 2035-10-01: 4th 2031-06-01, 5th 2032-06-01, 6th 2033-06-01, 7th 2034-06-01, 8th 2035-06-01 -> maintenance_4..maintenance_8 at 200 NZD each = 1000 NZD; no maintenance fee falls due before national entry. Renewal (patent granted): fees page, table 'Renewal': 4th to 9th year $200, 10th to 14th $450, 15th to 19th $1,000 (late payment penalty $100 not budgeted; Guide NZ.11 same amounts); 'If your patent has been granted you will need to pay an annual renewal fee' (renewal page). Anniversaries after grant and strictly before the window end: 9th 2036-06-01 200, 10th 2037-06-01 450, 11th 2038-06-01 450, 12th 2039-06-01 450, 13th 2040-06-01 450, 14th 2041-06-01 450 -> renewal_9..renewal_14, sum 2450 NZD. Total NZD = sum of the NZD lines = 4450 NZD; USD 3811. Conventions (calculator rules, not law): PCT entry 31 months from priority; examination requested at its 5-year deadline; grant 40 months after the request; excess claims fee at grant; annual fees on anniversaries of the (international) filing date, maintenance while pending, renewal after grant. No NZ fee reductions modelled; the fees page lists none by applicant type. Legislation (Patents Regulations 2014) could not be fetched; amounts taken from the IPONZ fees page and the Guide, which agree.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "NZ-6",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 25 claims, renewals off, 20 years",
+    "scenario": {
+      "id": "nz-6",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 25 claims, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 250,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 750,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "NZD": 1000
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01 (PCT Applicant's Guide NZ: the international filing date is the filing date of the complete specification in New Zealand, per the IPONZ apply page https://www.iponz.govt.nz/get-ip/patents/apply/, part 'Treaty applications'). National phase entry: PCT Applicant's Guide, New Zealand (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en; applicable from January 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01. Amounts NZD as an applicant outside New Zealand pays: IPONZ fees page https://www.iponz.govt.nz/about-ip/patents/fees/ (page text: 'All fees are in New Zealand Dollars (NZD)', 'The fees listed below do not include GST', 'GST (15%) applies to all fees where the applicant or requestor is in New Zealand'; PCT Applicant's Guide NZ, 'GST: payable by New Zealand residents on fees'). The applicant is outside New Zealand, so no GST is added. nat_entry_fee 250 NZD: fees page, table 'Application', row 'PCT: entry into national phase' $250 (Guide NZ 'National fees': 'Filing fee: 250 NZD (plus GST for New Zealand residents)'; Annex NZ.I, 'National fees'), due at entry 2029-01-01. exam_request_fee 750 NZD: fees page table 'Application' row 'Request for examination or re-examination' $750 (Guide NZ.06: 'Examination fee: 750 NZD'); request budgeted at its deadline, 5 years from the international filing date (Guide NZ.06 'within five years of the international filing date'; IPONZ apply page 'Examination must be requested within 5 years of the filing date of the complete specification'): 2027-06-01 + 5 years = 2032-06-01. Window: 2027-06-01 + 20 years = 2047-06-01, dues strictly before. Grant budgeted 40 months after the request (calculator convention): 2032-06-01 + 40 months = 2035-10-01. 25 claims: under 30, no excess claims fee, no line. include_renewals false: no maintenance or renewal lines (the annual fees are modelled as the renewal group; an annual maintenance fee while the application is pending and a renewal fee after grant are both the office's yearly fees; flagged in the report as an interpretation). Window 2027-06-01 + 20 years only bounds the other fees. Total NZD = sum of the NZD lines = 1000 NZD; USD 4101. Conventions (calculator rules, not law): PCT entry 31 months from priority; examination requested at its 5-year deadline; grant 40 months after the request; excess claims fee at grant; annual fees on anniversaries of the (international) filing date, maintenance while pending, renewal after grant. No NZ fee reductions modelled; the fees page lists none by applicant type. Legislation (Patents Regulations 2014) could not be fetched; amounts taken from the IPONZ fees page and the Guide, which agree.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

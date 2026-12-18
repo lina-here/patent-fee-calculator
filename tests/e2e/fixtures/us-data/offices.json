@@ -1,0 +1,417 @@
+[
+  {
+    "code": "RO-KR",
+    "name": "Korean Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://guide.example.org/ro-kr",
+    "schedule_url": "https://fees.example.org/ro-kr",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "RO-US",
+    "name": "US Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://guide.example.org/ro-us",
+    "schedule_url": "https://fees.example.org/ro-us",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "RO-JP",
+    "name": "Japan Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://guide.example.org/ro-jp",
+    "schedule_url": "https://fees.example.org/ro-jp",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "IB",
+    "name": "International Bureau",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://guide.example.org/ib",
+    "schedule_url": "https://fees.example.org/ib",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "RO-XB",
+    "name": "Office B (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://guide.example.org/ro-xb",
+    "schedule_url": "https://fees.example.org/ro-xb",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "ISA-KR",
+    "name": "Korean Office as ISA",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://guide.example.org/isa-kr",
+    "schedule_url": "https://fees.example.org/isa-kr",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "competence": {
+      "ro": [
+        "KR",
+        "US"
+      ]
+    }
+  },
+  {
+    "code": "ISA-JP",
+    "name": "Japan Office as ISA",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://guide.example.org/isa-jp",
+    "schedule_url": "https://fees.example.org/isa-jp",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "competence": {
+      "ro": [
+        "JP",
+        "KR",
+        "XB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-EP",
+    "name": "European Office as ISA",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://guide.example.org/isa-ep",
+    "schedule_url": "https://fees.example.org/isa-ep",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "EP",
+        "JP"
+      ]
+    }
+  },
+  {
+    "code": "ISA-US",
+    "name": "US Office as ISA",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://guide.example.org/isa-us",
+    "schedule_url": "https://fees.example.org/isa-us",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "competence": {
+      "ro": [
+        "US"
+      ]
+    }
+  },
+  {
+    "code": "IPEA-KR",
+    "name": "Korean Office as IPEA",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://guide.example.org/ipea-kr",
+    "schedule_url": "https://fees.example.org/ipea-kr",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "competence": {
+      "ro": [
+        "KR",
+        "US"
+      ],
+      "isa": [
+        "KR"
+      ]
+    }
+  },
+  {
+    "code": "IPEA-US",
+    "name": "US Office as IPEA",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://guide.example.org/ipea-us",
+    "schedule_url": "https://fees.example.org/ipea-us",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "competence": {
+      "ro": [
+        "US"
+      ],
+      "isa": [
+        "US"
+      ]
+    }
+  },
+  {
+    "code": "SISA-EP",
+    "name": "European Office as SISA",
+    "kind": "international_authority",
+    "roles": [
+      "SISA"
+    ],
+    "guide_url": "https://guide.example.org/sisa-ep",
+    "schedule_url": "https://fees.example.org/sisa-ep",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "competence": {
+      "ro": [
+        "KR",
+        "US"
+      ],
+      "isa_excluded": [
+        "EP"
+      ]
+    }
+  },
+  {
+    "code": "XA",
+    "name": "Office A",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/xa",
+    "schedule_url": "https://fees.example.org/xa",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "XB",
+    "name": "Office B",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/xb",
+    "schedule_url": "https://fees.example.org/xb",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "XC",
+    "name": "Office C",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/xc",
+    "schedule_url": "https://fees.example.org/xc",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "US",
+    "name": "US Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/us",
+    "schedule_url": "https://fees.example.org/us",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "EP",
+    "name": "European Office",
+    "kind": "regional",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/ep",
+    "schedule_url": "https://fees.example.org/ep",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "DE",
+    "name": "State D",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/de",
+    "schedule_url": "https://fees.example.org/de",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "The claims in German.",
+      "sources": [
+        {
+          "url": "https://guide.example.org/de",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "FR",
+    "name": "State F",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/fr",
+    "schedule_url": "https://fees.example.org/fr",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation needed.",
+      "sources": [
+        {
+          "url": "https://guide.example.org/fr",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IT",
+    "name": "State I",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/it",
+    "schedule_url": "https://fees.example.org/it",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "The claims in Italian.",
+      "sources": [
+        {
+          "url": "https://guide.example.org/it",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "UP",
+    "name": "Unitary Patent",
+    "kind": "unitary",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/up",
+    "schedule_url": "https://fees.example.org/up",
+    "gate": {
+      "approved_on": "2026-12-01",
+      "approved_by": "Lina",
+      "sheet": "gates/fixture.md"
+    }
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://guide.example.org/ba",
+    "schedule_url": "https://fees.example.org/ep",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  }
+]

@@ -1,0 +1,1581 @@
+{
+  "office": "CN",
+  "timing": {
+    "entry_months": 30,
+    "entry_months_extended": 32,
+    "grant_after_months": 15,
+    "examination_request_months": 36,
+    "examination_request_base": "priority",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (CN), Summary, Time limits applicable for entry into the national phase: PCT Art. 22(1) and 39(1)(a) 30 months from the priority date; extendable by two months on payment of the prescribed fee (PCT Art. 48, CPR Rule 120); CN.11: 32 months",
+        "page_updated": "2026-09-25"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (CN), CN.04 (CPL Art. 35): request for examination and examination fee within three years from the priority date",
+        "page_updated": "2026-09-25"
+      },
+      {
+        "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+        "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), Chapter 2.1: examination request within three years from the filing date or, where priority is claimed, the earliest priority date",
+        "page_updated": "2026-08-27"
+      },
+      {
+        "url": "https://www.cnipa.gov.cn/art/2026/1/7/art_312_203568.html",
+        "part": "2026 national IP administration heads' meeting work report (2026-01-07): average examination period for invention patents reduced to 15 months. Start event not stated; taken as from the examination request. grant_after_months 15, counted from the examination request (timing grant_base).",
+        "page_updated": "2026-01-07"
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "grant_base": "examination_request"
+  },
+  "rounding": {
+    "CNY": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2: amounts in whole yuan (金额单位：人民币元); no rounding rule stated; minor unit 0.01 per ISO 4217; no reductions modelled",
+          "page_updated": "2026-08-27"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing Fee (Invention), national phase",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "ro",
+                  "eq": "CN"
+                },
+                {
+                  "fact": "isa",
+                  "eq": "CN"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), I. Filing Fee, 1. Invention: 900 (PCT national phase: other fees as in the domestic section)",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Summary, National fees, Patents, Filing fee: 900 CNY, within the time limit under PCT Art. 22 or 39(1)",
+          "page_updated": "2026-09-25",
+          "amount": 900
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 申请费 ① 发明专利 CNY 900, at entry (30 months from priority, 32 with the grace fee)",
+          "page_updated": "2026-08-27",
+          "amount": 900
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/art/2024/8/6/art_75_194116.html",
+          "part": "Exemption: notice of 2024-08-06, part 2 (entry on or after 2024-07-26): international applications received by CNIPA as receiving Office and searched by CNIPA are exempt from the filing fee and additional filing fees (申请费及申请附加费) at national phase entry",
+          "page_updated": "2024-08-06"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Additional Fee for Filing an Application, each claim exceeding 10, national phase",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "ro",
+                  "eq": "CN"
+                },
+                {
+                  "fact": "isa",
+                  "eq": "CN"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), II. Additional fee for each claim exceeds 10 items: 150",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Summary, Additional filing fee, for each claim in excess of 10: 150 CNY, counted on the claims of the international application as originally filed",
+          "page_updated": "2026-09-25",
+          "amount": 150
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 申请附加费 ① 权利要求附加费从第11项起每项 CNY150",
+          "page_updated": "2026-08-27",
+          "amount": 150
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/art/2024/8/6/art_75_194116.html",
+          "part": "Exemption: notice of 2024-08-06, part 2 (entry on or after 2024-07-26): international applications received by CNIPA as receiving Office and searched by CNIPA are exempt from the filing fee and additional filing fees (申请费及申请附加费) at national phase entry",
+          "page_updated": "2024-08-06"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "nat_pages_fee_31",
+      "stage": "entry",
+      "name": "Additional Fee for Filing an Application, each page of the description exceeding page 30, national phase",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 30,
+        "upto": 300
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "ro",
+                  "eq": "CN"
+                },
+                {
+                  "fact": "isa",
+                  "eq": "CN"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), II. Additional fee for each page of the description exceeds page 30: 50",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Summary, Additional filing fee, for each sheet of the description in excess of 30 sheets: 50 CNY",
+          "page_updated": "2026-09-25",
+          "amount": 50
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 申请附加费 ② 说明书附加费从第31页起每页 CNY50",
+          "page_updated": "2026-08-27",
+          "amount": 50
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/art/2024/8/6/art_75_194116.html",
+          "part": "Exemption: notice of 2024-08-06, part 2 (entry on or after 2024-07-26): international applications received by CNIPA as receiving Office and searched by CNIPA are exempt from the filing fee and additional filing fees (申请费及申请附加费) at national phase entry",
+          "page_updated": "2024-08-06"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf",
+          "part": "CNIPA payment service guide 2022, chapter 1 section 1: where the description (including drawings) exceeds 30 pages or the claims exceed 10, the additional filing fee is payable",
+          "page_updated": "2022-01-01"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "nat_pages_fee_301",
+      "stage": "entry",
+      "name": "Additional Fee for Filing an Application, each page of the description exceeding page 300, national phase",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 300
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "ro",
+                  "eq": "CN"
+                },
+                {
+                  "fact": "isa",
+                  "eq": "CN"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), II. Additional fee for each page of the description exceeds page 300: 100",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Summary, Additional filing fee, for each sheet of the description in excess of 300 sheets: 100 CNY",
+          "page_updated": "2026-09-25",
+          "amount": 100
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 申请附加费 ② 说明书附加费 从第301页起每页 CNY100",
+          "page_updated": "2026-08-27",
+          "amount": 100
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/art/2024/8/6/art_75_194116.html",
+          "part": "Exemption: notice of 2024-08-06, part 2 (entry on or after 2024-07-26): international applications received by CNIPA as receiving Office and searched by CNIPA are exempt from the filing fee and additional filing fees (申请费及申请附加费) at national phase entry",
+          "page_updated": "2024-08-06"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf",
+          "part": "CNIPA payment service guide 2022, chapter 1 section 1: where the description (including drawings) exceeds 30 pages or the claims exceed 10, the additional filing fee is payable",
+          "page_updated": "2022-01-01"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "nat_publication_fee",
+      "stage": "entry",
+      "name": "Printing Fee for Publishing the Application, national phase",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), III. Printing Fee for Publishing the Application: 50",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Summary, Application publication fee: 50 CNY, within the time limit under PCT Art. 22 or 39(1)",
+          "page_updated": "2026-09-25",
+          "amount": 50
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 公布印刷费 CNY50 (not covered by the RO/ISA exemption, which names only 申请费及申请附加费)",
+          "page_updated": "2026-08-27",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "nat_priority_claim_fee",
+      "stage": "entry",
+      "name": "Fee for Claiming Priority (Each Claim), national phase",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 2
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), IV. Fee for Claiming Priority (Each Claim): 80",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 优先权要求费（每项） CNY80, 自进入日起2个月内 (within two months from entry)",
+          "page_updated": "2026-08-27",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "entry_late_fee",
+      "stage": "entry",
+      "name": "Surcharge for the Late Entry (PCT national phase)",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "entry_extended",
+            "eq": true
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), PCT national phase: Surcharge for the Late Entry: 1000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), CN.11 (CPR Rule 120): acts for entry may be performed up to 32 months from priority on payment of a surcharge for late entry; Annex CN.I, Surcharge for late entry into the national phase: 1,000 CNY",
+          "page_updated": "2026-09-25",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 宽限费 CNY 1000 (entry within 32 months from priority after paying the grace fee)",
+          "page_updated": "2026-08-27",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "exam_fee_pct",
+      "stage": "examination",
+      "name": "Fee for Substantive Examination for an Application of Patent for Invention, national phase",
+      "versions": [
+        {
+          "amount": 2500,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "any": [
+                {
+                  "fact": "isa",
+                  "eq": "CN"
+                },
+                {
+                  "all": [
+                    {
+                      "fact": "chapter2",
+                      "eq": true
+                    },
+                    {
+                      "fact": "ipea",
+                      "eq": "CN"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), V. Fee for Substantive Examination for an Application of Patent for Invention: 2500",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Summary, Examination fee: 2,500 CNY, due within three years from the priority date; CN.04 (CPL Art. 35, CPR Rules 110, 113)",
+          "page_updated": "2026-09-25",
+          "amount": 2500
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), PCT国际申请费用标准一览表（国家阶段）: 发明专利申请实质审查费 CNY2500, 自优先权日起三年内",
+          "page_updated": "2026-08-27",
+          "amount": 2500
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html",
+          "part": "Announcement No. 594 (2024-08-06), item 5: amended note to the fee standard: PCT applications for which CNIPA established the international search report OR the international preliminary report on patentability are exempt from the substantive examination fee at national phase entry; no reduction for reports of other Authorities",
+          "page_updated": "2024-08-06"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/art/2024/8/6/art_75_194116.html",
+          "part": "Notice of 2024-08-06, part 2: entry on or after 2024-07-26: exam fee exempt where CNIPA made the ISR or the IPRP; other international applications pay the filing fee, additional fees and examination fee in full, save reductions under the Patent Fee Reduction Measures",
+          "page_updated": "2024-08-06"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing Fee (Invention)",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), I. Filing Fee, 1. Invention: 900",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 申请费 900 (reduction columns 85%: 135, 70%: 270); Chapter 2.1: due within two months from the filing date or 15 days from the filing receipt",
+          "page_updated": "2026-08-27",
+          "amount": 900
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Additional Fee for Filing an Application, each claim exceeding 10",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), II. Additional fee for each claim exceeds 10 items: 150",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 权利要求附加费从第11项起每项 150 (不予减缴)",
+          "page_updated": "2026-08-27",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "pages_fee_31",
+      "stage": "filing",
+      "name": "Additional Fee for Filing an Application, each page of the description exceeding page 30",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 30,
+        "upto": 300
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), II. Additional fee for each page of the description exceeds page 30: 50",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 说明书附加费从第31页起每页 50 (不予减缴)",
+          "page_updated": "2026-08-27",
+          "amount": 50
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf",
+          "part": "CNIPA payment service guide 2022, chapter 1 section 1: where the description (including drawings) exceeds 30 pages or the claims exceed 10, the additional filing fee is payable",
+          "page_updated": "2022-01-01"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "pages_fee_301",
+      "stage": "filing",
+      "name": "Additional Fee for Filing an Application, each page of the description exceeding page 300",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 300
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), II. Additional fee for each page of the description exceeds page 300: 100",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 说明书附加费 从第301页起每页 100 (不予减缴)",
+          "page_updated": "2026-08-27",
+          "amount": 100
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf",
+          "part": "CNIPA payment service guide 2022, chapter 1 section 1: where the description (including drawings) exceeds 30 pages or the claims exceed 10, the additional filing fee is payable",
+          "page_updated": "2022-01-01"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "filing",
+      "name": "Printing Fee for Publishing the Application",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), III. Printing Fee for Publishing the Application: 50",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 公布印刷费 50 (不予减缴); Chapter 2.1: paid with the filing fee",
+          "page_updated": "2026-08-27",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "priority_claim_fee",
+      "stage": "filing",
+      "name": "Fee for Claiming Priority (Each Claim)",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), IV. Fee for Claiming Priority (Each Claim): 80",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 优先权要求费（每项） 80 (不予减缴); Chapter 2.1: paid with the filing fee within two months from the filing date, else the priority claim is deemed not made",
+          "page_updated": "2026-08-27",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for Substantive Examination for an Application of Patent for Invention",
+      "versions": [
+        {
+          "amount": 2500,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), V. Fee for Substantive Examination for an Application of Patent for Invention: 2500",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 附件2 发明专利费用标准: 发明专利申请实质审查费 2500 (85%: 375, 70%: 750); Chapter 2.1: request and fee within three years from the filing date or, with priority, the earliest priority date",
+          "page_updated": "2026-08-27",
+          "amount": 2500
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_1",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 1",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 1-3 Years (Each Year): 900",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第1-3年 年费标准 900; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 900
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 1 to the 3 years: per year 900 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 900
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_2",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 2",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 1-3 Years (Each Year): 900",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第1-3年 年费标准 900; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 900
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 1 to the 3 years: per year 900 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 900
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_3",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 3",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 1-3 Years (Each Year): 900",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第1-3年 年费标准 900; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 900
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 1 to the 3 years: per year 900 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 900
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_4",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 4",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 4-6 Years (Each Year): 1200",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第4-6年 年费标准 1200; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 1200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 4 to the 6 years: per year 1,200 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_5",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 5",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 4-6 Years (Each Year): 1200",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第4-6年 年费标准 1200; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 1200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 4 to the 6 years: per year 1,200 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_6",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 6",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 4-6 Years (Each Year): 1200",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第4-6年 年费标准 1200; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 1200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 4 to the 6 years: per year 1,200 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_7",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 7",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 7-9 Years (Each Year): 2000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第7-9年 年费标准 2000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 2000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 7 to the 9 years: per year 2,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_8",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 8",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 7-9 Years (Each Year): 2000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第7-9年 年费标准 2000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 2000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 7 to the 9 years: per year 2,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_9",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 9",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 7-9 Years (Each Year): 2000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第7-9年 年费标准 2000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 2000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 7 to the 9 years: per year 2,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_10",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 10",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 10-12 Years (Each Year): 4000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第10-12年 年费标准 4000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 10 to the 12 years: per year 4,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_11",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 11",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 10-12 Years (Each Year): 4000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第10-12年 年费标准 4000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 10 to the 12 years: per year 4,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_12",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 12",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 10-12 Years (Each Year): 4000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第10-12年 年费标准 4000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 4000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 10 to the 12 years: per year 4,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_13",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 13",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 13-15 Years (Each Year): 6000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第13-15年 年费标准 6000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 6000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 13 to the 15 years: per year 6,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_14",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 14",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 13-15 Years (Each Year): 6000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第13-15年 年费标准 6000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 6000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 13 to the 15 years: per year 6,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_15",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 15",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 13-15 Years (Each Year): 6000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第13-15年 年费标准 6000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 6000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 13 to the 15 years: per year 6,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_16",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 16",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 16-20 Years (Each Year): 8000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第16-20年 年费标准 8000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 16 to the 20 years: per year 8,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_17",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 17",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 16-20 Years (Each Year): 8000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第16-20年 年费标准 8000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 16 to the 20 years: per year 8,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_18",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 18",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 16-20 Years (Each Year): 8000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第16-20年 年费标准 8000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 16 to the 20 years: per year 8,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_19",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 19",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 16-20 Years (Each Year): 8000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第16-20年 年费标准 8000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 16 to the 20 years: per year 8,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "annuity_20",
+      "stage": "renewal",
+      "name": "Annual Fee (Invention), year 20",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "CNY",
+          "valid_from": "2024-07-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "grant_year_and_after",
+      "sources": [
+        {
+          "url": "https://english.cnipa.gov.cn/col/col3000/index.html",
+          "part": "CNIPA Fees (English page, undated; read 2026-12-16), VII. Annual Fee, 1. Invention: 16-20 Years (Each Year): 8000",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+          "part": "专利和集成电路布图设计缴费服务指南 (payment service guide, PDF of 2026-08-27), 发明专利年费计算参考表: 第16-20年 年费标准 8000; Chapter 2.1: later annual fees paid before the previous year expires (years counted from the filing date)",
+          "page_updated": "2026-08-27",
+          "amount": 8000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CN), Annex CN.I, Annual fees, for the 16 to the 20 years: per year 8,000 CNY; CN.09 (CPL Art. 43, CPR Rules 60, 115): later annual fees paid in advance before the anniversary of the international filing date",
+          "page_updated": "2026-09-25",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-16"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase (invention patent) fees due at entry; direct filing fees due at filing; examination fee and annual fees on both routes. Utility models not modelled.",
+    "Amounts valid from 2024-07-26 = date from which the current fee-standard notes apply (CNIPA Announcement No. 594 and notice of 2024-08-06); the amounts themselves may be older and are confirmed by the CNIPA payment service guide of 2026-08-27. No announced change found.",
+    "PCT exemptions (entry on or after 2024-07-26, Announcement No. 594 item 5): filing fee and additional filing fees not charged when CNIPA was receiving Office and ISA; examination fee not charged when CNIPA established the ISR or (with a Chapter II demand) the IPRP. The PCT Applicant's Guide and the CNIPA PCT FAQ word the examination fee exemption as ISR and IPRP; the announcement's 'or' is used. The former 20% examination fee reduction for EPO, JPO and Swedish search reports no longer applies (notice of 2024-08-06).",
+    "Examination request budgeted at the deadline, 36 months from the (earliest) priority date (Guide CN.04; payment guide 2.1); many applicants request earlier. Half refund of the examination fee on early withdrawal not included.",
+    "Additional page fees count the pages of the description including drawings (CNIPA payment service guide 2022).",
+    "Patent years count from the filing date (PCT: the international filing date). The grant-year fee is due within two months of the notice to complete registration; the calculator places it at the grant date. Later annual fees at the start of each patent year.",
+    "No registration fee or grant printing fee: none appears in the current CNIPA fee table (payment guide 2026, 附件2); the only payment at registration is the grant-year annual fee.",
+    "Patent term 20 years from the filing date; annual fees falling due after the number of renewal years chosen are not included. Patent term compensation (request fee CNY 200, compensation-period annual fee CNY 8,000 per year) not included.",
+    "Late payment of annual fees (surcharge 5%-25% within six months) not included.",
+    "Priority claim fee charged per priority claim given under Priority claims (PCT: within two months from entry; direct filing: with the filing fee); none where the application claims no priority.",
+    "not applied: fee reductions under the Patent Fee Reduction Measures (Caishui [2016] No. 78, CNIPA Announcement No. 316): 85% for a single qualifying applicant, 70% when two or more applicants each qualify, on the filing fee, examination fee and annual fees for ten years from the grant year. Qualifying: individuals and enterprises under income caps (facts not in the calculator), public institutions (事业单位), social organisations and non-profit research institutions, with Chinese income certificates, tax returns or legal-person documents. Not applied because the rate depends on the number of applicants (not an input), not every university is a public institution, and CNIPA's PCT FAQ (2024-11) and its 2024-08-21 reply say PCT applicants may request reduction of re-examination and annual fees only. Full amounts shown.",
+    "not included: amendment fees, re-examination (appeal), extension of time limits, restoration of rights or priority, correction of translation errors, unity restoration fee, translation and attorney fees.",
+    "Per-claim and per-page fees use the number of claims (PCT: claims of the international application as originally filed) and the number of description pages plus drawing sheets (sequence listing pages at their actual number), and assume counts unchanged from filing.",
+    "Grant is budgeted 15 months after the request for examination (CNIPA average examination period for invention patents, 15 months, 2026 work report; CNIPA does not state the start event, taken as the request). You can change this under the office's assumptions."
+  ]
+}

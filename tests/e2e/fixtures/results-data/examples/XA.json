@@ -1,0 +1,75 @@
+[
+  {
+    "id": "xa-direct",
+    "title": "Office A alone",
+    "scenario": {
+      "id": "results",
+      "label": "Results check",
+      "route": "direct",
+      "ro": "XA",
+      "chapter2": false,
+      "filing_format": "pdf",
+      "language": "en",
+      "priority_date": "2027-01-15",
+      "applicants": [
+        {
+          "name": "Lab",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 40
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 1,
+        "claims_multiple_dependent": 0,
+        "pages_total": 20,
+        "pages_description": 15,
+        "sheets": 20,
+        "drawings_sheets": 2
+      },
+      "offices": [
+        "XA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 7,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing",
+          "amount": 200,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search",
+          "amount": 1000,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_refund",
+          "amount": -250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 800,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 1750
+      }
+    },
+    "worked": "200 (half of 400) + 1000 - 250 refund + 800 = 1750 USD",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

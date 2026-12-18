@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Held record without a reason.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.3.held",
+   "value": {}
+  }
+ ],
+ "expect": "held without a reason"
+}

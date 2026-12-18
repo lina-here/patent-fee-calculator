@@ -1,0 +1,29 @@
+{
+ "_fixture": "hand-made",
+ "about": "validation state whose fee file sets its own timing: its dates are EP's.",
+ "expect": "validation_state file sets its own timing",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.kind",
+   "value": "validation_state"
+  },
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.translation",
+   "value": {
+    "requirement": "none",
+    "text": "No translation.",
+    "sources": [
+     {
+      "url": "https://www.example.org/translation/xa",
+      "part": "Translation rule",
+      "page_updated": "2026-12-01"
+     }
+    ]
+   }
+  }
+ ]
+}

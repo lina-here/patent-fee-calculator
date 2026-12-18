@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "stray top-level key.",
+ "expect": "recheck: unknown key stray",
+ "patch": [
+  {
+   "op": "set",
+   "file": "recheck.json",
+   "path": "stray",
+   "value": []
+  }
+ ]
+}

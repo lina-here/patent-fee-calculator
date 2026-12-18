@@ -1,0 +1,45 @@
+{
+  "office": "RO-KR",
+  "rounding": {
+    "KRW": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "fees": [
+    {
+      "id": "transmittal",
+      "stage": "international",
+      "name": "Transmittal fee",
+      "versions": [
+        {
+          "amount": 45000,
+          "currency": "KRW",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "reductions": [],
+  "assumptions": []
+}

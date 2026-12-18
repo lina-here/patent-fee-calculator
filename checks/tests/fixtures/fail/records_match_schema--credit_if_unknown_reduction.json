@@ -1,0 +1,19 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_if names no reduction of the file.",
+ "expect": "credit_if 'XA-none' not a reduction id of this file",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_if",
+   "value": "XA-none"
+  }
+ ]
+}

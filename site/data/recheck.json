@@ -1,0 +1,29 @@
+{
+  "reminders": [
+    {
+      "month": 9,
+      "text": "USPTO micro-entity gross income limit: new figure published for the next fiscal year; update the micro entity condition."
+    },
+    {
+      "month": 3,
+      "text": "JPO Status Report (pendency) and KIPO annual report: update JP and KR grant_after_months if newer figures are out."
+    },
+    {
+      "month": 1,
+      "text": "Swiss patent fees (IGE): check the 2027 fee changes are in force as recorded."
+    },
+    {
+      "text": "Pages that refuse automated fetches (jpo.go.jp, some national offices): check by hand."
+    }
+  ],
+  "watch": [
+    {
+      "url": "https://www.wipo.int/pct/en/fees/",
+      "why": "WIPO PCT fee changes: new fee tables and equivalent amounts for the international phase."
+    },
+    {
+      "url": "https://www.epo.org/en/applying/fees",
+      "why": "EPO fees page: fee changes announced for European and Euro-PCT applications."
+    }
+  ]
+}

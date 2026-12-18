@@ -5,7 +5,7 @@
   "license": "MIT",
   "type": "module",
   "scripts": {
-    "build": "python3 scripts/copy_data.py && esbuild site/src/main.ts --bundle --format=esm --platform=browser --minify --outdir=site/js",
+    "build": "python3 scripts/copy_data.py && esbuild site/src/main.ts site/src/map.ts --bundle --format=esm --platform=browser --minify --outdir=site/js",
     "typecheck": "tsc --noEmit",
     "check:built": "npm run build && test -z \"$(git status --porcelain site/js site/data)\"",
     "test:unit": "playwright test --project unit",
@@ -13,8 +13,13 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.49.0",
+    "@types/d3-geo": "^3.1.1",
     "@types/node": "^22.0.0",
+    "@types/topojson-client": "^3.1.5",
+    "@types/topojson-specification": "^1.0.5",
+    "d3-geo": "^3.1.2",
     "esbuild": "^0.25.0",
+    "topojson-client": "^3.1.0",
     "typescript": "^5.7.0"
   }
 }

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "renewal_year not a whole number.",
+ "expect": "renewal_year must be a whole number, 1 or more",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.2.due.renewal_year",
+   "value": 2.5
+  }
+ ]
+}

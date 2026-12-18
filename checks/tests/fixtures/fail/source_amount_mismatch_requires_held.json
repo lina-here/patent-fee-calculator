@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "Two sources state different amounts; record not held.",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "fees/XA.json",
+   "path": "fees.3.held"
+  }
+ ],
+ "expect": "amounts differ"
+}

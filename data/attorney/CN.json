@@ -1,0 +1,39 @@
+{
+  "office": "CN",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 500,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Entering the Chinese national phase of a PCT application; a starting price. Translation extra.",
+      "source": {
+        "publisher": "China IP Gateway",
+        "kind": "law_firm",
+        "url": "https://www.chinaipgateway.com/pricing",
+        "published": "2026-12",
+        "checked_on": "2026-12-18",
+        "quote": "PCT National Phase Entry in China Agency fee from USD 500 Official fees and translation fees are quoted separately."
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 630,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing an invention patent application directly in China; a starting price.",
+      "source": {
+        "publisher": "China IP Gateway",
+        "kind": "law_firm",
+        "url": "https://www.chinaipgateway.com/pricing",
+        "published": "2026-12",
+        "checked_on": "2026-12-18",
+        "quote": "Direct Invention Filing from $630 attorney service fee"
+      }
+    }
+  ]
+}

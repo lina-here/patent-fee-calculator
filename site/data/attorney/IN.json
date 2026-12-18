@@ -1,0 +1,73 @@
+{
+  "office": "IN",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 600,
+      "high": 750,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Filing a complete specification. Supporting documents cost extra. Minimum prices, as estimated by the Helpdesk.",
+      "source": {
+        "publisher": "European Commission, India IP SME Helpdesk",
+        "kind": "office",
+        "url": "https://intellectual-property-helpdesk.ec.europa.eu/regional-helpdesks/india-ip-sme-helpdesk/patent-protection-cost-country-india_en",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "Filing of complete specifications | Approx 19 Euros | Approx 600 - 750 Euros"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 550,
+      "high": 750,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Writing and filing the reply to the first examination report. Requesting examination and attending a hearing cost extra. Minimum prices, as estimated by the Helpdesk.",
+      "source": {
+        "publisher": "European Commission, India IP SME Helpdesk",
+        "kind": "office",
+        "url": "https://intellectual-property-helpdesk.ec.europa.eu/regional-helpdesks/india-ip-sme-helpdesk/patent-protection-cost-country-india_en",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "Drafting and Filing response to the First Examination Report (FER) (mandatory) ... Approx 550-750 Euros"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100,
+      "high": 120,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Obtaining and forwarding the patent certificate. Minimum prices, as estimated by the Helpdesk.",
+      "source": {
+        "publisher": "European Commission, India IP SME Helpdesk",
+        "kind": "office",
+        "url": "https://intellectual-property-helpdesk.ec.europa.eu/regional-helpdesks/india-ip-sme-helpdesk/patent-protection-cost-country-india_en",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "Obtaining and forwarding the Patent certificate | NIL | Approx 100 - 120 Euros"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 120,
+      "high": 150,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Handling one yearly renewal. Minimum prices, as estimated by the Helpdesk.",
+      "source": {
+        "publisher": "European Commission, India IP SME Helpdesk",
+        "kind": "office",
+        "url": "https://intellectual-property-helpdesk.ec.europa.eu/regional-helpdesks/india-ip-sme-helpdesk/patent-protection-cost-country-india_en",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "Total annuity/renewal fees for first 5 years | Approx 39 Euros/ per annum | Approx 120-150 Euros/ per annum"
+      }
+    }
+  ]
+}

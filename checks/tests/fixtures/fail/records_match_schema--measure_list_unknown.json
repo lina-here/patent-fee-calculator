@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "quantity.measure list naming an unknown count.",
+ "expect": "measure 'pages_drawn' not in",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.quantity.measure",
+   "value": [
+    "claims_total",
+    "pages_drawn"
+   ]
+  }
+ ]
+}

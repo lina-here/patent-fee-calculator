@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "patent_term_years has no settings_sources entry.",
+ "expect": "settings/patent_term_years: no source",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "settings.json",
+   "path": "settings_sources.patent_term_years"
+  }
+ ]
+}

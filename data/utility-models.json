@@ -1,0 +1,62 @@
+{
+  "termYears": 10,
+  "checked": "2026-12-13",
+  "prepaidYears": 3,
+  "JP": {
+    "currency": "JPY",
+    "from": "2022-04-01",
+    "filing": 14000,
+    "grantMonths": 6,
+    "annual": [
+      { "through": 3, "base": 2100, "claim": 100 },
+      { "through": 6, "base": 6100, "claim": 300 },
+      { "through": 10, "base": 18100, "claim": 900 }
+    ],
+    "source": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+    "guide": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+    "notes": [
+      "Years 1–3 are paid with the utility model application or national entry, even with later renewals off. Later fees run from registration.",
+      "Registration is estimated six months after filing or entry. No substantive examination or optional technical evaluation report is included."
+    ]
+  },
+  "KR": {
+    "currency": "KRW",
+    "from": "2023-08-01",
+    "filing": 20000,
+    "foreign": 32000,
+    "priority": 18000,
+    "exam": 71000,
+    "examClaim": 19000,
+    "grantMonths": 24,
+    "annual": [
+      { "through": 3, "base": 12000, "claim": 4000 },
+      { "through": 6, "base": 25000, "claim": 9000 },
+      { "through": 9, "base": 60000, "claim": 14000 },
+      { "through": 10, "base": 160000, "claim": 20000 }
+    ],
+    "source": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+    "guide": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+    "notes": [
+      "Electronic filing in Korean or English. A PCT entry assumes a Korean translation. A separate priority request is priced only for direct filings.",
+      "The default budget places examination three years after filing and registration two years later. Years 1–3 are paid together at registration. Subsequent payments run from registration."
+    ]
+  },
+  "CN": {
+    "currency": "CNY",
+    "from": "2024-07-26",
+    "filing": 500,
+    "grantMonths": 12,
+    "annual": [
+      { "through": 3, "base": 600, "claim": 0 },
+      { "through": 5, "base": 900, "claim": 0 },
+      { "through": 8, "base": 1200, "claim": 0 },
+      { "through": 10, "base": 2000, "claim": 0 }
+    ],
+    "source": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+    "guide": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+    "notes": [
+      "The estimate assumes registration one year after filing or entry. Annual fees start in the registration year, counted from filing. No invention publication or substantive examination fee is charged.",
+      "Excess pages include description and drawings. Priority fees apply to each priority claimed."
+    ]
+  }
+}

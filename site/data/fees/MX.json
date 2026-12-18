@@ -1,0 +1,1085 @@
+{
+  "office": "MX",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 46,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (MX), Summary, Time limits applicable for entry into the national phase: PCT Article 22(1) and 39(1)(a), 30 months from the priority date; reinstatement under PCT Rule 49.6 not permitted; MX.06: no request for examination needed, no special fee",
+        "page_updated": "2026-12-17"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/mx.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025, Mexico, Patent: National IP office - grant delay in months 46.0 (WIPO statistics database, last updated 11/2026); counted from the application date; used from entry (PCT) or filing (direct); labelled assumption",
+        "page_updated": "2026-11-24"
+      }
+    ],
+    "checked_on": "2026-12-17"
+  },
+  "rounding": {
+    "MXN": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Tarifa IMPI, Disposición General SEXTA: IVA applied to the amounts; where fee plus tax gives fractions of the peso, rounding per the Ley Monetaria, on the total amount payable only; per-line amounts here kept to the centavo, half up",
+          "page_updated": "2024-03-15"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_entry_fee_chapter1",
+      "stage": "entry",
+      "name": "Por la entrada a la fase nacional, conforme al Capítulo I del Tratado de Cooperación en materia de Patentes, de cada solicitud de patente de hasta 30 hojas",
+      "versions": [
+        {
+          "amount": 3650.52,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "chapter2",
+              "eq": true
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 b: $3,147.00; MXN 3,147.00 + IVA 16% (Disposición General SEXTA) = 3,650.52 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, filing fee, entry under PCT Article 22: 3,147; fees subject to a national tax of 16%; MXN 3,147.00 + IVA 16% (Disposición General SEXTA) = 3,650.52 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_entry_fee_chapter1_sheets",
+      "stage": "entry",
+      "name": "Por el concepto a que se refiere el artículo 1b, por cada hoja adicional",
+      "versions": [
+        {
+          "amount": 70.76,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "chapter2",
+              "eq": true
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 b bis: $61.00 per sheet over 30; MXN 61.00 + IVA 16% (Disposición General SEXTA) = 70.76 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, fee per sheet in excess of 30: 61; fees subject to a national tax of 16%; MXN 61.00 + IVA 16% (Disposición General SEXTA) = 70.76 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_entry_fee_chapter2",
+      "stage": "entry",
+      "name": "Por la entrada a la fase nacional, conforme al Capítulo II del Tratado de Cooperación en materia de Patentes, de cada solicitud de patente de hasta 30 hojas",
+      "versions": [
+        {
+          "amount": 1740.0,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "chapter2",
+            "eq": true
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 c: $1,500.00; MXN 1,500.00 + IVA 16% (Disposición General SEXTA) = 1,740.00 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, filing fee, entry under PCT Article 39(1): 1,500; fees subject to a national tax of 16%; MXN 1,500.00 + IVA 16% (Disposición General SEXTA) = 1,740.00 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_entry_fee_chapter2_sheets",
+      "stage": "entry",
+      "name": "Por el concepto a que se refiere el artículo 1c, por cada hoja adicional",
+      "versions": [
+        {
+          "amount": 70.76,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "chapter2",
+            "eq": true
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 c bis: $61.00 per sheet over 30; MXN 61.00 + IVA 16% (Disposición General SEXTA) = 70.76 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, fee per sheet in excess of 30: 61; fees subject to a national tax of 16%; MXN 61.00 + IVA 16% (Disposición General SEXTA) = 70.76 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_priority_claim_fee",
+      "stage": "entry",
+      "name": "Por el estudio y reconocimiento de cada derecho de prioridad relacionado con los derechos de propiedad industrial",
+      "versions": [
+        {
+          "amount": 1236.76,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 28: $1,066.17 per priority right; MXN 1,066.17 + IVA 16% (Disposición General SEXTA) = 1,236.76 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, priority claim fee, per priority: 1,066.17; fees subject to a national tax of 16%; MXN 1,066.17 + IVA 16% (Disposición General SEXTA) = 1,236.76 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Por la presentación de una solicitud de patente y sus anexos de hasta 30 hojas",
+      "versions": [
+        {
+          "amount": 5278.0,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 a: $4,550.00; MXN 4,550.00 + IVA 16% (Disposición General SEXTA) = 5,278.00 payable",
+          "page_updated": "2024-03-15"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee_sheets",
+      "stage": "filing",
+      "name": "Por el concepto a que se refiere el artículo 1a, por cada hoja adicional",
+      "versions": [
+        {
+          "amount": 70.76,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 a bis: $61.00 per sheet over 30; MXN 61.00 + IVA 16% (Disposición General SEXTA) = 70.76 payable",
+          "page_updated": "2024-03-15"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "priority_claim_fee",
+      "stage": "filing",
+      "name": "Por el estudio y reconocimiento de cada derecho de prioridad relacionado con los derechos de propiedad industrial",
+      "versions": [
+        {
+          "amount": 1236.76,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 28: $1,066.17 per priority right; MXN 1,066.17 + IVA 16% (Disposición General SEXTA) = 1,236.76 payable",
+          "page_updated": "2024-03-15"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Por la expedición del título de patente",
+      "versions": [
+        {
+          "amount": 3595.81,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 1 e: $3,099.84; Disposición General SEGUNDA: this payment covers the annual fees from the filing date up to and including the calendar year before grant; MXN 3,099.84 + IVA 16% (Disposición General SEXTA) = 3,595.81 payable",
+          "page_updated": "2024-03-15"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_1",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 1.ª (De la primera a la quinta, por cada una)",
+      "versions": [
+        {
+          "amount": 1347.8,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 a: $1,161.90 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 1-5: 1,161.90 per year; fees subject to a national tax of 16%; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_2",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 2.ª (De la primera a la quinta, por cada una)",
+      "versions": [
+        {
+          "amount": 1347.8,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 a: $1,161.90 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 1-5: 1,161.90 per year; fees subject to a national tax of 16%; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_3",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 3.ª (De la primera a la quinta, por cada una)",
+      "versions": [
+        {
+          "amount": 1347.8,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 a: $1,161.90 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 1-5: 1,161.90 per year; fees subject to a national tax of 16%; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_4",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 4.ª (De la primera a la quinta, por cada una)",
+      "versions": [
+        {
+          "amount": 1347.8,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 a: $1,161.90 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 1-5: 1,161.90 per year; fees subject to a national tax of 16%; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_5",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 5.ª (De la primera a la quinta, por cada una)",
+      "versions": [
+        {
+          "amount": 1347.8,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 a: $1,161.90 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 1-5: 1,161.90 per year; fees subject to a national tax of 16%; MXN 1,161.90 + IVA 16% (Disposición General SEXTA) = 1,347.80 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_6",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 6.ª (De la sexta a la décima, por cada una)",
+      "versions": [
+        {
+          "amount": 1578.4,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 b: $1,360.69 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 6-10: 1,360.69 per year; fees subject to a national tax of 16%; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_7",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 7.ª (De la sexta a la décima, por cada una)",
+      "versions": [
+        {
+          "amount": 1578.4,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 b: $1,360.69 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 6-10: 1,360.69 per year; fees subject to a national tax of 16%; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_8",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 8.ª (De la sexta a la décima, por cada una)",
+      "versions": [
+        {
+          "amount": 1578.4,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 b: $1,360.69 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 6-10: 1,360.69 per year; fees subject to a national tax of 16%; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_9",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 9.ª (De la sexta a la décima, por cada una)",
+      "versions": [
+        {
+          "amount": 1578.4,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 b: $1,360.69 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 6-10: 1,360.69 per year; fees subject to a national tax of 16%; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_10",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 10.ª (De la sexta a la décima, por cada una)",
+      "versions": [
+        {
+          "amount": 1578.4,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 b: $1,360.69 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, years 6-10: 1,360.69 per year; fees subject to a national tax of 16%; MXN 1,360.69 + IVA 16% (Disposición General SEXTA) = 1,578.40 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_11",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 11.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_12",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 12.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_13",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 13.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_14",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 14.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_15",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 15.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_16",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 16.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_17",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 17.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_18",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 18.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_19",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 19.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_20",
+      "stage": "renewal",
+      "name": "Anualidad de conservación de los derechos que confiere una patente, 20.ª (A partir de la décimo primera, por cada una)",
+      "versions": [
+        {
+          "amount": 1782.91,
+          "currency": "MXN",
+          "valid_from": "2023-05-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "grant_calendar_year_and_after",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Acuerdo por el que se da a conocer la Tarifa por los servicios que presta el IMPI (consolidated text, última reforma publicada DOF 10-11-2023; amendment DOF 12-11-2026 did not change this row), Art. 2 c: $1,536.99 each; Disposición General SEGUNDA: no annual fees while pending; fees from filing to the calendar year before grant covered by the title fee; at grant the year of grant and the four following paid; due in the month of the filing anniversary; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Annex MX.I Fees, Patents, annual fee, year 11 onward: 1,536.99 per year; fees subject to a national tax of 16%; MXN 1,536.99 + IVA 16% (Disposición General SEXTA) = 1,782.91 payable",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "cuarta_50",
+      "name": "Pago del 50% (inventores personas físicas, instituciones de educación superior e investigación)",
+      "applies_to": [
+        "nat_entry_fee_chapter1",
+        "nat_entry_fee_chapter1_sheets",
+        "nat_entry_fee_chapter2",
+        "nat_entry_fee_chapter2_sheets",
+        "filing_fee",
+        "filing_fee_sheets",
+        "grant_fee",
+        "annuity_1",
+        "annuity_2",
+        "annuity_3",
+        "annuity_4",
+        "annuity_5",
+        "annuity_6",
+        "annuity_7",
+        "annuity_8",
+        "annuity_9",
+        "annuity_10",
+        "annuity_11",
+        "annuity_12",
+        "annuity_13",
+        "annuity_14",
+        "annuity_15",
+        "annuity_16",
+        "annuity_17",
+        "annuity_18",
+        "annuity_19",
+        "annuity_20"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "any": [
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.is_inventor",
+                "eq": true
+              }
+            ]
+          },
+          {
+            "fact": "applicant.kind",
+            "in": [
+              "university",
+              "public_research"
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.is_inventor"
+      ],
+      "explain": "IMPI Tarifa, Disposición General CUARTA: inventors who are natural persons, public or private higher education institutions and public-sector scientific and technological research institutes pay 50% of the fees of Arts. 1 a to 1 f and 2 (filing or national phase entry, extra sheets, title, annual fees); not the priority claim fee (Art. 28). Proof: a written declaration under oath is enough.",
+      "sources": [
+        {
+          "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+          "part": "Tarifa IMPI (última reforma DOF 15-03-2024), Disposición General CUARTA: arts. 1 a al 1 f, 1 i, 2 al 5 ... solicitada por inventores personas físicas, por micro o pequeñas industrias, por instituciones de educación superior públicas o privadas, por institutos de investigación científica y tecnológica del sector público, podrán pagar únicamente el 50% de las cuotas; proof I-III (III: escrito bajo protesta de decir verdad); no nationality condition",
+          "page_updated": "2024-03-15"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MX), Summary, Exemptions, reductions or refunds of fees: applicants which are inventors, small or medium-sized enterprises, public or private institutions of higher education or public sector scientific or technological institutions may pay 50% of the applicable fees in accordance with Title II of the Industrial Property Law",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026",
+          "part": "Acuerdo que modifica al diverso por el que se da a conocer la tarifa por los servicios que presta el IMPI (DOF 12-11-2026), ÚNICO: reforma CUARTA Disposición General: 'Cuando la prestación de los servicios a que se refieren los artículos 1 a, al 1 f ter, 1 i, 2 al 5, 9 al 13 ter, 19 al 23 y 26 BIS de esta Tarifa sea solicitada por inventores personas físicas, por micro o pequeñas industrias, por instituciones de educación superior públicas o privadas, por institutos de investigación científica y tecnológica del sector público, podrán pagar únicamente el 50% de las cuotas de la Tarifa.' TRANSITORIO ÚNICO: in force the business day after publication",
+          "page_updated": "2026-11-12"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase (Tarifa Art. 1 b Chapter I, Art. 1 c with a Chapter II demand) due at entry; direct national application (Art. 1 a) due at filing; title and annual fees on both routes. Invention patents only (utility models, provisional applications not modelled).",
+    "All amounts include IVA (value added tax, 16%): the Tarifa states fees before tax and Disposición General SEXTA adds IVA; each recorded amount = Tarifa amount x 1.16, rounded to the centavo (arithmetic in each source). The calculator has no tax field. IVA assumed for every applicant (services performed in Mexico; the PCT Guide states fees are subject to a 16% national tax). Ley Monetaria rounding of the total paid not applied, so a total may differ from the amount paid by a centavo or two.",
+    "Substantive examination: no request and no separate fee (PCT Guide MX.06); the filing or national phase entry fee covers it.",
+    "Sheets: filing and entry fees cover 30 sheets; each further sheet charged (Arts. 1 a bis, 1 b bis, 1 c bis). Counted (Disposición General SEGUNDA): official form, description, claims, abstract and drawings in Spanish; the calculator counts the pages entered, the official form sheets not added; sequence listings filed electronically not counted. No excess claims fee.",
+    "Priority claim fee (Art. 28, MXN 1,066.17 + IVA per priority) charged per priority claim at entry or filing.",
+    "Grant: title fee (Art. 1 e) due at grant. Grant assumed 46 months after entry (PCT) or filing (direct): WIPO country profile 2025 grant delay for the Mexican office (46.0 months, an average from the application date); change it per case.",
+    "Annual fees (Art. 2, Disposición General SEGUNDA): none while pending; the title fee covers the years from filing to the calendar year before grant; the grant year's fee is due at grant, later years at the filing anniversary. Year N is the Nth calendar year counted from the year of the filing date (PCT: international filing date), as the Tarifa counts by calendar year. The Tarifa makes holders pay by quinquennium in advance (the grant year and the four following paid with the title fee) and by calendar year; the calculator puts each year at its own anniversary: same amounts, earlier payment in practice (some of those years may fall after the end of the period you budget). Applicants with the 50% reduction may also choose to pay yearly (CUARTA).",
+    "Reduction (Disposición General CUARTA, 50%) applied to inventors who are natural persons, universities and public research bodies, every applicant qualifying (the Tarifa does not say how several applicants are treated); no nationality or residence condition stated. Not applied to the priority claim fee (Art. 28 not listed). 50% taken off the IVA-inclusive amount; may differ from 50% of the base plus IVA by MXN 0.01.",
+    "not applied: 50% reduction for micro and small industries (CUARTA; the Guide says small or medium-sized enterprises): size set by the Secretaría de Economía under Mexican rules the calculator's facts cannot show. Companies, non-profit bodies and natural persons who are not inventors pay full fees.",
+    "Disposición General CUARTA as amended by the Acuerdo published in the DOF on 12-11-2026 (in force the next business day): same categories (inventors who are natural persons, micro or small industries, public or private institutions of higher education, public sector scientific and technological research institutes); Art. 28 still not listed.",
+    "Amounts: Tarifa consolidated texts of 12-05-2023 and 15-03-2024 (gob.mx), unchanged in the PCT Guide updated 17 December 2026; the 12-11-2026 amendment changed Arts. 1 f, 1 g, 1 h, 16, 32, 34 and CUARTA and added 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter, none of them modelled here. Amounts shown as valid from 12 May 2023, the earliest text read, not the date they first applied.",
+    "No late national phase entry: reinstatement (PCT Rule 49.6) not permitted; a late translation may be allowed if the fee was paid in time (Guide MX.02).",
+    "not included: early publication (Art. 1 d), amendments and responses to office actions (Arts. 13, 29), corrections after grant (1 f), supplementary certificate (1 g, 1 h), restoration of priority, late annual fees with surcharges and rehabilitation (Art. 4), translation and agent fees."
+  ]
+}

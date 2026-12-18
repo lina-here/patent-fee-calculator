@@ -1,0 +1,22 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_unless names no reduction of the named file.",
+ "expect": "credit_unless 'ISA-XA/XA-none' not a reduction of a file",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_unless",
+   "value": {
+    "office": "ISA-XA",
+    "reduction": "XA-none"
+   }
+  }
+ ]
+}

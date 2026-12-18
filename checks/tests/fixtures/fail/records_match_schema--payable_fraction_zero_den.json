@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fraction with denominator 0.",
+ "expect": "payable_fraction",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.2.payable_fraction",
+   "value": [
+    1,
+    0
+   ]
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "examination_request_base set, examination_request_months absent.",
+ "expect": "examination_request_base without examination_request_months",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "fees/XA.json",
+   "path": "timing.examination_request_months"
+  }
+ ]
+}

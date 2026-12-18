@@ -1,0 +1,22 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_cap names no fee of the file.",
+ "expect": "credit_cap 'XA-none' not a fee id of this file",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_cap",
+   "value": [
+    "XA-claims",
+    "XA-none"
+   ]
+  }
+ ]
+}

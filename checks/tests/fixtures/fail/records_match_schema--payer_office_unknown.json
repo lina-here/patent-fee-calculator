@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "payer_office not an office code.",
+ "expect": "payer_office",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/intl/ISA-XA.json",
+   "path": "fees.0.payer_office",
+   "value": "ZZ"
+  }
+ ]
+}

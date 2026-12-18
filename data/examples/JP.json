@@ -1,0 +1,941 @@
+[
+  {
+    "id": "JP-1",
+    "title": "PCT entry into JP: RO/US, ISA EP, English, US company, 20 claims, 5 years",
+    "scenario": {
+      "id": "jp-1",
+      "label": "PCT RO/US ISA EP 20 claims",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_other",
+          "amount": 124000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_other_claims",
+          "amount": 72000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 18000,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "JPY": 240900
+      }
+    },
+    "worked": "International phase lines as verified example ISA-EP-1 (RO/US, ISA EP, XML, 30 sheets, US company, 1000 employees): transmittal fee 285 USD, international filing fee 1,416 USD, search fee 2,110 USD (all due at international filing 2027-06-01). Dates: priority 2026-06-01, international filing 2027-06-01; national phase entry at 30 months from priority (Patent Act Art. 184-4(1)) = 2028-12-01, national fee due then; examination request budgeted at 36 months from the international filing date (Art. 184-3(1) filing date = international filing date; Art. 48-3(1)) = 2030-06-01, after entry so no move; grant = 2030-06-01 + 13 months = 2031-07-01; year N annual fee due 2031-07-01 + (N-1) years. Window: dues before 2027-06-01 + 5 years = 2032-06-01. National fee 14,000 JPY (2028-12-01); an English application needs a Japanese translation by 2028-12-01 (Art. 184-4(1), no fee). Examination request (2030-06-01): ISR by the EPO = another ISA: 124,000 + 3,600 x 20 = 72,000. Annual fees, 20 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 20 = 18,000. Year 4 falls due 2034-07-01, outside the window. JPY 14,000 + 124,000 + 72,000 + 12,900 + 18,000 = 240,900; USD 285 + 1,416 + 2,110 = 3,811. Total 3,811 USD; 240,900 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-2",
+    "title": "PCT entry into JP: RO/JP, ISA JP, Japanese, JP company, 10 claims, 10 years",
+    "scenario": {
+      "id": "jp-2",
+      "label": "PCT RO/JP ISA JP 10 claims",
+      "route": "pct",
+      "ro": "JP",
+      "isa": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ja",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 17000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 205100,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "search_fee_JPY_ja",
+          "amount": 143000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_jp",
+          "amount": 83000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_jp_claims",
+          "amount": 24000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 9000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 562900
+      }
+    },
+    "worked": "International phase lines as verified example ISA-JP-1 (RO/JP, ISA JP, Japanese, XML, 30 sheets, JP company, 1000 employees): transmittal fee 17,000, international filing fee 205,100, search fee 143,000 JPY (due 2027-06-01). Dates: priority 2026-06-01, international filing 2027-06-01; national phase entry at 30 months from priority (Patent Act Art. 184-4(1)) = 2028-12-01, national fee due then; examination request budgeted at 36 months from the international filing date (Art. 184-3(1) filing date = international filing date; Art. 48-3(1)) = 2030-06-01, after entry so no move; grant = 2030-06-01 + 13 months = 2031-07-01; year N annual fee due 2031-07-01 + (N-1) years. Window: dues before 2037-06-01. National fee 14,000 (2028-12-01). Examination request (2030-06-01), ISR by the JPO: 83,000 + 2,400 x 10 = 24,000. Annual fees, 10 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 10 = 9,000. Year 4 due 2034-07-01: 10,300 + 800 x 10 = 8,000. Year 5 due 2035-07-01: 10,300 + 800 x 10 = 8,000. Year 6 due 2036-07-01: 10,300 + 800 x 10 = 8,000. Year 7 falls due 2037-07-01, outside the window. 365,100 + 14,000 + 83,000 + 24,000 + 12,900 + 9,000 + 3 x (10,300 + 8,000) = 562,900. A 1000-employee company is not an SME by headcount under Patent Act Art. 109-2(2)(i) (300 employees, manufacturing); the capital test (300 million yen) is not a calculator fact; no reductions modelled. Total 562,900 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-3",
+    "title": "PCT entry into JP: RO/US, ISA US (another ISA, same rate as ISA EP), US company, 15 claims, 5 years",
+    "scenario": {
+      "id": "jp-3",
+      "label": "PCT RO/US ISA US 15 claims",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_other",
+          "amount": 124000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_other_claims",
+          "amount": 54000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 13500,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "JPY": 218400
+      }
+    },
+    "worked": "International phase lines as verified example ISA-US-1 (RO/US, ISA US, XML, 30 sheets, US company, 1000 employees): transmittal fee 285, international filing fee 1,416, search fee 2,400 USD (due 2027-06-01). Dates: priority 2026-06-01, international filing 2027-06-01; national phase entry at 30 months from priority (Patent Act Art. 184-4(1)) = 2028-12-01, national fee due then; examination request budgeted at 36 months from the international filing date (Art. 184-3(1) filing date = international filing date; Art. 48-3(1)) = 2030-06-01, after entry so no move; grant = 2030-06-01 + 13 months = 2031-07-01; year N annual fee due 2031-07-01 + (N-1) years. Window: dues before 2032-06-01. National fee 14,000 (2028-12-01). Examination request (2030-06-01): the Cabinet Order and Annex JP.I have one rate for every ISA other than the JPO, so ISA US pays the same as ISA EP (example JP-1): 124,000 + 3,600 x 15 = 54,000. Annual fees, 15 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 15 = 13,500. Year 4 due 2034-07-01, outside the window. JPY 14,000 + 124,000 + 54,000 + 12,900 + 13,500 = 218,400; USD 285 + 1,416 + 2,400 = 4,101. Total 4,101 USD; 218,400 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-4",
+    "title": "PCT entry into JP: 1 claim, RO/JP, ISA JP, Japanese, JP company, 5 years",
+    "scenario": {
+      "id": "jp-4",
+      "label": "PCT RO/JP ISA JP 1 claim",
+      "route": "pct",
+      "ro": "JP",
+      "isa": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ja",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 1,
+        "claims_independent": 1,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 17000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 205100,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "search_fee_JPY_ja",
+          "amount": 143000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_jp",
+          "amount": 83000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_jp_claims",
+          "amount": 2400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 900,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 478300
+      }
+    },
+    "worked": "Claims edge, 1 claim: per-claim fees count every claim (no free claims). International phase lines as ISA-JP-1: 17,000 + 205,100 + 143,000 JPY (due 2027-06-01). Dates: priority 2026-06-01, international filing 2027-06-01; national phase entry at 30 months from priority (Patent Act Art. 184-4(1)) = 2028-12-01, national fee due then; examination request budgeted at 36 months from the international filing date (Art. 184-3(1) filing date = international filing date; Art. 48-3(1)) = 2030-06-01, after entry so no move; grant = 2030-06-01 + 13 months = 2031-07-01; year N annual fee due 2031-07-01 + (N-1) years. Window: dues before 2032-06-01. National fee 14,000. Examination request, ISR by the JPO: 83,000 + 2,400 x 1 = 2,400. Annual fees, 1 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 1 = 900. 365,100 + 14,000 + 83,000 + 2,400 + 12,900 + 900 = 478,300. Total 478,300 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-5",
+    "title": "PCT entry into JP: 21 claims, RO/JP, ISA JP, English, JP company, 5 years",
+    "scenario": {
+      "id": "jp-5",
+      "label": "PCT RO/JP ISA JP English 21 claims",
+      "route": "pct",
+      "ro": "JP",
+      "isa": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 21,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 17000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 205100,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "search_fee_JPY_en",
+          "amount": 169000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_jp",
+          "amount": 83000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_isa_jp_claims",
+          "amount": 50400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 18900,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 570300
+      }
+    },
+    "worked": "Claims edge, 21 claims: no claim threshold in JP, every claim counts. International phase lines as verified example ISA-JP-2 (English): 17,000 + 205,100 + search fee 169,000 JPY (due 2027-06-01). Dates: priority 2026-06-01, international filing 2027-06-01; national phase entry at 30 months from priority (Patent Act Art. 184-4(1)) = 2028-12-01, national fee due then; examination request budgeted at 36 months from the international filing date (Art. 184-3(1) filing date = international filing date; Art. 48-3(1)) = 2030-06-01, after entry so no move; grant = 2030-06-01 + 13 months = 2031-07-01; year N annual fee due 2031-07-01 + (N-1) years. Window: dues before 2032-06-01. National fee 14,000 (Japanese translation due 2028-12-01, no fee). Examination request, ISR by the JPO: 83,000 + 2,400 x 21 = 50,400. Annual fees, 21 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 21 = 18,900. 391,100 + 14,000 + 83,000 + 50,400 + 12,900 + 18,900 = 570,300. Total 570,300 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-6",
+    "title": "Direct JP filing by a Japanese individual and a US company jointly, Japanese, 10 claims, 10 years",
+    "scenario": {
+      "id": "jp-6",
+      "label": "Direct JP joint applicants 10 claims",
+      "route": "direct",
+      "ro": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ja",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "JP individual",
+          "kind": "natural_person",
+          "nationality": "JP",
+          "residence": "JP",
+          "is_inventor": true,
+          "is_student": false
+        },
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee_ja",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 138000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 40000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 9000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 268800
+      }
+    },
+    "worked": "Joint applicants: fees are per application, not per applicant. Law: where a co-owner is entitled to a reduction or exemption and shares are agreed, the examination fee (Patent Act Art. 195(6)) and the annual fees (Art. 107(3)) are the sum, over each co-owner, of the fee (reduced for the eligible one) times that co-owner's share, rounded down to 10 yen (Art. 107(4), 195(7)); the individual might qualify under Art. 109 / 195-2 (means test) or Art. 109-2 / 195-2-2, the US company (1000 employees) is taken as not eligible. No JP reductions are modelled, so full fees apply; a real joint filing with an eligible individual and agreed shares would pay less. Dates: filing (priority_date) 2026-06-01; filing fee due on filing; examination request budgeted at filing + 36 months (Art. 48-3(1)) = 2029-06-01; grant = 2029-06-01 + 13 months = 2030-07-01; year N annual fee due 2030-07-01 + (N-1) years. Window: dues before 2036-06-01. Filing fee (Japanese) 14,000 (2026-06-01). Examination request (2029-06-01), no ISR: 138,000 + 4,000 x 10 = 40,000. Annual fees, 10 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 10 = 9,000. Year 4 due 2033-07-01: 10,300 + 800 x 10 = 8,000. Year 5 due 2034-07-01: 10,300 + 800 x 10 = 8,000. Year 6 due 2035-07-01: 10,300 + 800 x 10 = 8,000. Year 7 due 2036-07-01, outside the window. 14,000 + 138,000 + 40,000 + 12,900 + 9,000 + 3 x 18,300 = 268,800. Total 268,800 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-7",
+    "title": "Direct JP first filing, JP company, Japanese, 15 claims, 20 years (all annual fees)",
+    "scenario": {
+      "id": "jp-7",
+      "label": "Direct JP 15 claims 20 years",
+      "route": "direct",
+      "ro": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ja",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee_ja",
+          "amount": 14000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 138000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 60000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 13500,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 12000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 12000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6_claims",
+          "amount": 12000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 24800,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_7_claims",
+          "amount": 28500,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 24800,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_8_claims",
+          "amount": 28500,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 24800,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_9_claims",
+          "amount": 28500,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_10_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_11_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_12_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_13_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_14_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_15_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_16",
+          "amount": 59400,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_16_claims",
+          "amount": 69000,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 1364000
+      }
+    },
+    "worked": "Dates: filing (priority_date) 2026-06-01; filing fee due on filing; examination request budgeted at filing + 36 months (Art. 48-3(1)) = 2029-06-01; grant = 2029-06-01 + 13 months = 2030-07-01; year N annual fee due 2030-07-01 + (N-1) years. Window: dues before 2046-06-01. Term ends 20 years from filing, 2046-06-01 (Art. 67(1)); annual-fee years run from registration 2030-07-01 (Art. 107(1)), so year 16 (from 2045-07-01) is the last year of the term and year 17 would start 2046-07-01, after expiry. Filing fee 14,000. Examination request (2029-06-01), no ISR: 138,000 + 4,000 x 15 = 60,000. Annual fees, 15 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 15 = 13,500. Year 4 due 2033-07-01: 10,300 + 800 x 15 = 12,000. Year 5 due 2034-07-01: 10,300 + 800 x 15 = 12,000. Year 6 due 2035-07-01: 10,300 + 800 x 15 = 12,000. Year 7 due 2036-07-01: 24,800 + 1,900 x 15 = 28,500. Year 8 due 2037-07-01: 24,800 + 1,900 x 15 = 28,500. Year 9 due 2038-07-01: 24,800 + 1,900 x 15 = 28,500. Year 10 due 2039-07-01: 59,400 + 4,600 x 15 = 69,000. Year 11 due 2040-07-01: 59,400 + 4,600 x 15 = 69,000. Year 12 due 2041-07-01: 59,400 + 4,600 x 15 = 69,000. Year 13 due 2042-07-01: 59,400 + 4,600 x 15 = 69,000. Year 14 due 2043-07-01: 59,400 + 4,600 x 15 = 69,000. Year 15 due 2044-07-01: 59,400 + 4,600 x 15 = 69,000. Year 16 due 2045-07-01: 59,400 + 4,600 x 15 = 69,000. Sum: 14,000 + 138,000 + 60,000 + 12,900 + 13,500 = 238,400; years 4-6: 3 x (10,300 + 12,000) = 66,900; years 7-9: 3 x (24,800 + 28,500) = 159,900; years 10-16: 7 x (59,400 + 69,000) = 898,800; 238,400 + 66,900 + 159,900 + 898,800 = 1,364,000. Total 1,364,000 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "JP-8",
+    "title": "Direct JP foreign-language (English) filing, US company, 10 claims, 10 years",
+    "scenario": {
+      "id": "jp-8",
+      "label": "Direct JP English filing 10 claims",
+      "route": "direct",
+      "ro": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "JP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee_foreign",
+          "amount": 22000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 138000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 40000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3",
+          "amount": 12900,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_1_3_claims",
+          "amount": 9000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 10300,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "annuity_6_claims",
+          "amount": 8000,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 276800
+      }
+    },
+    "worked": "Foreign-language document application (Patent Act Art. 36-2): filing fee 22,000 (Fee Order Art. 1(2) item 2) instead of 14,000; Japanese translation due later, no fee. Dates: filing (priority_date) 2026-06-01; filing fee due on filing; examination request budgeted at filing + 36 months (Art. 48-3(1)) = 2029-06-01; grant = 2029-06-01 + 13 months = 2030-07-01; year N annual fee due 2030-07-01 + (N-1) years. Window: dues before 2036-06-01. Filing fee 22,000 (2026-06-01). Examination request (2029-06-01), no ISR: 138,000 + 4,000 x 10 = 40,000. Annual fees, 10 claims: years 1-3 lump sum due at grant: 3 x 4,300 = 12,900 and 3 x 300 x 10 = 9,000. Year 4 due 2033-07-01: 10,300 + 800 x 10 = 8,000. Year 5 due 2034-07-01: 10,300 + 800 x 10 = 8,000. Year 6 due 2035-07-01: 10,300 + 800 x 10 = 8,000. Year 7 due 2036-07-01, outside the window. 22,000 + 138,000 + 40,000 + 12,900 + 9,000 + 3 x 18,300 = 276,800. Total 276,800 JPY. Sources: PCT Applicant's Guide Annex JP.I https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=JP.I (valid as from 1 November 2026), 'Patents': national fee 14,000 JPY; request for examination (international applications filed on or after 1 April 2019) (a) no ISR 138,000 JPY + 4,000 JPY per claim, (b) ISR by the JPO 83,000 + 2,400 per claim, (c) ISR by another ISA 124,000 + 3,600 per claim; annual fees (examination requested on or after 1 April 2004) years 1-3 4,300 + 300 per claim, 4-6 10,300 + 800, 7-9 24,800 + 1,900, 10-25 59,400 + 4,600. Patent Act https://laws.e-gov.go.jp/law/334AC0000000121 (version in force 2026-06-24): Art. 107(1) a patent fee for each year from the date of registration of the patent right to the end of the term (so year 1 starts at registration); Art. 108(1) years 1-3 paid in one lump sum within 30 days of service of the decision to grant; Art. 108(2) each year from year 4 paid by the end of the preceding year (Art. 3(1): a year period ends on the day before the corresponding day, the first day not counted, so year N-1 ends on registration + N-1 years); Art. 67(1) term ends 20 years from filing; Art. 48-3(1) examination request within 3 years of filing; Art. 195(2) fees in the Appended Table within the limits there, at amounts set by Cabinet Order. Patent Act fee Cabinet Order (特許法等関係手数料令) https://laws.e-gov.go.jp/law/335CO0000000020 (version in force 2024-04-01) Art. 1(2) table: item 1 patent application 14,000 JPY; item 2 foreign-language document application 22,000 JPY; item 4 procedure under Patent Act Art. 184-5(1) (international patent application) 14,000 JPY; item 9 request for examination 138,000 + 4,000 per claim (ISR by the JPO: 83,000 + 2,400 per claim; ISR by another ISA, no registered search report presented: 124,000 + 3,600 per claim). Patent Act Enforcement Order https://laws.e-gov.go.jp/law/335CO0000000016 (version in force 2026-05-01) Art. 8-2 table: years 1-3 4,300 + 300 per claim; 4-6 10,300 + 800; 7-9 24,800 + 1,900; 10-25 59,400 + 4,600. The JPO fee page (jpo.go.jp) refused the automated fetch (HTTP 403), so it was not used. Annex JP.I and the two Cabinet Orders agree on every amount used (the Act table gives only upper limits). Calculator conventions (not law): examination request budgeted at its 36-month deadline, grant = request + 13 months, annual-fee registration date taken = grant date, only dues before filing date + years_budgeted years listed. Years 1-3 are one lump-sum line (3 x yearly amount); claim fees are separate lines, unit x claims x years. No JP fee reductions are modelled.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

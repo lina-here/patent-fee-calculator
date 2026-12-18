@@ -1,0 +1,974 @@
+[
+  {
+    "id": "CN-1",
+    "title": "PCT, RO/US, ISA EP, US company, 10 claims, 30 description sheets, 5 years",
+    "scenario": {
+      "id": "cn-1",
+      "label": "PCT, RO/US, ISA EP, US company, 10 claims, 30 description sheets, 5 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 36,
+        "pages_description": 30,
+        "sheets": 36,
+        "drawings_sheets": 0
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 114,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee_pct",
+          "amount": 2500,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 1200,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3925,
+        "CNY": 5850
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; international filing 2027-06-01 (scenario intl_filing_date), which is the Chinese filing date (Implementing Regulations 2023 https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 119: 'the international filing date is deemed the filing date under Patent Law Art. 28'). National phase entry: PCT Applicant's Guide, China (valid as from October 1, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National Phase - Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> entry 2028-12-01 (filing fee, additional fees and publication fee due then; Implementing Regulations Rule 121(2),(7)). Examination request budgeted at its deadline, three years from the priority date (Guide, same part: 'Examination fee ... due within three years from the priority date') = 2029-06-01, after entry, so not moved; grant budgeted at request + 15 months = 2030-09-01. Patent years count from the filing date 2027-06-01: year N runs from 2027-06-01 + (N-1) years (CNIPA payment service guide 2022 https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf ch. 1 s. 1(5) annual fees: 'the payment deadline is the date in that year corresponding to the filing date'). Grant 2030-09-01 falls in patent year 4 (2030-06-01 to 2031-05-31). Grant-year annual fee paid when registering (Implementing Regulations Rule 114), budgeted at grant 2030-09-01; later years due before the previous year ends (Rule 115), i.e. at 2027-06-01 + (N-1) years. years_budgeted 5 -> only dues before 2027-06-01 + 5 years = 2032-06-01: annuity_4 (2030-09-01) and annuity_5 (2031-06-01) inside; annuity_6 due 2032-06-01 is not before the window end, so out. International-phase lines reused from verified examples ISA-EP-1 / RO-US-1 (same RO/US, ISA EP, XML filing, same US company, same filing date 2027-06-01): transmittal fee 285 USD; international filing fee 1,667 - 251 = 1,416 USD; search fee (ISA EP via RO/US) 2,110 USD (due 2027-07-01, after the 1.1.2027 USD change); fee per sheet over 30: 19 USD (Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO'). Sheets: 30 description + 6 other (request, claims, abstract) = 36 -> 6 x 19 = 114 USD. National fees: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National fees' (Patents): filing fee 900 CNY; additional filing fee 50 CNY per description sheet over 30, 100 CNY per sheet over 300, 150 CNY per claim over 10; application publication fee 50 CNY; examination fee 2,500 CNY. Same amounts in payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'. 10 claims -> no claims fee; 30 description sheets, no drawings -> no sheet fee (fee starts at sheet 31). Examination fee not reduced although the ISA was the EPO: CNIPA Announcement No. 594 (2024-08-06) https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html item 5 replaced the PCT note of the fee standard; the new note keeps only the exemptions for CNIPA as RO+ISA and for a CNIPA search or IPRP report, so the former 20% cut for EPO/JPO/Swedish search reports (old note in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html) no longer applies; the Guide's 'Exemptions, reductions or refunds of fees' lists no such cut either. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Annual fees: CNIPA payment service guide (2026 edition, listed on https://www.cnipa.gov.cn/art/2026/8/31/art_2468_207917.html) https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention annual fee table': years 1-3 900, 4-6 1,200, 7-9 2,000, 10-12 4,000, 13-15 6,000, 16-20 8,000 CNY; same amounts in fee standard Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html item (8). No registration fee: stopped from 2018-08-01 (Announcement No. 272 https://www.cnipa.gov.cn/art/2018/6/20/art_74_28077.html item 1, with the grant announcement printing fee). annuity_4 = 1,200, annuity_5 = 1,200. Not listed: priority claim fee 80 CNY per priority (Guide, same part; due within two months of entry): the calculator has no priority-count fact and no fee id for it. Totals: USD 285 + 1,416 + 114 + 2,110 = 3,925; CNY 900 + 50 + 2,500 + 1,200 + 1,200 = 5,850.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-2",
+    "title": "PCT, RO/CN and ISA CN (CNIPA exemptions), Chinese company, 12 claims, 10 years",
+    "scenario": {
+      "id": "cn-2",
+      "label": "PCT, RO/CN, ISA CN, Chinese company, 12 claims, 10 years",
+      "route": "pct",
+      "ro": "CN",
+      "isa": "CN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "CN company",
+          "kind": "company",
+          "nationality": "CN",
+          "residence": "CN",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 12,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 20,
+        "sheets": 30,
+        "drawings_sheets": 4
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 8690,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "search_fee_CNY",
+          "amount": 2100,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 4000,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 24440
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; international filing 2027-06-01 (scenario intl_filing_date), which is the Chinese filing date (Implementing Regulations 2023 https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 119: 'the international filing date is deemed the filing date under Patent Law Art. 28'). National phase entry: PCT Applicant's Guide, China (valid as from October 1, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National Phase - Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> entry 2028-12-01 (filing fee, additional fees and publication fee due then; Implementing Regulations Rule 121(2),(7)). Examination request budgeted at its deadline, three years from the priority date (Guide, same part: 'Examination fee ... due within three years from the priority date') = 2029-06-01, after entry, so not moved; grant budgeted at request + 15 months = 2030-09-01. Patent years count from the filing date 2027-06-01: year N runs from 2027-06-01 + (N-1) years (CNIPA payment service guide 2022 https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf ch. 1 s. 1(5) annual fees: 'the payment deadline is the date in that year corresponding to the filing date'). Grant 2030-09-01 falls in patent year 4 (2030-06-01 to 2031-05-31). Grant-year annual fee paid when registering (Implementing Regulations Rule 114), budgeted at grant 2030-09-01; later years due before the previous year ends (Rule 115), i.e. at 2027-06-01 + (N-1) years. years_budgeted 10 -> only dues before 2037-06-01: annuity_4 to annuity_10 (4: 2030-09-01, 5: 2031-06-01, 6: 2032-06-01, 7: 2033-06-01, 8: 2034-06-01, 9: 2035-06-01, 10: 2036-06-01); annuity_11 due 2037-06-01 is out. International-phase lines reused from verified example ISA-CN-1 (RO/CN, ISA CN, XML, Chinese company, 30 sheets): international filing fee 11,220 - 2,530 = 8,690 CNY; search fee 2,100 CNY; RO/CN charges no transmittal fee (Annex C(CN) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'Fees payable to the RO'). 30 sheets: no sheet fee. Counts: 20 description + 4 drawing + 6 other sheets = 30. National fees: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National fees' (Patents): filing fee 900 CNY; additional filing fee 50 CNY per description sheet over 30, 100 CNY per sheet over 300, 150 CNY per claim over 10; application publication fee 50 CNY; examination fee 2,500 CNY. Same amounts in payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'. Exemptions: Announcement No. 594 https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html item 5: 'an international application received by CNIPA as receiving Office and searched by it is exempt from the filing fee and the additional filing fee on entering the Chinese national phase. A PCT application for which CNIPA made the international search report or the IPRP is exempt from the examination fee when entering the national phase and requesting examination'; Guide part 'Exemptions, reductions or refunds of fees' says the same. So filing fee 900 and claims fee (12 - 10) x 150 = 300 are not paid, nor the examination fee 2,500: no lines (the scenario pays nothing for them). Publication fee 50 CNY is not covered by the exemption and is paid. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Annual fees: CNIPA payment service guide (2026 edition, listed on https://www.cnipa.gov.cn/art/2026/8/31/art_2468_207917.html) https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention annual fee table': years 1-3 900, 4-6 1,200, 7-9 2,000, 10-12 4,000, 13-15 6,000, 16-20 8,000 CNY; same amounts in fee standard Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html item (8). No registration fee: stopped from 2018-08-01 (Announcement No. 272 https://www.cnipa.gov.cn/art/2018/6/20/art_74_28077.html item 1, with the grant announcement printing fee). Annual fees: 1,200 + 1,200 + 1,200 + 2,000 + 2,000 + 2,000 + 4,000 = 13,600. Not listed: priority claim fee 80 CNY per priority (Guide, same part; due within two months of entry): the calculator has no priority-count fact and no fee id for it. Total CNY 8,690 + 2,100 + 50 + 13,600 = 24,440.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-3",
+    "title": "PCT, RO/CN, ISA CN, IPEA CN (Chapter II), Chinese company, 10 claims, 5 years",
+    "scenario": {
+      "id": "cn-3",
+      "label": "PCT, RO/CN, ISA CN, IPEA CN, Chinese company, 10 claims, 5 years",
+      "route": "pct",
+      "ro": "CN",
+      "isa": "CN",
+      "ipea": "CN",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "CN company",
+          "kind": "company",
+          "nationality": "CN",
+          "residence": "CN",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 8690,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "search_fee_CNY",
+          "amount": 2100,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "prelim_exam_fee_CNY",
+          "amount": 1500,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "handling_fee_CNY",
+          "amount": 1690,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 1200,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 16430
+      }
+    },
+    "worked": "Case: CNIPA cannot be IPEA for an RO/US filing searched by the USPTO: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en Annex E(CN) lists the receiving Offices it serves (AO, CN, GH, IN, IR, KE, KH, KP, LA, LR, SA, TH, ZW; not US) and 'may act as International Preliminary Examining Authority only if the international search is or has been performed by that Office'. So this example is RO/CN, ISA CN, IPEA CN. Dates: priority 2026-06-01; international filing 2027-06-01 (scenario intl_filing_date), which is the Chinese filing date (Implementing Regulations 2023 https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 119: 'the international filing date is deemed the filing date under Patent Law Art. 28'). National phase entry: PCT Applicant's Guide, China (valid as from October 1, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National Phase - Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> entry 2028-12-01 (filing fee, additional fees and publication fee due then; Implementing Regulations Rule 121(2),(7)). IPEA fees due priority + 22 months = 2028-04-01. Examination request budgeted at its deadline, three years from the priority date (Guide, same part: 'Examination fee ... due within three years from the priority date') = 2029-06-01, after entry, so not moved; grant budgeted at request + 15 months = 2030-09-01. Patent years count from the filing date 2027-06-01: year N runs from 2027-06-01 + (N-1) years (CNIPA payment service guide 2022 https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf ch. 1 s. 1(5) annual fees: 'the payment deadline is the date in that year corresponding to the filing date'). Grant 2030-09-01 falls in patent year 4 (2030-06-01 to 2031-05-31). Grant-year annual fee paid when registering (Implementing Regulations Rule 114), budgeted at grant 2030-09-01; later years due before the previous year ends (Rule 115), i.e. at 2027-06-01 + (N-1) years. years_budgeted 5 -> dues before 2032-06-01: annuity_4 (2030-09-01), annuity_5 (2031-06-01); annuity_6 (2032-06-01) out. International-phase lines reused from verified example ISA-CN-1 (RO/CN, ISA CN, XML, Chinese company, 30 sheets): international filing fee 11,220 - 2,530 = 8,690 CNY; search fee 2,100 CNY; RO/CN charges no transmittal fee (Annex C(CN) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'Fees payable to the RO'). 30 sheets: no sheet fee. IPEA/CN: Annex E(CN) (same page) part 'Fees payable to the IPEA': preliminary examination fee 1,500 CNY; handling fee 1,690 CNY (90% cut only for applicants on the WIPO list, not a Chinese company: verified example ISA-CN-1 notes part 2 of the list omits China); same amounts as verified example IPEA-CN-1 before its natural-person cut. Counts: 19 description + 5 drawing + 6 other = 30 sheets. National fees: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National fees' (Patents): filing fee 900 CNY; additional filing fee 50 CNY per description sheet over 30, 100 CNY per sheet over 300, 150 CNY per claim over 10; application publication fee 50 CNY; examination fee 2,500 CNY. Same amounts in payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'. Exemptions (Announcement No. 594 https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html item 5; Guide 'Exemptions, reductions or refunds of fees'): CNIPA was RO and ISA -> filing fee and additional fees not paid; CNIPA made the search report and the IPRP -> examination fee not paid; no lines. Publication fee 50 CNY paid. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Annual fees: CNIPA payment service guide (2026 edition, listed on https://www.cnipa.gov.cn/art/2026/8/31/art_2468_207917.html) https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention annual fee table': years 1-3 900, 4-6 1,200, 7-9 2,000, 10-12 4,000, 13-15 6,000, 16-20 8,000 CNY; same amounts in fee standard Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html item (8). No registration fee: stopped from 2018-08-01 (Announcement No. 272 https://www.cnipa.gov.cn/art/2018/6/20/art_74_28077.html item 1, with the grant announcement printing fee). Not listed: priority claim fee 80 CNY per priority (Guide, same part; due within two months of entry): the calculator has no priority-count fact and no fee id for it. Total CNY 8,690 + 2,100 + 1,500 + 1,690 + 50 + 1,200 + 1,200 = 16,430.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-4",
+    "title": "PCT, RO/US, ISA EP, edges: 11 claims, 31 description sheets, 3 years",
+    "scenario": {
+      "id": "cn-4",
+      "label": "PCT, RO/US, ISA EP, 11 claims, 31 description sheets, 3 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 11,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 37,
+        "pages_description": 31,
+        "sheets": 37,
+        "drawings_sheets": 0
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 133,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 150,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_pages_fee_31",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee_pct",
+          "amount": 2500,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3944,
+        "CNY": 3650
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; international filing 2027-06-01 (scenario intl_filing_date), which is the Chinese filing date (Implementing Regulations 2023 https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 119: 'the international filing date is deemed the filing date under Patent Law Art. 28'). National phase entry: PCT Applicant's Guide, China (valid as from October 1, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National Phase - Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> entry 2028-12-01 (filing fee, additional fees and publication fee due then; Implementing Regulations Rule 121(2),(7)). Examination request budgeted at its deadline, three years from the priority date (Guide, same part: 'Examination fee ... due within three years from the priority date') = 2029-06-01, after entry, so not moved; grant budgeted at request + 15 months = 2030-09-01. years_budgeted 3 -> only dues before 2030-06-01: examination fee (2029-06-01) inside; grant 2030-09-01 and its annual fee out. International-phase lines reused from verified examples ISA-EP-1 / RO-US-1 (same RO/US, ISA EP, XML filing, same US company, same filing date 2027-06-01): transmittal fee 285 USD; international filing fee 1,667 - 251 = 1,416 USD; search fee (ISA EP via RO/US) 2,110 USD (due 2027-07-01, after the 1.1.2027 USD change); fee per sheet over 30: 19 USD (Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO'). Sheets: 31 + 6 = 37 -> 7 x 19 = 133 USD. National fees: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National fees' (Patents): filing fee 900 CNY; additional filing fee 50 CNY per description sheet over 30, 100 CNY per sheet over 300, 150 CNY per claim over 10; application publication fee 50 CNY; examination fee 2,500 CNY. Same amounts in payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'. Claims fee: (11 - 10) x 150 = 150 CNY (counted on the claims as originally filed, Guide note). Description sheet fee: 31 sheets, no drawings -> sheets 31 to 300: 1 x 50 = 50 CNY. Examination fee not reduced although the ISA was the EPO: CNIPA Announcement No. 594 (2024-08-06) https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html item 5 replaced the PCT note of the fee standard; the new note keeps only the exemptions for CNIPA as RO+ISA and for a CNIPA search or IPRP report, so the former 20% cut for EPO/JPO/Swedish search reports (old note in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html) no longer applies; the Guide's 'Exemptions, reductions or refunds of fees' lists no such cut either. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Not listed: priority claim fee 80 CNY per priority (Guide, same part; due within two months of entry): the calculator has no priority-count fact and no fee id for it. Totals: USD 285 + 1,416 + 133 + 2,110 = 3,944; CNY 900 + 150 + 50 + 50 + 2,500 = 3,650.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-5",
+    "title": "PCT, RO/US, ISA EP, edge: 301 description sheets, 3 years",
+    "scenario": {
+      "id": "cn-5",
+      "label": "PCT, RO/US, ISA EP, 10 claims, 301 description sheets, 3 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 307,
+        "pages_description": 301,
+        "sheets": 307,
+        "drawings_sheets": 0
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 5263,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_pages_fee_31",
+          "amount": 13500,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_pages_fee_301",
+          "amount": 100,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee_pct",
+          "amount": 2500,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 9074,
+        "CNY": 17050
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; international filing 2027-06-01 (scenario intl_filing_date), which is the Chinese filing date (Implementing Regulations 2023 https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 119: 'the international filing date is deemed the filing date under Patent Law Art. 28'). National phase entry: PCT Applicant's Guide, China (valid as from October 1, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National Phase - Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> entry 2028-12-01 (filing fee, additional fees and publication fee due then; Implementing Regulations Rule 121(2),(7)). Examination request budgeted at its deadline, three years from the priority date (Guide, same part: 'Examination fee ... due within three years from the priority date') = 2029-06-01, after entry, so not moved; grant budgeted at request + 15 months = 2030-09-01. years_budgeted 3 -> only dues before 2030-06-01: examination fee (2029-06-01) inside; grant 2030-09-01 out. International-phase lines reused from verified examples ISA-EP-1 / RO-US-1 (same RO/US, ISA EP, XML filing, same US company, same filing date 2027-06-01): transmittal fee 285 USD; international filing fee 1,667 - 251 = 1,416 USD; search fee (ISA EP via RO/US) 2,110 USD (due 2027-07-01, after the 1.1.2027 USD change); fee per sheet over 30: 19 USD (Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO'). Sheets: 301 + 6 = 307 -> 277 x 19 = 5,263 USD. National fees: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National fees' (Patents): filing fee 900 CNY; additional filing fee 50 CNY per description sheet over 30, 100 CNY per sheet over 300, 150 CNY per claim over 10; application publication fee 50 CNY; examination fee 2,500 CNY. Same amounts in payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'. Description sheet fee: 301 sheets, no drawings -> sheets 31 to 300 = 270 x 50 = 13,500 CNY; sheet 301 = 1 x 100 = 100 CNY (fee standard: '50 per page from page 31, 100 per page from page 301'; Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html item (2)). 10 claims -> no claims fee. Examination fee not reduced although the ISA was the EPO: CNIPA Announcement No. 594 (2024-08-06) https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html item 5 replaced the PCT note of the fee standard; the new note keeps only the exemptions for CNIPA as RO+ISA and for a CNIPA search or IPRP report, so the former 20% cut for EPO/JPO/Swedish search reports (old note in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html) no longer applies; the Guide's 'Exemptions, reductions or refunds of fees' lists no such cut either. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Not listed: priority claim fee 80 CNY per priority (Guide, same part; due within two months of entry): the calculator has no priority-count fact and no fee id for it. Totals: USD 285 + 1,416 + 5,263 + 2,110 = 9,074; CNY 900 + 13,500 + 100 + 50 + 2,500 = 17,050.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-6",
+    "title": "PCT, RO/US, ISA EP, late entry at 32 months (grace fee), 3 years",
+    "scenario": {
+      "id": "cn-6",
+      "label": "PCT, RO/US, ISA EP, late entry at 32 months, 3 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {
+        "CN": true
+      },
+      "years_budgeted": 3,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "entry_late_fee",
+          "amount": 1000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee_pct",
+          "amount": 2500,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "CNY": 4450
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; international filing 2027-06-01 (filing date, Implementing Regulations https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 119). Late entry (entry_extended CN): Rule 120: entry within 30 months of priority, or 'after paying the grace fee, within 32 months from the priority date'; Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'Time limits applicable for entry': 'may be extended by two months, provided the applicant pays the prescribed fee' -> entry 2029-02-01 (filing, publication and grace fees due then). Grace fee (宽限费) 1,000 CNY: payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'; fee standard Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html PCT national phase item 1. Examination request at three years from priority = 2029-06-01, after entry, not moved; grant 2030-09-01. years_budgeted 3 -> only dues before 2030-06-01: examination fee inside, grant-year annual fee out. International-phase lines reused from verified examples ISA-EP-1 / RO-US-1 (same RO/US, ISA EP, XML filing, same US company, same filing date 2027-06-01): transmittal fee 285 USD; international filing fee 1,667 - 251 = 1,416 USD; search fee (ISA EP via RO/US) 2,110 USD (due 2027-07-01, after the 1.1.2027 USD change); fee per sheet over 30: 19 USD (Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO'). Sheets: 19 description + 5 drawing + 6 other = 30 -> no sheet fee. National fees: Guide https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en part 'National fees' (Patents): filing fee 900 CNY; additional filing fee 50 CNY per description sheet over 30, 100 CNY per sheet over 300, 150 CNY per claim over 10; application publication fee 50 CNY; examination fee 2,500 CNY. Same amounts in payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'PCT national phase fee table'. 10 claims, 24 description sheets with drawings -> no additional fees. Examination fee not reduced although the ISA was the EPO: CNIPA Announcement No. 594 (2024-08-06) https://www.cnipa.gov.cn/art/2024/8/6/art_74_194102.html item 5 replaced the PCT note of the fee standard; the new note keeps only the exemptions for CNIPA as RO+ISA and for a CNIPA search or IPRP report, so the former 20% cut for EPO/JPO/Swedish search reports (old note in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html) no longer applies; the Guide's 'Exemptions, reductions or refunds of fees' lists no such cut either. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Not listed: priority claim fee 80 CNY per priority (Guide, same part; due within two months of entry): the calculator has no priority-count fact and no fee id for it. Totals: USD 285 + 1,416 + 2,110 = 3,811; CNY 900 + 50 + 1,000 + 2,500 = 4,450.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-7",
+    "title": "Direct CN first filing, Chinese company, 10 claims, 20 years (all annual fees)",
+    "scenario": {
+      "id": "cn-7",
+      "label": "Direct CN first filing, Chinese company, 10 claims, 20 years",
+      "route": "direct",
+      "ro": "CN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CN company",
+          "kind": "company",
+          "nationality": "CN",
+          "residence": "CN",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 20,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2500,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 4000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 4000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 4000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 6000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 6000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 6000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_16",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_17",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_18",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_19",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_20",
+          "amount": 8000,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 81850
+      }
+    },
+    "worked": "Dates: direct route, CN first filing 2026-06-01 (priority_date; no priority claimed). Filing fee, publication fee and additional fees due within two months of filing (Implementing Regulations https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 112), budgeted at filing 2026-06-01. Examination request at three years from the filing date (payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf ch. 2 s. 1: 'within three years from the filing date (priority date where priority is claimed)') = 2029-06-01; grant budgeted at request + 15 months = 2030-09-01. Patent years from the filing date 2026-06-01 (payment service guide 2022 https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf ch. 1 s. 1(5): deadline 'the date in that year corresponding to the filing date'): grant 2030-09-01 falls in patent year 5 (2030-06-01 to 2031-05-31); grant-year fee paid when registering (Rule 114), budgeted at 2030-09-01; year N >= 6 due 2026-06-01 + (N-1) years (Rule 115). years_budgeted 20 -> dues before 2046-06-01: annuity_5 (2030-09-01) to annuity_20 (2045-06-01), all inside; the term ends 20 years from filing (no annual fee for a year 21; patent-term compensation not budgeted). Fees: payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention patent fee standard': filing fee 900, publication printing fee 50, additional fee 50 per description page from page 31 and 100 from page 301, 150 per claim from claim 11, substantive examination fee 2,500 CNY (same in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html domestic items (1)-(5)). 10 claims, 20 description + 5 drawing pages = 25 -> no additional fees. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Annual fees: CNIPA payment service guide (2026 edition, listed on https://www.cnipa.gov.cn/art/2026/8/31/art_2468_207917.html) https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention annual fee table': years 1-3 900, 4-6 1,200, 7-9 2,000, 10-12 4,000, 13-15 6,000, 16-20 8,000 CNY; same amounts in fee standard Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html item (8). No registration fee: stopped from 2018-08-01 (Announcement No. 272 https://www.cnipa.gov.cn/art/2018/6/20/art_74_28077.html item 1, with the grant announcement printing fee). Annual fees: year 5-6: 2 x 1,200 = 2,400; 7-9: 3 x 2,000 = 6,000; 10-12: 3 x 4,000 = 12,000; 13-15: 3 x 6,000 = 18,000; 16-20: 5 x 8,000 = 40,000; sum 78,400. Total CNY 900 + 50 + 2,500 + 78,400 = 81,850.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-8",
+    "title": "Direct CN first filing, Chinese university: 85% reduction (filing, examination, 10 annual fees)",
+    "scenario": {
+      "id": "cn-8",
+      "label": "Direct CN first filing, Chinese university, 10 claims, 20 years",
+      "route": "direct",
+      "ro": "CN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CN university",
+          "kind": "university",
+          "nationality": "CN",
+          "residence": "CN"
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 20,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2500,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1200,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 2000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 4000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 4000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 4000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 6000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 6000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 6000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_16",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_17",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_18",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_19",
+          "amount": 8000,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "annuity_20",
+          "amount": 8000,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 81850
+      }
+    },
+    "worked": "Dates: direct route, CN first filing 2026-06-01 (priority_date; no priority claimed). Filing fee, publication fee and additional fees due within two months of filing (Implementing Regulations https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 112), budgeted at filing 2026-06-01. Examination request at three years from the filing date (payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf ch. 2 s. 1: 'within three years from the filing date (priority date where priority is claimed)') = 2029-06-01; grant budgeted at request + 15 months = 2030-09-01. Patent years from the filing date 2026-06-01 (payment service guide 2022 https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf ch. 1 s. 1(5): deadline 'the date in that year corresponding to the filing date'): grant 2030-09-01 falls in patent year 5 (2030-06-01 to 2031-05-31); grant-year fee paid when registering (Rule 114), budgeted at 2030-09-01; year N >= 6 due 2026-06-01 + (N-1) years (Rule 115). years_budgeted 20 -> dues before 2046-06-01: annuity_5 (2030-09-01) to annuity_20 (2045-06-01). Fees: payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention patent fee standard': filing fee 900, publication printing fee 50, additional fee 50 per description page from page 31 and 100 from page 301, 150 per claim from claim 11, substantive examination fee 2,500 CNY (same in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html domestic items (1)-(5)). Reduction: Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 2: reducible fees are the filing fee (not the publication printing fee or additional fees), the examination fee, annual fees and the re-examination fee; Art. 3(3): public institutions (事业单位), social organisations and non-profit research institutions qualify; Art. 4: a single applicant gets 85% off, two or more joint applicants 70% (each must qualify). Payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf ch. 2 s. 5: annual fees reducible 'for ten years from the year of grant' (10 years since Announcement No. 272 https://www.cnipa.gov.cn/art/2018/6/20/art_74_28077.html item 2); the applicant must first complete the fee-reduction record (备案) and request the reduction (filing-fee reduction with the application). Taken as eligible: one applicant, a Chinese university assumed to be a public institution (事业单位) with its record done; a private (民办) university may not be one, and the calculator has no fact for that. Reduced amounts as stated in payment service guide Annex 2 '85%' column: filing fee 135 (900 x 15%), examination fee 375 (2,500 x 15%); publication fee 50 not reducible. Annual fees, 85% column of the invention annual fee table (4-6: 180, 7-9: 300, 10-12: 600, 13-15: 900) for the ten years from the grant year: years 5 to 14; years 15-20 at full rate (15: 6,000; 16-20: 8,000). Annual fees: 5-6: 2 x 180 = 360; 7-9: 3 x 300 = 900; 10-12: 3 x 600 = 1,800; 13-14: 2 x 900 = 1,800; 15: 6,000; 16-20: 5 x 8,000 = 40,000; sum 50,860. Total CNY 135 + 50 + 375 + 50,860 = 51,420. Reconciled 2026-12-11: the calculator does not apply the Caishui [2016] No. 78 reduction. Its rate depends on the number of applicants (85% for one, 70% for several), not every university is a public institution (事业单位), and the reduction needs a filed fee-reduction record; the calculator cannot confirm any of these, so the full fees of CN-7 are expected (same lines). The reduced amounts worked above show what a qualifying public university that is the sole applicant would pay.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CN-9",
+    "title": "Direct CN first filing, drawings count as description pages: 26 + 5 = 31, 4 years",
+    "scenario": {
+      "id": "cn-9",
+      "label": "Direct CN first filing, 26 description + 5 drawing pages, 4 years",
+      "route": "direct",
+      "ro": "CN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CN company",
+          "kind": "company",
+          "nationality": "CN",
+          "residence": "CN",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 36,
+        "pages_description": 26,
+        "sheets": 36,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "CN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 4,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 900,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "pages_fee_31",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2500,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 3500
+      }
+    },
+    "worked": "Dates: direct route, CN first filing 2026-06-01 (priority_date; no priority claimed). Filing fee, publication fee and additional fees due within two months of filing (Implementing Regulations https://www.cnipa.gov.cn/art/2023/12/21/art_98_189197.html Rule 112), budgeted at filing 2026-06-01. Examination request at three years from the filing date (payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf ch. 2 s. 1: 'within three years from the filing date (priority date where priority is claimed)') = 2029-06-01; grant budgeted at request + 15 months = 2030-09-01. years_budgeted 4 -> dues before 2030-06-01: examination fee (2029-06-01) inside; grant 2030-09-01 and its annual fee out. Fees: payment service guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf Annex 2 'invention patent fee standard': filing fee 900, publication printing fee 50, additional fee 50 per description page from page 31 and 100 from page 301, 150 per claim from claim 11, substantive examination fee 2,500 CNY (same in Announcement No. 244 https://www.cnipa.gov.cn/art/2017/6/16/art_527_147405.html domestic items (1)-(5)). Pages: CNIPA payment service guide 2022 https://www.cnipa.gov.cn/attach/0/6a2d80358e6946118d03f4eb29d269ba.pdf ch. 1 s. 1: 'where the description (including drawings) exceeds 30 pages or the claims exceed 10, the additional filing fee is payable'. 26 description + 5 drawing pages = 31 -> 1 x 50 = 50 CNY. (The 2026 guide https://www.cnipa.gov.cn/attach/0/02980a60bf774689a97f680d60f7ef76.pdf does not restate the drawings rule but does not change it.) 10 claims -> no claims fee. No CNIPA fee reduction for the company: the Measures on Patent Fee Reductions (Cai Shui [2016] 78) https://www.cnipa.gov.cn/art/2017/6/28/art_2468_181412.html Art. 3 cover only enterprises with prior-year taxable income under 1,000,000 CNY (threshold per Announcement No. 316 https://www.cnipa.gov.cn/art/2019/8/5/art_74_27645.html); a 1,000-employee company is taken as above it (the calculator has no taxable-income fact). Total CNY 900 + 50 + 50 + 2,500 = 3,500.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "ISA-US-1",
+    "title": "RO/US, ISA US, XML, 30 sheets, US large company",
+    "scenario": {
+      "id": "isa-us-1",
+      "label": "RO/US, ISA US, XML, 30 sheets, US large company",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/US: Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from December 3, 2026) part 'Fees payable to the RO': transmittal fee 285 USD (small entity 114, micro entity 57); international filing fee 1,667 USD; fee per sheet over 30 19 USD; reduction 'Electronic filing (Patent Center with ePCT.zip file)' 251 USD (the larger of the two RO/US e-filing reductions; RO/US offers no item 4(c) reduction, so an XML filing is taken as the ePCT .zip filing). USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1601 transmittal fee 285.00 / 114.00 / 57.00; USPTO fee schedule (same URL), table 'PCT fees to foreign offices': fee 1710 'International filing fee (first 30 pages - filed electronically with ePCT .zip file)' 1,416.00. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row US agrees (285, 1,667, 19, 125, 251). 30 sheets: no sheet fee. International filing fee 1,667 - 251 = 1,416 USD. ISA/US: Annex D(US) (same page as Annex C(US)) part 'Search fee (PCT Rule 16)': 2,400 USD, small entity 960 USD, micro entity 480 USD; USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1602 search fee 2,400.00 / 960.00 / 480.00; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row US agrees. Large entity (1,000 employees). Total 285 + 1,416 + 2,400 = 4,101 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "ISA-US-2",
+    "title": "RO/US, ISA US, small entity (50 employees), XML, 30 sheets",
+    "scenario": {
+      "id": "isa-us-2",
+      "label": "RO/US, ISA US, small entity (50 employees), XML, 30 sheets",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US small company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 50,
+          "gross_income_usd": 2000000,
+          "prior_us_applications": 10,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 114,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 960,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2490
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/US: Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from December 3, 2026) part 'Fees payable to the RO': transmittal fee 285 USD (small entity 114, micro entity 57); international filing fee 1,667 USD; fee per sheet over 30 19 USD; reduction 'Electronic filing (Patent Center with ePCT.zip file)' 251 USD (the larger of the two RO/US e-filing reductions; RO/US offers no item 4(c) reduction, so an XML filing is taken as the ePCT .zip filing). USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1601 transmittal fee 285.00 / 114.00 / 57.00; USPTO fee schedule (same URL), table 'PCT fees to foreign offices': fee 1710 'International filing fee (first 30 pages - filed electronically with ePCT .zip file)' 1,416.00. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row US agrees (285, 1,667, 19, 125, 251). 30 sheets: no sheet fee. International filing fee 1,667 - 251 = 1,416 USD. ISA/US: Annex D(US) (same page as Annex C(US)) part 'Search fee (PCT Rule 16)': 2,400 USD, small entity 960 USD, micro entity 480 USD; USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1602 search fee 2,400.00 / 960.00 / 480.00; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row US agrees. Small entity: fewer than 500 employees, not licensed to a large entity (37 CFR 1.27, referred to by Annex C(US) and footnote 27 of the Fee Tables); not micro (gross income 2,000,000 USD and 10 earlier US applications). The international filing fee is a WIPO fee: same for every entity (fee 1710: 1,416.00 in all three columns). Total 114 + 1,416 + 960 = 2,490 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

@@ -1,0 +1,981 @@
+[
+  {
+    "id": "KR-1",
+    "title": "PCT national phase, RO/US, ISA EP, US company, English, 20 claims",
+    "scenario": {
+      "id": "kr-1",
+      "label": "PCT, RO/US, ISA EP, US company, English, 20 claims, 5 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 46000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 149400,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 918000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "KRW": 1113400
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01. National phase entry: PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026), 'Time limit for entry into the national phase': 31 months from the priority date (Art. 22(3) and 39(1)(b)) -> 2029-01-01 (filing fee due then). Examination request: same Guide summary, 'Examination must be requested within three years from the international filing date' -> budgeted at 2030-06-01 (36 months, later than entry, so no move). Grant budgeted at request + 24 months = 2032-06-01. Term ends international filing + 20 years = 2047-06-01. years_budgeted 5 -> only dues before 2027-06-01 + 5 years = 2032-06-01. Grant 2032-06-01 is not before 2032-06-01, so the registration fees for years 1-3 fall outside the window (boundary case: one day earlier grant would bring them in). International phase: lines reused from the verified example ISA-EP-1 (same RO/US, ISA EP, US large company, XML, 30 sheets): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD (due 2027-07-01, after 1.1.2027). KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Filing fee at entry: Guide fee table 'Filing fee, electronic filing (with translation)' 46,000 KRW (Korean translation filed; the 73,000 KRW foreign-language fee is for national applications filed in a foreign language). Examination fee: Rule Art. 10(5)(iii): 10% off the examination request fee when an international search report by a foreign office named by KIPO notice is attached; MOIP national phase page https://www.moip.go.kr/ko/kpoContentView.do?menuCd=SCD0200129 (updated 2025-10-15): 'currently only the European patent office is agreed'. Report attached to the request assumed. Base 166,000 x 0.9 = 149,400 KRW; claims 20 x 51,000 = 1,020,000 x 0.9 = 918,000 KRW (the reduction is on the whole Art. 2(1)(vii) fee, base and per-claim parts). No applicant reduction: Annex 5 reductions are for individuals who are inventors, SMEs under the Korean Framework Act on SMEs, mid-sized enterprises and listed bodies; a US large company is none of them. Not listed: priority claim fee, Art. 2(1)(v)(a) of the Rule, 18,000 KRW per priority claim filed electronically; Guide Annex KR.I lists it among national fees ('when a request for claiming priority is made - for each priority claim'). The Guide does not say plainly whether it is charged at national phase entry and the calculator's fee list has no id for it, so it is left out; UNVERIFIED, may be owed (18,000 KRW). Totals: USD 285 + 1,416 + 2,110 = 3,811; KRW 46,000 + 149,400 + 918,000 = 1,113,400.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "KR-2",
+    "title": "PCT national phase, RO/KR, ISA KR, KR company, Korean, 15 claims",
+    "scenario": {
+      "id": "kr-2",
+      "label": "PCT, RO/KR, ISA KR, KR company, Korean, 15 claims, 10 years",
+      "route": "pct",
+      "ro": "KR",
+      "isa": "KR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ko",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "KR company",
+          "kind": "company",
+          "nationality": "KR",
+          "residence": "KR",
+          "employees": 5000,
+          "turnover_eur": 2000000000,
+          "balance_sheet_eur": 3000000000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 45000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_KRW_ko",
+          "amount": 450000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 46000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 49800,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 229500,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "KRW": 2071300,
+        "CHF": 1030
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01. National phase entry: PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026), 'Time limit for entry into the national phase': 31 months from the priority date (Art. 22(3) and 39(1)(b)) -> 2029-01-01 (filing fee due then). Examination request: same Guide summary, 'Examination must be requested within three years from the international filing date' -> budgeted at 2030-06-01 (36 months, later than entry, so no move). Grant budgeted at request + 24 months = 2032-06-01. Term ends international filing + 20 years = 2047-06-01. years_budgeted 10 -> only dues before 2037-06-01. International phase: RO/KR lines reused from the verified example RO-KR-1 (KR company, XML in Korean, 30 sheets): transmittal fee 45,000 KRW, international filing fee 1,330 - 300 = 1,030 CHF, due 2027-06-01. ISA/KR search fee for a Korean-language application: Rule Art. 10(1)(iii)(a) 'Korean search 450,000 KRW per application, English 1,200,000 KRW'; Annex D(KR) (cited in the verified example ISA-KR-1) agrees: Korean 450,000 KRW. Due within one month of receipt, Rule Art. 10(2)(i) -> 2027-07-01. The fee id search_fee_KRW_ko is by analogy with search_fee_USD_en and search_fee_JPY_ja (no verified example used the KRW Korean-language line yet). No 75% search fee reduction (Rule Art. 10(4): nationals and residents of countries named by KIPO notice; Korea is not such a country). KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Filing fee at entry: 46,000 KRW (Korean-language application, electronic). Examination fee reduction: Rule Art. 10(5)(i): where a KIPO international search report or international preliminary examination report was established, 70% off the examination request fee of Art. 2(1)(vii); Guide summary 'Exemptions, reductions or refunds of fees' agrees ('reduced by 70% where the international search report and/or the international preliminary examination report' was established by MOIP). Base 166,000 x 0.3 = 49,800 KRW; claims 15 x 51,000 = 765,000 x 0.3 = 229,500 KRW, due 2030-06-01. Registration at grant 2032-06-01: years 1, 2, 3 each 13,000 = 13,000 KRW plus 15 x 12,000 = 180,000 = 180,000 KRW. Year 4 due 2035-06-01, year 5 due 2036-06-01: each 36,000 = 36,000 KRW plus 15 x 20,000 = 300,000 = 300,000 KRW. Year 6 due 2037-06-01 is not before the window end. Applicant: large KR company (5,000 employees, turnover 2 billion EUR): not an SME. Assumed also not a mid-sized enterprise (중견기업, Annex 5 item 8: 30% off filing, examination, years 1-3 and years 4-9); Korean law makes a large company a mid-sized enterprise unless it belongs to a large business group, a fact the calculator does not ask; flagged. Not listed: priority claim fee, Art. 2(1)(v)(a) of the Rule, 18,000 KRW per priority claim filed electronically; Guide Annex KR.I lists it among national fees ('when a request for claiming priority is made - for each priority claim'). The Guide does not say plainly whether it is charged at national phase entry and the calculator's fee list has no id for it, so it is left out; UNVERIFIED, may be owed (18,000 KRW). Totals: CHF 1,030; KRW 45,000 + 450,000 + 46,000 + 49,800 + 229,500 + 3 x (13,000 + 180,000) + 2 x (36,000 + 300,000) = 2,071,300.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "KR-3",
+    "title": "PCT national phase, RO/US, ISA KR, IPEA KR (Chapter II), US company, English, 15 claims",
+    "scenario": {
+      "id": "kr-3",
+      "label": "PCT, RO/US, ISA KR, IPEA KR, US company, English, 15 claims, 6 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "KR",
+      "ipea": "KR",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 6,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD_en",
+          "amount": 867,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "prelim_exam_fee_KRW",
+          "amount": 450000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "handling_fee_KRW",
+          "amount": 322300,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 46000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 49800,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 229500,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2568,
+        "KRW": 1676600
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01. National phase entry: PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026), 'Time limit for entry into the national phase': 31 months from the priority date (Art. 22(3) and 39(1)(b)) -> 2029-01-01 (filing fee due then). Examination request: same Guide summary, 'Examination must be requested within three years from the international filing date' -> budgeted at 2030-06-01 (36 months, later than entry, so no move). Grant budgeted at request + 24 months = 2032-06-01. Term ends international filing + 20 years = 2047-06-01. Chapter II: entry limit also 31 months under Art. 39(1)(b). years_budgeted 6 -> only dues before 2033-06-01: registration (2032-06-01) inside; year 4 (2035-06-01) outside. International phase: lines reused from the verified example IPEA-KR-1 (same RO/US, ISA KR, IPEA KR, US large company, English, 30 sheets): transmittal fee 285 USD, international filing fee 1,416 USD, ISA/KR search fee English 867 USD (due 2027-07-01), IPEA/KR preliminary examination fee 450,000 KRW and handling fee 322,300 KRW (due priority + 22 months = 2028-04-01, after 1.1.2027). KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Filing fee at entry: 46,000 KRW (electronic, with Korean translation). Examination fee reduction: Rule Art. 10(5)(i): where a KIPO international search report or international preliminary examination report was established, 70% off the examination request fee of Art. 2(1)(vii); Guide summary 'Exemptions, reductions or refunds of fees' agrees ('reduced by 70% where the international search report and/or the international preliminary examination report' was established by MOIP). Both reports by KIPO: still one 70% reduction (the Rule says 'where either ... was established'). Base 166,000 x 0.3 = 49,800 KRW; claims 15 x 51,000 = 765,000 x 0.3 = 229,500 KRW, due 2030-06-01 (claims taken unchanged by Chapter II amendments). Registration at grant 2032-06-01: years 1, 2, 3 each 13,000 KRW plus 15 x 12,000 = 180,000 KRW. No applicant reduction (US large company). Not listed: priority claim fee, Art. 2(1)(v)(a) of the Rule, 18,000 KRW per priority claim filed electronically; Guide Annex KR.I lists it among national fees ('when a request for claiming priority is made - for each priority claim'). The Guide does not say plainly whether it is charged at national phase entry and the calculator's fee list has no id for it, so it is left out; UNVERIFIED, may be owed (18,000 KRW). Totals: USD 285 + 1,416 + 867 = 2,568; KRW 450,000 + 322,300 + 46,000 + 49,800 + 229,500 + 3 x (13,000 + 180,000) = 1,676,600.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "KR-4",
+    "title": "PCT national phase, RO/KR, ISA KR, KR individual inventor, Korean, 15 claims: reductions",
+    "scenario": {
+      "id": "kr-4",
+      "label": "PCT, RO/KR, ISA KR, individual inventor, Korean, 15 claims, 10 years",
+      "route": "pct",
+      "ro": "KR",
+      "isa": "KR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ko",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "KR inventor",
+          "kind": "natural_person",
+          "nationality": "KR",
+          "residence": "KR",
+          "is_inventor": true,
+          "is_student": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 45000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_KRW_ko",
+          "amount": 450000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 32200,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 49800,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 229500,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1",
+          "amount": 3900,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1_claims",
+          "amount": 54000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2",
+          "amount": 3900,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2_claims",
+          "amount": 54000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3",
+          "amount": 3900,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3_claims",
+          "amount": 54000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 18000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 150000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 18000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 150000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "KRW": 1316200,
+        "CHF": 1030
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01. National phase entry: PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026), 'Time limit for entry into the national phase': 31 months from the priority date (Art. 22(3) and 39(1)(b)) -> 2029-01-01 (filing fee due then). Examination request: same Guide summary, 'Examination must be requested within three years from the international filing date' -> budgeted at 2030-06-01 (36 months, later than entry, so no move). Grant budgeted at request + 24 months = 2032-06-01. Term ends international filing + 20 years = 2047-06-01. years_budgeted 10 -> only dues before 2037-06-01. International phase: RO/KR lines reused from the verified example RO-KR-1 (KR company, XML in Korean, 30 sheets): transmittal fee 45,000 KRW, international filing fee 1,330 - 300 = 1,030 CHF, due 2027-06-01. ISA/KR search fee for a Korean-language application: Rule Art. 10(1)(iii)(a) 'Korean search 450,000 KRW per application, English 1,200,000 KRW'; Annex D(KR) (cited in the verified example ISA-KR-1) agrees: Korean 450,000 KRW. Due within one month of receipt, Rule Art. 10(2)(i) -> 2027-07-01. The fee id search_fee_KRW_ko is by analogy with search_fee_USD_en and search_fee_JPY_ja (no verified example used the KRW Korean-language line yet). No 75% search fee reduction (Rule Art. 10(4): nationals and residents of countries named by KIPO notice; Korea is not such a country). No individual reduction on RO/ISA fees: Rule Art. 10 has none for individuals, and Korea is not in the PCT Schedule of Fees item 5 list (international filing fee 90% for natural persons of listed states). KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Individual reduction: Rule Art. 7(1)(ii) and Annex 5 (별표 5) item 1: individuals - 70% off the filing fee, examination request fee and first 3 years of patent fees (85% for persons aged 19-29 or 65 and over), 50% off years 4 to the end of the term; Annex 5 note 2: only when the inventor is the applicant/patentee; note 3: over 20 applications a year by the individual, filing fee only 30% off. KIPO reductions page https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378 (updated 2026-02-03) and the Guide summary ('reduced by 70% where the applicant is a natural person and is also the inventor') agree. Age is not a calculator fact: the 70% band (age 30-64) is assumed; flagged. Fewer than 20 applications a year assumed. Filing fee at entry 46,000 x 0.3 = 13,800 KRW. Examination fee reduction: Rule Art. 10(5)(i): where a KIPO international search report or international preliminary examination report was established, 70% off the examination request fee of Art. 2(1)(vii); Guide summary 'Exemptions, reductions or refunds of fees' agrees ('reduced by 70% where the international search report and/or the international preliminary examination report' was established by MOIP). UNCLEAR: whether the 70% KIPO-search reduction (Rule Art. 10(5)(i)) and the 70% individual reduction (Annex 5) combine. Neither the Rule, the Guide, MOIP national phase page https://www.moip.go.kr/ko/kpoContentView.do?menuCd=SCD0200129 (updated 2025-10-15) nor the KIPO fee pages say. Taken here as applied one after the other (pay 30% of 30% = 9%); if only one applies, the examination lines would be 49,800 and 229,500 KRW. Base 166,000 x 0.3 x 0.3 = 14,940 KRW; claims 15 x 51,000 = 765,000 x 0.3 x 0.3 = 68,850 KRW, due 2030-06-01. Registration at grant 2032-06-01: years 1, 2, 3 each 13,000 less 70% (individual inventor) = 3,900 KRW plus 15 x 12,000 = 180,000 less 70% (individual inventor) = 54,000 KRW. Year 4 due 2035-06-01, year 5 due 2036-06-01: each 36,000 less 50% (individual inventor, years 4 to end of term) = 18,000 KRW plus 15 x 20,000 = 300,000 less 50% (individual inventor, years 4 to end of term) = 150,000 KRW. Year 6 due 2037-06-01 is not before the window end. Not listed: priority claim fee, Art. 2(1)(v)(a) of the Rule, 18,000 KRW per priority claim filed electronically; Guide Annex KR.I lists it among national fees ('when a request for claiming priority is made - for each priority claim'). The Guide does not say plainly whether it is charged at national phase entry and the calculator's fee list has no id for it, so it is left out; UNVERIFIED, may be owed (18,000 KRW). Totals: CHF 1,030; KRW 45,000 + 450,000 + 13,800 + 14,940 + 68,850 + 3 x (3,900 + 54,000) + 2 x (18,000 + 150,000) = 1,102,290. Reconciled 2026-12-11 against the sources: filing fee 30% off (46,000 x 0.7 = 32,200 KRW): the 70% rate holds only for up to 20 applications a year (Guide KR summary; KIPO 감면 page), a count the calculator does not ask, so the 30% every individual inventor gets is used. Examination fee: the KIPO-search 70% and the individual 70% are not combined (no official source says they stack): one 70% reduction, 166,000 x 0.3 = 49,800 and 765,000 x 0.3 = 229,500 KRW.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "KR-5",
+    "title": "PCT national phase, RO/KR, ISA KR, KR individual inventor with large KR company, Korean, 15 claims",
+    "scenario": {
+      "id": "kr-5",
+      "label": "PCT, RO/KR, ISA KR, inventor + large company, Korean, 15 claims, 10 years",
+      "route": "pct",
+      "ro": "KR",
+      "isa": "KR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ko",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "KR inventor",
+          "kind": "natural_person",
+          "nationality": "KR",
+          "residence": "KR",
+          "is_inventor": true,
+          "is_student": false
+        },
+        {
+          "name": "KR company",
+          "kind": "company",
+          "nationality": "KR",
+          "residence": "KR",
+          "employees": 5000,
+          "turnover_eur": 2000000000,
+          "balance_sheet_eur": 3000000000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 45000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_KRW_ko",
+          "amount": 450000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 46000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 49800,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 229500,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3_claims",
+          "amount": 180000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "KRW": 2071300,
+        "CHF": 1030
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01. National phase entry: PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026), 'Time limit for entry into the national phase': 31 months from the priority date (Art. 22(3) and 39(1)(b)) -> 2029-01-01 (filing fee due then). Examination request: same Guide summary, 'Examination must be requested within three years from the international filing date' -> budgeted at 2030-06-01 (36 months, later than entry, so no move). Grant budgeted at request + 24 months = 2032-06-01. Term ends international filing + 20 years = 2047-06-01. years_budgeted 10 -> only dues before 2037-06-01. International phase: RO/KR lines reused from the verified example RO-KR-1 (KR company, XML in Korean, 30 sheets): transmittal fee 45,000 KRW, international filing fee 1,330 - 300 = 1,030 CHF, due 2027-06-01. ISA/KR search fee for a Korean-language application: Rule Art. 10(1)(iii)(a) 'Korean search 450,000 KRW per application, English 1,200,000 KRW'; Annex D(KR) (cited in the verified example ISA-KR-1) agrees: Korean 450,000 KRW. Due within one month of receipt, Rule Art. 10(2)(i) -> 2027-07-01. The fee id search_fee_KRW_ko is by analogy with search_fee_USD_en and search_fee_JPY_ja (no verified example used the KRW Korean-language line yet). No 75% search fee reduction (Rule Art. 10(4): nationals and residents of countries named by KIPO notice; Korea is not such a country). KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Joint applicants: Rule Art. 7(5): where joint applicants with different reduction rates seek a reduction, the average of their rates applies (rounded up), 'only where all joint applicants are eligible for the reduction'; KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) says the same ('averaging only when every co-applicant qualifies'). The large company qualifies for no Annex 5 reduction (assumed not a mid-sized enterprise, as in KR-2), so no individual reduction at all: full filing fee, examination fee and annual fees. The KIPO-search reduction (Rule Art. 10(5)(i)) does not depend on the applicant and still applies. Filing fee 46,000 KRW. Examination fee reduction: Rule Art. 10(5)(i): where a KIPO international search report or international preliminary examination report was established, 70% off the examination request fee of Art. 2(1)(vii); Guide summary 'Exemptions, reductions or refunds of fees' agrees ('reduced by 70% where the international search report and/or the international preliminary examination report' was established by MOIP). Base 166,000 x 0.3 = 49,800 KRW; claims 15 x 51,000 = 765,000 x 0.3 = 229,500 KRW, due 2030-06-01. Registration at grant 2032-06-01: years 1, 2, 3 each 13,000 = 13,000 KRW plus 15 x 12,000 = 180,000 = 180,000 KRW. Year 4 due 2035-06-01, year 5 due 2036-06-01: each 36,000 = 36,000 KRW plus 15 x 20,000 = 300,000 = 300,000 KRW. Year 6 due 2037-06-01 is not before the window end. Not listed: priority claim fee, Art. 2(1)(v)(a) of the Rule, 18,000 KRW per priority claim filed electronically; Guide Annex KR.I lists it among national fees ('when a request for claiming priority is made - for each priority claim'). The Guide does not say plainly whether it is charged at national phase entry and the calculator's fee list has no id for it, so it is left out; UNVERIFIED, may be owed (18,000 KRW). Same lines as KR-2 (compare KR-4, the inventor alone). Totals: CHF 1,030; KRW 45,000 + 450,000 + 46,000 + 49,800 + 229,500 + 3 x (13,000 + 180,000) + 2 x (36,000 + 300,000) = 2,071,300.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "KR-6",
+    "title": "Direct KR filing, KR company, Korean electronic filing, 25 claims, 20 years",
+    "scenario": {
+      "id": "kr-6",
+      "label": "Direct, KR company, Korean, 25 claims, 20 years",
+      "route": "direct",
+      "ro": "KR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ko",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "KR company",
+          "kind": "company",
+          "nationality": "KR",
+          "residence": "KR",
+          "employees": 5000,
+          "turnover_eur": 2000000000,
+          "balance_sheet_eur": 3000000000
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee_ko",
+          "amount": 46000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 166000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 1275000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3",
+          "amount": 13000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3_claims",
+          "amount": 300000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 500000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 500000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_6_claims",
+          "amount": 500000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 90000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_7_claims",
+          "amount": 850000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 90000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_8_claims",
+          "amount": 850000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 90000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_9_claims",
+          "amount": 850000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 216000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_10_claims",
+          "amount": 1225000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 216000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_11_claims",
+          "amount": 1225000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 216000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_12_claims",
+          "amount": 1225000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 324000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_13_claims",
+          "amount": 1225000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 324000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_14_claims",
+          "amount": 1225000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 324000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_15_claims",
+          "amount": 1225000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "KRW": 15824000
+      }
+    },
+    "worked": "Dates: direct route; priority 2026-06-01, KR filing at priority + 12 months (settings priority_months) = 2027-06-01, the calculator's direct-route convention (filing fee due then). Examination request budgeted at its deadline, 36 months from filing (calculator convention; the Guide gives a 3-year limit from filing for international applications; the Patent Act article for national filings was not fetched in this check) -> 2030-06-01. Grant budgeted at request + 24 months = 2032-06-01. Term ends filing + 20 years = 2047-06-01. years_budgeted 20 -> only dues before 2047-06-01. Annual fees: years 1-3 at grant 2032-06-01; year N (4-15) due 2032-06-01 + (N-1) years, year 15 due 2046-06-01; year 16 would start 2047-06-01, the end of the term, so none. KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Filing fee 46,000 KRW (Korean, electronic). Examination: 166,000 KRW plus 25 x 51,000 = 1,275,000 KRW, due 2030-06-01. Per year, 25 claims: years 1-3 13,000 + 300,000; years 4-6 36,000 + 500,000; years 7-9 90,000 + 850,000; years 10-12 216,000 + 1,225,000; years 13-15 324,000 + 1,225,000. No applicant reduction (large KR company, assumed not a mid-sized enterprise, see KR-2). Priority: the brief calls this a KR first filing; the calculator dates the direct filing at priority + 12 months. If the KR application claims the 2026-06-01 priority, Rule Art. 2(1)(v)(a) adds 18,000 KRW per priority claim (no fee id in the calculator's list; not included). As a true first filing no priority fee is due. The electronic patent certificate deduction of 10,000 KRW (Rule Art. 8(5)) runs only to 2029-12-31, before grant: not applied. Total KRW 46,000 + 1,441,000 + 3 x 313,000 + 3 x 536,000 + 3 x 940,000 + 3 x 1,441,000 + 3 x 1,549,000 = 15,824,000.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "KR-7",
+    "title": "Direct KR filing, KR individual inventor, Korean electronic filing, 10 claims, 10 years",
+    "scenario": {
+      "id": "kr-7",
+      "label": "Direct, individual inventor, Korean, 10 claims, 10 years",
+      "route": "direct",
+      "ro": "KR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ko",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "KR inventor",
+          "kind": "natural_person",
+          "nationality": "KR",
+          "residence": "KR",
+          "is_inventor": true,
+          "is_student": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "KR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee_ko",
+          "amount": 32200,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 49800,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "exam_fee_claims",
+          "amount": 153000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1",
+          "amount": 3900,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_1_claims",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2",
+          "amount": 3900,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_2_claims",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3",
+          "amount": 3900,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "registration_year_3_claims",
+          "amount": 36000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 18000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_4_claims",
+          "amount": 100000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 18000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "annuity_5_claims",
+          "amount": 100000,
+          "currency": "KRW"
+        }
+      ],
+      "total_by_currency": {
+        "KRW": 590700
+      }
+    },
+    "worked": "Dates: direct route; priority 2026-06-01, KR filing at priority + 12 months (settings priority_months) = 2027-06-01, the calculator's direct-route convention (filing fee due then). Examination request budgeted at its deadline, 36 months from filing (calculator convention; the Guide gives a 3-year limit from filing for international applications; the Patent Act article for national filings was not fetched in this check) -> 2030-06-01. Grant budgeted at request + 24 months = 2032-06-01. Term ends filing + 20 years = 2047-06-01. years_budgeted 10 -> only dues before 2037-06-01. KR fees: Enforcement Rule on the Collection of Patent Fees (특허료 등의 징수규칙), https://www.law.go.kr/법령/특허료등의징수규칙 (version in force from 2026-02-27, Prime Minister's Ordinance No. 2098): Art. 2(1)(i)(a) filing fee, electronic: 46,000 KRW (56,000 if the description, drawings and abstract are not prepared with KIPO-provided software; KIPO software assumed); Art. 2(1)(i)(c) foreign-language application, electronic: 73,000 KRW; Art. 2(1)(vii) examination request fee: 166,000 KRW plus 51,000 KRW per claim; Art. 2(2)(i) and Annex 1 (별표 1) annual patent fees by year counted from the registration date: years 1-3 13,000 + 12,000/claim; 4-6 36,000 + 20,000/claim; 7-9 90,000 + 34,000/claim; 10-12 216,000 + 49,000/claim; 13-25 324,000 + 49,000/claim, per year. Art. 8(5): first 3 years paid at once within 3 months of receiving the decision to grant (budgeted at grant); Art. 8(8): from year 4, each year paid in the preceding year, based on the registration date -> year N due grant + (N-1) years. Amounts agree with KIPO fee page https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do (updated 2026-07-16) and PCT Applicant's Guide, national chapter KR, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en (applicable as from December 1, 2026) (Annex KR.I). Individual reduction: Rule Art. 7(1)(ii) and Annex 5 (별표 5) item 1: individuals - 70% off the filing fee, examination request fee and first 3 years of patent fees (85% for persons aged 19-29 or 65 and over), 50% off years 4 to the end of the term; Annex 5 note 2: only when the inventor is the applicant/patentee; note 3: over 20 applications a year by the individual, filing fee only 30% off. KIPO reductions page https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378 (updated 2026-02-03) and the Guide summary ('reduced by 70% where the applicant is a natural person and is also the inventor') agree. Age is not a calculator fact: the 70% band (age 30-64) is assumed; flagged. Fewer than 20 applications a year assumed. Filing fee 46,000 x 0.3 = 13,800 KRW. Examination 166,000 x 0.3 = 49,800 KRW; claims 10 x 51,000 = 510,000 x 0.3 = 153,000 KRW, due 2030-06-01. Registration at grant 2032-06-01: years 1, 2, 3 each 13,000 less 70% (individual inventor) = 3,900 KRW plus 10 x 12,000 = 120,000 less 70% (individual inventor) = 36,000 KRW. Year 4 due 2035-06-01, year 5 due 2036-06-01: each 36,000 less 50% (individual inventor, years 4 to end of term) = 18,000 KRW plus 10 x 20,000 = 200,000 less 50% (individual inventor, years 4 to end of term) = 100,000 KRW. Year 6 due 2037-06-01 is not before the window end. Priority: the brief calls this a KR first filing; the calculator dates the direct filing at priority + 12 months. If the KR application claims the 2026-06-01 priority, Rule Art. 2(1)(v)(a) adds 18,000 KRW per priority claim (no fee id in the calculator's list; not included). As a true first filing no priority fee is due. Total KRW 13,800 + 49,800 + 153,000 + 3 x (3,900 + 36,000) + 2 x (18,000 + 100,000) = 572,300. Reconciled 2026-12-11 against the sources: filing fee 30% off (46,000 x 0.7 = 32,200 KRW): the 70% rate holds only for up to 20 applications a year, a count the calculator does not ask.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

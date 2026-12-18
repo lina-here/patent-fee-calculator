@@ -1,0 +1,68 @@
+[
+  {
+    "id": "IB-1",
+    "title": "IB gate example: RO/IB, XML filing, 45 sheets (15 over 30), Swiss company",
+    "scenario": {
+      "id": "ib-1",
+      "label": "RO/IB XML 45 sheets",
+      "route": "pct",
+      "ro": "IB",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 45,
+        "pages_description": 34,
+        "sheets": 45,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 225,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1355
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(IB) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IB&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from November 1, 2026): transmittal fee 100 CHF; international filing fee 1,330 CHF; fee per sheet over 30 15 CHF; reductions item 4: request not in character coded format 100 CHF, request in character coded format 200 CHF, request, description, claims and abstract in character coded format 300 CHF. Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax items 1 (1,330 CHF plus 15 CHF per sheet over 30) and 4(c) (300 CHF) agree. Arithmetic: 45 - 30 = 15 extra sheets x 15 = 225 CHF. International filing fee 1,330 - 300 = 1,030 CHF (item 4 reduces the international filing fee by a fixed amount). Transmittal fee 100 CHF (RO/IB). Total 100 + 1,030 + 225 = 1,355 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

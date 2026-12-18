@@ -1,0 +1,8 @@
+{
+ "_fixture": "hand-made",
+ "about": "Decimal in engine code.",
+ "expect": "number literal 5",
+ "engine": {
+  "calc.ts": "export const half = 1.5;\n"
+ }
+}

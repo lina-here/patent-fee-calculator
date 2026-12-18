@@ -1,0 +1,328 @@
+[
+  {
+    "id": "AT-1",
+    "title": "Direct European filing validated in Austria, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "at-1",
+      "label": "Direct EP 20 years + AT",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "AT"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation_pages",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 104,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 208,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 313,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 417,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 522,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 626,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 731,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 835,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 940,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1044,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1148,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1253,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1357,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1566,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1775,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 21409
+      }
+    },
+    "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, which falls in renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2)) and the EPO lines are those of EP-9 unchanged (see EP-9 worked). National renewals start with year 6 (starts 2031-06-01). Translation publication fee (§ 5(1) PatV-EG, § 8 PAG; [A],[C],[D]): due with the German translation, at the latest 3 months after the EPB mention of grant = 2030-10-01. The law counts pages of the filed translation ('Seiten der eingereichten Übersetzung'), extra fee 'ab der 16. Seite für jeweils 15 Seiten'; the calculator counts pages_total of the application = 30. Pages from the 16th = 30 - 15 = 15; blocks of 15 = ceil(15/15) = 1 (a begun block counted as a block: the sources do not say expressly whether a partial block of 15 pages is charged; reading 'for every 15 pages' as each begun block). Online filing (scenario filing_format xml): 180 + 1 x 135 = 315 EUR (paper 200 + 1 x 135 = 335). Renewal due dates: § 9(3) PAG = for the coming year on the last day of the month corresponding to the filing month; first fee to the Office = year 6 (§ 9(1): years after the Art. 86(2) year; [B] 'im 6. Jahr'), payable without surcharge until 3 months after due date (§ 9(4),(5)); no later first-fee date in the law. Year N due 30 June of 2026+N-1: year 6 2031-06-30 ... Window: dues before 2026-06-01 + 20 years = 2046-06-01 kept: year 20 due 2045-06-30 kept; year 20 is the last year of the patent term. National renewals ([B],[D]; amounts in force today used for every future due date, no later amounts published): year 6 2031-06-30 104; year 7 2032-06-30 208; year 8 2033-06-30 313; year 9 2034-06-30 417; year 10 2035-06-30 522; year 11 2036-06-30 626; year 12 2037-06-30 731; year 13 2038-06-30 835; year 14 2039-06-30 940; year 15 2040-06-30 1044; year 16 2041-06-30 1148; year 17 2042-06-30 1253; year 18 2043-06-30 1357; year 19 2044-06-30 1566; year 20 2045-06-30 1775; sum = 12839. Total EUR = EPO lines of EP-9 8255 + translation 315 + national renewals 12839 = 21409. Large company: no reductions. Sources (fetched 2026-12-11): [A] Austrian Patent Office fees page, https://www.patentamt.at/schutz-anmelden/anmeldegebuehren section 'Patente aufgrund des EPÜ': Veröffentlichungsgebühr Übersetzung der Patentschrift ONLINEEINREICHUNG EUR 180 incl. Schriftengebühr EUR 44 (paper EUR 200); 'ab der 16. Seite für jeweils 15 Seiten' EUR 135; same on https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/europaeisches-patent-validieren. [B] Austrian Patent Office annual fees page, https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr section 'Europäisches Patent mit Gültigkeit in Österreich': 6th 104, 7th 208, 8th 313, 9th 417, 10th 522, 11th 626, 12th 731, 13th 835, 14th 940, 15th 1.044, 16th 1.148, 17th 1.253, 18th 1.357, 19th 1.566, 20th 1.775 EUR; 'Die erste Jahresgebühr ist im 6. Jahr zu zahlen'. [C] Patentamtsgebührengesetz, RIS consolidated text Fassung vom 11.12.2026, https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819: § 8(1) publication fee for a translation of a European patent specification 150 EUR + 130 EUR 'je nach Zahl der Seiten der eingereichten Übersetzung ... ab der 16. Seite für jeweils 15 Seiten'; § 8(2) minus 20 EUR for electronic filing; § 9(1) annual fees to the Office for the years following the year named in Art. 86(2) EPC; § 9(2) amounts per § 6(2) for years 6-20 (statutory 100...1 700, valorised by PAG-ValV 2014 to the amounts in [B]); § 9(3) due for the coming year on the last day of the month corresponding to the filing month; § 9(4) first fee payable within one year, later fees within 6 months; § 9(5) 20% surcharge after due date, none on the first fee if paid within 3 months. Statutory 150/130 + Schriftengebühr 44 and valorisation = 200 paper / 180 online and 135 per block ([A]). [D] EPO National law relating to the EPC (January 2026): IV Austria https://www.epo.org/en/legal/national-law/2026/iv/at.htm (not London Agreement; German translation within 3 months of EPB mention of grant, § 5(1) PatV-EG; fee EUR 200 incl. 44 document fees + EUR 135 for every 15 pages following the 16th page of the translation, minus 20 for electronic filing); VI.A Austria https://www.epo.org/en/legal/national-law/2026/via/at.htm (same annual amounts as [B]; due last day of the month in which the date of filing occurred).  Reconciled 2026-12-11: the translation publication fee is listed as two lines, the base fee (validation_translation) and the per-page part (validation_translation_pages); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "AT-2",
+    "title": "Direct European filing validated in Austria, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "at-2",
+      "label": "Direct EP 20 claims 40 pages + AT",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "AT"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation_pages",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 104,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 208,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 313,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 417,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 522,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 11804
+      }
+    },
+    "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, which falls in renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2)) and the EPO lines are those of EP-7 unchanged (see EP-7 worked). National renewals start with year 6 (starts 2031-06-01). Translation publication fee (§ 5(1) PatV-EG, § 8 PAG; [A],[C],[D]): due with the German translation, at the latest 3 months after the EPB mention of grant = 2030-10-01. The law counts pages of the filed translation ('Seiten der eingereichten Übersetzung'), extra fee 'ab der 16. Seite für jeweils 15 Seiten'; the calculator counts pages_total of the application = 40. Pages from the 16th = 40 - 15 = 25; blocks of 15 = ceil(25/15) = 2 (a begun block counted as a block: the sources do not say expressly whether a partial block of 15 pages is charged; reading 'for every 15 pages' as each begun block). Online filing (scenario filing_format xml): 180 + 2 x 135 = 450 EUR (paper 200 + 2 x 135 = 470). Renewal due dates: § 9(3) PAG = for the coming year on the last day of the month corresponding to the filing month; first fee to the Office = year 6 (§ 9(1): years after the Art. 86(2) year; [B] 'im 6. Jahr'), payable without surcharge until 3 months after due date (§ 9(4),(5)); no later first-fee date in the law. Year N due 30 June of 2026+N-1: year 6 2031-06-30 ... Window: dues before 2026-06-01 + 10 years = 2036-06-01 kept: year 10 due 2035-06-30 kept, year 11 due 2036-06-30 dropped. National renewals ([B],[D]; amounts in force today used for every future due date, no later amounts published): year 6 2031-06-30 104; year 7 2032-06-30 208; year 8 2033-06-30 313; year 9 2034-06-30 417; year 10 2035-06-30 522; sum = 1564. Total EUR = EPO lines of EP-7 9790 + translation 450 + national renewals 1564 = 11804. Large company: no reductions. Sources (fetched 2026-12-11): [A] Austrian Patent Office fees page, https://www.patentamt.at/schutz-anmelden/anmeldegebuehren section 'Patente aufgrund des EPÜ': Veröffentlichungsgebühr Übersetzung der Patentschrift ONLINEEINREICHUNG EUR 180 incl. Schriftengebühr EUR 44 (paper EUR 200); 'ab der 16. Seite für jeweils 15 Seiten' EUR 135; same on https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/europaeisches-patent-validieren. [B] Austrian Patent Office annual fees page, https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr section 'Europäisches Patent mit Gültigkeit in Österreich': 6th 104, 7th 208, 8th 313, 9th 417, 10th 522, 11th 626, 12th 731, 13th 835, 14th 940, 15th 1.044, 16th 1.148, 17th 1.253, 18th 1.357, 19th 1.566, 20th 1.775 EUR; 'Die erste Jahresgebühr ist im 6. Jahr zu zahlen'. [C] Patentamtsgebührengesetz, RIS consolidated text Fassung vom 11.12.2026, https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819: § 8(1) publication fee for a translation of a European patent specification 150 EUR + 130 EUR 'je nach Zahl der Seiten der eingereichten Übersetzung ... ab der 16. Seite für jeweils 15 Seiten'; § 8(2) minus 20 EUR for electronic filing; § 9(1) annual fees to the Office for the years following the year named in Art. 86(2) EPC; § 9(2) amounts per § 6(2) for years 6-20 (statutory 100...1 700, valorised by PAG-ValV 2014 to the amounts in [B]); § 9(3) due for the coming year on the last day of the month corresponding to the filing month; § 9(4) first fee payable within one year, later fees within 6 months; § 9(5) 20% surcharge after due date, none on the first fee if paid within 3 months. Statutory 150/130 + Schriftengebühr 44 and valorisation = 200 paper / 180 online and 135 per block ([A]). [D] EPO National law relating to the EPC (January 2026): IV Austria https://www.epo.org/en/legal/national-law/2026/iv/at.htm (not London Agreement; German translation within 3 months of EPB mention of grant, § 5(1) PatV-EG; fee EUR 200 incl. 44 document fees + EUR 135 for every 15 pages following the 16th page of the translation, minus 20 for electronic filing); VI.A Austria https://www.epo.org/en/legal/national-law/2026/via/at.htm (same annual amounts as [B]; due last day of the month in which the date of filing occurred).  Reconciled 2026-12-11: the translation publication fee is listed as two lines, the base fee (validation_translation) and the per-page part (validation_translation_pages); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

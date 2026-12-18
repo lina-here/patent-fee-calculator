@@ -1,0 +1,12 @@
+{
+  "_fixture": "hand-made",
+  "expect": "older than",
+  "patch": [
+    {
+      "op": "set",
+      "file": "attorney/XA.json",
+      "path": "figures.0.source.published",
+      "value": "2012-05-01"
+    }
+  ]
+}

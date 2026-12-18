@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Typo key on a source.",
+ "expect": "unknown key ammount",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.sources.0.ammount",
+   "value": 20
+  }
+ ]
+}

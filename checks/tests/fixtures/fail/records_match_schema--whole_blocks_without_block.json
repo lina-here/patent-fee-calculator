@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "whole_blocks needs a block size.",
+ "expect": "whole_blocks only true, with block",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.quantity",
+   "value": {"measure": "claims_total", "over": 10, "whole_blocks": true}
+  }
+ ]
+}

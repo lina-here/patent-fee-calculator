@@ -1,0 +1,1254 @@
+{
+  "office": "NZ",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 40,
+    "grant_base": "examination_request",
+    "examination_request_months": 60,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (NZ), Summary, Time limits applicable for entry into the national phase: under PCT Article 22(3) and 39(1)(b), 31 months from the priority date",
+        "page_updated": "2026-11-16"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.06: examination must be requested within five years of the international filing date",
+        "page_updated": "2026-11-16"
+      },
+      {
+        "url": "https://www.iponz.govt.nz/get-ip/patents/process/",
+        "part": "Examination process: examination must be requested within 5 years of the complete specification's filing date (national phase: the international filing date); the application must be placed in order for acceptance within 12 months of the first examination report (section 71); acceptance advertised in the monthly Journal; three-month opposition period; granted at its end if not opposed and excess claims fees paid. Page shows no date, fetch date used",
+        "page_updated": "2026-12-18"
+      },
+      {
+        "url": "https://www.iponz.govt.nz/support/timeframes/",
+        "part": "Timeframes, Patents: time from request for examination to first examination report, Biotech 34 months, Chemical 28, Electrical/ICT 21, Mechanical 17 (estimates current as of 22 October 2026, updated every 3 months). grant_after_months 40 from the examination request = 25 (unweighted mean of the four areas) + 12 (section 71 limit for acceptance after the first report, budgeted at the limit) + 3 (opposition period); no published IPONZ or WIPO average time to grant found; an estimate, not a guarantee",
+        "page_updated": "2026-10-22"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "NZD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees: all patent fees in whole New Zealand dollars, excluding GST; no rounding rule stated (no reductions apply, so no rounding occurs); minor unit cent, 0.01",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_entry_fee",
+      "stage": "entry",
+      "name": "PCT: Entry into national phase",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application: PCT: Entry into national phase $250 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 250
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Summary, National fees: Filing fee 250 NZD, plus Goods and Services Tax for New Zealand residents; Annex NZ.I, Filing fee 250 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Complete specification",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application: Complete specification $250; Convention $250 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_request_fee",
+      "stage": "examination",
+      "name": "Request for examination or re-examination",
+      "versions": [
+        {
+          "amount": 750,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application: Request for examination or re-examination $750 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 750
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Request for examination fee 750 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 750
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "excess_claims_fee",
+      "stage": "examination",
+      "name": "Excess claims fee for examination, for each 5th claim in excess of 25",
+      "versions": [
+        {
+          "amount": 120,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 29,
+        "block": 5
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Excess claims fee (30 or more claims): $120 for each 5th claim over 25, for examination requests made on or after 13 February 2020; charged when the application is accepted and must be paid before grant; based on the maximum number of claims in the complete specification during examination (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 120
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Excess claims fee for examination, for each 5th claim in excess of 25: 120 NZD; NZ.12: if an application is abandoned then restored, the excess claims fee remains payable",
+          "page_updated": "2026-11-16",
+          "amount": 120
+        },
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/process/",
+          "part": "Examination process: if the complete specification had 30 or more claims during examination, an excess claims fee must be paid before the application can proceed to grant (notified at acceptance); granted at the end of the opposition period if not opposed and any excess claims fees have been paid. Page shows no date, fetch date used",
+          "page_updated": "2026-12-18"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_4",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 4th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_5",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 5th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_6",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 6th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_7",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 7th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_8",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 8th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_9",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 9th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_10",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 10th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_11",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 11th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_12",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 12th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_13",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 13th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_14",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 14th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_15",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 15th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_16",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 16th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_17",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 17th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_18",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 18th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_19",
+      "stage": "renewal",
+      "name": "Application maintenance fee, 19th anniversary of the filing date of the complete specification (within the period in regulation 9(1)(a))",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Application maintenance: due on the 4th and each subsequent anniversary of the filing date of the complete specification; within the period in regulation 9(1)(a) $200 (regulation 9(1)(b) period $300); for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), NZ.11: maintenance fees are payable annually on all applications from the 4th anniversary of the international filing date; Annex NZ.I, Maintenance, on the 4th and each subsequent anniversary of the filing date of the complete specification: 200 NZD (regulation 9(1)(a) period)",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee, 4th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 4th to 9th year $200; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 4th, 5th, 6th, 7th, 8th and 9th anniversary of the filing date of the complete specification: 200 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee, 5th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 4th to 9th year $200; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 4th, 5th, 6th, 7th, 8th and 9th anniversary of the filing date of the complete specification: 200 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee, 6th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 4th to 9th year $200; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 4th, 5th, 6th, 7th, 8th and 9th anniversary of the filing date of the complete specification: 200 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee, 7th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 4th to 9th year $200; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 4th, 5th, 6th, 7th, 8th and 9th anniversary of the filing date of the complete specification: 200 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee, 8th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 4th to 9th year $200; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 4th, 5th, 6th, 7th, 8th and 9th anniversary of the filing date of the complete specification: 200 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee, 9th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 4th to 9th year $200; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 4th, 5th, 6th, 7th, 8th and 9th anniversary of the filing date of the complete specification: 200 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee, 10th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 10th to 14th year $450; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 450
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 10th, 11th, 12th, 13th and 14th anniversary of the filing date of the complete specification: 450 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee, 11th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 10th to 14th year $450; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 450
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 10th, 11th, 12th, 13th and 14th anniversary of the filing date of the complete specification: 450 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee, 12th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 10th to 14th year $450; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 450
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 10th, 11th, 12th, 13th and 14th anniversary of the filing date of the complete specification: 450 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee, 13th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 10th to 14th year $450; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 450
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 10th, 11th, 12th, 13th and 14th anniversary of the filing date of the complete specification: 450 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee, 14th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 10th to 14th year $450; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 450
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 10th, 11th, 12th, 13th and 14th anniversary of the filing date of the complete specification: 450 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee, 15th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 15th to 19th year $1,000; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 1000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification: 1,000 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee, 16th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 15th to 19th year $1,000; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 1000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification: 1,000 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee, 17th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 15th to 19th year $1,000; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 1000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification: 1,000 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee, 18th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 15th to 19th year $1,000; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 1000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification: 1,000 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee, 19th anniversary of the filing date of the complete specification",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "NZD",
+          "valid_from": "2020-02-13"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+          "part": "Patent fees, Renewal: 15th to 19th year $1,000; for 3-month payment periods starting on or after 13 February 2020 (all fees exclude GST; GST (15%) applies where the applicant or requestor is in New Zealand)",
+          "page_updated": "2026-12-01",
+          "amount": 1000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (NZ), Annex NZ.I: Renewal, on the 15th, 16th, 17th, 18th, and 19th anniversary of the filing date of the complete specification: 1,000 NZD",
+          "page_updated": "2026-11-16",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase (entry fee at entry) and direct filing with a complete specification (fee at filing); examination, excess claims, maintenance and renewal fees on both routes. A convention application (claiming priority) costs the same $250 as a complete specification.",
+    "Amounts exclude GST. GST (15%) is added where the applicant is in New Zealand; it is not included: the amounts shown are those payable by applicants outside New Zealand.",
+    "Examination request budgeted at its deadline, 5 years from the filing date of the complete specification (PCT: the international filing date). Requesting earlier moves the request fee and the grant date earlier.",
+    "Grant assumed 40 months after the examination request: IPONZ's published wait for a first examination report (mean of four technology areas, 25 months, as of 22 October 2026), the 12-month limit for acceptance after the first report, and the three-month opposition period. No published average time to grant was found: change it per case.",
+    "Excess claims fee: $120 for each 5th claim over 25 (30 to 34 claims: one fee; 35 to 39: two), on the maximum number of claims during examination, charged at acceptance and budgeted at grant. The claims entered are taken as that maximum.",
+    "Application maintenance fees are payable on pending applications on the 4th and each later anniversary of the filing date of the complete specification (PCT: international filing date), at the standard fee for payment on time, budgeted on the anniversary (the end of the payment window; a fee paid in the later period allowed by the regulations costs more and is not included); after grant, renewal fees fall due on the same anniversaries (4th to 19th). An anniversary on or before the grant date is budgeted as a maintenance fee, a later one as a renewal fee.",
+    "No entity-size or applicant reductions exist in the IPONZ patent fee list.",
+    "No extended national phase entry with a fee: the 31-month time limit is used.",
+    "not included: provisional specification fee, maintenance fees paid in the later, higher-fee period, late renewal penalty, amendments, oppositions, hearings, restoration, extensions of time, translation into English, agent fees.",
+    "Amounts valid from 13 February 2020, the date of the last general IPONZ patent fee update. Checked against the IPONZ patent fees page and the PCT Applicant's Guide on 18 December 2026. The Patents Regulations 2014 Schedule 1 could not be read online (the legislation site refused automated access)."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_if on a fee that is not a credit.",
+ "expect": "credit_if only with credit true",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_if",
+   "value": "XA-small"
+  }
+ ]
+}

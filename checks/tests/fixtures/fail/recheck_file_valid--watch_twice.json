@@ -1,0 +1,22 @@
+{
+ "_fixture": "hand-made",
+ "about": "watch page listed twice.",
+ "expect": "recheck/watch[1]: url listed twice",
+ "patch": [
+  {
+   "op": "set",
+   "file": "recheck.json",
+   "path": "watch",
+   "value": [
+    {
+     "url": "https://www.example.org/fees",
+     "why": "Invented fee page."
+    },
+    {
+     "url": "https://www.example.org/fees",
+     "why": "Same page again."
+    }
+   ]
+  }
+ ]
+}

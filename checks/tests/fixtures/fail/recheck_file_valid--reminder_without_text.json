@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "reminder with empty text.",
+ "expect": "recheck/reminders[1]: text empty",
+ "patch": [
+  {
+   "op": "set",
+   "file": "recheck.json",
+   "path": "reminders.1.text",
+   "value": " "
+  }
+ ]
+}

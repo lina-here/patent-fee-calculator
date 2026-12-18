@@ -1,1 +1,991 @@
-[]
+[
+  {
+    "code": "RO-US",
+    "name": "United States Patent and Trademark Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-US.md"
+    }
+  },
+  {
+    "code": "RO-EP",
+    "name": "European Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-EP.md"
+    }
+  },
+  {
+    "code": "RO-JP",
+    "name": "Japan Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-JP.md"
+    }
+  },
+  {
+    "code": "RO-KR",
+    "name": "Korean Intellectual Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KR.md"
+    }
+  },
+  {
+    "code": "RO-CN",
+    "name": "China National Intellectual Property Administration (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CN.md"
+    }
+  },
+  {
+    "code": "RO-IB",
+    "name": "International Bureau of WIPO (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IB&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IB.md"
+    }
+  },
+  {
+    "code": "IB",
+    "name": "International Bureau of WIPO",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=pctip&doc-lang=en&doc-type=guide#_fees5",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IB.md"
+    }
+  },
+  {
+    "code": "ISA-US",
+    "name": "United States Patent and Trademark Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-US.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-EP",
+    "name": "European Patent Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-EP.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "EP",
+        "JP",
+        "CN",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-JP",
+    "name": "Japan Patent Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-JP.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "JP",
+        "KR",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-KR",
+    "name": "Korean Intellectual Property Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-KR.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "KR",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-CN",
+    "name": "China National Intellectual Property Administration (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-CN.md"
+    },
+    "competence": {
+      "ro": [
+        "CN",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "IPEA-US",
+    "name": "United States Patent and Trademark Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-US.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "IB"
+      ],
+      "isa": [
+        "US"
+      ]
+    }
+  },
+  {
+    "code": "IPEA-EP",
+    "name": "European Patent Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-EP.md"
+    },
+    "competence": {
+      "ro": [
+        "EP",
+        "US",
+        "JP",
+        "CN",
+        "IB"
+      ],
+      "isa": [
+        "EP"
+      ]
+    }
+  },
+  {
+    "code": "IPEA-JP",
+    "name": "Japan Patent Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-JP.md"
+    },
+    "competence": {
+      "ro": [
+        "JP",
+        "KR",
+        "US",
+        "IB"
+      ],
+      "isa": [
+        "JP"
+      ]
+    }
+  },
+  {
+    "code": "IPEA-KR",
+    "name": "Korean Intellectual Property Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-KR.md"
+    },
+    "competence": {
+      "ro": [
+        "KR",
+        "US",
+        "IB"
+      ],
+      "isa": [
+        "KR"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en",
+          "part": "Competent International Preliminary Examining Authority: KR, US, AU, EP, IL, JP, PH, SG; This Authority is competent only if the international search is or has been carried out by that Office",
+          "page_updated": "2026-12-03"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en",
+          "part": "The Office is competent only if the international search is or has been carried out by that Office",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-CN",
+    "name": "China National Intellectual Property Administration (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-CN.md"
+    },
+    "competence": {
+      "ro": [
+        "CN",
+        "IB"
+      ],
+      "isa": [
+        "CN"
+      ]
+    }
+  },
+  {
+    "code": "SISA-EP",
+    "name": "European Patent Office (Authority for supplementary international search)",
+    "kind": "international_authority",
+    "roles": [
+      "SISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#SISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/SISA-EP.md"
+    },
+    "competence": {
+      "ro": [
+        "US",
+        "EP",
+        "JP",
+        "KR",
+        "CN",
+        "IB"
+      ],
+      "isa_excluded": [
+        "EP"
+      ]
+    }
+  },
+  {
+    "code": "US",
+    "name": "United States Patent and Trademark Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+    "gate": {
+      "approved_on": "2026-12-13",
+      "approved_by": "Lina",
+      "sheet": "gates/US.md"
+    }
+  },
+  {
+    "code": "EP",
+    "name": "European Patent Office",
+    "kind": "regional",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/EP.md"
+    }
+  },
+  {
+    "code": "JP",
+    "name": "Japan Patent Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+    "gate": {
+      "approved_on": "2026-12-13",
+      "approved_by": "Lina",
+      "sheet": "gates/JP.md"
+    }
+  },
+  {
+    "code": "KR",
+    "name": "Korean Intellectual Property Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+    "gate": {
+      "approved_on": "2026-12-13",
+      "approved_by": "Lina",
+      "sheet": "gates/KR.md"
+    }
+  },
+  {
+    "code": "CN",
+    "name": "China National Intellectual Property Administration",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+    "gate": {
+      "approved_on": "2026-12-13",
+      "approved_by": "Lina",
+      "sheet": "gates/CN.md"
+    }
+  },
+  {
+    "code": "BA",
+    "name": "Bosnia and Herzegovina",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/about-us/foundation/extension-states",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MA",
+    "name": "Morocco",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/about-us/foundation/extension-states",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "TN",
+    "name": "Tunisia",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/about-us/foundation/extension-states",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "GE",
+    "name": "Georgia",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/about-us/foundation/extension-states",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "KH",
+    "name": "Cambodia",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/about-us/foundation/extension-states",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "kind": "extension_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/about-us/foundation/extension-states",
+    "schedule_url": "https://www.epo.org/en/applying/fees/fees",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "DE",
+    "name": "Germany (Deutsches Patent- und Markenamt)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/de.html",
+    "schedule_url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/DE.md"
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in Germany, because Germany is a London Agreement state and German is an EPO language.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/de.html",
+          "part": "National Law relating to the EPC (2026), IV Translation requirements, Germany, items 1-2 and 9",
+          "page_updated": "2026-01-01"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "FR",
+    "name": "France (Institut national de la propriété industrielle)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/fr.html",
+    "schedule_url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/FR.md"
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in France, because France is a London Agreement state and French is an EPO language.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/fr.html",
+          "part": "National Law relating to the EPC (2026), IV Translation requirements, France, items 1-2 (Art. L. 614-7 CPI)",
+          "page_updated": "2026-01-01"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "GB",
+    "name": "United Kingdom (Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/uk.html",
+    "schedule_url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/GB.md"
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in the United Kingdom, because the UK is a London Agreement state and English is an EPO language.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/uk.html",
+          "part": "National Law relating to the EPC (2026), IV Translation requirements, United Kingdom, items 1-2 (Sect. 77(6) PA)",
+          "page_updated": "2026-01-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "CH",
+    "name": "Switzerland and Liechtenstein",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/ch.html",
+    "schedule_url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/CH.md"
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed: Switzerland and Liechtenstein accept the European patent in the language it was granted in.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/ch.html",
+          "part": "National Law relating to the EPC (2026 edition), IV. Translation requirements after grant, Switzerland/Liechtenstein: London Agreement state; no translation required under Art. 65(1) EPC (Art. 1(1) London Agreement; Art. 148 PA); no special fee",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IT",
+    "name": "Italy",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/it.html",
+    "schedule_url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/IT.md"
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "A full Italian translation of the granted patent must be filed with the Italian Patent and Trademark Office within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/it.html",
+          "part": "National Law relating to the EPC (2026 edition), IV. Translation requirements after grant, Italy: not a London Agreement state; translation of the patent specification into Italian, signed declaration of conformity; within 3 months of publication of the mention of grant (Art. 56(4) PL); online filing free, paper filing EUR 40",
+          "page_updated": "2026-01-31"
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 3. Deposito di una traduzione in lingua italiana di un brevetto europeo concesso: full Italian translation within 3 months of the mention of grant (art. 56(4) D.Lgs. 30/2005); not needed for a patent with unitary effect",
+          "page_updated": "2025-06-03"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "ES",
+    "name": "Spain",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/es.html",
+    "schedule_url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/ES.md"
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "A full Spanish translation of the granted patent must be filed with the Spanish Patent and Trademark Office, with its publication fee, within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/es.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements, Spain: not a London Agreement state; translation of the patent specification into Spanish (Art. 155 NPL, Art. 95 RD 316); within 3 months of publication of the mention of grant, extendable by two months on request; publication fee due when filing the translation",
+          "page_updated": "2026-01-31"
+        },
+        {
+          "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+          "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 2. translation into Spanish of the European patent as granted within three months of the mention of grant; two-month extension on written request",
+          "page_updated": "2024-09-13"
+        }
+      ]
+    }
+  },
+  {
+    "code": "AT",
+    "name": "Austria",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/at.html",
+    "schedule_url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/AT.md"
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "A full German translation of the European patent specification must be filed with the Austrian Patent Office, with its publication fee, within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/at.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements, Austria: not a London Agreement state; translation of the patent specification into German (§ 5(1) ILPT) within 3 months of publication of the mention of grant; publication fee due within that period",
+          "page_updated": "2026-01-31"
+        },
+        {
+          "url": "https://www.patentamt.at/schutz-anmelden/anmeldegebuehren",
+          "part": "Österreichisches Patentamt, Anmelde- und Veröffentlichungsgebühren, Patente aufgrund des EPÜ: Veröffentlichungsgebühr Übersetzung der Patentschrift (online EUR 180, paper EUR 200, plus EUR 135 per 15 pages from the 16th page); page shows no date, fetch date used",
+          "page_updated": "2026-12-11"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "SE",
+    "name": "Sweden (Patent- och registreringsverket)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/se.html",
+    "schedule_url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/SE.md"
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Sweden, file a Swedish translation of the claims within three months of the mention of grant, and also a translation of the description into Swedish or English if the patent was granted in French or German.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/se.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements, Sweden, items 1-4: London Agreement state; claims into Swedish; description into English (or Swedish) only if granted in French or German; 3 months after publication of the mention of grant",
+          "page_updated": "2026-01-31"
+        },
+        {
+          "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+          "part": "Patentlag (2024:945) 11 kap. 6 §: validation within three months after publication of grant by filing the translation and paying the publication fee; claims always into Swedish; description and drawings into Swedish or English if granted in German or French",
+          "page_updated": "2024-10-24"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "BE",
+    "name": "Belgium (Office de la Propriété intellectuelle)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/be.html",
+    "schedule_url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/BE.md"
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in Belgium, because Belgium is a London Agreement state and French and German are EPO languages.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/be.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements, Belgium, items 1-2: London Agreement state, official language in common with the EPO; no translation required under Art. 65(1) EPC (Art. XI.83(1) ELC); no special fee",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "NL",
+    "name": "Netherlands (Octrooicentrum Nederland)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/nl.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/NL.md"
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in the Netherlands, file a Dutch translation of the claims within three months of the mention of grant, and also an English or Dutch translation of the full text if the patent was granted in French or German.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/nl.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements, Netherlands, items 1-5: London Agreement state; claims into Dutch; English (or Dutch) translation only if granted in French or German; 3 months after publication of the mention of grant; fee EUR 25",
+          "page_updated": "2026-01-31"
+        },
+        {
+          "url": "https://zoek.officielebekendmakingen.nl/stcrt-2019-21315.html",
+          "part": "Staatscourant 2019, 21315, toelichting artikel 52 ROW 1995: validation by filing the translation with Octrooicentrum Nederland within three months of publication of grant; claims always into Dutch; text into Dutch or English only if granted in a language other than English",
+          "page_updated": "2019-04-12"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "UP",
+    "name": "Unitary Patent (European patent with unitary effect)",
+    "kind": "unitary",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/guidelines-up/2026/index",
+    "schedule_url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+    "gate": {
+      "approved_on": "2026-12-16",
+      "approved_by": "Lina",
+      "sheet": "gates/UP.md"
+    }
+  },
+  {
+    "code": "AU",
+    "name": "IP Australia",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/AU.md"
+    }
+  },
+  {
+    "code": "CA",
+    "name": "Canadian Intellectual Property Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en#national_chapter",
+    "schedule_url": "https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/CA.md"
+    }
+  },
+  {
+    "code": "IN",
+    "name": "Office of the Controller General of Patents, Designs and Trade Marks (Indian Patent Office)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.ipindia.gov.in/writereaddata/Portal/ev/schedules/Schedule_1.pdf",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/IN.md"
+    }
+  },
+  {
+    "code": "BR",
+    "name": "Instituto Nacional da Propriedade Industrial (INPI, Brazil)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/BR.md"
+    }
+  },
+  {
+    "code": "MX",
+    "name": "Instituto Mexicano de la Propiedad Industrial (IMPI, Mexico)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/MX.md"
+    }
+  },
+  {
+    "code": "SG",
+    "name": "Intellectual Property Office of Singapore",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/SG.md"
+    }
+  },
+  {
+    "code": "IL",
+    "name": "Israel Patent Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/IL.md"
+    }
+  },
+  {
+    "code": "NZ",
+    "name": "Intellectual Property Office of New Zealand",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.iponz.govt.nz/get-ip/patents/fees/",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/NZ.md"
+    }
+  },
+  {
+    "code": "ZA",
+    "name": "Companies and Intellectual Property Commission (CIPC), South Africa",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.cipc.co.za/?page_id=4080",
+    "gate": {
+      "approved_on": "2026-12-18",
+      "approved_by": "Lina",
+      "sheet": "gates/ZA.md"
+    }
+  }
+]

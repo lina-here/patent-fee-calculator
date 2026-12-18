@@ -1,0 +1,2349 @@
+{
+  "office": "BR",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 40,
+    "grant_base": "examination_request",
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Summary, Time limits applicable for entry into the national phase: PCT Article 22(1) and 39(1)(a), 30 months from the priority date",
+        "page_updated": "2026-10-27"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.08 Time limit for requesting examination: 36 months from the international filing date",
+        "page_updated": "2026-10-27"
+      },
+      {
+        "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+        "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 33: exame requerido no prazo de 36 (trinta e seis) meses contados da data do depósito",
+        "page_updated": "2026-12-17"
+      },
+      {
+        "url": "https://www.gov.br/inpi/pt-br/servicos/patentes/relatorios-gerenciais/relatorios/indicadores.pdf",
+        "part": "INPI DIRPA, Indicadores de Tempo de Decisão Técnica e Número de Decisões, jul-set 2026 (file dated 2026-10-09), Tempo Médio de Decisão Técnica a Partir do Pedido de Exame (despachos 9.1, 9.2 e 11.2), years by technical division: 2,2 to 5,2; no overall figure published; unweighted mean of the 19 invention divisions (DIMUT, utility models, left out) 3,37 years = 40 months from the examination request; labelled assumption",
+        "page_updated": "2026-10-09"
+      }
+    ],
+    "checked_on": "2026-12-17"
+  },
+  "rounding": {
+    "BRL": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18): amounts in reais with centavos (e.g. 260,00; com desconto 130,00); no rounding rule stated; reduced amounts kept to BRL 0.01",
+          "page_updated": "2025-12-18"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_entry_fee",
+      "stage": "entry",
+      "name": "Entrada na fase nacional do PCT - Por meio eletrônico (Beginning of the national phase under the PCT - By electronic means)",
+      "versions": [
+        {
+          "amount": 260,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 200, Pedido nacional de invenção; ...; e Entrada na fase nacional do PCT, Por meio eletrônico: 260,00 (com desconto 130,00)",
+          "page_updated": "2025-12-18",
+          "amount": 260
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 200, Beginning of the national phase under the PCT, By electronic means: 260,00 (discounted 130,00)",
+          "page_updated": "2025-12-19",
+          "amount": 260
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, código 200, Por meio eletrônico 260,00 / 130,00",
+          "page_updated": "2026-12-17",
+          "amount": 260
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Summary of requirements for entry into the national phase, National fee, filing fee: BRL 260 (paper 380); Annex BR.I, filing fee",
+          "page_updated": "2026-10-27",
+          "amount": 260
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Pedido nacional de invenção - Por meio eletrônico (National invention application - By electronic means)",
+      "versions": [
+        {
+          "amount": 260,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 200, Pedido nacional de invenção, Por meio eletrônico: 260,00 (com desconto 130,00)",
+          "page_updated": "2025-12-18",
+          "amount": 260
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 200, National invention application, By electronic means: 260,00 (discounted 130,00)",
+          "page_updated": "2025-12-19",
+          "amount": 260
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, código 200, Por meio eletrônico 260,00 / 130,00",
+          "page_updated": "2026-12-17",
+          "amount": 260
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Pedido de exame de invenção (dispensado de petição) - Até 10 (dez) reivindicações (Request for Examination of Invention (no petition required) - Up to ten (10) claims)",
+      "versions": [
+        {
+          "amount": 870,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "when": {
+        "not": {
+          "all": [
+            {
+              "fact": "route",
+              "eq": "pct"
+            },
+            {
+              "any": [
+                {
+                  "fact": "isa",
+                  "eq": "BR"
+                },
+                {
+                  "all": [
+                    {
+                      "fact": "chapter2",
+                      "eq": true
+                    },
+                    {
+                      "fact": "ipea",
+                      "eq": "BR"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 203, Pedido de exame de invenção, Até 10 (dez) reivindicações: 870,00 (com desconto 435,00)",
+          "page_updated": "2025-12-18",
+          "amount": 870
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 203, Request for Examination of Invention, Up to ten (10) claims: 870,00 (discounted 435,00)",
+          "page_updated": "2025-12-19",
+          "amount": 870
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, código 203, Até 10 (dez) reivindicações 870,00 / 435,00",
+          "page_updated": "2026-12-17",
+          "amount": 870
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Annex BR.I, request for examination (patents), up to 10 claims: BRL 870",
+          "page_updated": "2026-10-27",
+          "amount": 870
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 33: exame requerido no prazo de 36 meses contados da data do depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_fee_inpi_isa",
+      "stage": "examination",
+      "name": "Pedido de exame de invenção via PCT para pedidos já examinados pelo INPI como ISA/IPEA (dispensado de petição) - Até 10 (dez) reivindicações (Request for Examination of Invention via PCT for Applications Already Examined by INPI, as ISA/IPEA (no petition required) - Up to ten (10) claims)",
+      "versions": [
+        {
+          "amount": 570,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "any": [
+              {
+                "fact": "isa",
+                "eq": "BR"
+              },
+              {
+                "all": [
+                  {
+                    "fact": "chapter2",
+                    "eq": true
+                  },
+                  {
+                    "fact": "ipea",
+                    "eq": "BR"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 284, Pedido de exame de invenção via PCT para pedidos já examinados pelo INPI como ISA/IPEA, Até 10 (dez) reivindicações: 570,00 (com desconto 285,00)",
+          "page_updated": "2025-12-18",
+          "amount": 570
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 284, Request for Examination of Invention via PCT for Applications Already Examined by INPI, as ISA/IPEA, Up to ten (10) claims: 570,00 (discounted 285,00)",
+          "page_updated": "2025-12-19",
+          "amount": 570
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, código 284, Até 10 (dez) reivindicações 570,00 / 285,00",
+          "page_updated": "2026-12-17",
+          "amount": 570
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Annex BR.I, request for examination via PCT, INPI/BR as ISA/IPEA, up to 10 claims: BRL 570",
+          "page_updated": "2026-10-27",
+          "amount": 570
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 33: exame requerido no prazo de 36 meses contados da data do depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_claims_11_15",
+      "stage": "examination",
+      "name": "Pedido de exame de invenção - Acima de 10 (dez) reivindicações: valor adicional por reivindicação da 11ª a 15ª (Request for Examination of Invention - More than 10 (ten) claims: additional amount per claim from the 11th to the 15th)",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10,
+        "upto": 15
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), códigos 203 e 284, Acima de 10 (dez) reivindicações: somar R$ 140,00 por reivindicação da 11ª a 15ª (com desconto R$ 70,00)",
+          "page_updated": "2025-12-18",
+          "amount": 140
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), codes 203 and 284, More than 10 (ten) claims: additional R$ 140.00 per claim from the 11th to the 15th",
+          "page_updated": "2025-12-19",
+          "amount": 140
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, códigos 203 e 284, Acima de 10 (dez) reivindicações: R$ 140,00 por reivindicação da 11ª a 15ª",
+          "page_updated": "2026-12-17",
+          "amount": 140
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Annex BR.I, request for examination, per claim from the 11th to the 15th: BRL 140",
+          "page_updated": "2026-10-27",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_claims_16_30",
+      "stage": "examination",
+      "name": "Pedido de exame de invenção - Acima de 10 (dez) reivindicações: valor adicional por reivindicação da 16ª a 30ª (Request for Examination of Invention - More than 10 (ten) claims: additional amount per claim from the 16th to the 30th)",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 15,
+        "upto": 30
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), códigos 203 e 284, Acima de 10 (dez) reivindicações: somar R$ 290,00 por reivindicação da 16ª a 30ª (com desconto R$ 145,00)",
+          "page_updated": "2025-12-18",
+          "amount": 290
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), codes 203 and 284, More than 10 (ten) claims: additional R$ 290.00 per claim from the 16th to the 30th",
+          "page_updated": "2025-12-19",
+          "amount": 290
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, códigos 203 e 284, Acima de 10 (dez) reivindicações: R$ 290,00 por reivindicação da 16ª a 30ª",
+          "page_updated": "2026-12-17",
+          "amount": 290
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Annex BR.I, request for examination, per claim from the 16th to the 30th: BRL 290",
+          "page_updated": "2026-10-27",
+          "amount": 290
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_claims_31_on",
+      "stage": "examination",
+      "name": "Pedido de exame de invenção - Acima de 10 (dez) reivindicações: valor adicional por reivindicação da 31ª em diante (Request for Examination of Invention - More than 10 (ten) claims: additional amount per claim from the 31st on)",
+      "versions": [
+        {
+          "amount": 740,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 30
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), códigos 203 e 284, Acima de 10 (dez) reivindicações: somar R$ 740,00 por reivindicação da 31ª em diante (com desconto R$ 370,00)",
+          "page_updated": "2025-12-18",
+          "amount": 740
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), codes 203 and 284, More than 10 (ten) claims: additional R$ 740.00 per claim from the 31st on",
+          "page_updated": "2025-12-19",
+          "amount": 740
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, códigos 203 e 284, Acima de 10 (dez) reivindicações: R$ 740,00 por reivindicação da 31ª em diante",
+          "page_updated": "2026-12-17",
+          "amount": 740
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Annex BR.I, request for examination, per claim from the 31st on: BRL 740",
+          "page_updated": "2026-10-27",
+          "amount": 740
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Expedição de carta-patente ou certificado de adição de invenção (dispensado de petição) - no prazo ordinário (Issuance of letters patent or certificate of addition of invention (no petition required) - within the regular term)",
+      "versions": [
+        {
+          "amount": 0,
+          "currency": "BRL",
+          "valid_from": "2025-12-20"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 212, Expedição de carta-patente, no prazo ordinário: 0,00 (com desconto 0,00)",
+          "page_updated": "2025-12-18",
+          "amount": 0
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 212, Issuance of letters patent, within the regular term: 0,00 (discounted 0,00)",
+          "page_updated": "2025-12-19",
+          "amount": 0
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, código 212, no prazo ordinário 240,00 / 0,00 (nota 2: alteração do código 212 com vigência em 20 de dezembro de 2025)",
+          "page_updated": "2026-12-17",
+          "amount": 0
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 38: patente concedida depois de deferido o pedido e comprovado o pagamento da retribuição correspondente; §1 pagamento no prazo de 60 dias",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_3",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 3º ano (Annual fee for invention Patent Application - within the regular term, year 3)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_4",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 4º ano (Annual fee for invention Patent Application - within the regular term, year 4)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_5",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 5º ano (Annual fee for invention Patent Application - within the regular term, year 5)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_6",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 6º ano (Annual fee for invention Patent Application - within the regular term, year 6)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_7",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 7º ano (Annual fee for invention Patent Application - within the regular term, year 7)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_8",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 8º ano (Annual fee for invention Patent Application - within the regular term, year 8)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_9",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 9º ano (Annual fee for invention Patent Application - within the regular term, year 9)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_10",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 10º ano (Annual fee for invention Patent Application - within the regular term, year 10)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_11",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 11º ano (Annual fee for invention Patent Application - within the regular term, year 11)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_12",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 12º ano (Annual fee for invention Patent Application - within the regular term, year 12)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_13",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 13º ano (Annual fee for invention Patent Application - within the regular term, year 13)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_14",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 14º ano (Annual fee for invention Patent Application - within the regular term, year 14)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_15",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 15º ano (Annual fee for invention Patent Application - within the regular term, year 15)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_16",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 16º ano (Annual fee for invention Patent Application - within the regular term, year 16)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_17",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 17º ano (Annual fee for invention Patent Application - within the regular term, year 17)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_18",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 18º ano (Annual fee for invention Patent Application - within the regular term, year 18)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_19",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 19º ano (Annual fee for invention Patent Application - within the regular term, year 19)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_application_20",
+      "stage": "renewal",
+      "name": "Anuidade de pedido de patente de invenção - no prazo ordinário, 20º ano (Annual fee for invention Patent Application - within the regular term, year 20)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 220, Anuidade de pedido de patente de invenção, no prazo ordinário: 400,00 (com desconto 200,00)",
+          "page_updated": "2025-12-18",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 220, Annual fee for invention Patent Application, within the regular term: 400,00 (discounted 200,00)",
+          "page_updated": "2025-12-19",
+          "amount": 400
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 220, no prazo ordinário 400,00 / 200,00",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, BR.06 Annual fees: due from the beginning of the 3rd year counted from the filing date (PCT: international filing date); annuities due before national phase entry paid within 3 months of entry",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_3",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 3º ao 6º ano, 3º ano (Annual fee for patent of invention within the regular term - From 3rd to the 6th year, year 3)",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 222. Anuidade de patente de invenção no prazo ordinário. do 3º ao 6º ano: 1.000.00 (com desconto 500,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 222. Annual fee for patent of invention within the regular term. From 3rd to the 6th year: 1.000,00",
+          "page_updated": "2025-12-19",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 222, do 3º ao 6º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_4",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 3º ao 6º ano, 4º ano (Annual fee for patent of invention within the regular term - From 3rd to the 6th year, year 4)",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 222. Anuidade de patente de invenção no prazo ordinário. do 3º ao 6º ano: 1.000.00 (com desconto 500,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 222. Annual fee for patent of invention within the regular term. From 3rd to the 6th year: 1.000,00",
+          "page_updated": "2025-12-19",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 222, do 3º ao 6º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_5",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 3º ao 6º ano, 5º ano (Annual fee for patent of invention within the regular term - From 3rd to the 6th year, year 5)",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 222. Anuidade de patente de invenção no prazo ordinário. do 3º ao 6º ano: 1.000.00 (com desconto 500,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 222. Annual fee for patent of invention within the regular term. From 3rd to the 6th year: 1.000,00",
+          "page_updated": "2025-12-19",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 222, do 3º ao 6º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_6",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 3º ao 6º ano, 6º ano (Annual fee for patent of invention within the regular term - From 3rd to the 6th year, year 6)",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 222. Anuidade de patente de invenção no prazo ordinário. do 3º ao 6º ano: 1.000.00 (com desconto 500,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 222. Annual fee for patent of invention within the regular term. From 3rd to the 6th year: 1.000,00",
+          "page_updated": "2025-12-19",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 222, do 3º ao 6º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_7",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 7º ao 10º ano, 7º ano (Annual fee for patent of invention within the regular term - From 7th to the 10th year, year 7)",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 224. Anuidade de patente de invenção no prazo ordinário. do 7º ao 10º ano: 1.600.00 (com desconto 800,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 224. Annual fee for patent of invention within the regular term. From 7th to the 10th year: 1.600,00",
+          "page_updated": "2025-12-19",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 224, do 7º ao 10º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_8",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 7º ao 10º ano, 8º ano (Annual fee for patent of invention within the regular term - From 7th to the 10th year, year 8)",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 224. Anuidade de patente de invenção no prazo ordinário. do 7º ao 10º ano: 1.600.00 (com desconto 800,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 224. Annual fee for patent of invention within the regular term. From 7th to the 10th year: 1.600,00",
+          "page_updated": "2025-12-19",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 224, do 7º ao 10º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_9",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 7º ao 10º ano, 9º ano (Annual fee for patent of invention within the regular term - From 7th to the 10th year, year 9)",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 224. Anuidade de patente de invenção no prazo ordinário. do 7º ao 10º ano: 1.600.00 (com desconto 800,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 224. Annual fee for patent of invention within the regular term. From 7th to the 10th year: 1.600,00",
+          "page_updated": "2025-12-19",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 224, do 7º ao 10º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_10",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 7º ao 10º ano, 10º ano (Annual fee for patent of invention within the regular term - From 7th to the 10th year, year 10)",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 224. Anuidade de patente de invenção no prazo ordinário. do 7º ao 10º ano: 1.600.00 (com desconto 800,00)",
+          "page_updated": "2025-12-18",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 224. Annual fee for patent of invention within the regular term. From 7th to the 10th year: 1.600,00",
+          "page_updated": "2025-12-19",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 224, do 7º ao 10º ano",
+          "page_updated": "2026-12-17",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_11",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 11º ao 15º ano, 11º ano (Annual fee for patent of invention within the regular term - From 11th to the 15th year, year 11)",
+      "versions": [
+        {
+          "amount": 2200,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 226. Anuidade de patente de invenção no prazo ordinário. do 11º ao 15º ano: 2.200.00 (com desconto 1.100,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 226. Annual fee for patent of invention within the regular term. From 11th to the 15th year: 2.200,00",
+          "page_updated": "2025-12-19",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 226, do 11º ao 15º ano",
+          "page_updated": "2026-12-17",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_12",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 11º ao 15º ano, 12º ano (Annual fee for patent of invention within the regular term - From 11th to the 15th year, year 12)",
+      "versions": [
+        {
+          "amount": 2200,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 226. Anuidade de patente de invenção no prazo ordinário. do 11º ao 15º ano: 2.200.00 (com desconto 1.100,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 226. Annual fee for patent of invention within the regular term. From 11th to the 15th year: 2.200,00",
+          "page_updated": "2025-12-19",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 226, do 11º ao 15º ano",
+          "page_updated": "2026-12-17",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_13",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 11º ao 15º ano, 13º ano (Annual fee for patent of invention within the regular term - From 11th to the 15th year, year 13)",
+      "versions": [
+        {
+          "amount": 2200,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 226. Anuidade de patente de invenção no prazo ordinário. do 11º ao 15º ano: 2.200.00 (com desconto 1.100,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 226. Annual fee for patent of invention within the regular term. From 11th to the 15th year: 2.200,00",
+          "page_updated": "2025-12-19",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 226, do 11º ao 15º ano",
+          "page_updated": "2026-12-17",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_14",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 11º ao 15º ano, 14º ano (Annual fee for patent of invention within the regular term - From 11th to the 15th year, year 14)",
+      "versions": [
+        {
+          "amount": 2200,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 226. Anuidade de patente de invenção no prazo ordinário. do 11º ao 15º ano: 2.200.00 (com desconto 1.100,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 226. Annual fee for patent of invention within the regular term. From 11th to the 15th year: 2.200,00",
+          "page_updated": "2025-12-19",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 226, do 11º ao 15º ano",
+          "page_updated": "2026-12-17",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_15",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 11º ao 15º ano, 15º ano (Annual fee for patent of invention within the regular term - From 11th to the 15th year, year 15)",
+      "versions": [
+        {
+          "amount": 2200,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 226. Anuidade de patente de invenção no prazo ordinário. do 11º ao 15º ano: 2.200.00 (com desconto 1.100,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 226. Annual fee for patent of invention within the regular term. From 11th to the 15th year: 2.200,00",
+          "page_updated": "2025-12-19",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 226, do 11º ao 15º ano",
+          "page_updated": "2026-12-17",
+          "amount": 2200
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_16",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 16º ano em diante, 16º ano (Annual fee for patent of invention within the regular term - From the 16th year on, year 16)",
+      "versions": [
+        {
+          "amount": 2800,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 228. Anuidade de patente de invenção no prazo ordinário. do 16º ano em diante: 2.800.00 (com desconto 1.400,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 228. Annual fee for patent of invention within the regular term. From the 16th year on: 2.800,00",
+          "page_updated": "2025-12-19",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 228, do 16º ano em diante",
+          "page_updated": "2026-12-17",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_17",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 16º ano em diante, 17º ano (Annual fee for patent of invention within the regular term - From the 16th year on, year 17)",
+      "versions": [
+        {
+          "amount": 2800,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 228. Anuidade de patente de invenção no prazo ordinário. do 16º ano em diante: 2.800.00 (com desconto 1.400,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 228. Annual fee for patent of invention within the regular term. From the 16th year on: 2.800,00",
+          "page_updated": "2025-12-19",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 228, do 16º ano em diante",
+          "page_updated": "2026-12-17",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_18",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 16º ano em diante, 18º ano (Annual fee for patent of invention within the regular term - From the 16th year on, year 18)",
+      "versions": [
+        {
+          "amount": 2800,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 228. Anuidade de patente de invenção no prazo ordinário. do 16º ano em diante: 2.800.00 (com desconto 1.400,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 228. Annual fee for patent of invention within the regular term. From the 16th year on: 2.800,00",
+          "page_updated": "2025-12-19",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 228, do 16º ano em diante",
+          "page_updated": "2026-12-17",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_19",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 16º ano em diante, 19º ano (Annual fee for patent of invention within the regular term - From the 16th year on, year 19)",
+      "versions": [
+        {
+          "amount": 2800,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 228. Anuidade de patente de invenção no prazo ordinário. do 16º ano em diante: 2.800.00 (com desconto 1.400,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 228. Annual fee for patent of invention within the regular term. From the 16th year on: 2.800,00",
+          "page_updated": "2025-12-19",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 228, do 16º ano em diante",
+          "page_updated": "2026-12-17",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "annuity_patent_20",
+      "stage": "renewal",
+      "name": "Anuidade de patente de invenção no prazo ordinário - do 16º ano em diante, 20º ano (Annual fee for patent of invention within the regular term - From the 16th year on, year 20)",
+      "versions": [
+        {
+          "amount": 2800,
+          "currency": "BRL",
+          "valid_from": "2025-08-07"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), código 228. Anuidade de patente de invenção no prazo ordinário. do 16º ano em diante: 2.800.00 (com desconto 1.400,00)",
+          "page_updated": "2025-12-18",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+          "part": "INPI fee table, English version (Services related to patents; file dated 2025-12-19), code 228. Annual fee for patent of invention within the regular term. From the 16th year on: 2.800,00",
+          "page_updated": "2025-12-19",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), Anexo, (II) Pagamento de Anuidades, código 228, do 16º ano em diante",
+          "page_updated": "2026-12-17",
+          "amount": 2800
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 84: retribuição anual a partir do início do terceiro ano da data do depósito; §2 pagamento dentro dos primeiros 3 meses de cada período anual",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.planalto.gov.br/ccivil_03/leis/l9279.htm",
+          "part": "Lei nº 9.279/1996 (Planalto, compiled text, undated; read 2026-12-17), art. 40: patente de invenção vigora pelo prazo de 20 anos contados da data de depósito",
+          "page_updated": "2026-12-17"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "desconto_50",
+      "name": "Retribuição com desconto (50%)",
+      "applies_to": [
+        "nat_entry_fee",
+        "filing_fee",
+        "exam_fee",
+        "exam_fee_inpi_isa",
+        "exam_claims_11_15",
+        "exam_claims_16_30",
+        "exam_claims_31_on",
+        "annuity_application_3",
+        "annuity_application_4",
+        "annuity_application_5",
+        "annuity_application_6",
+        "annuity_application_7",
+        "annuity_application_8",
+        "annuity_application_9",
+        "annuity_application_10",
+        "annuity_application_11",
+        "annuity_application_12",
+        "annuity_application_13",
+        "annuity_application_14",
+        "annuity_application_15",
+        "annuity_application_16",
+        "annuity_application_17",
+        "annuity_application_18",
+        "annuity_application_19",
+        "annuity_application_20",
+        "annuity_patent_3",
+        "annuity_patent_4",
+        "annuity_patent_5",
+        "annuity_patent_6",
+        "annuity_patent_7",
+        "annuity_patent_8",
+        "annuity_patent_9",
+        "annuity_patent_10",
+        "annuity_patent_11",
+        "annuity_patent_12",
+        "annuity_patent_13",
+        "annuity_patent_14",
+        "annuity_patent_15",
+        "annuity_patent_16",
+        "annuity_patent_17",
+        "annuity_patent_18",
+        "annuity_patent_19",
+        "annuity_patent_20"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.residence",
+            "eq": "BR"
+          },
+          {
+            "fact": "applicant.kind",
+            "in": [
+              "nonprofit",
+              "public_research"
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.residence"
+      ],
+      "explain": "INPI 50% discount (Portaria INPI/PR nº 10/2025, art. 2º): applied to non-profit bodies and public research bodies resident in Brazil (entidades sem fins lucrativos; órgãos públicos nacionais; ICT under Lei 10.973/2004). With several applicants, every applicant must qualify.",
+      "sources": [
+        {
+          "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+          "part": "Portaria INPI/PR nº 10, de 09 de maio de 2025 (undated copy with footnotes on changes in force 2025-09-20 and 2025-12-20; read 2026-12-17), art. 2º: desconto de 50% para pessoas naturais (somente se não detiverem participação em empresa do ramo...), microempresas, MEI e empresas de pequeno porte (LC 123/2006), empresas simples de inovação (LC 167/2019), ICT (Lei 10.973/2004), entidades sem fins lucrativos, bem como órgãos públicos nacionais; parágrafo único: cotitularidade, desconto só se todos os depositantes fizerem jus",
+          "page_updated": "2026-12-17"
+        },
+        {
+          "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/NovaTabeladeRetribuiesINPI_Patentes_20_dez_25.pdf",
+          "part": "Tabela de Retribuições dos Serviços Prestados pelo INPI, Serviços relativos a Patentes (Portaria GM/MDIC nº 110/2025, Portaria INPI/PR nº 10/2025 e apostila 31/10/2025; file dated 2025-12-18), nota *Retribuição com desconto: redução de 50%; mesmos beneficiários; desconto não incide sobre todos os códigos (coluna Valor com desconto)",
+          "page_updated": "2025-12-18"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BR), applicable from 1 October 2026, Summary, Reduction of fees: 50% under certain conditions, Ordinance No. 10/25 of 9 May 2025",
+          "page_updated": "2026-10-27"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase entry (code 200, Entrada na fase nacional do PCT) due at entry; direct national invention application (code 200) due at filing; examination, grant and annual fees on both routes. Invention patents only (utility models and certificates of addition not modelled).",
+    "Electronic filing: paper national phase entry by post (code 200, BRL 380) not modelled.",
+    "No excess-claims or excess-pages fee at filing or entry: the INPI table has none; claims over 10 are charged with the request for examination (codes 203 and 284), in three bands (11th-15th, 16th-30th, 31st on).",
+    "Request for examination budgeted at the deadline: 36 months from the filing date (PCT: international filing date; Lei 9.279 art. 33, Guide BR.08); requested earlier, it and the grant date come earlier.",
+    "Request for examination via PCT at the reduced fee (code 284) when INPI was the International Searching Authority, or the International Preliminary Examining Authority with a demand; otherwise code 203.",
+    "Grant assumed 40 months after the request for examination: the simple average of INPI's published average decision times for its 19 technical fields, not weighted by number of cases (from the request for examination, decisions published July-September 2026; INPI publishes no overall figure); time to decision, not to the grant publication; varies 2.2 to 5.2 years by field: change it per case.",
+    "Expedição de carta-patente (code 212) costs BRL 0 since 2025-12-20; the late-term issuance fee (code 213) not included.",
+    "Annual fees from the start of the 3rd year counted from the filing date (PCT: international filing date), budgeted at the start of each year (payable in its first 3 months, Lei 9.279 art. 84 §2): pending-application rate (code 220) for each year starting on or before grant, granted-patent rates (codes 222-228) for later years; years 3 to 20 (art. 40, 20-year term). PCT: an annual fee due before national phase entry is budgeted at entry (Guide BR.06: paid within 3 months of entry).",
+    "not included: payment of annual fees in the extraordinary (late) term (codes 221, 223-229), restoration (code 208), reinstatement of rights for PCT national phase entry (code 271), early publication (code 202), prioritized examination, PPH, appeals, responses to office actions (codes 206, 207, 281), transfers and other petitions.",
+    "Discount (Portaria INPI/PR nº 10/2025, art. 2º, 50%) applied only to non-profit bodies and public research bodies resident in Brazil, every applicant qualifying: the Portaria names entidades sem fins lucrativos and órgãos públicos nacionais (whether 'nacionais' also limits non-profit bodies is unclear, so foreign non-profit bodies are not given it), and ICTs under Lei 10.973/2004 (Brazilian bodies).",
+    "Discount not applied to natural persons: they qualify only if they hold no stake in a company in the same field that does not itself qualify; the calculator does not ask this. A natural person meeting that condition pays 50% less on every fee here except code 212.",
+    "Discount not applied to companies: micro and small enterprises, MEI (Lei Complementar 123/2006, a revenue test in reais with exclusions, e.g. branches of foreign companies) and empresas simples de inovação (LC 167/2019) are Brazilian categories that the calculator's facts (employees, turnover in euros) cannot show. A qualifying company pays 50% less.",
+    "Discount not applied to universities: private universities may be for-profit; only public or non-profit Brazilian bodies (ICT, Lei 10.973/2004) qualify, which the calculator does not ask. The full exemption from the filing fee for low-income natural persons and persons with disabilities (Portaria art. 3º) is not modelled.",
+    "Amounts valid from 2025-08-07 (Portaria INPI/PR nº 10/2025, art. 5º); code 212 from 2025-12-20 (apostila). No later change announced on the INPI fee page (Custos e pagamento, updated 2025-12-19) on 2026-12-17."
+  ]
+}

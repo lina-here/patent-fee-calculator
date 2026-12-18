@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "Timing without checked_on.",
+ "expect": "timing: checked_on missing",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "fees/XA.json",
+   "path": "timing.checked_on"
+  }
+ ]
+}

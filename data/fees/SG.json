@@ -1,0 +1,1030 @@
+{
+  "office": "SG",
+  "timing": {
+    "entry_months": 30,
+    "entry_months_extended": 48,
+    "grant_after_months": 12,
+    "grant_base": "examination_request",
+    "examination_request_months": 36,
+    "examination_request_base": "priority",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (SG), Summary, Time limits applicable for entry into the national phase: PCT Article 22(1) and 39(1)(a), 30 months from the priority date; may be extended by up to 18 months with the prescribed fee (48 months)",
+        "page_updated": "2026-11-16"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (SG), SG.07: request for an examination report within 36 months from the declared priority date or, where there is no declared priority date, the filing date",
+        "page_updated": "2026-11-16"
+      },
+      {
+        "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+        "part": "Patents Infopack (last revised 2 June 2022), p.20 flowchart (applications filed on or after 1 January 2020): filing to grant 2 - 4 years, dependent on complexity; search request within 13 months, combined search and examination or examination within 36 months from the declared priority date or the date of filing. grant_after_months 12 from the examination request (budgeted at its 36-month deadline) puts grant at 48 months from a first filing (upper end of 2 - 4 years) and 36 months from the international or later filing date; no current IPOS or WIPO average pendency figure found (WIPI 2025 figure A48 has no Singapore value); an estimate, not a guarantee",
+        "page_updated": "2022-06-02"
+      }
+    ],
+    "checked_on": "2026-12-17"
+  },
+  "rounding": {
+    "SGD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms: amounts in Singapore dollars, some with cents (PF15 licences of right, 5th, 6th or 7th year: S$88; Annex A old fee $82.50); no rounding rule stated; kept to the SGD minor unit, 0.01",
+          "page_updated": "2026-12-03"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_entry_fee",
+      "stage": "entry",
+      "name": "Entry into National Phase",
+      "versions": [
+        {
+          "amount": 210,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF37 Entry into National Phase: S$210",
+          "page_updated": "2026-12-03",
+          "amount": 210
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), Summary, National fee: National (filing) fee 210 SGD; Annex SG.I, Patents Form 37, Entry into national phase: 210",
+          "page_updated": "2026-11-16",
+          "amount": 210
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Request for the Grant of a Patent",
+      "versions": [
+        {
+          "amount": 170,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF1 Request for the Grant of a Patent: S$170",
+          "page_updated": "2026-12-03",
+          "amount": 170
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_report_fee",
+      "stage": "examination",
+      "name": "Request for Examination Report",
+      "versions": [
+        {
+          "amount": 1420,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF12 Request for Examination Report: S$1,420 plus S$80 for each claim over 15 claims",
+          "page_updated": "2026-12-03",
+          "amount": 1420
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.07: request for an examination report on Patents Form 12 within 36 months from the declared priority date, with a copy of the international search report; Annex SG.I, Patents Form 12: 1,420",
+          "page_updated": "2026-11-16",
+          "amount": 1420
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_report_excess_claims",
+      "stage": "examination",
+      "name": "Request for Examination Report: S$80 for each claim over 15 claims",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 15
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF12: S$1,420 plus S$80 for each claim over 15 claims",
+          "page_updated": "2026-12-03",
+          "amount": 80
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.iii: PF11, PF12 excess claim fees and threshold, new fee $80 for each claim in excess of 15 claims (requests filed on or after 1 September 2025)",
+          "page_updated": "2025-07-21",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "search_exam_report_fee",
+      "stage": "examination",
+      "name": "Request for Search and Examination Report (in any other case)",
+      "versions": [
+        {
+          "amount": 2050,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF11 Request for Search and Examination Report, (b) In any other case: S$2,050 plus S$80 for each claim over 15 claims",
+          "page_updated": "2026-12-03",
+          "amount": 2050
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "search_exam_report_excess_claims",
+      "stage": "examination",
+      "name": "Request for Search and Examination Report: S$80 for each claim over 15 claims",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 15
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF11 (b): S$2,050 plus S$80 for each claim over 15 claims",
+          "page_updated": "2026-12-03",
+          "amount": 80
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.iii: PF11, PF12 excess claim fees and threshold, new fee $80 for each claim in excess of 15 claims (requests filed on or after 1 September 2025)",
+          "page_updated": "2025-07-21",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Payment of Fee for Grant of Patent",
+      "versions": [
+        {
+          "amount": 210,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF14 Payment of Fee for Grant of Patent, (b) For PF11, PF12 or PF12A requests filed on or after 1 September 2025: S$210",
+          "page_updated": "2026-12-03",
+          "amount": 210
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.13: fee for the grant of the patent payable within 2 months from the notice of eligibility; Annex SG.I, Patents Form 14 (b): 210",
+          "page_updated": "2026-11-16",
+          "amount": 210
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.iii: PF14 excess claim fee for PF11, PF12 or PF12A requests filed on or after 1 September 2025: $0 from 1 April 2026",
+          "page_updated": "2025-07-21"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 5th year of the patent",
+      "versions": [
+        {
+          "amount": 176,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 5th, 6th or 7th year of the patent: S$176",
+          "page_updated": "2026-12-03",
+          "amount": 176
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 5th, 6th or 7th year of the patent: new fee $176",
+          "page_updated": "2025-07-21",
+          "amount": 176
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (a) 5th, 6th or 7th year: 176",
+          "page_updated": "2026-11-16",
+          "amount": 176
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 6th year of the patent",
+      "versions": [
+        {
+          "amount": 176,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 5th, 6th or 7th year of the patent: S$176",
+          "page_updated": "2026-12-03",
+          "amount": 176
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 5th, 6th or 7th year of the patent: new fee $176",
+          "page_updated": "2025-07-21",
+          "amount": 176
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (a) 5th, 6th or 7th year: 176",
+          "page_updated": "2026-11-16",
+          "amount": 176
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 7th year of the patent",
+      "versions": [
+        {
+          "amount": 176,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 5th, 6th or 7th year of the patent: S$176",
+          "page_updated": "2026-12-03",
+          "amount": 176
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 5th, 6th or 7th year of the patent: new fee $176",
+          "page_updated": "2025-07-21",
+          "amount": 176
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (a) 5th, 6th or 7th year: 176",
+          "page_updated": "2026-11-16",
+          "amount": 176
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 8th year of the patent",
+      "versions": [
+        {
+          "amount": 460,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 8th, 9th or 10th year of the patent: S$460",
+          "page_updated": "2026-12-03",
+          "amount": 460
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 8th, 9th or 10th year of the patent: new fee $460",
+          "page_updated": "2025-07-21",
+          "amount": 460
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (b) 8th, 9th or 10th year: 460",
+          "page_updated": "2026-11-16",
+          "amount": 460
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 9th year of the patent",
+      "versions": [
+        {
+          "amount": 460,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 8th, 9th or 10th year of the patent: S$460",
+          "page_updated": "2026-12-03",
+          "amount": 460
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 8th, 9th or 10th year of the patent: new fee $460",
+          "page_updated": "2025-07-21",
+          "amount": 460
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (b) 8th, 9th or 10th year: 460",
+          "page_updated": "2026-11-16",
+          "amount": 460
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 10th year of the patent",
+      "versions": [
+        {
+          "amount": 460,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 8th, 9th or 10th year of the patent: S$460",
+          "page_updated": "2026-12-03",
+          "amount": 460
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 8th, 9th or 10th year of the patent: new fee $460",
+          "page_updated": "2025-07-21",
+          "amount": 460
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (b) 8th, 9th or 10th year: 460",
+          "page_updated": "2026-11-16",
+          "amount": 460
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 11th year of the patent",
+      "versions": [
+        {
+          "amount": 640,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 11th, 12th or 13th year of the patent: S$640",
+          "page_updated": "2026-12-03",
+          "amount": 640
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 11th, 12th or 13th year of the patent: new fee $640",
+          "page_updated": "2025-07-21",
+          "amount": 640
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (c) 11th, 12th or 13th year: 640",
+          "page_updated": "2026-11-16",
+          "amount": 640
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 12th year of the patent",
+      "versions": [
+        {
+          "amount": 640,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 11th, 12th or 13th year of the patent: S$640",
+          "page_updated": "2026-12-03",
+          "amount": 640
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 11th, 12th or 13th year of the patent: new fee $640",
+          "page_updated": "2025-07-21",
+          "amount": 640
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (c) 11th, 12th or 13th year: 640",
+          "page_updated": "2026-11-16",
+          "amount": 640
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 13th year of the patent",
+      "versions": [
+        {
+          "amount": 640,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 11th, 12th or 13th year of the patent: S$640",
+          "page_updated": "2026-12-03",
+          "amount": 640
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 11th, 12th or 13th year of the patent: new fee $640",
+          "page_updated": "2025-07-21",
+          "amount": 640
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (c) 11th, 12th or 13th year: 640",
+          "page_updated": "2026-11-16",
+          "amount": 640
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 14th year of the patent",
+      "versions": [
+        {
+          "amount": 830,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 14th, 15th or 16th year of the patent: S$830",
+          "page_updated": "2026-12-03",
+          "amount": 830
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 14th, 15th or 16th year of the patent: new fee $830",
+          "page_updated": "2025-07-21",
+          "amount": 830
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (d) 14th, 15th or 16th year: 830",
+          "page_updated": "2026-11-16",
+          "amount": 830
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 15th year of the patent",
+      "versions": [
+        {
+          "amount": 830,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 14th, 15th or 16th year of the patent: S$830",
+          "page_updated": "2026-12-03",
+          "amount": 830
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 14th, 15th or 16th year of the patent: new fee $830",
+          "page_updated": "2025-07-21",
+          "amount": 830
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (d) 14th, 15th or 16th year: 830",
+          "page_updated": "2026-11-16",
+          "amount": 830
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 16th year of the patent",
+      "versions": [
+        {
+          "amount": 830,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 14th, 15th or 16th year of the patent: S$830",
+          "page_updated": "2026-12-03",
+          "amount": 830
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 14th, 15th or 16th year of the patent: new fee $830",
+          "page_updated": "2025-07-21",
+          "amount": 830
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (d) 14th, 15th or 16th year: 830",
+          "page_updated": "2026-11-16",
+          "amount": 830
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 17th year of the patent",
+      "versions": [
+        {
+          "amount": 1010,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 17th, 18th or 19th year of the patent: S$1,010",
+          "page_updated": "2026-12-03",
+          "amount": 1010
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 17th, 18th or 19th year of the patent: new fee $1,010",
+          "page_updated": "2025-07-21",
+          "amount": 1010
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (e) 17th, 18th or 19th year: 1,010",
+          "page_updated": "2026-11-16",
+          "amount": 1010
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 18th year of the patent",
+      "versions": [
+        {
+          "amount": 1010,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 17th, 18th or 19th year of the patent: S$1,010",
+          "page_updated": "2026-12-03",
+          "amount": 1010
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 17th, 18th or 19th year of the patent: new fee $1,010",
+          "page_updated": "2025-07-21",
+          "amount": 1010
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (e) 17th, 18th or 19th year: 1,010",
+          "page_updated": "2026-11-16",
+          "amount": 1010
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 19th year of the patent",
+      "versions": [
+        {
+          "amount": 1010,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 17th, 18th or 19th year of the patent: S$1,010",
+          "page_updated": "2026-12-03",
+          "amount": 1010
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 17th, 18th or 19th year of the patent: new fee $1,010",
+          "page_updated": "2025-07-21",
+          "amount": 1010
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (e) 17th, 18th or 19th year: 1,010",
+          "page_updated": "2026-11-16",
+          "amount": 1010
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Payment of Renewal Fee, 20th year of the patent",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF15 Payment of Renewal Fee and Any Additional Fee: for each year of renewal in respect of the 20th year of the patent: S$1,200",
+          "page_updated": "2026-12-03",
+          "amount": 1200
+        },
+        {
+          "url": "https://isomer-user-content.by.gov.sg/61/1ba2f63e-a7f7-496d-8fe2-e81a121e14bb/Annex%20A%20-%20IPOS%20fee%20updates.pdf",
+          "part": "Annex A: Fee Updates, A.ii Increase in renewal fees from 1 September 2025, PF15 Payment of Renewal Fee, 20th year of the patent: new fee $1,200",
+          "page_updated": "2025-07-21",
+          "amount": 1200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), SG.14: renewal fees from the fifth year counted from the international filing date, paid in the three months ending with the fourth and each subsequent anniversary; patent granted after 45 months from filing: renewal fee payable without additional fee up to three months after grant; Annex SG.I, Patents Form 15 (f) 20th year: 1,200",
+          "page_updated": "2026-11-16",
+          "amount": 1200
+        },
+        {
+          "url": "https://www.ipos.gov.sg/docs/default-source/resources-library/patents/infopacks/patents-infopack.pdf?sfvrsn=566e7859_23",
+          "part": "Patents Infopack (last revised 2 June 2022), 3.6 Patent Term and Renewal of Patent: renewal fee from the end of the 4th year from the Date of Filing, payable within three months before the anniversary; grant issued after 45 months from date of filing: all renewals due only payable within three months after the date of grant",
+          "page_updated": "2022-06-02"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "entry_extension_fee",
+      "stage": "entry",
+      "name": "Request for Extension of Time or Period (18 months, S$200 per month or part of a month)",
+      "versions": [
+        {
+          "amount": 3600,
+          "currency": "SGD",
+          "valid_from": "2025-09-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "entry_extended",
+            "eq": true
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (SG), Summary: the 30-month time limit may be extended by up to 18 months, provided the applicant pays the prescribed fee; SG.17: extension as of right on Patents Form 45; Annex SG.I, Patents Form 45/46/47: 200 SGD for each time or period and each month or part of a month (18 x 200 = 3,600)",
+          "page_updated": "2026-11-16"
+        },
+        {
+          "url": "https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/",
+          "part": "Forms and Fees, Patent forms, PF45/46/47 Request for extension of time or period (applications on or after 14 February 2014): S$200 per time or period, per month or part of a month (18 x S$200 = S$3,600)",
+          "page_updated": "2026-12-03"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase (Patents Form 37, entry fee at entry) and direct filing (Patents Form 1, fee at filing); grant and renewal fees on both routes.",
+    "Examination route not set by any fact: PCT route budgets the Request for Examination Report (PF12) relying on the international search report (Guide SG.07); direct route budgets the Request for Search and Examination Report, in any other case (PF11 (b)). Other routes not budgeted: PF11 (a) where IPOS established the international search report or IPRP; a search report (PF10) followed by examination (PF12); PF12 relying on a corresponding foreign application's search results (direct route). Supplementary examination (PF12A) is not available for applications filed on or after 1 January 2020.",
+    "Examination request budgeted at its deadline, 36 months from the priority date (PCT: never before entry). With the extended national phase entry (48 months), the request is budgeted at entry, after that deadline; the extension of the request deadline this may need, and its fee, are not included.",
+    "Excess claims: a fee for each claim over 15 at the PF11 or PF12 request (requests filed on or after 1 September 2025); claims added later by amendment (PF13A) not included: the claims entered are taken as the claims at the request and at grant.",
+    "Grant fee PF14 (b), no claims fee (requests filed on or after 1 September 2025), due within 2 months of the notice of eligibility: budgeted at grant.",
+    "Grant assumed 12 months after the examination request: estimate from the IPOS Patents Infopack range of 2 - 4 years from filing to grant (2022); no current published average pendency for IPOS was found: change it per case.",
+    "Renewal fees (PF15) from the 5th year, due at the 4th and each later anniversary of the filing date (PCT: international filing date); renewals falling due before grant are payable within three months after grant: budgeted at grant. Fee for years after the 20th (term extension) not included.",
+    "No entity-size or applicant reductions exist in the IPOS fee list. Not applied, because the calculator has no fact for either: half renewal fees after a licences of right entry, and the reduced PF11 or PF12 amounts for a request filed with a Patent Prosecution Highway request.",
+    "Extended national phase entry: the 30-month time limit extended by up to 18 months (Patents Form 45, S$200 for each month or part of a month) is budgeted as the full 18 months, S$3,600. If IPOS also charged S$200 for the request itself, the fee would be S$3,800.",
+    "not included: SG Patents Fast acceleration fees, examination review (PF12B), late renewal fees, restoration, other extensions of time, amendments, translation into English, agent fees.",
+    "Amounts valid from 1 September 2025, the start of the current IPOS fee schedule (Circular No. 3/2025); the filing, entry, examination and grant fees did not change then and may be older. Amounts checked against the IPOS Forms and Fees page and the PCT Applicant's Guide on 17 December 2026. The Patents Rules First Schedule could not be read online."
+  ]
+}

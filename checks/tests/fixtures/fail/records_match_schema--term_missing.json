@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "settings.json lacks patent_term_years (the bound on years to budget).",
+ "expect": "settings: missing patent_term_years",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "settings.json",
+   "path": "patent_term_years"
+  }
+ ]
+}

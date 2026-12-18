@@ -1,0 +1,8 @@
+{
+ "_fixture": "hand-made",
+ "about": "Site code outside the engine folder (ui/) holds a number that belongs in data/.",
+ "engine": {
+  "ui/form.ts": "export const maxYears = 20;\n"
+ },
+ "expect": "ui/form.ts:1: number literal 20"
+}

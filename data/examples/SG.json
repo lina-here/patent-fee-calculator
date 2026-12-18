@@ -1,0 +1,799 @@
+[
+  {
+    "id": "SG-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 10 claims, 8 years",
+    "scenario": {
+      "id": "sg-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 10 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_fee",
+          "amount": 1420,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SGD": 2828
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, Singapore (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en; valid as from November 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> 2028-12-01; 'The time limit may be extended by up to 18 months, provided the applicant pays the prescribed fee (refer to Annex SG.I)' -> with entry_extended 48 months from priority = 2030-06-01. National fee Patents Form 37: Annex SG.I, 'Patents Form 37 - Entry into national phase' 210 SGD (IPOS forms and fees page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, last updated 3 December 2026, row PF37 'Entry into National Phase' S$210). nat_entry_fee 210 SGD, due at entry 2028-12-01. Examination: Guide part on examination ('A request for an examination report must be filed on Patent Form 12 ... within 36 months from the declared priority date ... must be accompanied by a copy of the international search report'); Annex SG.I 'Patents Form 12 - Request for an examination report' 1,420 SGD plus 80 SGD for each claim in excess of 15 claims (fee page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF12: S$1,420 plus S$80 for each claim over 15 claims). Budgeted at the 36-month deadline: priority 2026-06-01 + 36 months = 2029-06-01 (ISA is US, not IPOS, so the PF12 route relies on the international search report; the PF11(a) rate for an IPOS-established report does not apply). exam_report_fee 1,420 SGD. 10 claims, none over 15: no excess-claims fee, no line. Grant: request 2029-06-01 + 12 months = 2030-06-01. PF14 'Payment of Fee for Grant of Patent', request filed on or after 1 September 2025: S$210 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF14 (b); Annex SG.I 'Patents Form 14 (b)' 210 SGD, no per-claim charge) -> grant_fee 210 SGD, due 2030-06-01. Renewals: PF15 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, rows PF15 renewal fee: years 5-7 S$176, 8-10 S$460, 11-13 S$640, 14-16 S$830, 17-19 S$1,010, 20th S$1,200; same in Annex SG.I 'Patents Form 15'). Guide part 'RENEWAL FEES': 'starting with the fifth year counted from the international filing date. Payment must be made in the three months ending with the fourth and each subsequent anniversary of the international filing date' (SG.14); convention: year N due at the (N-1)th anniversary of the international filing date 2027-06-01. Window: 2027-06-01 + 8 years = 2035-06-01, dues strictly before. Years 5-8 (5: 2031-06-01 176; 6: 2032-06-01 176; 7: 2033-06-01 176; 8: 2034-06-01 460). None falls due before grant 2030-06-01. Sum 988 SGD. Total SGD: 210 + 1420 + 210 + 176 + 176 + 176 + 460 = 2828 SGD; USD 4101. Conventions (calculator rules, not law): examination request at its 36-month deadline, grant 12 months after the request, renewals paid at their anniversaries. No SG fee reductions modelled; no SG applicant-based reduction on the fee page.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "SG-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 20 claims, 12 years",
+    "scenario": {
+      "id": "sg-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 20 claims, 12 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_fee",
+          "amount": 1420,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_excess_claims",
+          "amount": 400,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 640,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "SGD": 5428
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused from the verified example data/examples/ISA-EP.json (ISA-EP-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD (due 2027-07-01, after 1.1.2027); 285 + 1,416 + 2,110 = 3,811 USD. Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, Singapore (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en; valid as from November 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> 2028-12-01; 'The time limit may be extended by up to 18 months, provided the applicant pays the prescribed fee (refer to Annex SG.I)' -> with entry_extended 48 months from priority = 2030-06-01. National fee Patents Form 37: Annex SG.I, 'Patents Form 37 - Entry into national phase' 210 SGD (IPOS forms and fees page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, last updated 3 December 2026, row PF37 'Entry into National Phase' S$210). nat_entry_fee 210 SGD, due at entry 2028-12-01. Examination: Guide part on examination ('A request for an examination report must be filed on Patent Form 12 ... within 36 months from the declared priority date ... must be accompanied by a copy of the international search report'); Annex SG.I 'Patents Form 12 - Request for an examination report' 1,420 SGD plus 80 SGD for each claim in excess of 15 claims (fee page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF12: S$1,420 plus S$80 for each claim over 15 claims). Budgeted at the 36-month deadline: priority 2026-06-01 + 36 months = 2029-06-01 (ISA is EP, not IPOS, so the PF12 route relies on the international search report; the PF11(a) rate for an IPOS-established report does not apply). exam_report_fee 1,420 SGD. 20 claims - 15 = 5 over x 80 SGD = 400 SGD (exam_report_excess_claims). Grant: request 2029-06-01 + 12 months = 2030-06-01. PF14 'Payment of Fee for Grant of Patent', request filed on or after 1 September 2025: S$210 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF14 (b); Annex SG.I 'Patents Form 14 (b)' 210 SGD, no per-claim charge) -> grant_fee 210 SGD, due 2030-06-01. Renewals: PF15 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, rows PF15 renewal fee: years 5-7 S$176, 8-10 S$460, 11-13 S$640, 14-16 S$830, 17-19 S$1,010, 20th S$1,200; same in Annex SG.I 'Patents Form 15'). Guide part 'RENEWAL FEES': 'starting with the fifth year counted from the international filing date. Payment must be made in the three months ending with the fourth and each subsequent anniversary of the international filing date' (SG.14); convention: year N due at the (N-1)th anniversary of the international filing date 2027-06-01. Window: 2027-06-01 + 12 years = 2039-06-01, dues strictly before. Years 5-12 (5: 2031-06-01 176; 6: 2032-06-01 176; 7: 2033-06-01 176; 8: 2034-06-01 460; 9: 2035-06-01 460; 10: 2036-06-01 460; 11: 2037-06-01 640; 12: 2038-06-01 640). None falls due before grant 2030-06-01. Sum 3188 SGD. Total SGD: 210 + 1420 + 400 + 210 + 176 + 176 + 176 + 460 + 460 + 460 + 640 + 640 = 5428 SGD; USD 3811. Conventions (calculator rules, not law): examination request at its 36-month deadline, grant 12 months after the request, renewals paid at their anniversaries. No SG fee reductions modelled; no SG applicant-based reduction on the fee page.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "SG-3",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "sg-3",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_fee",
+          "amount": 1420,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 830,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 830,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 830,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1010,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1010,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1010,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1200,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SGD": 12388
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, Singapore (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en; valid as from November 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> 2028-12-01; 'The time limit may be extended by up to 18 months, provided the applicant pays the prescribed fee (refer to Annex SG.I)' -> with entry_extended 48 months from priority = 2030-06-01. National fee Patents Form 37: Annex SG.I, 'Patents Form 37 - Entry into national phase' 210 SGD (IPOS forms and fees page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, last updated 3 December 2026, row PF37 'Entry into National Phase' S$210). nat_entry_fee 210 SGD, due at entry 2028-12-01. Examination: Guide part on examination ('A request for an examination report must be filed on Patent Form 12 ... within 36 months from the declared priority date ... must be accompanied by a copy of the international search report'); Annex SG.I 'Patents Form 12 - Request for an examination report' 1,420 SGD plus 80 SGD for each claim in excess of 15 claims (fee page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF12: S$1,420 plus S$80 for each claim over 15 claims). Budgeted at the 36-month deadline: priority 2026-06-01 + 36 months = 2029-06-01 (ISA is US, not IPOS, so the PF12 route relies on the international search report; the PF11(a) rate for an IPOS-established report does not apply). exam_report_fee 1,420 SGD. 15 claims, none over 15: no excess-claims fee, no line. Grant: request 2029-06-01 + 12 months = 2030-06-01. PF14 'Payment of Fee for Grant of Patent', request filed on or after 1 September 2025: S$210 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF14 (b); Annex SG.I 'Patents Form 14 (b)' 210 SGD, no per-claim charge) -> grant_fee 210 SGD, due 2030-06-01. Renewals: PF15 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, rows PF15 renewal fee: years 5-7 S$176, 8-10 S$460, 11-13 S$640, 14-16 S$830, 17-19 S$1,010, 20th S$1,200; same in Annex SG.I 'Patents Form 15'). Guide part 'RENEWAL FEES': 'starting with the fifth year counted from the international filing date. Payment must be made in the three months ending with the fourth and each subsequent anniversary of the international filing date' (SG.14); convention: year N due at the (N-1)th anniversary of the international filing date 2027-06-01. Window: 2027-06-01 + 20 years = 2047-06-01, dues strictly before. Years 5-20 (5: 2031-06-01 176; 6: 2032-06-01 176; 7: 2033-06-01 176; 8: 2034-06-01 460; 9: 2035-06-01 460; 10: 2036-06-01 460; 11: 2037-06-01 640; 12: 2038-06-01 640; 13: 2039-06-01 640; 14: 2040-06-01 830; 15: 2041-06-01 830; 16: 2042-06-01 830; 17: 2043-06-01 1010; 18: 2044-06-01 1010; 19: 2045-06-01 1010; 20: 2046-06-01 1200). None falls due before grant 2030-06-01. Sum 10548 SGD. Total SGD: 210 + 1420 + 210 + 176 + 176 + 176 + 460 + 460 + 460 + 640 + 640 + 640 + 830 + 830 + 830 + 1010 + 1010 + 1010 + 1200 = 12388 SGD; USD 4101. Conventions (calculator rules, not law): examination request at its 36-month deadline, grant 12 months after the request, renewals paid at their anniversaries. No SG fee reductions modelled; no SG applicant-based reduction on the fee page.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "SG-4",
+    "title": "Direct Singapore filing, no priority, SG company, 18 claims, 20 years",
+    "scenario": {
+      "id": "sg-4",
+      "label": "Direct Singapore filing, no priority, SG company, 18 claims, 20 years",
+      "route": "direct",
+      "ro": "SG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SG company",
+          "kind": "company",
+          "nationality": "SG",
+          "residence": "SG",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 18,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "SG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 170,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "search_exam_report_fee",
+          "amount": 2050,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "search_exam_report_excess_claims",
+          "amount": 240,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 640,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 830,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 830,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 830,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1010,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1010,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1010,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1200,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "SGD": 13218
+      }
+    },
+    "worked": "Direct SG filing, no priority: filing date 2026-06-01 = priority date. PF1 'Request for the Grant of a Patent' S$170 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, last updated 3 December 2026) -> filing_fee 170 SGD, due 2026-06-01. Search and examination: PF11 'Request for Search and Examination Report', case (b) 'In any other case' (search not by IPOS): S$2,050 plus S$80 for each claim over 15 claims (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/; Annex SG.I of the PCT Applicant's Guide, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en, 'Patents Form 11 (b) In any other case' 2,050 SGD plus 80 SGD per claim over 15 agrees). Request budgeted at the 36-month deadline from filing (no priority): 2026-06-01 + 36 months = 2029-06-01 (Guide: PF12 request 'within 36 months from the declared priority date or, where there is no declared priority date, from the date of filing the application'). search_exam_report_fee 2,050 SGD. 18 claims - 15 = 3 over x 80 SGD = 240 SGD (search_exam_report_excess_claims). Grant: request 2029-06-01 + 12 months = 2030-06-01. PF14 'Payment of Fee for Grant of Patent', request filed on or after 1 September 2025: S$210 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF14 (b); Annex SG.I 'Patents Form 14 (b)' 210 SGD, no per-claim charge) -> grant_fee 210 SGD, due 2030-06-01. Renewals: PF15 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, rows PF15 renewal fee: years 5-7 S$176, 8-10 S$460, 11-13 S$640, 14-16 S$830, 17-19 S$1,010, 20th S$1,200; same in Annex SG.I 'Patents Form 15'). Guide part 'RENEWAL FEES': 'starting with the fifth year counted from the international filing date. Payment must be made in the three months ending with the fourth and each subsequent anniversary of the international filing date' (SG.14); convention: year N due at the (N-1)th anniversary of the filing date 2026-06-01. Window: 2026-06-01 + 20 years = 2046-06-01, dues strictly before. Years 5-20 (5: 2030-06-01 176; 6: 2031-06-01 176; 7: 2032-06-01 176; 8: 2033-06-01 460; 9: 2034-06-01 460; 10: 2035-06-01 460; 11: 2036-06-01 640; 12: 2037-06-01 640; 13: 2038-06-01 640; 14: 2039-06-01 830; 15: 2040-06-01 830; 16: 2041-06-01 830; 17: 2042-06-01 1010; 18: 2043-06-01 1010; 19: 2044-06-01 1010; 20: 2045-06-01 1200). None falls due before grant 2030-06-01. Sum 10548 SGD. Total SGD: 170 + 2050 + 240 + 210 + 176 + 176 + 176 + 460 + 460 + 460 + 640 + 640 + 640 + 830 + 830 + 830 + 1010 + 1010 + 1010 + 1200 = 13218 SGD. Conventions (calculator rules, not law): examination request at its 36-month deadline, grant 12 months after the request, renewals paid at their anniversaries. No SG fee reductions modelled; no SG applicant-based reduction on the fee page.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "SG-5",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 10 claims, entry extended, 10 years",
+    "scenario": {
+      "id": "sg-5",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 10 claims, entry extended, 10 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {
+        "SG": true
+      },
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "entry_extension_fee",
+          "amount": 3600,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_fee",
+          "amount": 1420,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 176,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 460,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 460,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "SGD": 7348
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused from the verified example data/examples/ISA-EP.json (ISA-EP-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD (due 2027-07-01, after 1.1.2027); 285 + 1,416 + 2,110 = 3,811 USD. Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, Singapore (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en; valid as from November 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> 2028-12-01; 'The time limit may be extended by up to 18 months, provided the applicant pays the prescribed fee (refer to Annex SG.I)' -> with entry_extended 48 months from priority = 2030-06-01. National fee Patents Form 37: Annex SG.I, 'Patents Form 37 - Entry into national phase' 210 SGD (IPOS forms and fees page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, last updated 3 December 2026, row PF37 'Entry into National Phase' S$210). nat_entry_fee 210 SGD, due at entry 2030-06-01. Entry extension (Patents Form 45): Guide part 'Request for extension of time or period' ('Certain time limits, including the time limit for entry into the national phase, can be extended as of right by a period not exceeding 6 or 18 months'); Annex SG.I 'Patents Form 45/46/47' application lodged on or after 14 February 2014, request under Rule 108(3): 200 SGD 'for each time or period, and each month or part of a month' (same row on https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/). IPOS Form 45 instructions (https://isomer-user-content.by.gov.sg/61/429b795c-3334-40a3-bc04-ad7120ed1c96/form-pf45_46_47---otcd5e11c77c2d0635fa1cdff0000abd271.pdf, V1.20170401, Part 5B note): 'If rule 108(3)/(4) is selected, the fee payable is $200 X the number of months of extension requested' (the Guide and the fee page give no other amount; the form is a 2017 version of the form). 30 -> 48 months = 18 months x 200 = 3,600 SGD (entry_extension_fee). Examination: Guide part on examination ('A request for an examination report must be filed on Patent Form 12 ... within 36 months from the declared priority date ... must be accompanied by a copy of the international search report'); Annex SG.I 'Patents Form 12 - Request for an examination report' 1,420 SGD plus 80 SGD for each claim in excess of 15 claims (fee page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF12: S$1,420 plus S$80 for each claim over 15 claims). Budgeted at the 36-month deadline: priority 2026-06-01 + 36 months = 2029-06-01 (ISA is EP, not IPOS, so the PF12 route relies on the international search report; the PF11(a) rate for an IPOS-established report does not apply). exam_report_fee 1,420 SGD. Note: with entry extended to 2030-06-01 this request date (2029-06-01) falls before entry; the calculator convention is applied as given, law unclear (see report). 10 claims, none over 15: no excess-claims fee, no line. Grant: request 2029-06-01 + 12 months = 2030-06-01. PF14 'Payment of Fee for Grant of Patent', request filed on or after 1 September 2025: S$210 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF14 (b); Annex SG.I 'Patents Form 14 (b)' 210 SGD, no per-claim charge) -> grant_fee 210 SGD, due 2030-06-01. Renewals: PF15 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, rows PF15 renewal fee: years 5-7 S$176, 8-10 S$460, 11-13 S$640, 14-16 S$830, 17-19 S$1,010, 20th S$1,200; same in Annex SG.I 'Patents Form 15'). Guide part 'RENEWAL FEES': 'starting with the fifth year counted from the international filing date. Payment must be made in the three months ending with the fourth and each subsequent anniversary of the international filing date' (SG.14); convention: year N due at the (N-1)th anniversary of the international filing date 2027-06-01. Window: 2027-06-01 + 10 years = 2037-06-01, dues strictly before. Years 5-10 (5: 2031-06-01 176; 6: 2032-06-01 176; 7: 2033-06-01 176; 8: 2034-06-01 460; 9: 2035-06-01 460; 10: 2036-06-01 460). None falls due before grant 2030-06-01. Sum 1908 SGD. Total SGD: 210 + 3600 + 1420 + 210 + 176 + 176 + 176 + 460 + 460 + 460 = 7348 SGD; USD 3811. Conventions (calculator rules, not law): examination request at its 36-month deadline, grant 12 months after the request, renewals paid at their anniversaries. No SG fee reductions modelled; no SG applicant-based reduction on the fee page. Correction after the engine comparison: an examination request cannot be filed before national phase entry, so the request is budgeted at entry 2030-06-01 and grant 12 months later, 2031-06-01; the amounts are unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "SG-6",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 16 claims, renewals off, 20 years",
+    "scenario": {
+      "id": "sg-6",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 16 claims, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 16,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 210,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_fee",
+          "amount": 1420,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "exam_report_excess_claims",
+          "amount": 80,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 210,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SGD": 1920
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, Singapore (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en; valid as from November 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(1): 30 months from the priority date' -> 2028-12-01; 'The time limit may be extended by up to 18 months, provided the applicant pays the prescribed fee (refer to Annex SG.I)' -> with entry_extended 48 months from priority = 2030-06-01. National fee Patents Form 37: Annex SG.I, 'Patents Form 37 - Entry into national phase' 210 SGD (IPOS forms and fees page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, last updated 3 December 2026, row PF37 'Entry into National Phase' S$210). nat_entry_fee 210 SGD, due at entry 2028-12-01. Examination: Guide part on examination ('A request for an examination report must be filed on Patent Form 12 ... within 36 months from the declared priority date ... must be accompanied by a copy of the international search report'); Annex SG.I 'Patents Form 12 - Request for an examination report' 1,420 SGD plus 80 SGD for each claim in excess of 15 claims (fee page https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF12: S$1,420 plus S$80 for each claim over 15 claims). Budgeted at the 36-month deadline: priority 2026-06-01 + 36 months = 2029-06-01 (ISA is US, not IPOS, so the PF12 route relies on the international search report; the PF11(a) rate for an IPOS-established report does not apply). exam_report_fee 1,420 SGD. 16 claims - 15 = 1 over x 80 SGD = 80 SGD (exam_report_excess_claims). Grant: request 2029-06-01 + 12 months = 2030-06-01. PF14 'Payment of Fee for Grant of Patent', request filed on or after 1 September 2025: S$210 (https://www.ipos.gov.sg/about-ip/patents/forms-and-fees-singapore/, row PF14 (b); Annex SG.I 'Patents Form 14 (b)' 210 SGD, no per-claim charge) -> grant_fee 210 SGD, due 2030-06-01. include_renewals false: no renewal lines (window 2027-06-01 + 20 years only bounds the other fees). Total SGD: 210 + 1420 + 80 + 210 = 1920 SGD; USD 4101. Conventions (calculator rules, not law): examination request at its 36-month deadline, grant 12 months after the request, renewals paid at their anniversaries. No SG fee reductions modelled; no SG applicant-based reduction on the fee page.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

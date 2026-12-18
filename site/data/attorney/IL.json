@@ -1,0 +1,39 @@
+{
+  "office": "IL",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 20000,
+      "high": 40000,
+      "currency": "ILS",
+      "excludes_official_fees": true,
+      "basis": "Writing an application, depending on how complex the invention is. Drawings and search extra.",
+      "source": {
+        "publisher": "Drori Stav IP",
+        "kind": "law_firm",
+        "url": "https://dwo.co.il/how-much-does-it-cost-to-register-a-patent-in-israel/",
+        "published": "2021-12-15",
+        "checked_on": "2026-12-18",
+        "quote": "The estimated cost of drafting a patent application usually ranges from NIS 20,000 to NIS 40,000, depending on the complexity of the invention."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 0,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Reply to one office action: no charge in a simple case, about 5,000 USD or more in a complex one.",
+      "source": {
+        "publisher": "Drori Stav IP",
+        "kind": "law_firm",
+        "url": "https://dwo.co.il/how-much-does-it-cost-to-register-a-patent-in-israel/",
+        "published": "2021-12-15",
+        "checked_on": "2026-12-18",
+        "quote": "The professional cost of responding to an Office Action may range from no additional cost in a simple case to approximately USD 5,000 or more in a complex case."
+      }
+    }
+  ]
+}

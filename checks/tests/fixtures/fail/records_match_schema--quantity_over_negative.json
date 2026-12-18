@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "quantity over below 0.",
+ "expect": "quantity: over must be 0 or more",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.quantity.over",
+   "value": -1
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "office": "EP",
+  "rounding": {
+    "EUR": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "fees": [
+    {
+      "id": "filing",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 135,
+          "currency": "EUR",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [],
+  "timing": {
+    "entry_months": 30,
+    "entry_months_extended": 31,
+    "grant_after_months": 36,
+    "examination_request_months": 36,
+    "examination_request_base": "priority",
+    "grant_base": "examination_request",
+    "sources": [
+      {
+        "url": "https://fees.example.org/source",
+        "part": "fixture",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-01"
+  }
+}

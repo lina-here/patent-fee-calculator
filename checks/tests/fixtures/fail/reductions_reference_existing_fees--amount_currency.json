@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Reduced amount in a currency the fee is not in.",
+ "expect": "has no CHF version",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.1.amount_versions.0.currency",
+   "value": "CHF"
+  }
+ ]
+}

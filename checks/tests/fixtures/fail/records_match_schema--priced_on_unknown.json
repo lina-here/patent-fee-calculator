@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "priced_on with a value other than intl_filing.",
+ "expect": "priced_on 'entry' not in ['intl_filing']",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.priced_on",
+   "value": "entry"
+  }
+ ]
+}

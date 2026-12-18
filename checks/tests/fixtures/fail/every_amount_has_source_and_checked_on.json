@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fee record without checked_on.",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "fees/XA.json",
+   "path": "fees.0.checked_on"
+  }
+ ],
+ "expect": "checked_on missing"
+}

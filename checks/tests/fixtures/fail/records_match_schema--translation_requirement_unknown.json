@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "translation requirement outside the vocabulary.",
+ "expect": "translation requirement 'summary'",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "3.translation.requirement",
+   "value": "summary"
+  }
+ ]
+}

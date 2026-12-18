@@ -1,0 +1,310 @@
+[
+  {
+    "id": "CH-1",
+    "title": "Direct European filing, German company, 20 years, validated in Switzerland/Liechtenstein",
+    "scenario": {
+      "id": "ch-1",
+      "label": "Direct EP 20 years + CH",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "CH"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 170,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 190,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 230,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 270,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 310,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 370,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 430,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 490,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 570,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 650,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 730,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 820,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 910,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1000,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 8255,
+        "CHF": 7290
+      }
+    },
+    "worked": "Sources: Patent Ordinance of 20 May 2026 (PatV, AS 2026 291, in force 2027-01-01, Art. 202), https://www.fedlex.admin.ch/eli/oc/2026/291/de : Art. 140 annual fees for a European patent are paid to the IGE yearly in advance, first for the patent year following the mention of grant in the European Patent Bulletin, at the earliest from the start of the 3rd year after filing; Art. 14(3) due on the last day of the month in which the filing date falls; Art. 14(4) payable without surcharge until the last day of the 3rd month after the due date (calculator uses the due date). Old law said the same date (EPO National law relating to the EPC, VI.A Switzerland, https://www.epo.org/en/legal/national-law/2024/via/ch.html item 2(a): last day of month in which the date of filing occurred; Art. 141(2) EPC footnote). Amounts: GebV-IGE amendment of 29 October 2025, approved by the Federal Council 20 May 2026, in force 2027-01-01 (AS 2026 292), https://www.fedlex.admin.ch/eli/oc/2026/292/de : Art. 11b(1) annual fees falling due before 2027-03-01 follow old law; Anhang Ziff. 3 code 2330-2500 Jahresgebuehr (Art. 14(1), 140 PatV): year 3 90, 4 110, 5 130, 6 150, 7 170, 8 190, 9 230, 10 270, 11 310, 12 370, 13 430, 14 490, 15 570, 16 650, 17 730, 18 820, 19 910, 20 1000 CHF. Old rates (due before 2027-03-01, not used here): EPO VI.A Switzerland https://www.epo.org/en/legal/national-law/2024/via/ch.html item 1 (status January 2026): year 4 100 ... 6 140 ... 20 960. Every due date here is 2031 or later, so all lines use the new rates; no later change published. Later GebV-IGE amendment of 29 June 2026 (AS 2026 705) changes only Ziff. 4 (patent attorney register): no effect. Dates: grant 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose fee is the EPO's (EPC Art. 86(2), https://www.epo.org/en/legal/epc/2020/a86.html; Art. 141(1), https://www.epo.org/en/legal/epc/2020/a141.html), so the first CH fee is year 6, due 2031-06-30 (filing month June). The new 3rd-year CH fee does not reach this patent (years 3-5 are EPO years). Validation: none required. Switzerland/Liechtenstein is a London Agreement state with an official language in common with the EPO: no translation under Art. 65(1) EPC, no special fee (EPO IV Switzerland https://www.epo.org/en/legal/national-law/2024/iv/ch.html items 1, 2, 5: n/a). No validation or publication fee line. EPO lines: copied unchanged from data/examples/EP.json EP-9 (verified; filing 2026-06-01, grant 2030-07-01, EPO renewals years 3-5, EUR 8255). Window: dues before filing 2026-06-01 + 20 years = 2046-06-01 kept. National dues: year 6 due 2031-06-30 CHF 150; year 7 due 2032-06-30 CHF 170; year 8 due 2033-06-30 CHF 190; year 9 due 2034-06-30 CHF 230; year 10 due 2035-06-30 CHF 270; year 11 due 2036-06-30 CHF 310; year 12 due 2037-06-30 CHF 370; year 13 due 2038-06-30 CHF 430; year 14 due 2039-06-30 CHF 490; year 15 due 2040-06-30 CHF 570; year 16 due 2041-06-30 CHF 650; year 17 due 2042-06-30 CHF 730; year 18 due 2043-06-30 CHF 820; year 19 due 2044-06-30 CHF 910; year 20 due 2045-06-30 CHF 1000. Arithmetic: national CHF 150 + 170 + 190 + 230 + 270 + 310 + 370 + 430 + 490 + 570 + 650 + 730 + 820 + 910 + 1000 = 7290. Totals: EUR 8255 (EPO); CHF 7290.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "CH-2",
+    "title": "Direct European filing, German company, 10 years, validated in Switzerland/Liechtenstein",
+    "scenario": {
+      "id": "ch-2",
+      "label": "Direct EP 20 claims 40 pages + CH",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "CH"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 170,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 190,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 230,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 270,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9790,
+        "CHF": 1010
+      }
+    },
+    "worked": "Sources: Patent Ordinance of 20 May 2026 (PatV, AS 2026 291, in force 2027-01-01, Art. 202), https://www.fedlex.admin.ch/eli/oc/2026/291/de : Art. 140 annual fees for a European patent are paid to the IGE yearly in advance, first for the patent year following the mention of grant in the European Patent Bulletin, at the earliest from the start of the 3rd year after filing; Art. 14(3) due on the last day of the month in which the filing date falls; Art. 14(4) payable without surcharge until the last day of the 3rd month after the due date (calculator uses the due date). Old law said the same date (EPO National law relating to the EPC, VI.A Switzerland, https://www.epo.org/en/legal/national-law/2024/via/ch.html item 2(a): last day of month in which the date of filing occurred; Art. 141(2) EPC footnote). Amounts: GebV-IGE amendment of 29 October 2025, approved by the Federal Council 20 May 2026, in force 2027-01-01 (AS 2026 292), https://www.fedlex.admin.ch/eli/oc/2026/292/de : Art. 11b(1) annual fees falling due before 2027-03-01 follow old law; Anhang Ziff. 3 code 2330-2500 Jahresgebuehr (Art. 14(1), 140 PatV): year 3 90, 4 110, 5 130, 6 150, 7 170, 8 190, 9 230, 10 270, 11 310, 12 370, 13 430, 14 490, 15 570, 16 650, 17 730, 18 820, 19 910, 20 1000 CHF. Old rates (due before 2027-03-01, not used here): EPO VI.A Switzerland https://www.epo.org/en/legal/national-law/2024/via/ch.html item 1 (status January 2026): year 4 100 ... 6 140 ... 20 960. Every due date here is 2031 or later, so all lines use the new rates; no later change published. Later GebV-IGE amendment of 29 June 2026 (AS 2026 705) changes only Ziff. 4 (patent attorney register): no effect. Dates: grant 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose fee is the EPO's (EPC Art. 86(2), https://www.epo.org/en/legal/epc/2020/a86.html; Art. 141(1), https://www.epo.org/en/legal/epc/2020/a141.html), so the first CH fee is year 6, due 2031-06-30 (filing month June). The new 3rd-year CH fee does not reach this patent (years 3-5 are EPO years). Validation: none required. Switzerland/Liechtenstein is a London Agreement state with an official language in common with the EPO: no translation under Art. 65(1) EPC, no special fee (EPO IV Switzerland https://www.epo.org/en/legal/national-law/2024/iv/ch.html items 1, 2, 5: n/a). No validation or publication fee line. EPO lines: copied unchanged from data/examples/EP.json EP-7 (verified; filing 2026-06-01, grant 2030-07-01, EPO renewals years 3-5, EUR 9790). Window: dues before filing 2026-06-01 + 10 years = 2036-06-01 kept. National dues: year 6 due 2031-06-30 CHF 150; year 7 due 2032-06-30 CHF 170; year 8 due 2033-06-30 CHF 190; year 9 due 2034-06-30 CHF 230; year 10 due 2035-06-30 CHF 270. Arithmetic: national CHF 150 + 170 + 190 + 230 + 270 = 1010. Totals: EUR 9790 (EPO); CHF 1010.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

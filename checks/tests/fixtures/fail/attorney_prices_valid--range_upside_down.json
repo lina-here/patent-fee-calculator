@@ -1,0 +1,12 @@
+{
+  "_fixture": "hand-made",
+  "expect": "not a price range",
+  "patch": [
+    {
+      "op": "set",
+      "file": "attorney/XA.json",
+      "path": "figures.0.high",
+      "value": 900
+    }
+  ]
+}

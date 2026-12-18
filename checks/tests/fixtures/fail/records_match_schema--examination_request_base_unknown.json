@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "timing.examination_request_base outside priority|filing|entry.",
+ "expect": "examination_request_base 'grant' not in",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "timing.examination_request_base",
+   "value": "grant"
+  }
+ ]
+}

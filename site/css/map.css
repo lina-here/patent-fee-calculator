@@ -1,0 +1,51 @@
+/* World map page (map.html), on top of base.css. Bands: one hue, light to dark. Parts: categorical, checked for
+   colour-blind separation in this order; the figures are also in text and in the table. */
+:root {
+  --band-0: #f7c9da; --band-1: #ee9dbb; --band-2: #dd6f99; --band-3: #c24577; --band-4: #962252; --band-5: #5c1032;
+  --map-none: #e6e3e6;
+}
+.map-controls { display: flex; flex-wrap: wrap; gap: .5rem 2rem; align-items: center; margin: 1rem 0 .6rem; }
+.map-controls .field { margin: 0; display: flex; flex-direction: row; align-items: center; gap: .6rem; }
+.map-card, .map-notes { background: white; border: 1px solid var(--color-border); border-radius: .95rem; padding: 1.2rem; margin: 0 0 1rem; }
+.map-card h2, .map-notes h2 { margin: 0 0 .8rem; font-size: 1.15rem; }
+.map-frame { position: relative; }
+.cost-map { display: block; width: 100%; height: auto; }
+.area { stroke: white; stroke-width: .6; cursor: pointer; }
+.area-none { fill: var(--map-none); cursor: default; }
+.area-dot { stroke-width: 1.5; }
+[data-band="0"] { fill: var(--band-0); background: var(--band-0); }
+[data-band="1"] { fill: var(--band-1); background: var(--band-1); }
+[data-band="2"] { fill: var(--band-2); background: var(--band-2); }
+[data-band="3"] { fill: var(--band-3); background: var(--band-3); }
+[data-band="4"] { fill: var(--band-4); background: var(--band-4); }
+[data-band="5"] { fill: var(--band-5); background: var(--band-5); }
+.area[data-office]:hover { filter: brightness(.92); }
+.area.chosen { stroke: #1d1a20; stroke-width: 1.8; paint-order: stroke; }
+.map-tip { position: absolute; pointer-events: none; background: #38343c; color: white; padding: .5rem .7rem; border-radius: .5rem; font-size: .82rem; max-width: 16rem; z-index: 1; }
+.map-tip[hidden] { display: none; }
+.map-tip > * { display: block; }
+.map-legend { list-style: none; display: flex; flex-wrap: wrap; gap: .3rem 1rem; padding: 0; margin: .8rem 0; font-size: .82rem; color: var(--color-muted); }
+.map-legend li { display: flex; align-items: center; gap: .4rem; }
+.swatch-none { background: var(--map-none); }
+.map-notes { font-size: .88rem; color: var(--color-muted); }
+.map-notes h2 { color: var(--color-text); font-size: 1rem; }
+.map-notes ul { margin: 0; padding-left: 1.1rem; }
+.map-notes li { margin: .3rem 0; }
+@media (max-width: 599px) { .map-card, .map-notes { padding: .9rem; } }
+.area[data-office]:not([data-band]) { fill: var(--map-none); }
+[data-band="zero"] { fill: #fbeec4; background: #fbeec4; }
+.area[data-band="zero"]:not(.chosen) { stroke: #b9a66a; }
+.swatch[data-band="zero"] { border: 1px solid #b9a66a; }
+.layer-choice { border: 0; padding: 0; margin: 0 0 .8rem; display: flex; flex-wrap: wrap; gap: .45rem; }
+.layer-choice legend { padding: 0; margin: 0 0 .4rem; font-size: .88rem; color: var(--color-muted); }
+.layer-choice label { display: flex; align-items: center; gap: .4rem; border: 1px solid var(--color-border); border-radius: .6rem; padding: .4rem .8rem; font-size: .88rem; cursor: pointer; }
+.layer-choice label:has(:checked) { background: var(--accent-soft); border-color: var(--color-link); color: var(--color-link); font-weight: 650; }
+.layer-choice input { margin: 0; accent-color: var(--color-link); }
+.map-tip.pinned { pointer-events: auto; }
+.map-tip .tip-part { padding-left: .8rem; opacity: .85; }
+.map-tip a { color: #ffc1da; font-weight: 650; margin-top: .35rem; padding: .2rem 0; }
+.swatch-chosen { border: 2px solid #1d1a20; background: white; }
+.map-figures { margin-top: 1rem; border-top: 1px solid var(--color-border); padding-top: .8rem; }
+.map-figures summary { font-weight: 600; cursor: pointer; }
+.cost-table th a { color: var(--color-link); }
+.map-controls .field[hidden], #map-agents-note:empty { display: none; }

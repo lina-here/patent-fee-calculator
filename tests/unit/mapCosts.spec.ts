@@ -1,0 +1,74 @@
+import { readdirSync, readFileSync } from "node:fs";
+import { expect, test } from "@playwright/test";
+import { calculate } from "../../site/src/engine/calculate";
+import { loadDataset } from "../../site/src/engine/load";
+import { bandOf, countryCost, sumParts } from "../../site/src/engine/mapCosts";
+import type { Dataset, Scenario } from "../../site/src/engine/types";
+import { normalise } from "../../site/src/ui/choices";
+import { defaultScenario } from "../../site/src/ui/state";
+import { simpleFees } from "../../site/src/ui/version";
+
+const TODAY = "2026-12-18";
+const read = (path: string) => JSON.parse(readFileSync(`data/${path}`, "utf-8"));
+const load = async (): Promise<Dataset> => {
+  const files = (readdirSync("data", { recursive: true }) as string[]).filter((name) => name.endsWith(".json"));
+  return simpleFees(await loadDataset("data", async (url) => {
+    const path = url.replace(/^data\//, "");
+    return { ok: true, status: 200, json: async () => (path === "index.json" ? files : read(path)) };
+  }));
+};
+const viaEpo = (data: Dataset, code: string) => data.offices.find((office) => office.code === code)!.kind === "validation_state";
+const standard = (data: Dataset, code: string): Scenario =>
+  normalise({ ...defaultScenario(data, read("facts.json"), TODAY), route: "direct", ...(viaEpo(data, code) ? { ro: "EP", offices: ["EP"], ep_states: [code] } : { ro: code, offices: [code] }) }, data);
+
+test("every approved office is on the map and its parts add up to the calculator's estimate", async () => {
+  const data = await load();
+  const map = read("map.json") as { areas: Record<string, string[]> };
+  for (const office of data.offices.filter((o) => (o.kind === "national" || o.kind === "validation_state") && o.gate.approved_on)) {
+    expect(Object.keys(map.areas)).toContain(office.code);
+    const scenario = standard(data, office.code);
+    const cost = countryCost(office.code, scenario, data, TODAY)!;
+    const display = calculate(scenario, data, TODAY).totals.display!;
+    expect(Math.abs(cost.official - Number(display.within) - Number(display.projected)), office.code).toBeLessThan(0.05);
+    expect(cost.parts.renewal, office.code).toBeGreaterThan(0);
+  }
+});
+
+test("each area belongs to one country and has a shape or a dot", () => {
+  const map = read("map.json") as { areas: Record<string, string[]>; dots: Record<string, unknown> };
+  const ids = Object.values(map.areas).flat();
+  expect(new Set(ids).size).toBe(ids.length);
+  const geometry = JSON.parse(readFileSync("site/geo/countries-110m.json", "utf-8")).objects.countries.geometries as { id?: string }[];
+  const drawn = new Set(geometry.map((shape) => shape.id));
+  for (const [code, list] of Object.entries(map.areas)) expect(code in map.dots || list.every((id) => drawn.has(id)), code).toBe(true);
+});
+
+test("two European countries: the EPO's fees once, each country's own added, as the calculator", async () => {
+  const data = await load();
+  const [de, fr] = ["DE", "FR"].map((code) => countryCost(code, standard(data, code), data, TODAY)!);
+  const both = calculate({ ...standard(data, "DE"), ep_states: ["DE", "FR"] }, data, TODAY).totals.display!;
+  expect(sumParts(de.shared!)).toBeGreaterThan(0);
+  expect(de.shared).toEqual(fr.shared);
+  expect(Math.abs(de.official + fr.official - sumParts(fr.shared!) - Number(both.within) - Number(both.projected))).toBeLessThan(0.05);
+  expect(countryCost("US", standard(data, "US"), data, TODAY)!.shared).toBeNull();
+});
+
+test("the agent fee is the middle of a closed range; an open or missing one is left out", async () => {
+  const data = await load();
+  const scenario = standard(data, "US");
+  const figure = (high: number | null) => ({ service: "entry", unit: "case", low: 500, high, currency: "EUR" });
+  const withPrice = (high: number | null) => ({ ...data, attorney: { US: { office: "US", figures: [figure(high)] } } }) as unknown as Dataset;
+  expect(countryCost("US", scenario, withPrice(900), TODAY)!.agent).toBe(700);
+  expect(countryCost("US", scenario, withPrice(null), TODAY)!.agent).toBeNull();
+  expect(countryCost("US", scenario, { ...data, attorney: {} }, TODAY)!.agent).toBeNull();
+});
+
+test("a threshold belongs to the band above it", () => {
+  expect([0, 999, 1000, 2500, 50000].map((amount) => bandOf(amount, [1000, 2500]))).toEqual([0, 0, 1, 2, 2]);
+});
+
+test("India: an agent price for each year from 3 to 20, the years paid together at grant included", async () => {
+  const data = await load();
+  const renewal = countryCost("IN", standard(data, "IN"), data, TODAY)!.agentDetail!.services.find((item) => item.service === "renewal")!;
+  expect(renewal.times).toBe(18);
+});

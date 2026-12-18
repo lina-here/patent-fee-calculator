@@ -1,0 +1,90 @@
+{
+  "office": "XA",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 3000,
+      "high": 5000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Hand-made price.",
+      "source": {
+        "publisher": "Example Firm",
+        "kind": "law_firm",
+        "url": "https://firm.example.org/prices",
+        "published": "2025-01-01",
+        "checked_on": "2026-12-01",
+        "quote": "from 3,000 to 5,000"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 500,
+      "high": 900,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Hand-made price.",
+      "source": {
+        "publisher": "Example Firm",
+        "kind": "law_firm",
+        "url": "https://firm.example.org/prices",
+        "published": "2025-01-01",
+        "checked_on": "2026-12-01",
+        "quote": "from 500 to 900"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 400,
+      "high": 600,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Hand-made price.",
+      "source": {
+        "publisher": "Example Firm",
+        "kind": "law_firm",
+        "url": "https://firm.example.org/prices",
+        "published": "2025-01-01",
+        "checked_on": "2026-12-01",
+        "quote": "from 400 to 600"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100,
+      "high": 200,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Hand-made price.",
+      "source": {
+        "publisher": "Example Firm",
+        "kind": "law_firm",
+        "url": "https://firm.example.org/prices",
+        "published": "2025-01-01",
+        "checked_on": "2026-12-01",
+        "quote": "from 100 to 200"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 50,
+      "high": 80,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Hand-made price.",
+      "source": {
+        "publisher": "Example Firm",
+        "kind": "law_firm",
+        "url": "https://firm.example.org/prices",
+        "published": "2025-01-01",
+        "checked_on": "2026-12-01",
+        "quote": "from 50 to 80"
+      }
+    }
+  ]
+}

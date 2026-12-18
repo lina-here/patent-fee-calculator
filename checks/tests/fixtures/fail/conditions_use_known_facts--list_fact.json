@@ -1,0 +1,18 @@
+{
+ "_fixture": "hand-made",
+ "about": "condition whose fact is a list: a problem line, never a crash.",
+ "expect": "unknown fact ['applicant.kind']",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.0.eligibility",
+   "value": {
+    "fact": [
+     "applicant.kind"
+    ],
+    "eq": "company"
+   }
+  }
+ ]
+}

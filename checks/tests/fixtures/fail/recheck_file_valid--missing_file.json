@@ -1,0 +1,11 @@
+{
+ "_fixture": "hand-made",
+ "about": "no recheck.json.",
+ "expect": "recheck.json: missing",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "recheck.json"
+  }
+ ]
+}

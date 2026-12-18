@@ -1,0 +1,34 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_eligibility on a fee that is not a credit.",
+ "expect": "credit_eligibility only with credit true",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility",
+   "value": {
+    "eligibility": {
+     "any": [
+      {
+       "fact": "applicant.employees",
+       "lt": 10
+      },
+      {
+       "fact": "applicant.kind",
+       "in": [
+        "natural_person"
+       ]
+      }
+     ]
+    },
+    "join": "all",
+    "facts_needed": [
+     "applicant.employees",
+     "applicant.kind"
+    ],
+    "explain": "Small applicants."
+   }
+  }
+ ]
+}

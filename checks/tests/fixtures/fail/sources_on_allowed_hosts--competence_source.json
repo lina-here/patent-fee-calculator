@@ -1,0 +1,19 @@
+{
+ "_fixture": "hand-made",
+ "about": "competence source on a host outside hosts.json.",
+ "expect": "offices/ISA-XA/competence: source 0 url",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "1.competence.sources",
+   "value": [
+    {
+     "url": "https://blog.example.net/isa",
+     "part": "Annex C",
+     "page_updated": "2026-12-01"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Condition on a fact facts.json does not list.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.when.all.0.fact",
+   "value": "applicant.shoe_size"
+  }
+ ],
+ "expect": "unknown fact"
+}

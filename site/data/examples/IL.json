@@ -1,0 +1,551 @@
+[
+  {
+    "id": "IL-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 30 pages, 8 years",
+    "scenario": {
+      "id": "il-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 30 pages, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "ILS",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2402,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_first",
+          "amount": 961,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1921,
+          "currency": "ILS"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "ILS": 5284
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, the date given in the scenario); RO fees due then, search fee due 2027-07-01. IL entry = priority + 30 months = 2028-12-01 (filing, claims and size fees due then). Grant budgeted entry + 41 months = 2032-05-01; first renewal fee due grant + 3 months = 2032-08-01. Later period fees on the anniversaries of the international filing date: 6th 2033-06-01, 10th 2037-06-01, 14th 2041-06-01, 18th 2045-06-01 (each after grant, so paid on its own date). Window = international filing 2027-06-01 + 8 years = 2035-06-01, dues strictly before it. In window: entry 2028-12-01, first renewal 2032-08-01, 6th-year 2033-06-01; the 10th-year fee (2037-06-01) is outside. RO/US and ISA/US lines reused from the verified ISA-US-1 example (same RO US, ISA US, US large company, 30 sheets, XML): transmittal 285 + international filing 1,416 + search 2,400 = 4,101 USD (Annex C(US) and Annex D(US) of the PCT Applicant's Guide, USPTO fee schedule). 30 sheets: no international sheet fee. IL national fees: PCT Applicant's Guide, Israel national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter (applicable from August 1, 2026, last updated June 11, 2026), Annex IL.I - Fees: filing fee 2,402 ILS; claim fee for the 51st and each subsequent claim 616 ILS; application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS; renewal fees: before the expiry of three months from the date of grant, (b) for the period of six years from the international filing date (due three months after grant) 961 ILS; before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS; 10th year 2,882 ILS; 14th year 4,803 ILS; 18th year, for the following two years 6,725 ILS (the (a) whole-period fee 14,410 ILS is not budgeted). Filing fee also confirmed by PCT Gazette, Official Notices of 8 January 2026, page 6 https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf: national filing fee applicable since 1 January 2026, ILS 2,402. Annex IL.I and the Summary ('National fees') list no examination fee and no grant, publication or issue fee, so none is budgeted; Summary 'Exemptions, reductions or refunds of fees: None'. Entry: Guide Summary, 'Under PCT Article 22(1): 30 months from the priority date'. 20 claims (not over 50): no claim fee; 30 pages (not over 100): no size fee. No reduction: the 40% reduction (Annex IL.I intro and Summary under 'Filing fee') is for applications first filed in Israel; the priority application of this PCT filing was not first filed in Israel (priority claimed, RO US), and the applicant is a large US company with no stated turnover under ILS 10 million. IL totals: 2,402 + 961 + 1,921 = 5,284 ILS. USD 4,101.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IL-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 55 claims, 160 pages, 12 years",
+    "scenario": {
+      "id": "il-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 55 claims, 160 pages, 12 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 55,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 160,
+        "pages_description": 130,
+        "sheets": 160,
+        "drawings_sheets": 20,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "ILS",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 2470,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2402,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 3080,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "nat_size_fee",
+          "amount": 300,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_first",
+          "amount": 961,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1921,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2882,
+          "currency": "ILS"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 6281,
+        "ILS": 11546
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, the date given in the scenario); RO fees due then, search fee due 2027-07-01. IL entry = priority + 30 months = 2028-12-01 (filing, claims and size fees due then). Grant budgeted entry + 41 months = 2032-05-01; first renewal fee due grant + 3 months = 2032-08-01. Later period fees on the anniversaries of the international filing date: 6th 2033-06-01, 10th 2037-06-01, 14th 2041-06-01, 18th 2045-06-01 (each after grant, so paid on its own date). Window = international filing 2027-06-01 + 12 years = 2039-06-01, dues strictly before it. In window: entry 2028-12-01, 2032-08-01, 2033-06-01, 2037-06-01; the 14th-year fee (2041-06-01) is outside. RO/US and ISA/EP lines reused from the verified ISA-EP-1 and US-1 examples (same RO US, ISA EP, US large company, XML): transmittal 285, international filing 1,667 - 251 (ePCT.zip e-filing reduction) = 1,416, ISA/EP search fee due 2027-07-01 after 1.1.2027 = 2,110 USD. 160 sheets: Annex C(US) fee per sheet over 30 = 19 USD, (160 - 30) x 19 = 2,470 USD (intl_sheet_fee, as in US-1). IL national fees: PCT Applicant's Guide, Israel national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter (applicable from August 1, 2026, last updated June 11, 2026), Annex IL.I - Fees: filing fee 2,402 ILS; claim fee for the 51st and each subsequent claim 616 ILS; application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS; renewal fees: before the expiry of three months from the date of grant, (b) for the period of six years from the international filing date (due three months after grant) 961 ILS; before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS; 10th year 2,882 ILS; 14th year 4,803 ILS; 18th year, for the following two years 6,725 ILS (the (a) whole-period fee 14,410 ILS is not budgeted). Filing fee also confirmed by PCT Gazette, Official Notices of 8 January 2026, page 6 https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf: national filing fee applicable since 1 January 2026, ILS 2,402. Annex IL.I and the Summary ('National fees') list no examination fee and no grant, publication or issue fee, so none is budgeted; Summary 'Exemptions, reductions or refunds of fees: None'. Entry: Guide Summary, 'Under PCT Article 22(1): 30 months from the priority date'. 55 claims: claim fee for the 51st and each subsequent claim: (55 - 50) x 616 = 3,080 ILS. 160 pages: size fee for each additional 50 sheets that exceed 100 sheets: 160 - 100 = 60 = one full block of 50 -> 1 x 300 = 300 ILS (the Annex line, unlike the extension-of-time line, has no 'or part thereof', so only full blocks of 50 are counted; if a part block counted it would be 2 x 300 = 600). No reduction: the 40% reduction (Annex IL.I intro and Summary under 'Filing fee') is for applications first filed in Israel; the priority application of this PCT filing was not first filed in Israel (priority claimed, RO US), and the applicant is a large US company with no stated turnover under ILS 10 million. IL totals: 2,402 + 3,080 + 300 + 961 + 1,921 + 2,882 = 11,546 ILS. USD: 285 + 1,416 + 2,470 + 2,110 = 6,281.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IL-3",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 30 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "il-3",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 30 claims, 30 pages, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 30,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "ILS",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2402,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_first",
+          "amount": 961,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1921,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2882,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4803,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 6725,
+          "currency": "ILS"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "ILS": 19694
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, the date given in the scenario); RO fees due then, search fee due 2027-07-01. IL entry = priority + 30 months = 2028-12-01 (filing, claims and size fees due then). Grant budgeted entry + 41 months = 2032-05-01; first renewal fee due grant + 3 months = 2032-08-01. Later period fees on the anniversaries of the international filing date: 6th 2033-06-01, 10th 2037-06-01, 14th 2041-06-01, 18th 2045-06-01 (each after grant, so paid on its own date). Window = international filing 2027-06-01 + 20 years = 2047-06-01, dues strictly before it. All five renewal dues fall inside the window. RO/US and ISA/US lines reused from ISA-US-1: 285 + 1,416 + 2,400 = 4,101 USD. IL national fees: PCT Applicant's Guide, Israel national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter (applicable from August 1, 2026, last updated June 11, 2026), Annex IL.I - Fees: filing fee 2,402 ILS; claim fee for the 51st and each subsequent claim 616 ILS; application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS; renewal fees: before the expiry of three months from the date of grant, (b) for the period of six years from the international filing date (due three months after grant) 961 ILS; before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS; 10th year 2,882 ILS; 14th year 4,803 ILS; 18th year, for the following two years 6,725 ILS (the (a) whole-period fee 14,410 ILS is not budgeted). Filing fee also confirmed by PCT Gazette, Official Notices of 8 January 2026, page 6 https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf: national filing fee applicable since 1 January 2026, ILS 2,402. Annex IL.I and the Summary ('National fees') list no examination fee and no grant, publication or issue fee, so none is budgeted; Summary 'Exemptions, reductions or refunds of fees: None'. Entry: Guide Summary, 'Under PCT Article 22(1): 30 months from the priority date'. 30 claims and 30 pages: no claim or size fee. No reduction: the 40% reduction (Annex IL.I intro and Summary under 'Filing fee') is for applications first filed in Israel; the priority application of this PCT filing was not first filed in Israel (priority claimed, RO US), and the applicant is a large US company with no stated turnover under ILS 10 million. IL totals: 2,402 + 961 + 1,921 + 2,882 + 4,803 + 6,725 = 19,694 ILS.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IL-4",
+    "title": "Direct IL filing, Israeli company, 10 claims, 30 pages, no priority, 20 years",
+    "scenario": {
+      "id": "il-4",
+      "label": "Direct IL filing, Israeli company, 10 claims, 30 pages, no priority, 20 years",
+      "route": "direct",
+      "ro": "IL",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Israeli company",
+          "kind": "company",
+          "nationality": "IL",
+          "residence": "IL",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "IL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "ILS",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2402,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_first",
+          "amount": 961,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1921,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2882,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4803,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 6725,
+          "currency": "ILS"
+        }
+      ],
+      "total_by_currency": {
+        "ILS": 19694
+      }
+    },
+    "worked": "Dates: direct Israeli first filing, filing date = priority date 2026-06-01 (no priority claimed, 0 priority claims); filing fee due then. Grant budgeted filing + 41 months = 2029-11-01; first renewal fee due grant + 3 months = 2030-02-01; period fees on the anniversaries of the filing date: 6th 2032-06-01, 10th 2036-06-01, 14th 2040-06-01, 18th 2044-06-01 (all after grant). Window 20 years ends 2046-06-01: all five inside. Amounts: the direct route is taken from the same schedule as the national phase: the Guide's Annex IL.I lists the Israeli patent fees (filing fee, claim fee, size fee, renewal fees) without a separate PCT-only column, and the PCT Gazette notice of 8 January 2026 names only the 'national filing fee'; the Israeli fee regulations on gov.il could not be fetched, so a separate direct-route schedule could not be checked. IL national fees: PCT Applicant's Guide, Israel national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter (applicable from August 1, 2026, last updated June 11, 2026), Annex IL.I - Fees: filing fee 2,402 ILS; claim fee for the 51st and each subsequent claim 616 ILS; application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS; renewal fees: before the expiry of three months from the date of grant, (b) for the period of six years from the international filing date (due three months after grant) 961 ILS; before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS; 10th year 2,882 ILS; 14th year 4,803 ILS; 18th year, for the following two years 6,725 ILS (the (a) whole-period fee 14,410 ILS is not budgeted). Filing fee also confirmed by PCT Gazette, Official Notices of 8 January 2026, page 6 https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf: national filing fee applicable since 1 January 2026, ILS 2,402. Annex IL.I and the Summary ('National fees') list no examination fee and no grant, publication or issue fee, so none is budgeted; Summary 'Exemptions, reductions or refunds of fees: None'. Entry: Guide Summary, 'Under PCT Article 22(1): 30 months from the priority date'. 10 claims, 30 pages: no claim or size fee. Reduction: the application is first filed in Israel (direct, no priority), but a reduction needs an individual or a corporate entity with turnover under ILS 10 million in the last calendar year; the company's turnover is not entered, so the calculator cannot know it and none is applied. Total 2,402 + 961 + 1,921 + 2,882 + 4,803 + 6,725 = 19,694 ILS.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IL-5",
+    "title": "Direct IL filing, Israeli natural person, 52 claims, 101 pages, no priority, 10 years",
+    "scenario": {
+      "id": "il-5",
+      "label": "Direct IL filing, Israeli natural person, 52 claims, 101 pages, no priority, 10 years",
+      "route": "direct",
+      "ro": "IL",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Israeli inventor",
+          "kind": "natural_person",
+          "nationality": "IL",
+          "residence": "IL",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 52,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 101,
+        "pages_description": 80,
+        "sheets": 101,
+        "drawings_sheets": 15,
+        "priority_claims": 0
+      },
+      "offices": [
+        "IL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "ILS",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2402,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 1232,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_first",
+          "amount": 961,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1921,
+          "currency": "ILS"
+        }
+      ],
+      "total_by_currency": {
+        "ILS": 6516
+      }
+    },
+    "worked": "Dates: direct Israeli first filing 2026-06-01 (no priority, 0 priority claims). Grant filing + 41 months = 2029-11-01; first renewal 2030-02-01; 6th anniversary 2032-06-01; 10th anniversary 2036-06-01. Window 10 years ends 2036-06-01 and dues are strictly before it: the 10th-year fee is outside. Amounts from the same schedule as IL-4 (see IL-4 note). IL national fees: PCT Applicant's Guide, Israel national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter (applicable from August 1, 2026, last updated June 11, 2026), Annex IL.I - Fees: filing fee 2,402 ILS; claim fee for the 51st and each subsequent claim 616 ILS; application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS; renewal fees: before the expiry of three months from the date of grant, (b) for the period of six years from the international filing date (due three months after grant) 961 ILS; before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS; 10th year 2,882 ILS; 14th year 4,803 ILS; 18th year, for the following two years 6,725 ILS (the (a) whole-period fee 14,410 ILS is not budgeted). Filing fee also confirmed by PCT Gazette, Official Notices of 8 January 2026, page 6 https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf: national filing fee applicable since 1 January 2026, ILS 2,402. Annex IL.I and the Summary ('National fees') list no examination fee and no grant, publication or issue fee, so none is budgeted; Summary 'Exemptions, reductions or refunds of fees: None'. Entry: Guide Summary, 'Under PCT Article 22(1): 30 months from the priority date'. Reduction: Annex IL.I intro and Summary ('National fees', under 'Filing fee'): 'A 40% reduction in the fee will be applicable for applications first filed in Israel for an individual applicant or for a corporate entity with a turnover of less than ILS 10 million in the last calendar year'. The applicant is an individual and the application is first filed in Israel (direct, no priority), so by the rule the filing fee would be 2,402 x 60% = 1,441.20 ILS. The calculator cannot yet see that a direct filing claims no priority and does not apply the reduction (stated in the office's assumptions), so the budget uses the full filing fee, 2,402 ILS. 52 claims: (52 - 50) x 616 = 1,232 ILS (not reduced). 101 pages: 101 - 100 = 1 sheet, no full block of 50 -> no size fee (if a part block counted: 300 ILS more). Renewals in window: 961 + 1,921 = 2,882. Total 2,402 + 1,232 + 2,882 = 6,516 ILS (5,555.20 with the reduction).",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IL-6",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 20 claims, renewals off, 20 years",
+    "scenario": {
+      "id": "il-6",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 20 claims, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "ILS",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2402,
+          "currency": "ILS"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "ILS": 2402
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01; IL entry priority + 30 months = 2028-12-01 (filing fee due). include_renewals false: no renewal line is budgeted. RO/US and ISA/EP lines reused from ISA-EP-1: 285 + 1,416 + 2,110 = 3,811 USD. IL national fees: PCT Applicant's Guide, Israel national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter (applicable from August 1, 2026, last updated June 11, 2026), Annex IL.I - Fees: filing fee 2,402 ILS; claim fee for the 51st and each subsequent claim 616 ILS; application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS; renewal fees: before the expiry of three months from the date of grant, (b) for the period of six years from the international filing date (due three months after grant) 961 ILS; before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS; 10th year 2,882 ILS; 14th year 4,803 ILS; 18th year, for the following two years 6,725 ILS (the (a) whole-period fee 14,410 ILS is not budgeted). Filing fee also confirmed by PCT Gazette, Official Notices of 8 January 2026, page 6 https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf: national filing fee applicable since 1 January 2026, ILS 2,402. Annex IL.I and the Summary ('National fees') list no examination fee and no grant, publication or issue fee, so none is budgeted; Summary 'Exemptions, reductions or refunds of fees: None'. Entry: Guide Summary, 'Under PCT Article 22(1): 30 months from the priority date'. 20 claims, 30 pages: no claim or size fee. No reduction: the 40% reduction (Annex IL.I intro and Summary under 'Filing fee') is for applications first filed in Israel; the priority application of this PCT filing was not first filed in Israel (priority claimed, RO US), and the applicant is a large US company with no stated turnover under ILS 10 million. IL total 2,402 ILS.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

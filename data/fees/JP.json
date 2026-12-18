@@ -1,0 +1,1903 @@
+{
+  "office": "JP",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 13,
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (JP), Summary, Time limits applicable for entry into the national phase: PCT Article 22(1) and 39(1)(a), 30 months from the priority date",
+        "page_updated": "2026-09-22"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (JP), JP.10 Time limit for requesting examination (PA Art. 48-3, 184-17): within three years from the international filing date",
+        "page_updated": "2026-09-22"
+      },
+      {
+        "url": "https://link.epo.org/ip52024stats",
+        "part": "IP5 Statistics Report 2024 Edition (December 2025), Key Numbers PDF p.7 and JPO chapter p.31: JPO total pendency 12.9 months in 2024; Annex 2 p.114-115: counted from the date of the request for examination. grant_after_months 13 = 12.9 rounded up; an average, not a guarantee.",
+        "page_updated": "2026-02-04"
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "grant_base": "examination_request"
+  },
+  "rounding": {
+    "JPY": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022): all amounts in whole yen; no rounding rule stated; no reductions modelled in this file",
+          "page_updated": "2022-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Entry into the national phase in Japan (national fee)",
+      "versions": [
+        {
+          "amount": 14000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 1. Application, (1) Patents: Entry into the national phase in Japan (under the PCT) ¥14,000",
+          "page_updated": "2022-04-01",
+          "amount": 14000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 1. 出願料 (1) 特許: 特許法第184条の5第1項の規定による手続 14,000円 (Patent Act Art. 184-5(1), Art. 195(2) and Appended Table)",
+          "page_updated": "2026-04-06",
+          "amount": 14000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Summary, National fees: Patents, Filing fee; Annex JP.I, Patents, National fee",
+          "page_updated": "2026-09-22",
+          "amount": 14000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "filing_fee_ja",
+      "stage": "filing",
+      "name": "Patent application (filed in Japanese)",
+      "versions": [
+        {
+          "amount": 14000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "language",
+            "eq": "ja"
+          }
+        ]
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 1. Application, (1) Patents: Patent application ¥14,000",
+          "page_updated": "2022-04-01",
+          "amount": 14000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 1. 出願料 (1) 特許: 特許出願 14,000円 (Patent Act Art. 195(2), Appended Table)",
+          "page_updated": "2026-04-06",
+          "amount": 14000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "filing_fee_foreign",
+      "stage": "filing",
+      "name": "Patent application in foreign language (foreign-language document application)",
+      "versions": [
+        {
+          "amount": 22000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ja"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 1. Application, (1) Patents: Application in foreign language ¥22,000",
+          "page_updated": "2022-04-01",
+          "amount": 22000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 1. 出願料 (1) 特許: 外国語書面出願 22,000円 (Patent Act Art. 36-2, Art. 195(2), Appended Table)",
+          "page_updated": "2026-04-06",
+          "amount": 22000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_isa_jp",
+      "stage": "examination",
+      "name": "Request for examination - international search report established by the JPO",
+      "versions": [
+        {
+          "amount": 83000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "JP"
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 2. Request for Examination, (1) Patents, for patent applications filed on or after April 1, 2019: where the international search report has been established by the JPO (under the PCT) ¥83,000 + ¥2,400 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 83000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 2. 審査請求料等 (1) 特許, 平成31年（2019年）4月1日以降の出願: 特許庁が国際調査報告を作成した国際特許出願 83,000円＋（請求項の数×2,400円） (Patent Act Art. 195(2), Appended Table)",
+          "page_updated": "2026-04-06",
+          "amount": 83000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Fee for request for examination (international applications filed on or after 1 April 2019): (b) ISR established by the Office: 83,000 JPY plus, per claim 2,400 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 83000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_isa_jp_claims",
+      "stage": "examination",
+      "name": "Request for examination - international search report established by the JPO, per claim",
+      "versions": [
+        {
+          "amount": 2400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "JP"
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 2. Request for Examination, (1) Patents, filed on or after April 1, 2019: where the international search report has been established by the JPO (under the PCT) ¥83,000 + ¥2,400 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 2400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 2. 審査請求料等 (1) 特許, 平成31年（2019年）4月1日以降の出願: 特許庁が国際調査報告を作成した国際特許出願 83,000円＋（請求項の数×2,400円）",
+          "page_updated": "2026-04-06",
+          "amount": 2400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Fee for request for examination (filed on or after 1 April 2019): (b) ISR established by the Office: 83,000 JPY plus, per claim 2,400 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 2400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_isa_other",
+      "stage": "examination",
+      "name": "Request for examination - international search report established by another International Searching Authority",
+      "versions": [
+        {
+          "amount": 124000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "isa",
+              "eq": "JP"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 2. Request for Examination, (1) Patents, for patent applications filed on or after April 1, 2019: where the international search report has been established by an International Searching Authority other than the JPO (under the PCT) ¥124,000 + ¥3,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 124000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 2. 審査請求料等 (1) 特許, 平成31年（2019年）4月1日以降の出願: 特許庁以外が国際調査報告を作成した国際特許出願 124,000円＋（請求項の数×3,600円） (Patent Act Art. 195(2), Appended Table)",
+          "page_updated": "2026-04-06",
+          "amount": 124000
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Fee for request for examination (international applications filed on or after 1 April 2019): (c) ISR established by an ISA other than the Office: 124,000 JPY plus, per claim 3,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 124000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_isa_other_claims",
+      "stage": "examination",
+      "name": "Request for examination - international search report established by another International Searching Authority, per claim",
+      "versions": [
+        {
+          "amount": 3600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "isa",
+              "eq": "JP"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 2. Request for Examination, (1) Patents, filed on or after April 1, 2019: where the international search report has been established by an International Searching Authority other than the JPO (under the PCT) ¥124,000 + ¥3,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 3600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 2. 審査請求料等 (1) 特許, 平成31年（2019年）4月1日以降の出願: 特許庁以外が国際調査報告を作成した国際特許出願 124,000円＋（請求項の数×3,600円）",
+          "page_updated": "2026-04-06",
+          "amount": 3600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Fee for request for examination (filed on or after 1 April 2019): (c) ISR established by an ISA other than the Office: 124,000 JPY plus, per claim 3,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 3600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Request for examination",
+      "versions": [
+        {
+          "amount": 138000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 2. Request for Examination, (1) Patents, for patent applications filed on or after April 1, 2019: Request for examination ¥138,000 + ¥4,000 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 138000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 2. 審査請求料等 (1) 特許, 平成31年（2019年）4月1日以降の出願: 出願審査請求 138,000円＋（請求項の数×4,000円） (Patent Act Art. 195(2), Appended Table)",
+          "page_updated": "2026-04-06",
+          "amount": 138000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_fee_claims",
+      "stage": "examination",
+      "name": "Request for examination, per claim",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 2. Request for Examination, (1) Patents, filed on or after April 1, 2019: Request for examination ¥138,000 + ¥4,000 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4000
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 2. 審査請求料等 (1) 特許, 平成31年（2019年）4月1日以降の出願: 出願審査請求 138,000円＋（請求項の数×4,000円）",
+          "page_updated": "2026-04-06",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_1_3",
+      "stage": "grant",
+      "name": "Annual fees for the 1st to 3rd years (paid together at registration), base",
+      "versions": [
+        {
+          "amount": 12900,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 1-3rd year: annually, ¥4,300 + ¥300 per claim; three years paid together = ¥12,900",
+          "page_updated": "2022-04-01"
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第1年から第3年まで 毎年 4,300円＋（請求項の数×300円） (Patent Act Art. 107(1), 108(1))",
+          "page_updated": "2026-04-06"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 1st to the 3rd years 4,300 JPY plus, per claim 300 JPY; JP.12: paid at the same time within 30 days after receipt of the decision to grant (PA Art. 107, 108)",
+          "page_updated": "2026-09-22"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_1_3_claims",
+      "stage": "grant",
+      "name": "Annual fees for the 1st to 3rd years (paid together at registration), per claim",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 1-3rd year: annually, ¥300 per claim; three years = ¥900 per claim",
+          "page_updated": "2022-04-01"
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第1年から第3年まで 毎年 請求項の数×300円 (Patent Act Art. 107(1))",
+          "page_updated": "2026-04-06"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 1st to the 3rd years, per claim 300 JPY",
+          "page_updated": "2026-09-22"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_4",
+      "stage": "renewal",
+      "name": "Annual fee, year 4, base",
+      "versions": [
+        {
+          "amount": 10300,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 4-6th year: annually, ¥10,300 + ¥800 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 10300
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第4年から第6年まで 毎年 10,300円＋（請求項の数×800円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 10300
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 4th to the 6th years 10,300 JPY plus, per claim 800 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 10300
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_4_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 4, per claim",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 4-6th year: annually, ¥800 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 800
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第4年から第6年まで 毎年 請求項の数×800円",
+          "page_updated": "2026-04-06",
+          "amount": 800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 4th to the 6th years, per claim 800 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_5",
+      "stage": "renewal",
+      "name": "Annual fee, year 5, base",
+      "versions": [
+        {
+          "amount": 10300,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 4-6th year: annually, ¥10,300 + ¥800 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 10300
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第4年から第6年まで 毎年 10,300円＋（請求項の数×800円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 10300
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 4th to the 6th years 10,300 JPY plus, per claim 800 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 10300
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_5_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 5, per claim",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 4-6th year: annually, ¥800 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 800
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第4年から第6年まで 毎年 請求項の数×800円",
+          "page_updated": "2026-04-06",
+          "amount": 800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 4th to the 6th years, per claim 800 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_6",
+      "stage": "renewal",
+      "name": "Annual fee, year 6, base",
+      "versions": [
+        {
+          "amount": 10300,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 4-6th year: annually, ¥10,300 + ¥800 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 10300
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第4年から第6年まで 毎年 10,300円＋（請求項の数×800円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 10300
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 4th to the 6th years 10,300 JPY plus, per claim 800 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 10300
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_6_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 6, per claim",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 4-6th year: annually, ¥800 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 800
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第4年から第6年まで 毎年 請求項の数×800円",
+          "page_updated": "2026-04-06",
+          "amount": 800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 4th to the 6th years, per claim 800 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_7",
+      "stage": "renewal",
+      "name": "Annual fee, year 7, base",
+      "versions": [
+        {
+          "amount": 24800,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 7-9th year: annually, ¥24,800 + ¥1,900 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 24800
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第7年から第9年まで 毎年 24,800円＋（請求項の数×1,900円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 24800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 7th to the 9th years 24,800 JPY plus, per claim 1,900 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 24800
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_7_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 7, per claim",
+      "versions": [
+        {
+          "amount": 1900,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 7-9th year: annually, ¥1,900 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 1900
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第7年から第9年まで 毎年 請求項の数×1,900円",
+          "page_updated": "2026-04-06",
+          "amount": 1900
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 7th to the 9th years, per claim 1,900 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 1900
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_8",
+      "stage": "renewal",
+      "name": "Annual fee, year 8, base",
+      "versions": [
+        {
+          "amount": 24800,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 7-9th year: annually, ¥24,800 + ¥1,900 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 24800
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第7年から第9年まで 毎年 24,800円＋（請求項の数×1,900円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 24800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 7th to the 9th years 24,800 JPY plus, per claim 1,900 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 24800
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_8_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 8, per claim",
+      "versions": [
+        {
+          "amount": 1900,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 7-9th year: annually, ¥1,900 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 1900
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第7年から第9年まで 毎年 請求項の数×1,900円",
+          "page_updated": "2026-04-06",
+          "amount": 1900
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 7th to the 9th years, per claim 1,900 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 1900
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_9",
+      "stage": "renewal",
+      "name": "Annual fee, year 9, base",
+      "versions": [
+        {
+          "amount": 24800,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 7-9th year: annually, ¥24,800 + ¥1,900 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 24800
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第7年から第9年まで 毎年 24,800円＋（請求項の数×1,900円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 24800
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 7th to the 9th years 24,800 JPY plus, per claim 1,900 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 24800
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_9_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 9, per claim",
+      "versions": [
+        {
+          "amount": 1900,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 7-9th year: annually, ¥1,900 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 1900
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第7年から第9年まで 毎年 請求項の数×1,900円",
+          "page_updated": "2026-04-06",
+          "amount": 1900
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 7th to the 9th years, per claim 1,900 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 1900
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_10",
+      "stage": "renewal",
+      "name": "Annual fee, year 10, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_10_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 10, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_11",
+      "stage": "renewal",
+      "name": "Annual fee, year 11, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_11_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 11, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_12",
+      "stage": "renewal",
+      "name": "Annual fee, year 12, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_12_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 12, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_13",
+      "stage": "renewal",
+      "name": "Annual fee, year 13, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_13_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 13, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_14",
+      "stage": "renewal",
+      "name": "Annual fee, year 14, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_14_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 14, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_15",
+      "stage": "renewal",
+      "name": "Annual fee, year 15, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_15_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 15, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_16",
+      "stage": "renewal",
+      "name": "Annual fee, year 16, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_16_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 16, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_17",
+      "stage": "renewal",
+      "name": "Annual fee, year 17, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_17_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 17, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_18",
+      "stage": "renewal",
+      "name": "Annual fee, year 18, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_18_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 18, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_19",
+      "stage": "renewal",
+      "name": "Annual fee, year 19, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_19_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 19, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_20",
+      "stage": "renewal",
+      "name": "Annual fee, year 20, base",
+      "versions": [
+        {
+          "amount": 59400,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥59,400 + ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 59400
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 59,400円＋（請求項の数×4,600円） (Patent Act Art. 107(1), 108(2))",
+          "page_updated": "2026-04-06",
+          "amount": 59400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years 59,400 JPY plus, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 59400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_20_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 20, per claim",
+      "versions": [
+        {
+          "amount": 4600,
+          "currency": "JPY",
+          "valid_from": "2022-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://www.jpo.go.jp/e/system/process/tesuryo/hyou.html",
+          "part": "Schedule of fees (on or after April 1, 2022), 3. Annual fee / Registration fee, (1) Patents, 1) applications filed on or after January 1, 1988, requested for examination on or after April 1, 2004: 10-25th year: annually, ¥4,600 per claim",
+          "page_updated": "2022-04-01",
+          "amount": 4600
+        },
+        {
+          "url": "https://www.jpo.go.jp/system/process/tesuryo/hyou.html",
+          "part": "産業財産権関係料金一覧, 4. 特許料・登録料 (1) 特許料, 平成16年（2004年）4月1日以降に審査請求をした出願: 第10年から第25年まで 毎年 請求項の数×4,600円",
+          "page_updated": "2026-04-06",
+          "amount": 4600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JP), Annex JP.I, Annual fees (per year), examination requested on or after 1 April 2004: for the 10th to the 25th years, per claim 4,600 JPY",
+          "page_updated": "2026-09-22",
+          "amount": 4600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase (Patent Act Art. 184-5) national fee due at entry; direct filing fee due at filing; examination request, registration and annual fees on both routes.",
+    "Direct route: language 'ja' = filed in Japanese (¥14,000); any other language = foreign-language document application (Art. 36-2, ¥22,000), translation filed later; translation cost not included.",
+    "Request for examination: amounts for applications (PCT: international filing date) on or after 1 April 2019. PCT: reduced fee by who established the international search report (JPO or another ISA); every PCT scenario has an international search report. Search report by a designated searching organization (¥110,000 + ¥3,200 per claim) not modelled.",
+    "Examination request budgeted at the deadline, three years from the (international) filing date (Art. 48-3, 184-17); many applicants request earlier. For PCT the filing date used is the international filing date.",
+    "Half refund of the examination request fee on withdrawal before the first action not included.",
+    "Annual fees: years 1-3 paid together at registration (within 30 days of the decision to grant; the registration date is taken as the grant date); year N >= 4 due before year N starts = registration date + (N-1) years (Guide JP.12: registration 1 April 2022 -> 4th year due by 1 April 2025), equal to the start of year N. Amounts for examination requested on or after 1 April 2004.",
+    "Patent term 20 years from the (international) filing date (Guide Annex JP.I); annual fee years starting after the term are not included. Years 21-25 only with a term extension: not included.",
+    "Late payment of annual fees (100% surcharge within 6 months) not included.",
+    "Per-claim fees use the number of claims and assume claims unchanged from filing (no amendment).",
+    "not applied: JPO reductions (new reduction system for examination requests from 1 April 2019: SMEs, micro enterprises, start-ups, individuals, academic institutions; examination request fee and annual fees years 1-10). The eligibility pages and leaflet could not be fetched in this run (site refused automated access), and eligibility needs facts not in the calculator (capital, industry, control by a large enterprise, tax status, years since establishment): full amount shown.",
+    "not included: amendment fees, appeal, extension of time, accelerated examination, translation and attorney fees, fee for conversion of paper documents into electronic format, restoration fees.",
+    "Amounts valid from 2022-04-01 = JPO schedule of fees on or after April 1, 2022 (revision under the amended Patent Act of 2021); Japanese fee list unchanged on 2026-04-06. JPO fee-revision announcements page could not be fetched in this run: announced changes not checked.",
+    "Grant is budgeted 13 months after the request for examination (JPO average total pendency, 12.9 months in 2024, IP5 Statistics Report). You can change this under the office's assumptions."
+  ]
+}

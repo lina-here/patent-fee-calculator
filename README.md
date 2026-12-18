@@ -1,10 +1,22 @@
 # Patent Fee Calculator
 
-A static website that will estimate the official fees for a patent application filed through the PCT, from the
-international phase to national entry and grant. Every amount comes from a published source: the PCT Applicant's Guide
-and Schedule of Fees, or the patent office's own fee schedule.
+Estimates the official fees for a patent, from filing to the last renewal, through the PCT or by filing directly at each
+office: https://lina-here.github.io/patent-fee-calculator/
 
-**Status: in preparation.** No office is covered yet. Do not use it for budgeting.
+- **World map:** what one patent costs in each country over its full term, in total or by kind of fee.
+- **Basic:** choose the offices and see the standard official fees.
+- **Advanced:** adds the applicants, the size of the application, fee reductions, filing details and an optional estimate
+  of attorney and agent fees.
+
+It covers the United States, the European Patent Office (with the Unitary Patent and ten countries where a European
+patent can be validated), Japan, South Korea, China, Australia, Canada, India, Brazil, Mexico, Singapore, Israel,
+New Zealand and South Africa, plus the PCT international fees. Japan, South Korea and China also have utility models.
+
+Every official fee keeps its published name and links to its source: the PCT Applicant's Guide, a fee schedule or the
+office's own pages. Attorney and agent fees are ranges of published prices and are missing for many offices.
+
+The results are estimates, not legal advice. Fees change and grant dates are averages, so confirm each amount with the
+office before paying. Translation costs, late fees and bank charges are not included.
 
 Everything runs in your browser. The site sends nothing anywhere and loads only its own files.
 
@@ -20,7 +32,7 @@ npx playwright install chromium
 
 | Command | What it does |
 |---|---|
-| `npm run build` | Copies `data/` to `site/data/` (with an `index.json` of its files) and bundles `site/src/main.ts` into `site/js/main.js` |
+| `npm run build` | Copies `data/` to `site/data/` (with an `index.json` of its files) and bundles `site/src/main.ts` and `site/src/map.ts` into `site/js` |
 | `python3 -m pytest` | Repository and data-copy checks |
 | `npm run typecheck` | TypeScript type check |
 | `npm run check:built` | Rebuilds and fails if `site/js` or `site/data` differ from what is committed |
@@ -34,4 +46,5 @@ Pushing to `main` runs the checks and deploys `site/` to GitHub Pages.
 
 ## License
 
-Code under the MIT License (see `LICENSE`).
+Code under the MIT License (see `LICENSE`). Map shapes: Natural Earth (public domain) through world-atlas; licences of the
+bundled libraries in `site/js/LICENSES.txt`.

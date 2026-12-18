@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "a setting given as text would be joined as text in date arithmetic.",
+ "expect": "settings/within_bucket_months: must be a whole number",
+ "patch": [
+  {
+   "op": "set",
+   "file": "settings.json",
+   "path": "within_bucket_months",
+   "value": "6"
+  }
+ ]
+}

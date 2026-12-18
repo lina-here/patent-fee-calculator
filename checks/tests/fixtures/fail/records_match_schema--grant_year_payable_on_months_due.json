@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "payable grant_year_and_after on a months due (renewal_year dues only).",
+ "expect": "grant_year_and_after only on renewal_year",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.3.payable",
+   "value": "grant_year_and_after"
+  }
+ ]
+}

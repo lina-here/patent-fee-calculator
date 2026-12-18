@@ -1,0 +1,439 @@
+[
+  {
+    "id": "FR-1",
+    "title": "Direct European filing validated in France, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "fr-1",
+      "label": "Direct EP 20 years + validation FR",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "FR"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 76,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 96,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 136,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 220,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 260,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 350,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 400,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 460,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 520,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 580,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 650,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 730,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 800,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 14013
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-9 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first FR fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. France: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, France https://www.epo.org/en/legal/national-law/2026/iv/fr.html: 'No translation required under Art. 65(1) EPC', Art. L. 614-7 CPI). Renewal fees: legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 613-63, R. 614-16 CPI (EPO National law 2026, table VI.A, France https://www.epo.org/en/legal/national-law/2026/via/fr.html); due date 'Last day of the month in which the date of filing occurred (deferred to next working day if a Saturday, Sunday or public holiday)' (same table, item 2(a)); INPI page https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet: 'au plus tard le dernier jour du mois anniversaire du depot'. Calculator date = month end; where the law defers it (2035-06-30 is a Saturday -> 2035-07-02 Monday), the line keeps the calculator's date. Grace 6 months, surcharge 50%. Amounts (annuite N = year N): INPI 'Tarifs applicables au 2 juillet 2026' https://www.inpi.fr/inpi-block/download-document?id=20516 part 'Redevance annuelle de maintien en vigueur d'un brevet': 6e 76, 7e 96, 8e 136, 9e 180, 10e 220, 11e 260, 12e 300, 13e 350, 14e 400, 15e 460, 16e 520, 17e 580, 18e 650, 19e 730, 20e 800 EUR; same in EPO National law 2026 table VI.A France item 1 (Fees Ord. of 24.4.08 as amended 6.3.20). No later amounts published: today's used for every future due date.  Window: dues before filing 2026-06-01 + 20 years = 2046-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = EUR 76; year 7 due 2032-06-30 = EUR 96; year 8 due 2033-06-30 = EUR 136; year 9 due 2034-06-30 = EUR 180; year 10 due 2035-06-30 = EUR 220; year 11 due 2036-06-30 = EUR 260; year 12 due 2037-06-30 = EUR 300; year 13 due 2038-06-30 = EUR 350; year 14 due 2039-06-30 = EUR 400; year 15 due 2040-06-30 = EUR 460; year 16 due 2041-06-30 = EUR 520; year 17 due 2042-06-30 = EUR 580; year 18 due 2043-06-30 = EUR 650; year 19 due 2044-06-30 = EUR 730; year 20 due 2045-06-30 = EUR 800. Total: EPO lines EUR 8255 (verified example EP-9) + national 76 + 96 + 136 + 180 + 220 + 260 + 300 + 350 + 400 + 460 + 520 + 580 + 650 + 730 + 800 = 5758 -> EUR 14013.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "FR-2",
+    "title": "Direct European filing validated in France, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "fr-2",
+      "label": "Direct EP 20 claims 40 pages + validation FR",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "FR"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 76,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 96,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 136,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 220,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 10498
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-7 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first FR fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. France: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, France https://www.epo.org/en/legal/national-law/2026/iv/fr.html: 'No translation required under Art. 65(1) EPC', Art. L. 614-7 CPI). Renewal fees: legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 613-63, R. 614-16 CPI (EPO National law 2026, table VI.A, France https://www.epo.org/en/legal/national-law/2026/via/fr.html); due date 'Last day of the month in which the date of filing occurred (deferred to next working day if a Saturday, Sunday or public holiday)' (same table, item 2(a)); INPI page https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet: 'au plus tard le dernier jour du mois anniversaire du depot'. Calculator date = month end; where the law defers it (2035-06-30 is a Saturday -> 2035-07-02 Monday), the line keeps the calculator's date. Grace 6 months, surcharge 50%. Amounts (annuite N = year N): INPI 'Tarifs applicables au 2 juillet 2026' https://www.inpi.fr/inpi-block/download-document?id=20516 part 'Redevance annuelle de maintien en vigueur d'un brevet': 6e 76, 7e 96, 8e 136, 9e 180, 10e 220, 11e 260, 12e 300, 13e 350, 14e 400, 15e 460, 16e 520, 17e 580, 18e 650, 19e 730, 20e 800 EUR; same in EPO National law 2026 table VI.A France item 1 (Fees Ord. of 24.4.08 as amended 6.3.20). No later amounts published: today's used for every future due date.  Window: dues before filing 2026-06-01 + 10 years = 2036-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = EUR 76; year 7 due 2032-06-30 = EUR 96; year 8 due 2033-06-30 = EUR 136; year 9 due 2034-06-30 = EUR 180; year 10 due 2035-06-30 = EUR 220. Total: EPO lines EUR 9790 (verified example EP-7) + national 76 + 96 + 136 + 180 + 220 = 708 -> EUR 10498.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "FR-3",
+    "title": "Direct European filing validated in France, French natural person (no reduced rate), 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "fr-3",
+      "label": "Direct EP 20 claims 40 pages + validation FR",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "FR inventor",
+          "kind": "natural_person",
+          "nationality": "FR",
+          "residence": "FR",
+          "prior_filings_ep_5y": 20,
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "FR"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 76,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 96,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 136,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 220,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 10498
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-7 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first FR fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. France: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, France https://www.epo.org/en/legal/national-law/2026/iv/fr.html: 'No translation required under Art. 65(1) EPC', Art. L. 614-7 CPI). Renewal fees: legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 613-63, R. 614-16 CPI (EPO National law 2026, table VI.A, France https://www.epo.org/en/legal/national-law/2026/via/fr.html); due date 'Last day of the month in which the date of filing occurred (deferred to next working day if a Saturday, Sunday or public holiday)' (same table, item 2(a)); INPI page https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet: 'au plus tard le dernier jour du mois anniversaire du depot'. Calculator date = month end; where the law defers it (2035-06-30 is a Saturday -> 2035-07-02 Monday), the line keeps the calculator's date. Grace 6 months, surcharge 50%. Amounts (annuite N = year N): INPI 'Tarifs applicables au 2 juillet 2026' https://www.inpi.fr/inpi-block/download-document?id=20516 part 'Redevance annuelle de maintien en vigueur d'un brevet': 6e 76, 7e 96, 8e 136, 9e 180, 10e 220, 11e 260, 12e 300, 13e 350, 14e 400, 15e 460, 16e 520, 17e 580, 18e 650, 19e 730, 20e 800 EUR; same in EPO National law 2026 table VI.A France item 1 (Fees Ord. of 24.4.08 as amended 6.3.20). No later amounts published: today's used for every future due date.  Window: dues before filing 2026-06-01 + 10 years = 2036-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = EUR 76; year 7 due 2032-06-30 = EUR 96; year 8 due 2033-06-30 = EUR 136; year 9 due 2034-06-30 = EUR 180; year 10 due 2035-06-30 = EUR 220. Natural person: French reduced rate (INPI tariff note (*): 'personnes physiques'; L. 612-20 CPI; arrete du 24/04/2008 as quoted in INPI Directives Livre II (Aout 2026) https://www.inpi.fr/inpi-block/download-document?id=19998 section B: 50%, 25% for the 6th and 7th annuities, none beyond the 7th) NOT applied: L. 612-20 speaks of the 'demandeur' and fees 'percues a l'occasion du depot, de l'examen et de la delivrance du brevet ainsi que de son maintien en vigueur' (French procedure); no official text found applying it to a European patent's renewals (EPO National law 2026 table VI.A France lists no reduction; Legifrance refused automated fetch). Were it applied, only years 6 and 7 change (57 and 72 instead of 76 and 96, total -43). EPO lines unchanged: micro-entity 30% reduction for natural persons needs 'fewer than five applications in the last five years' (https://www.epo.org/en/applying/fees/fee-reductions-and-compensation); prior_filings_ep_5y 20 -> not eligible; language en -> no language reduction. Total: EPO lines EUR 9790 (verified example EP-7) + national 76 + 96 + 136 + 180 + 220 = 708 -> EUR 10498.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

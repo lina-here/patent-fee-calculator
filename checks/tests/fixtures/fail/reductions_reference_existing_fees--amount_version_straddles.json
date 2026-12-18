@@ -1,0 +1,25 @@
+{
+ "_fixture": "hand-made",
+ "about": "reduced amount open-ended across a fee change: it would apply against the new fee.",
+ "expect": "amount version 0 (EUR) is not inside one version of fee XA-renewal-3",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.2.versions",
+   "value": [
+    {
+     "amount": 50,
+     "currency": "EUR",
+     "valid_from": "2024-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 60,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ]
+  }
+ ]
+}

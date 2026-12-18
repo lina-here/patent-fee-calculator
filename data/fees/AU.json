@@ -1,0 +1,972 @@
+{
+  "office": "AU",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 19,
+    "examination_request_months": 60,
+    "examination_request_base": "filing",
+    "grant_base": "examination_request",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (AU), Summary, Time limits applicable for entry into the national phase: PCT Article 22(3) and 39(1)(b), 31 months from the priority date",
+        "page_updated": "2026-08-20"
+      },
+      {
+        "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+        "part": "Patents Regulations 1991, reg 3.15(1): examination to be requested within 5 years from the filing date of the complete application; reg 3.16(2): 2 months from a direction by the Commissioner",
+        "page_updated": "2024-10-14"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (AU), AU.07: examination must be requested within five years from the international filing date or, on direction, within two months",
+        "page_updated": "2026-08-20"
+      },
+      {
+        "url": "https://www.ipaustralia.gov.au/tools-and-research/professional-resources/data-research-and-reports/~/-/media/Project/IPA/IPAustralia/PDF/IP-Reports/Australian-IP-Report-2025.pdf",
+        "part": "Australian IP Report 2025, Chapter 1, PDF p.9: median time from the request for examination to acceptance for grant 1.3 years, as of 2020 (latest complete data). grant_after_months 19 = 1.3 years (15.6 months) rounded up to 16, plus the 3-month opposition period after the notice of acceptance; a median, not a guarantee (PDF dated 2025-01-30)",
+        "page_updated": "2025-01-30"
+      },
+      {
+        "url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+        "part": "Patent timeframes and fees, 3. Acceptance: third parties have 3 months from publication of the notice of acceptance to oppose grant; 2. Examination: usually around 12 months from the request to examination (first report) (page shows no date; fetch date used)",
+        "page_updated": "2026-12-17"
+      }
+    ],
+    "checked_on": "2026-12-17"
+  },
+  "rounding": {
+    "AUD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7: all patent fees in whole dollars; no rounding rule stated (no reductions apply, so no rounding occurs)",
+          "page_updated": "2024-10-14"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_phase_fee",
+      "stage": "entry",
+      "name": "National phase entry of a PCT application under paragraph 29A(5)(b) of the Act, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 214A(a): national phase entry of a PCT application, fee paid by preferred means $400; reg 22.2(4): item 214A payable, item 203 not payable for a PCT application (compilation 14 October 2024)",
+          "page_updated": "2024-10-14",
+          "amount": 400
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), Summary, National fees, Filing fee, preferred means (Online Services or B2B): 400 AUD; Annex AU.I, national phase entry of a PCT application under section 29A: 400 AUD (600 AUD)",
+          "page_updated": "2026-08-20",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing a request for a standard patent accompanied by a complete specification, by preferred means",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 203(a): filing a request for a standard patent accompanied by a complete specification, by preferred means $400 (compilation 14 October 2024)",
+          "page_updated": "2024-10-14",
+          "amount": 400
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+          "part": "Patent timeframes and fees, 1. Application, Standard patent application fees: Standard patent application $400; postal application $600 (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_fee_au_iper",
+      "stage": "examination",
+      "name": "Filing a request for an examination of a standard patent request and complete specification for a PCT application if the Patent Office has established an international preliminary examination report",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "chapter2",
+            "eq": true
+          },
+          {
+            "fact": "ipea",
+            "eq": "AU"
+          }
+        ]
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 204: request for examination under section 45 for a PCT application if the Patent Office has established an international preliminary examination report under PCT Article 35, other than a report under Rule 44bis.1, $350",
+          "page_updated": "2024-10-14",
+          "amount": 350
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), Annex AU.I, Request for examination fee (a): PCT application for which the Australian Patent Office has issued an IPER under PCT Article 35: 350 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 350
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Filing a request for an examination of a standard patent request and complete specification",
+      "versions": [
+        {
+          "amount": 550,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "when": {
+        "not": {
+          "all": [
+            {
+              "fact": "route",
+              "eq": "pct"
+            },
+            {
+              "fact": "chapter2",
+              "eq": true
+            },
+            {
+              "fact": "ipea",
+              "eq": "AU"
+            }
+          ]
+        }
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 205: request for examination under section 45 if item 204 does not apply, $550",
+          "page_updated": "2024-10-14",
+          "amount": 550
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+          "part": "Patent timeframes and fees, 2. Examination, Fees: Examination request $550 (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 550
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), Annex AU.I, Request for examination fee (b) all other applications: 550 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 550
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "excess_claims_21_30",
+      "stage": "examination",
+      "name": "More than 20 potential claims at the start of the first examination report date: each potential claim in excess of 20, up to the 30th",
+      "versions": [
+        {
+          "amount": 125,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20,
+        "upto": 30
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 12
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 203A(a): more than 20 but fewer than 31 potential claims at the start of the first examination report date, $125 for each potential claim in excess of 20; (b) 31 or more: $1,250 plus $250 for each in excess of 30; reg 22.2(2)(aa): payable on the first examination report date",
+          "page_updated": "2024-10-14",
+          "amount": 125
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+          "part": "Patent timeframes and fees, 2. Examination, Claim fee charges at first examination report stage: examination of more than 20 but fewer than 31 claims, $125 per claim in that range (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 125
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.09A and Annex AU.I, Excess claims at first report (a): each of the 21st to the 30th claims 125 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 125
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "excess_claims_over_30",
+      "stage": "examination",
+      "name": "More than 20 potential claims at the start of the first examination report date: each potential claim in excess of 30",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 30
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 12
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 203A(b): 31 claims or more, the sum of $1,250 and $250 for each potential claim in excess of 30 ($1,250 = item 203A(a) for the 21st to 30th claims, recorded as excess_claims_21_30)",
+          "page_updated": "2024-10-14",
+          "amount": 250
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+          "part": "Patent timeframes and fees, 2. Examination, Claim fee charges at first examination report stage: examination of more than 30 claims, $250 per claim over 30, plus $125 per claim more than 20 but fewer than 31 (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 250
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), Annex AU.I, Excess claims at first report (b): each claim in excess of 30, 250 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "acceptance_fee",
+      "stage": "grant",
+      "name": "Acceptance of a patent request and complete specification under section 49 of the Act",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 213: (a) no more than 20 potential claims between the first examination report date and acceptance $300; (b) 21 or more: $300 plus $125 per claim 21-30 and $250 per claim over 30, less any amount paid under item 203A, minimum $300; reg 22.2(2)(d): payable when the application is accepted",
+          "page_updated": "2024-10-14",
+          "amount": 300
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/patents/timeframes-and-fees",
+          "part": "Patent timeframes and fees, 3. Acceptance, Fees: Standard patent acceptance (mandatory) up to 20 claims $300; 21 to 30 claims $300 plus $125 per claim more than 20 (less that already paid at first report stage) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 300
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), Annex AU.I, Fee for acceptance of a patent request and complete specification: minimum payable in all cases 300 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_4",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the fourth anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(a)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the fourth anniversary, fee paid by preferred means $300; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 300
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 4th anniversary $300 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 300
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 4th anniversary of the international filing date: 300 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_5",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the fifth anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 315,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(b)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the fifth anniversary, fee paid by preferred means $315; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 315
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 5th anniversary $315 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 315
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 5th anniversary of the international filing date: 315 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 315
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_6",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the sixth anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 345,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(c)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the sixth anniversary, fee paid by preferred means $345; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 345
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 6th anniversary $345 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 345
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 6th anniversary of the international filing date: 345 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 345
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_7",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the seventh anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 380,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(d)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the seventh anniversary, fee paid by preferred means $380; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 380
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 7th anniversary $380 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 380
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 7th anniversary of the international filing date: 380 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 380
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_8",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the eighth anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 420,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(e)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the eighth anniversary, fee paid by preferred means $420; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 420
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 8th anniversary $420 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 420
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 8th anniversary of the international filing date: 420 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 420
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_9",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the ninth anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 465,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(f)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the ninth anniversary, fee paid by preferred means $465; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 465
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 9th anniversary $465 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 465
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 9th anniversary of the international filing date: 465 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 465
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_10",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the tenth anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 540,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(g)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the tenth anniversary, fee paid by preferred means $540; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 540
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 10th anniversary $540 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 540
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 10th anniversary of the international filing date: 540 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 540
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_11",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 11th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 645,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(h)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 11th anniversary, fee paid by preferred means $645; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 645
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 11th anniversary $645 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 645
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 11th anniversary of the international filing date: 645 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 645
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_12",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 12th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 780,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(i)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 12th anniversary, fee paid by preferred means $780; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 780
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 12th anniversary $780 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 780
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 12th anniversary of the international filing date: 780 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 780
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_13",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 13th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 945,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(j)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 13th anniversary, fee paid by preferred means $945; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 945
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 13th anniversary $945 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 945
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 13th anniversary of the international filing date: 945 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 945
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_14",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 14th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 1140,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(k)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 14th anniversary, fee paid by preferred means $1,140; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 1140
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 14th anniversary $1140 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 1140
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 14th anniversary of the international filing date: 1,140 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 1140
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_15",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 15th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 1385,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(l)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 15th anniversary, fee paid by preferred means $1,385; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 1385
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 15th anniversary $1385 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 1385
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 15th anniversary of the international filing date: 1,385 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 1385
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_16",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 16th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 1675,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(m)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 16th anniversary, fee paid by preferred means $1,675; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 1675
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 16th anniversary $1675 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 1675
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 16th anniversary of the international filing date: 1,675 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 1675
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_17",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 17th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 2010,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(n)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 17th anniversary, fee paid by preferred means $2,010; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 2010
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 17th anniversary $2010 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 2010
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 17th anniversary of the international filing date: 2,010 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 2010
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_18",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 18th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 2390,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(o)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 18th anniversary, fee paid by preferred means $2,390; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 2390
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 18th anniversary $2390 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 2390
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 18th anniversary of the international filing date: 2,390 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 2390
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "continuation_19",
+      "stage": "renewal",
+      "name": "Continuation fee (application) or renewal fee (patent) for the 19th anniversary, fee paid by preferred means",
+      "versions": [
+        {
+          "amount": 2815,
+          "currency": "AUD",
+          "valid_from": "2024-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://www.legislation.gov.au/F1996B02697/latest/text",
+          "part": "Patents Regulations 1991, Schedule 7, Part 2, item 211(p)(i): continuation fee under paragraph 142(2)(d) or renewal fee under paragraph 143(a), the 19th anniversary, fee paid by preferred means $2,815; reg 13.3: payable for the anniversary of the date of the patent, by the last moment of the anniversary",
+          "page_updated": "2024-10-14",
+          "amount": 2815
+        },
+        {
+          "url": "https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right",
+          "part": "How to renew my IP right, Renew your patent, Standard patent renewal fees: 19th anniversary $2815 (via online services) (page shows no date; fetch date used)",
+          "page_updated": "2026-12-17",
+          "amount": 2815
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AU), AU.05 and Annex AU.I, Continuation/renewal fees, on the 19th anniversary of the international filing date: 2,815 AUD",
+          "page_updated": "2026-08-20",
+          "amount": 2815
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Standard patent only; innovation patents (no new filings since 26 August 2021) and pharmaceutical term extensions (20th-24th anniversary fees) not modelled.",
+    "Two routes: PCT national phase (national phase entry fee at entry, Schedule 7 item 214A) and direct filing of a complete application (filing fee, item 203); examination, excess claims, acceptance and continuation/renewal fees on both routes.",
+    "Amounts: Patents Regulations 1991 Schedule 7 as amended by the Intellectual Property Legislation Amendment (Fee Amounts and Other Measures) Regulations 2024, in force from 1 October 2024 (compilation of 14 October 2024, the latest on 2026-12-17): unchanged amounts keep earlier values; 1 October 2024 is the date of the amending regulations. No later patent fee change found on the IP Australia pages read.",
+    "All fees paid by preferred means (IP Australia Online Services or B2B). Other means cost more and are not modelled: the filing format chosen describes the international application, not the Australian filing.",
+    "Examination budgeted at the deadline, 5 years from the filing date (PCT: the international filing date), Patents Regulations reg 3.15; the Commissioner may direct an earlier request (2 months from the direction), and many applicants request earlier. You can change this under the office's assumptions.",
+    "The excess claims fee (item 203A) is placed 12 months after the examination request, at the first examination report (IP Australia: around 12 months from the request). It is not payable if the first report raises no objection (reg 22.2(2A)); the calculator always includes it, and then the acceptance fee would carry the same claim amounts instead, so the total is the same.",
+    "Claims: the number entered is taken as the number of potential claims at the first examination report and at acceptance. Claims added after the first report raise the acceptance fee (item 213(b)); not included.",
+    "Acceptance fee: payable when the application is accepted, about 3 months before grant (opposition period); the calculator places it at the grant date.",
+    "Continuation fees (pending application) and renewal fees (granted patent) are due on each anniversary of the date of the patent (filing date of the complete application; PCT: international filing date) from the 4th to the 19th, before and after grant. The fee for an anniversary is due by that anniversary and is shown on it. Patent term 20 years from the date of the patent.",
+    "Search fee by the Commissioner as part of examination (item 206) charged only when the Commissioner decides to search: not included.",
+    "Reduced examination fee (item 204) applies only when the Australian Patent Office established the international preliminary examination report under PCT Article 35 (Chapter II demand with IP Australia as IPEA); otherwise the standard examination fee. The calculator does not list the Australian Office as an International Preliminary Examining Authority, so the standard fee applies in practice.",
+    "No fee reductions: the PCT Applicant's Guide states none for Australia, and Schedule 7 has no entity-based reductions.",
+    "Grant is budgeted 19 months after the request for examination: IP Australia's median time from request to acceptance (1.3 years, 2020 data, Australian IP Report 2025) plus the 3-month opposition period. You can change this under the office's assumptions.",
+    "not included: late payment of continuation or renewal fees (item 211), extensions of time, reinstatement of rights, voluntary amendments, oppositions, re-examination, hearings, divisional applications, translations and attorney fees. No late national phase entry is modelled (Australia allows it only through an extension of time).",
+    "Address for service in Australia or New Zealand required (no agent required); attorney costs not included."
+  ]
+}

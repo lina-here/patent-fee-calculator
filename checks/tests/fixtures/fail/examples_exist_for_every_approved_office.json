@@ -1,0 +1,11 @@
+{
+ "_fixture": "hand-made",
+ "about": "Approved office XA has no examples file.",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "examples/XA.json"
+  }
+ ],
+ "expect": "missing or empty"
+}

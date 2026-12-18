@@ -1,0 +1,22 @@
+{
+  "office": "AU",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 4000,
+      "high": 7000,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "Writing the specification and preparing the application, as a guide.",
+      "source": {
+        "publisher": "IP Australia",
+        "kind": "office",
+        "url": "https://www.ipaustralia.gov.au/understanding-ip/get-professional-assistance-with-your-ip/engaging-a-patent-attorney",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "As a guide, most applicants find it costs somewhere between $4,000 and $7,000 to draft your specification"
+      }
+    }
+  ]
+}

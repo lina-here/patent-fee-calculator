@@ -1,0 +1,46 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_eligibility together with credit_if.",
+ "expect": "credit_eligibility not with credit_if or credit_unless",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility",
+   "value": {
+    "eligibility": {
+     "any": [
+      {
+       "fact": "applicant.employees",
+       "lt": 10
+      },
+      {
+       "fact": "applicant.kind",
+       "in": [
+        "natural_person"
+       ]
+      }
+     ]
+    },
+    "join": "all",
+    "facts_needed": [
+     "applicant.employees",
+     "applicant.kind"
+    ],
+    "explain": "Small applicants."
+   }
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_if",
+   "value": "XA-small"
+  }
+ ]
+}

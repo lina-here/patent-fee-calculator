@@ -1,0 +1,75 @@
+[
+  {
+    "id": "IPEA-CN-1",
+    "title": "RO/CN, ISA CN, IPEA CN, Chinese natural person: 90% reduction of filing and handling fees",
+    "scenario": {
+      "id": "ipea-cn-1",
+      "label": "RO/CN, ISA CN, IPEA CN, Chinese natural person: 90% reductio",
+      "route": "pct",
+      "ro": "CN",
+      "isa": "CN",
+      "ipea": "CN",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Chinese inventor",
+          "kind": "natural_person",
+          "nationality": "CN",
+          "residence": "CN",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 869,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "search_fee_CNY",
+          "amount": 2100,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "prelim_exam_fee_CNY",
+          "amount": 1500,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "handling_fee_CNY",
+          "amount": 169,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 4638
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/CN: Annex C(CN) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from October 1, 2026) part 'Fees payable to the RO': transmittal fee none; international filing fee 11,220 CNY; fee per sheet over 30 130 CNY; e-filing reductions 1,690 CNY (request in character coded format) and 2,530 CNY (request, description, claims and abstract in character coded format). PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row CN agrees (none, 11,220, 130, -, 1,690, 2,530). 30 sheets: no sheet fee; RO/CN has no transmittal fee, so no line. International filing fee 11,220 - 2,530 = 8,690 CNY. ISA/CN from RO/CN: Annex C(CN) lists CN as competent ISA; Annex D(CN) (same page) part 'Search fee (PCT Rule 16)': 2,100 CNY; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row CN: CNY 2,100. IPEA/CN: Annex C(CN) competent IPEA CN; Annex E(CN) (same page) part 'Fees payable to the IPEA': preliminary examination fee 1,500 CNY; handling fee 1,690 CNY, 'reduced by 90% if certain conditions apply'; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table II row CN agrees; footnote 2 and page 1: 90% reduction of the international filing fee and the handling fee, calculated after the e-filing reduction. WIPO list https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf (applicable on or after 7 January 2025) part 1(a): China listed for a natural person national of and resident in it; footnote 1: covers the international filing fee, the supplementary search handling fee and the handling fee. Arithmetic: international filing fee (11,220 - 2,530) x 10% = 869 CNY; handling fee 1,690 x 10% = 169 CNY; search fee 2,100 and preliminary examination fee 1,500 not reduced. Total 869 + 2,100 + 1,500 + 169 = 4,638 CNY.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

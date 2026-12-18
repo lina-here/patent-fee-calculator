@@ -1,0 +1,19 @@
+{
+ "_fixture": "hand-made",
+ "about": "PCT scenario intl_filing_date earlier than priority_date.",
+ "expect": "intl_filing_date '2025-12-31' not a date on or after priority_date",
+ "patch": [
+  {
+   "op": "set",
+   "file": "examples/XA.json",
+   "path": "0.scenario.route",
+   "value": "pct"
+  },
+  {
+   "op": "set",
+   "file": "examples/XA.json",
+   "path": "0.scenario.intl_filing_date",
+   "value": "2025-12-31"
+  }
+ ]
+}

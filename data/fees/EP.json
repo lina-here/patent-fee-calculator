@@ -1,0 +1,3364 @@
+{
+  "office": "EP",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 25,
+    "examination_request_months": 24,
+    "examination_request_base": "priority",
+    "sources": [
+      {
+        "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+        "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+        "page_updated": "2026-04-01"
+      },
+      {
+        "url": "https://www.epo.org/en/legal/epc/2020/a93.html",
+        "part": "EPC Art. 93(1)(a): publication 18 months from the filing or priority date",
+        "page_updated": "2026-04-01"
+      },
+      {
+        "url": "https://www.epo.org/en/legal/epc/2020/r70.html",
+        "part": "EPC Rule 70(1): examination request up to six months after the Bulletin mentions publication of the European search report",
+        "page_updated": "2026-04-01"
+      },
+      {
+        "url": "https://www.epo.org/en/legal/epc/2020/r71.html",
+        "part": "EPC Rule 71(3): communication of intended grant",
+        "page_updated": "2026-04-01"
+      },
+      {
+        "url": "https://www.epo.org/en/about-us/services-and-activities/quality/statistics/examination",
+        "part": "EPO Quality statistics, Examination: mean duration of the examination procedure for applications granted in 2024 = 24.9 months; grant budgeted 25 months (rounded up) after the request for examination: at entry on the Euro-PCT route (Rule 159(1)(f)), priority + 24 months on the direct route (Rule 70(1), after the search report)",
+        "page_updated": "2026-12-11"
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "grant_base": "examination_request"
+  },
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "CA/D 9/25, Rules relating to Fees Art. 2(1): amounts in whole EUR; no rounding rule stated; reduced amounts kept to the EUR minor unit, 0.01",
+          "page_updated": "2026-01-30"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee (filed online)",
+      "versions": [
+        {
+          "amount": 135,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1(i), filing fee, European patent application filed online; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 135
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r38.html",
+          "part": "EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee (EPO Form 1200 filed online)",
+      "versions": [
+        {
+          "amount": 135,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1(i), filing fee, Form 1200 for entry into the European phase filed online; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 135
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "pages_fee",
+      "stage": "filing",
+      "name": "Additional fee for the 36th and each subsequent page",
+      "versions": [
+        {
+          "amount": 17,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 35
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1a, additional fee for more than 35 pages (not counting sequence listing pages): EUR 17 for the 36th and each subsequent page; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 17
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r38.html",
+          "part": "EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html",
+          "part": "Guidelines for Examination in the EPO (2026), A-III, 13.2: EP-direct: pages of description, claims, drawings and one page for the abstract, in the language of filing; request form and standard sequence listing not counted",
+          "page_updated": "2026-03-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_pages_fee",
+      "stage": "entry",
+      "name": "Additional fee for the 36th and each subsequent page",
+      "versions": [
+        {
+          "amount": 17,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 35
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1a, additional fee for more than 35 pages: EUR 17 for the 36th and each subsequent page; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 17
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html",
+          "part": "Guidelines for Examination in the EPO (2026), A-III, 13.2: Euro-PCT: international application as published (description, claims, drawings, one page for bibliographic data with abstract), Art. 19/34 PCT amendments included; Form 1200 and standard sequence listing not counted",
+          "page_updated": "2026-03-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "search_fee",
+      "stage": "search",
+      "name": "Search fee (European search)",
+      "versions": [
+        {
+          "amount": 1595,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2, search fee in respect of a European or supplementary European search; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1595
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r38.html",
+          "part": "EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_supplementary_search_fee",
+      "stage": "search",
+      "name": "Search fee (supplementary European search)",
+      "versions": [
+        {
+          "amount": 1595,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "any": [
+                {
+                  "fact": "isa",
+                  "eq": "EP"
+                },
+                {
+                  "fact": "sis",
+                  "eq": "EP"
+                }
+              ]
+            }
+          },
+          {
+            "not": {
+              "any": [
+                {
+                  "fact": "isa",
+                  "in": [
+                    "AT",
+                    "ES",
+                    "FI",
+                    "SE",
+                    "TR",
+                    "XN",
+                    "XV"
+                  ]
+                },
+                {
+                  "fact": "sis",
+                  "in": [
+                    "AT",
+                    "ES",
+                    "FI",
+                    "SE",
+                    "TR",
+                    "XN",
+                    "XV"
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2, search fee in respect of a European or supplementary European search; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1595
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a153.html",
+          "part": "EPC Art. 153(7) and note: CA/D 11/09 (OJ EPO 2009, 594) dispenses with the supplementary European search report where the international search report or supplementary international search report was drawn up by the EPO",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_supplementary_search_fee_reduced",
+      "stage": "search",
+      "name": "Search fee (supplementary European search), reduced by EUR 1 365 (search by AT, ES, FI, SE, TR, XN or XV)",
+      "versions": [
+        {
+          "amount": 230,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "any": [
+                {
+                  "fact": "isa",
+                  "eq": "EP"
+                },
+                {
+                  "fact": "sis",
+                  "eq": "EP"
+                }
+              ]
+            }
+          },
+          {
+            "any": [
+              {
+                "fact": "isa",
+                "in": [
+                  "AT",
+                  "ES",
+                  "FI",
+                  "SE",
+                  "TR",
+                  "XN",
+                  "XV"
+                ]
+              },
+              {
+                "fact": "sis",
+                "in": [
+                  "AT",
+                  "ES",
+                  "FI",
+                  "SE",
+                  "TR",
+                  "XN",
+                  "XV"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2, search fee in respect of a European or supplementary European search (EUR 1 595, less EUR 1 365 under Article 3 = EUR 230); new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "CA/D 9/25, Article 3: supplementary European search fee reduced by EUR 1 365 where the international or supplementary international search report was drawn up by the Austrian, Finnish, Spanish, Swedish or Turkish Office, the Nordic Patent Institute or the Visegrad Patent Institute; Article 4: for international applications filed up to and including 31 March 2028, fee paid on or after 1 April 2026 (EUR 1 595 less EUR 1 365 = EUR 230)",
+          "page_updated": "2026-01-30"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "designation_fee",
+      "stage": "filing",
+      "name": "Designation fee",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 3, designation fee for one or more contracting states, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 720
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r39.html",
+          "part": "EPC Rule 39(1): designation fee within six months of the date the European Patent Bulletin mentions publication of the European search report",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a93.html",
+          "part": "EPC Art. 93(1)(a): publication 18 months from the filing or priority date",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_designation_fee",
+      "stage": "entry",
+      "name": "Designation fee",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 3, designation fee; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 720
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 2010,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, European patent application or international application with a supplementary European search report; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 2010
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r70.html",
+          "part": "EPC Rule 70(1): request for examination up to six months after the Bulletin mentions publication of the European search report",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_exam_fee",
+      "stage": "examination",
+      "name": "Examination fee (supplementary European search report drawn up)",
+      "versions": [
+        {
+          "amount": 2010,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "any": [
+                {
+                  "fact": "isa",
+                  "eq": "EP"
+                },
+                {
+                  "fact": "sis",
+                  "eq": "EP"
+                }
+              ]
+            }
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "chapter2",
+                  "eq": true
+                },
+                {
+                  "fact": "ipea",
+                  "eq": "EP"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, international application for which a supplementary European search report is drawn up; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 2010
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_xiii_7.html",
+          "part": "Guidelines for Examination in the EPO (2026), A-XIII, 7: as a rule the request for examination is filed and the examination fee paid within the 31-month period (Rule 159(1)(f))",
+          "page_updated": "2026-03-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_exam_fee_no_ses",
+      "stage": "examination",
+      "name": "Examination fee (no supplementary European search report: EPO was ISA or SISA)",
+      "versions": [
+        {
+          "amount": 2240,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "any": [
+              {
+                "fact": "isa",
+                "eq": "EP"
+              },
+              {
+                "fact": "sis",
+                "eq": "EP"
+              }
+            ]
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "chapter2",
+                  "eq": true
+                },
+                {
+                  "fact": "ipea",
+                  "eq": "EP"
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, international application for which no supplementary European search report is drawn up; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 2240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a153.html",
+          "part": "EPC Art. 153(7) and note: CA/D 11/09 (OJ EPO 2009, 594) dispenses with the supplementary European search report where the international search report or supplementary international search report was drawn up by the EPO",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "micro_entity_isa_offset",
+      "stage": "examination",
+      "name": "Micro-entity offset: 30% of the international search fee paid to the EPO, deducted from the examination fee",
+      "versions": [
+        {
+          "amount": 565.5,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "EP"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "credit": true,
+      "credit_if": "micro_entity",
+      "credit_unless": {
+        "office": "ISA-EP",
+        "reduction": "reduction_75"
+      },
+      "credit_cap": [
+        "nat_exam_fee_no_ses",
+        "nat_exam_fee_iper_ep"
+      ],
+      "priced_on": "intl_filing",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2024/01/a8",
+          "part": "Notice of 25 January 2024 (OJ EPO 2024, A8), para 12: for micro-entities the examination fee is further reduced by 30% of the effectively paid international search fee (net of refunds or reductions) where the EPO acted as ISA: 1,885 x 30% = 565.50",
+          "page_updated": "2024-01-31"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "OJ EPO 2026, A2 (CA/D 9/25), Rules relating to Fees Art. 2(1) item 2: international search fee EUR 1,885, payments from 1 April 2026",
+          "page_updated": "2026-01-30"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_5_2.html",
+          "part": "Guidelines for Examination in the EPO (2026), A-X, 9.5.2: examination fee reduced by 75%, then by 30% under Rule 7a(1), then further under Rule 7a(3); where this gives a negative amount no fee is payable and the negative amount is not offset against other fees paid",
+          "page_updated": "2026-03-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_exam_fee_iper_ep",
+      "stage": "examination",
+      "name": "Examination fee reduced by 75% (EPO drew up the IPER; no supplementary European search report)",
+      "versions": [
+        {
+          "amount": 560,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "any": [
+              {
+                "fact": "isa",
+                "eq": "EP"
+              },
+              {
+                "fact": "sis",
+                "eq": "EP"
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "fact": "chapter2",
+                "eq": true
+              },
+              {
+                "fact": "ipea",
+                "eq": "EP"
+              }
+            ]
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, no supplementary European search report (EUR 2 240; 25% payable = EUR 560); new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/f14.html",
+          "part": "Rules relating to Fees Art. 14(2): examination fee reduced by 75% where the EPO drew up the international preliminary examination report; Art. 14(3): reductions applied sequentially",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_exam_fee_iper_ep_ses",
+      "stage": "examination",
+      "name": "Examination fee reduced by 75% (EPO drew up the IPER; supplementary European search report drawn up)",
+      "versions": [
+        {
+          "amount": 502.5,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "any": [
+                {
+                  "fact": "isa",
+                  "eq": "EP"
+                },
+                {
+                  "fact": "sis",
+                  "eq": "EP"
+                }
+              ]
+            }
+          },
+          {
+            "all": [
+              {
+                "fact": "chapter2",
+                "eq": true
+              },
+              {
+                "fact": "ipea",
+                "eq": "EP"
+              }
+            ]
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, supplementary European search report drawn up (EUR 2 010; 25% payable = EUR 502.50); new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/f14.html",
+          "part": "Rules relating to Fees Art. 14(2): examination fee reduced by 75% where the EPO drew up the international preliminary examination report",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1): within 31 months from the filing or priority date: (c) filing fee, (d) designation fee, (e) search fee for a supplementary European search report, (f) request for examination",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "claims_fee_16_50",
+      "stage": "filing",
+      "name": "Claims fee for the 16th and each subsequent claim up to the limit of 50",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 15,
+        "upto": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 15, claims fee, 16th and each subsequent claim up to 50; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 290
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r45.html",
+          "part": "EPC Rule 45(1)-(2): claims fees for the 16th and each subsequent claim, within one month of filing the first set of claims",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "claims_fee_51",
+      "stage": "filing",
+      "name": "Claims fee for the 51st and each subsequent claim",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 15, claims fee, 51st and each subsequent claim; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 720
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r45.html",
+          "part": "EPC Rule 45(1)-(2)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_claims_fee_16_50",
+      "stage": "entry",
+      "name": "Claims fee for the 16th and each subsequent claim up to the limit of 50",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 15,
+        "upto": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 15, claims fee, 16th and each subsequent claim up to 50; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 290
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r162.html",
+          "part": "EPC Rule 162(1): claims fees for the 16th and each subsequent claim within the period under Rule 159(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_claims_fee_51",
+      "stage": "entry",
+      "name": "Claims fee for the 51st and each subsequent claim",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 15, claims fee, 51st and each subsequent claim; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 720
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r162.html",
+          "part": "EPC Rule 162(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant including fee for publication of the European patent specification",
+      "versions": [
+        {
+          "amount": 1135,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1135
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r71.html",
+          "part": "EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 3rd year",
+      "versions": [
+        {
+          "amount": 725,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 3rd year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 725
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 4th year",
+      "versions": [
+        {
+          "amount": 885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 4th year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 885
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 5th year",
+      "versions": [
+        {
+          "amount": 1050,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1050
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 6th year",
+      "versions": [
+        {
+          "amount": 1215,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 6th year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1215
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 7th year",
+      "versions": [
+        {
+          "amount": 1375,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 7th year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1375
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 8th year",
+      "versions": [
+        {
+          "amount": 1540,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 8th year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1540
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 9th year",
+      "versions": [
+        {
+          "amount": 1700,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 9th year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1700
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 10th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 11th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 12th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 13th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 14th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 15th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 16th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 17th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 18th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 19th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent application, 20th year",
+      "versions": [
+        {
+          "amount": 1865,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry",
+        "day": "month_end"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 10th and each subsequent year; new amounts apply to payments on or after 1 April 2026 (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1865
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a86.html",
+          "part": "EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r51.html",
+          "part": "EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r159.html",
+          "part": "EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ext_fee_BA",
+      "stage": "extension",
+      "name": "Extension fee, Bosnia and Herzegovina",
+      "versions": [
+        {
+          "amount": 102,
+          "currency": "EUR",
+          "valid_from": "2004-12-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "BA"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2004/12/p619.html",
+          "part": "Notice on the extension agreement with Bosnia and Herzegovina (OJ EPO 2004, 619): extension fee EUR 102, paid within the time limits for designation fees; agreement in force 1 December 2004",
+          "page_updated": "2004-12-28",
+          "amount": 102
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 408(BA): EUR 102",
+          "page_updated": "2026-12-11",
+          "amount": 102
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: extension and validation fee within six months of the date the European Patent Bulletin mentions publication of the European search report (same period as the designation fee, Rule 39(1)); 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/extension-states",
+          "part": "Extension states: only the agreement with Bosnia and Herzegovina (BA) is still in force, since 1.12.2004",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_ext_fee_BA",
+      "stage": "extension",
+      "name": "Extension fee, Bosnia and Herzegovina",
+      "versions": [
+        {
+          "amount": 102,
+          "currency": "EUR",
+          "valid_from": "2004-12-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "BA"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2004/12/p619.html",
+          "part": "Notice on the extension agreement with Bosnia and Herzegovina (OJ EPO 2004, 619): extension fee EUR 102, paid within the time limits for designation fees; agreement in force 1 December 2004",
+          "page_updated": "2004-12-28",
+          "amount": 102
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 408(BA): EUR 102",
+          "page_updated": "2026-12-11",
+          "amount": 102
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: Euro-PCT, extension and validation fee within the period for entry into the European phase or six months after publication of the international search report, whichever is later; 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/extension-states",
+          "part": "Extension states: only the agreement with Bosnia and Herzegovina (BA) is still in force, since 1.12.2004",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ext_fee_MA",
+      "stage": "extension",
+      "name": "Validation fee, Morocco",
+      "versions": [
+        {
+          "amount": 240,
+          "currency": "EUR",
+          "valid_from": "2015-03-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "MA"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/02/a18.html",
+          "part": "Decision fixing the validation fee for Morocco (OJ EPO 2015, A18), Art. 1: EUR 240; Art. 3: payments made as from 1 March 2015",
+          "page_updated": "2015-02-28",
+          "amount": 240
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 420(MA): EUR 240",
+          "page_updated": "2026-12-11",
+          "amount": 240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: extension and validation fee within six months of the date the European Patent Bulletin mentions publication of the European search report (same period as the designation fee, Rule 39(1)); 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Morocco (MA) in force 1.3.2015",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_ext_fee_MA",
+      "stage": "extension",
+      "name": "Validation fee, Morocco",
+      "versions": [
+        {
+          "amount": 240,
+          "currency": "EUR",
+          "valid_from": "2015-03-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "MA"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/02/a18.html",
+          "part": "Decision fixing the validation fee for Morocco (OJ EPO 2015, A18), Art. 1: EUR 240; Art. 3: payments made as from 1 March 2015",
+          "page_updated": "2015-02-28",
+          "amount": 240
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 420(MA): EUR 240",
+          "page_updated": "2026-12-11",
+          "amount": 240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: Euro-PCT, extension and validation fee within the period for entry into the European phase or six months after publication of the international search report, whichever is later; 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Morocco (MA) in force 1.3.2015",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ext_fee_TN",
+      "stage": "extension",
+      "name": "Validation fee, Tunisia",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2017-12-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "TN"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2017/10/a84.html",
+          "part": "Decision fixing the validation fee for Tunisia (OJ EPO 2017, A84), Art. 1: EUR 180; Art. 3: payments made as from 1 December 2017",
+          "page_updated": "2017-10-31",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 422(TN): EUR 180",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: extension and validation fee within six months of the date the European Patent Bulletin mentions publication of the European search report (same period as the designation fee, Rule 39(1)); 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Tunisia (TN) in force 1.12.2017",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_ext_fee_TN",
+      "stage": "extension",
+      "name": "Validation fee, Tunisia",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2017-12-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "TN"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2017/10/a84.html",
+          "part": "Decision fixing the validation fee for Tunisia (OJ EPO 2017, A84), Art. 1: EUR 180; Art. 3: payments made as from 1 December 2017",
+          "page_updated": "2017-10-31",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 422(TN): EUR 180",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: Euro-PCT, extension and validation fee within the period for entry into the European phase or six months after publication of the international search report, whichever is later; 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Tunisia (TN) in force 1.12.2017",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ext_fee_KH",
+      "stage": "extension",
+      "name": "Validation fee, Cambodia",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2018-03-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "KH"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2018/02/a15.html",
+          "part": "Decision fixing the validation fee for Cambodia (OJ EPO 2018, A15), Art. 1: EUR 180; Art. 3: payments made as from 1 March 2018",
+          "page_updated": "2018-02-28",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 423(KH): EUR 180",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: extension and validation fee within six months of the date the European Patent Bulletin mentions publication of the European search report (same period as the designation fee, Rule 39(1)); 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Cambodia (KH) in force 1.3.2018",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_ext_fee_KH",
+      "stage": "extension",
+      "name": "Validation fee, Cambodia",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2018-03-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "KH"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2018/02/a15.html",
+          "part": "Decision fixing the validation fee for Cambodia (OJ EPO 2018, A15), Art. 1: EUR 180; Art. 3: payments made as from 1 March 2018",
+          "page_updated": "2018-02-28",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 423(KH): EUR 180",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: Euro-PCT, extension and validation fee within the period for entry into the European phase or six months after publication of the international search report, whichever is later; 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Cambodia (KH) in force 1.3.2018",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ext_fee_GE",
+      "stage": "extension",
+      "name": "Validation fee, Georgia",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "EUR",
+          "valid_from": "2024-01-15"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "GE"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2023/12/a104.html",
+          "part": "Decision fixing the validation fee for Georgia (OJ EPO 2023, A104), Art. 1: EUR 200; Art. 3: payments made as from 15 January 2024",
+          "page_updated": "2023-12-22",
+          "amount": 200
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 424(GE): EUR 200",
+          "page_updated": "2026-12-11",
+          "amount": 200
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: extension and validation fee within six months of the date the European Patent Bulletin mentions publication of the European search report (same period as the designation fee, Rule 39(1)); 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Georgia (GE) in force 15.1.2024",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_ext_fee_GE",
+      "stage": "extension",
+      "name": "Validation fee, Georgia",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "EUR",
+          "valid_from": "2024-01-15"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "GE"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2023/12/a104.html",
+          "part": "Decision fixing the validation fee for Georgia (OJ EPO 2023, A104), Art. 1: EUR 200; Art. 3: payments made as from 15 January 2024",
+          "page_updated": "2023-12-22",
+          "amount": 200
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 424(GE): EUR 200",
+          "page_updated": "2026-12-11",
+          "amount": 200
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: Euro-PCT, extension and validation fee within the period for entry into the European phase or six months after publication of the international search report, whichever is later; 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Georgia (GE) in force 15.1.2024",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "ext_fee_LA",
+      "stage": "extension",
+      "name": "Validation fee, Lao People's Democratic Republic",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2025-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "LA"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 24
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2025/03/a24.html",
+          "part": "Decision fixing the validation fee for the Lao People's Democratic Republic (OJ EPO 2025, A24), Art. 1: EUR 180; Art. 3: payments made as from 1 April 2025",
+          "page_updated": "2025-03-31",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 425(LA): EUR 180",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: extension and validation fee within six months of the date the European Patent Bulletin mentions publication of the European search report (same period as the designation fee, Rule 39(1)); 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Lao People's Democratic Republic (LA) in force 1.4.2025",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_ext_fee_LA",
+      "stage": "extension",
+      "name": "Validation fee, Lao People's Democratic Republic",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2025-04-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "ext_states",
+            "contains": "LA"
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2025/03/a24.html",
+          "part": "Decision fixing the validation fee for the Lao People's Democratic Republic (OJ EPO 2025, A24), Art. 1: EUR 180; Art. 3: payments made as from 1 April 2025",
+          "page_updated": "2025-03-31",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), fees payable upon entry into the regional phase, fee code 425(LA): EUR 180",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_12_2.html",
+          "part": "Guidelines A-III, 12.2: Euro-PCT, extension and validation fee within the period for entry into the European phase or six months after publication of the international search report, whichever is later; 50% surcharge within a two-month grace period",
+          "page_updated": "2026-03-01"
+        },
+        {
+          "url": "https://www.epo.org/en/about-us/foundation/validation-states",
+          "part": "Validation states: Lao People's Democratic Republic (LA) in force 1.4.2025",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "language_reduction",
+      "name": "Language-related reduction",
+      "applies_to": [
+        "filing_fee",
+        "pages_fee",
+        "exam_fee",
+        "nat_exam_fee",
+        "nat_exam_fee_no_ses",
+        "nat_exam_fee_iper_ep",
+        "nat_exam_fee_iper_ep_ses"
+      ],
+      "pct": 30,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "language",
+            "in": [
+              "bg",
+              "cs",
+              "da",
+              "el",
+              "es",
+              "et",
+              "fi",
+              "ga",
+              "hr",
+              "hu",
+              "it",
+              "lt",
+              "lv",
+              "mt",
+              "nl",
+              "pl",
+              "pt",
+              "ro",
+              "sk",
+              "sl",
+              "sv"
+            ]
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "natural_person",
+                  "university",
+                  "public_research",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lt": 250
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.turnover_eur",
+                        "lte": 50000000
+                      },
+                      {
+                        "fact": "applicant.balance_sheet_eur",
+                        "lte": 43000000
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "any": [
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "bg"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "BG"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "BG"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "cs"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "CZ"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "CZ"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "da"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "DK"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "DK"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "el"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "CY",
+                          "GR"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "CY",
+                          "GR"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "es"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "ES"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "ES"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "et"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "EE"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "EE"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "fi"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "FI"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "FI"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "ga"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "IE"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "IE"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "hr"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "HR"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "HR"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "hu"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "HU"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "HU"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "it"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "CH",
+                          "IT"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "CH",
+                          "IT"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "lt"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "LT"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "LT"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "lv"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "LV"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "LV"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "mt"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "MT"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "MT"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "nl"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "BE",
+                          "NL"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "BE",
+                          "NL"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "pl"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "PL"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "PL"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "pt"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "PT"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "PT"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "ro"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "RO"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "RO"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "sk"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "SK"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "SK"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "sl"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "SI"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "SI"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "language",
+                    "eq": "sv"
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.residence",
+                        "in": [
+                          "FI",
+                          "SE"
+                        ]
+                      },
+                      {
+                        "fact": "applicant.nationality",
+                        "in": [
+                          "FI",
+                          "SE"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": true,
+      "facts_needed": [
+        "language",
+        "applicant.residence",
+        "applicant.nationality",
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.turnover_eur",
+        "applicant.balance_sheet_eur"
+      ],
+      "explain": "EPO language-related reduction (Rule 7a(1)-(2), Art. 14(4) EPC, Art. 14(1) RFees): 30% off the filing fee with the additional page fee (direct European filing only) and the examination fee, for microenterprises, small and medium-sized enterprises (fewer than 250 employees, annual turnover up to EUR 50 million or balance sheet total up to EUR 43 million), natural persons, non-profit organisations, universities and public research organisations resident or established in, or nationals of, an EPC State with an official language other than English, French or German, filing in that language; each applicant must qualify.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r7a.html",
+          "part": "EPC Rule 7a(1): a person under Art. 14(4) EPC filing the application or the request for examination in an admitted language gets the filing fee or examination fee reduced; (2): microenterprises, SMEs, natural persons, non-profit organisations, universities, public research organisations; (5): each applicant must fulfil the eligibility criteria",
+          "page_updated": "2024-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a14.html",
+          "part": "EPC Art. 14(4): persons with residence or principal place of business in a Contracting State having a language other than English, French or German as an official language, and nationals of that State resident abroad, may file in an official language of that State",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/f14.html",
+          "part": "Rules relating to Fees Art. 14(1): reduction under Rule 7a(1) = 30% of the filing fee or examination fee; (2): 75% examination fee reduction where the EPO drew up the IPER; (3): several reductions calculated sequentially",
+          "page_updated": "2024-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_3_1.html",
+          "part": "Guidelines A-X, 9.3.1: SME = fewer than 250 persons, turnover up to EUR 50 million and/or balance sheet up to EUR 43 million; each applicant an eligible entity; Euro-PCT filing fee not reduced; examination fee reduction available on entry into the European phase (OJ EPO 2024, A8)",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_3_2.html",
+          "part": "Guidelines A-X, 9.3.2: description filed in an admissible non-EPO language; the additional fee for pages forms part of the filing fee and is reduced too",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_xiii_7.html",
+          "part": "Guidelines A-XIII, 7: Euro-PCT examination fee 30% off when the request for examination is filed in an admissible non-EPO language; 75% IPER reduction first, then 30% language, then 30% micro-entity",
+          "page_updated": "2026-12-16"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2024/01/a8",
+          "part": "Notice of 25 January 2024 (OJ EPO 2024, A8), paras 4, 9-10, 15, 27-28: language reduction on the filing fee (with additional fees part of it) and examination fee; each applicant must qualify; sequential with the micro-entity reduction (EUR 1 000 -> 700 -> 490)",
+          "page_updated": "2024-01-31"
+        },
+        {
+          "url": "https://www.aboutswitzerland.eda.admin.ch/en/language",
+          "part": "Switzerland: official national languages German, French, Italian and Romansh (Italian used here)",
+          "page_updated": "2024-06-20"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/belgium_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/bulgaria_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/croatia_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/cyprus_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/czechia_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/denmark_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/estonia_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/finland_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/greece_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/hungary_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/ireland_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/italy_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/latvia_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/lithuania_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/malta_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/netherlands_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/poland_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/portugal_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/romania_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/slovakia_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/slovenia_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/spain_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        },
+        {
+          "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/sweden_en",
+          "part": "EU country profile: official EU language(s) of the State",
+          "page_updated": "2026-10-16"
+        }
+      ],
+      "checked_on": "2026-12-16"
+    },
+    {
+      "id": "micro_entity",
+      "name": "Micro-entity reduction",
+      "applies_to": [
+        "filing_fee",
+        "nat_filing_fee",
+        "pages_fee",
+        "nat_pages_fee",
+        "search_fee",
+        "nat_supplementary_search_fee",
+        "nat_supplementary_search_fee_reduced",
+        "designation_fee",
+        "nat_designation_fee",
+        "exam_fee",
+        "nat_exam_fee",
+        "nat_exam_fee_no_ses",
+        "nat_exam_fee_iper_ep",
+        "nat_exam_fee_iper_ep_ses",
+        "grant_fee",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 30,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.prior_filings_ep_5y",
+            "lt": 5
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "natural_person",
+                  "university",
+                  "public_research",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lt": 10
+                  },
+                  {
+                    "any": [
+                      {
+                        "fact": "applicant.turnover_eur",
+                        "lte": 2000000
+                      },
+                      {
+                        "fact": "applicant.balance_sheet_eur",
+                        "lte": 2000000
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": true,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.turnover_eur",
+        "applicant.balance_sheet_eur",
+        "applicant.prior_filings_ep_5y"
+      ],
+      "explain": "EPO micro-entity reduction (Rule 7a(3)-(5) EPC, Art. 14(1) RFees): 30% off the filing fee (with the page fee), search or supplementary search fee, designation fee, examination fee, fee for grant and renewal fees for the European patent application, for natural persons, non-profit organisations, universities, public research organisations and microenterprises (fewer than 10 employees, annual turnover or balance sheet total up to EUR 2 million, Recommendation 2003/361/EC), each applicant with fewer than five European or Euro-PCT applications in the five years before the filing or entry date.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/r7a.html",
+          "part": "EPC Rule 7a(2)-(6): micro-entity reduction on filing, search, examination, designation, grant and renewal fees; cap of five applications in five years; each applicant must qualify",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/f14.html",
+          "part": "Rules relating to Fees Art. 14(1): reduction 30% of the relevant fee; Art. 14(3): several reductions calculated sequentially",
+          "page_updated": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2024/01/a8",
+          "part": "Notice of 25 January 2024 (OJ EPO 2024, A8), paras 6-11, 21-23, 27-28: micro-entities, fees concerned (para 11: filing, search, examination, designation and grant fees and the renewal fees for the European patent application), cap, sequential combination",
+          "page_updated": "2024-01-31"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_3_1.html",
+          "part": "Guidelines for Examination in the EPO (2026), A-X, 9.3.1: microenterprise = fewer than 10 persons and annual turnover and/or balance sheet total not above EUR 2 million (Recommendation 2003/361/EC)",
+          "page_updated": "2026-03-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "assumptions": [
+    "Two routes: Euro-PCT regional phase (Rule 159(1) EPC) fees due at entry, 31 months from priority; direct European application fees due at filing (Rule 38, Rule 45), designation and examination fees six months after publication of the search report; fee for grant on both routes.",
+    "Filing fee: online amount (Form 1001 or Form 1200 filed online); the paper amount (EUR 285) is not used: the filing format chosen describes the international application, not the European filing.",
+    "Page count = pages counted for the additional page fee (Guidelines A-III, 13.2): EP-direct description, claims, drawings and one abstract page in the filing language; Euro-PCT the international application as published with Art. 19/34 PCT amendments and one page for bibliographic data and abstract; request forms and standard sequence listings excluded.",
+    "Supplementary European search: dispensed when the EPO was ISA or SISA (CA/D 11/09); reduced by EUR 1 365 to EUR 230 when the search was by AT, ES, FI, SE, TR, XN or XV (CA/D 9/25 Art. 3), only for international applications filed up to 31 March 2028: the calculator cannot check the filing date limit.",
+    "Examination fee Euro-PCT: EUR 2 240 when no supplementary European search report is drawn up (EPO was ISA or SISA), else EUR 2 010; 75% reduction (RFees Art. 14(2)) when chapter2 and the EPO was IPEA; reduction for an IPER covering only parts of the application (Art. 34(3)(c) PCT) not modelled.",
+    "Direct route: designation and examination fees due 24 months from priority (publication at 18 months, Art. 93(1); six months after the Bulletin mentions the search report, Rules 39(1), 70(1)), assuming the search report is published with the application.",
+    "Claims fees at grant (Rule 71(4)): none modelled; the claim count at grant is assumed equal to the count paid at filing or entry.",
+    "Additional fee for pages at grant: none; the current Rules relating to Fees Art. 2(1) item 7 is a flat fee (page-based grant fee only for applications filed before 1 April 2009).",
+    "Micro-entity reduction (Rule 7a(3)): applied as 30% after the language reduction; not applied to claims fees (not listed in Rule 7a(3)); each applicant must qualify and have fewer than five European or Euro-PCT applications in five years.",
+    "The micro-entity offset is limited to the examination fee left after other reductions; any rest is not set against other fees (Guidelines A-X 9.5.2).",
+    "The micro-entity offset is not applied when the EPO's 75% reduction of the international search fee may apply, and is priced on the international filing date (when the search fee is paid): no offset when no amount is recorded for that date.",
+    "Refunds and payment in another currency are not modelled; the offset is 30% of the EPO search fee in EUR.",
+    "30% reduction under the language arrangements (Rule 7a(1)-(2) EPC, RFees Art. 14(1)): filing fee and additional page fee on the direct route (the Euro-PCT filing fee is not reduced, Guidelines A-X 9.3.1), examination fee on both routes, applied before the micro-entity reduction (sequential, RFees Art. 14(3)); no five-application cap.",
+    "30% reduction under the language arrangements: the request for examination is assumed filed in the filing language (Euro-PCT: the language of the international application).",
+    "30% reduction under the language arrangements: States covered BE, BG, CH, CY, CZ, DK, EE, ES, FI, GR, HR, HU, IE, IT, LT, LV, MT, NL, PL, PT, RO, SE, SI, SK, each with its official EU languages other than English, French or German (EU country profiles), and Italian for Switzerland. Not applied: other EPC States (AL, IS, ME, MK, NO, RS, SM, TR) other official languages (Turkish in Cyprus), and regional or minority languages (e.g. Catalan, Basque, Galician, Luxembourgish, Romansh), not sourced.",
+    "30% reduction under the language arrangements: every applicant must be an eligible entity and have the State and language link; the law needs the link from one applicant only (Guidelines A-X 9.3.1), so a group with a co-applicant from elsewhere may pay less than shown.",
+    "Rounding: amounts in whole euros; reduced amounts kept to the cent (EUR 0.01), half up; no rounding rule stated in the Rules relating to Fees.",
+    "Amounts valid from 2026-04-01 = CA/D 9/25 (OJ EPO 2026, A2), applying to payments on or after 1 April 2026; no later change announced in the sources fetched on 2026-12-11.",
+    "not included: further processing, re-establishment of rights, appeal, opposition, divisional application fees, sequence listing late-furnishing fee, late-payment surcharges.",
+    "Attorney fees and translations are not included.",
+    "Grant is budgeted 25 months after the request for examination (the EPO's mean examination duration, 24.9 months for patents granted in 2024). You can change this under the office's assumptions.",
+    "When the international search was not made by the EPO, a supplementary European search is made, and grant may come later than budgeted.",
+    "Renewal fees (Art. 86 EPC) for the 3rd to the 20th year: due on the last day of the month containing the anniversary of the filing date (Rule 51(1)); Euro-PCT: the international filing date, and a third-year fee that falls due before entry is paid at entry (Rule 159(1)(g)). Paid to the EPO up to and including the year in which the mention of grant is published (Art. 86(2)): the calculator takes the budgeted grant date as that publication date and counts a year as the EPO's when it starts on or before it; the real last year depends on the publication date.",
+    "Renewal fees after grant are paid to the national offices or, with unitary effect, to the EPO for the Unitary Patent: other offices' records.",
+    "not included: additional fee for late payment of a renewal fee (Rule 51(2)); renewal fees for a divisional application (Rule 51(3)).",
+    "Micro-entity reduction applies to renewal fees for the European patent application (Rule 7a(3)(f) EPC; OJ EPO 2024, A8 para 11).",
+    "Extension and validation fees: one fee per chosen state, due with the designation fee (Guidelines A-III, 12.2); amounts fixed by each agreement's decision. States in force on 2026-12-11: extension Bosnia and Herzegovina (BA); validation Morocco (MA), Tunisia (TN), Cambodia (KH), Georgia (GE), Lao People's Democratic Republic (LA). No reduction stated in the sources (not in Rule 7a(3)); the 50% surcharge for payment in the grace period is not included.",
+    "No longer extension or validation states: Montenegro (EPC Contracting State from 1 October 2022) and the Republic of Moldova (from 1 June 2026); both only for applications filed before those dates. Moldova's validation fee is held (the calculator cannot check the filing date); Montenegro is not listed. Costa Rica and Angola have signed validation agreements not yet in force."
+  ]
+}

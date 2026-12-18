@@ -1,0 +1,573 @@
+[
+  {
+    "id": "UP-1",
+    "title": "Direct European filing, German company, 20 years, unitary effect requested",
+    "scenario": {
+      "id": "up-1",
+      "label": "Direct EP 20 years + UP",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": true,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_6",
+          "amount": 475,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_7",
+          "amount": 630,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_8",
+          "amount": 815,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_9",
+          "amount": 990,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_10",
+          "amount": 1175,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_11",
+          "amount": 1460,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_12",
+          "amount": 1775,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_13",
+          "amount": 2105,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_14",
+          "amount": 2455,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_15",
+          "amount": 2830,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_16",
+          "amount": 3240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_17",
+          "amount": 3640,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_18",
+          "amount": 4055,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_19",
+          "amount": 4455,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_20",
+          "amount": 4855,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 43210
+      }
+    },
+    "worked": "EPO lines: copied unchanged from data/examples/EP.json EP-9 (verified; filing 2026-06-01, grant 2030-07-01, EPO renewals years 3-5; EUR 8255). UP renewal dates: Rules relating to Unitary Patent Protection (UPR) Rule 13(1) (https://www.epo.org/en/legal/up-upc/2022/upr_13.html): UP renewal fees are paid to the EPO and are due for the years following the year in which the mention of grant is published; Rule 13(2): due on the last day of the month containing the anniversary of the filing date. Filing 2026-06-01 (direct route: filing = priority), grant (mention published) 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose renewal (5th year, due 2030-06-30) is the EPO's under EPC Art. 86(2) (copied EPO line renewal_5). First UP renewal = year 6, starting 2031-06-01, due 2031-06-30; year N due on 30 June of 2026 + N - 1 (year 10: 2035-06-30; year 20: 2045-06-30). Rule 13(5) (fee falling due between mention of grant and the Rule 7(1) registration notice is due on the notice date) does not bite: the first UP due date is about 11 months after grant. Window: dues before filing + 20 years = 2046-06-01 kept: years 6 to 20 (year 20 due 2045-06-30). UP renewal amounts: Rules relating to Fees for Unitary Patent Protection (RFeesUPP, SC/D 2/15, version applicable from 1 June 2023), Art. 2(1), https://www.epo.org/en/legal/official-journal/2022/04/a42.html : 6th 475, 7th 630, 8th 815, 9th 990, 10th 1 175, 11th 1 460, 12th 1 775, 13th 2 105, 14th 2 455, 15th 2 830, 16th 3 240, 17th 3 640, 18th 4 055, 19th 4 455, 20th 4 855 EUR; same amounts on the EPO page 'Cost of a Unitary Patent' (https://www.epo.org/en/applying/european/unitary/unitary-patent/cost, table 'Unitary Patent' column, page based on national fees as of 1 April 2026). The fee decisions list (https://www.epo.org/en/applying/fees/unitary-patent-fees/decisions) shows no Select Committee change to Art. 2 since SC/D 2/15: today's amounts used for every future due date. Arithmetic: years 6-10 = 475+630+815+990+1175 = 4085; years 11-15 = 1460+1775+2105+2455+2830 = 10625; years 16-20 = 3240+3640+4055+4455+4855 = 20245; UP total 34955 (check: Art. 2 sum of years 2-20 = 35555 minus years 2-5 = 35+105+145+315 = 600 -> 34955). Language en: no translation compensation (UPR Rule 8(1)). Total EUR 8255 + 34955 = 43210.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "UP-2",
+    "title": "Direct European filing, German company, 10 years, unitary effect requested",
+    "scenario": {
+      "id": "up-2",
+      "label": "Direct EP 10 years + UP",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": true,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_6",
+          "amount": 475,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_7",
+          "amount": 630,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_8",
+          "amount": 815,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_9",
+          "amount": 990,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_10",
+          "amount": 1175,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 13875
+      }
+    },
+    "worked": "EPO lines: copied unchanged from data/examples/EP.json EP-7 (verified; EUR 9790). UP renewal dates: Rules relating to Unitary Patent Protection (UPR) Rule 13(1) (https://www.epo.org/en/legal/up-upc/2022/upr_13.html): UP renewal fees are paid to the EPO and are due for the years following the year in which the mention of grant is published; Rule 13(2): due on the last day of the month containing the anniversary of the filing date. Filing 2026-06-01 (direct route: filing = priority), grant (mention published) 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose renewal (5th year, due 2030-06-30) is the EPO's under EPC Art. 86(2) (copied EPO line renewal_5). First UP renewal = year 6, starting 2031-06-01, due 2031-06-30; year N due on 30 June of 2026 + N - 1 (year 10: 2035-06-30; year 20: 2045-06-30). Rule 13(5) (fee falling due between mention of grant and the Rule 7(1) registration notice is due on the notice date) does not bite: the first UP due date is about 11 months after grant. Window: dues before filing + 10 years = 2036-06-01 kept: years 6 to 10 (year 10 due 2035-06-30; year 11 due 2036-06-30 dropped). UP renewal amounts: Rules relating to Fees for Unitary Patent Protection (RFeesUPP, SC/D 2/15, version applicable from 1 June 2023), Art. 2(1), https://www.epo.org/en/legal/official-journal/2022/04/a42.html : 6th 475, 7th 630, 8th 815, 9th 990, 10th 1 175, 11th 1 460, 12th 1 775, 13th 2 105, 14th 2 455, 15th 2 830, 16th 3 240, 17th 3 640, 18th 4 055, 19th 4 455, 20th 4 855 EUR; same amounts on the EPO page 'Cost of a Unitary Patent' (https://www.epo.org/en/applying/european/unitary/unitary-patent/cost, table 'Unitary Patent' column, page based on national fees as of 1 April 2026). The fee decisions list (https://www.epo.org/en/applying/fees/unitary-patent-fees/decisions) shows no Select Committee change to Art. 2 since SC/D 2/15: today's amounts used for every future due date. Arithmetic: 475+630+815+990+1175 = 4085. Language en: no translation compensation. Total EUR 9790 + 4085 = 13875.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "UP-3",
+    "title": "Direct European filing in Italian, Italian natural person, 10 years, unitary effect, translation compensation granted",
+    "scenario": {
+      "id": "up-3",
+      "label": "Direct EP 10 years + UP, Italian inventor, filed in Italian",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "it",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IT inventor",
+          "kind": "natural_person",
+          "nationality": "IT",
+          "residence": "IT",
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": true,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 94.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 59.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1407,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_6",
+          "amount": 475,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_7",
+          "amount": 630,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_8",
+          "amount": 815,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_9",
+          "amount": 990,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_10",
+          "amount": 1175,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "translation_compensation",
+          "amount": -500,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 12706
+      }
+    },
+    "worked": "EPO lines: EP-7's lines and dates (data/examples/EP.json, verified) with the EPC language reduction, which this applicant earns. EPC Rule 6(3)-(4),(7) (https://www.epo.org/en/legal/epc/2020/r6.html): a person under Art. 14(4) EPC (residence in a Contracting State with an official language other than EN/FR/DE; Italy) filing the application or the examination request in that language gets a reduced filing fee and examination fee, if a natural person (Rule 6(4)(b)). Rules relating to Fees Art. 14(1) (https://www.epo.org/en/legal/epc/2020/f14.html): 30% of the filing fee or examination fee. Filing fee 135 x 0.70 = 94.50; examination fee 2010 x 0.70 = 1407 (amounts OJ EPO 2026 A2, https://www.epo.org/en/legal/official-journal/2026/01/a2.html, Art. 2(1) items 1 and 6). Micro-entity reduction (EPC Rule 7a, https://www.epo.org/en/legal/epc/2020/r7a.html) not available: Rule 7a(4) excludes a person who filed five or more European or Euro-PCT applications in the five preceding years; prior_filings_ep_5y = 20 set to keep this example on the UP lines. Additional page fee: part of the filing fee, reduced too (Guidelines A-X 9.3.2, https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_3_2.html): 85 x 0.70 = 59.50. Other EPO lines unchanged: search 1595, designation 720, claims 1450, renewals 725/885/1050, grant 1135. EPO subtotal 9790 - 40.50 - 25.50 - 603 = 9121. UP renewal dates: Rules relating to Unitary Patent Protection (UPR) Rule 13(1) (https://www.epo.org/en/legal/up-upc/2022/upr_13.html): UP renewal fees are paid to the EPO and are due for the years following the year in which the mention of grant is published; Rule 13(2): due on the last day of the month containing the anniversary of the filing date. Filing 2026-06-01 (direct route: filing = priority), grant (mention published) 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose renewal (5th year, due 2030-06-30) is the EPO's under EPC Art. 86(2) (copied EPO line renewal_5). First UP renewal = year 6, starting 2031-06-01, due 2031-06-30; year N due on 30 June of 2026 + N - 1 (year 10: 2035-06-30; year 20: 2045-06-30). Rule 13(5) (fee falling due between mention of grant and the Rule 7(1) registration notice is due on the notice date) does not bite: the first UP due date is about 11 months after grant. Window as UP-2: years 6 to 10. UP renewal amounts: Rules relating to Fees for Unitary Patent Protection (RFeesUPP, SC/D 2/15, version applicable from 1 June 2023), Art. 2(1), https://www.epo.org/en/legal/official-journal/2022/04/a42.html : 6th 475, 7th 630, 8th 815, 9th 990, 10th 1 175, 11th 1 460, 12th 1 775, 13th 2 105, 14th 2 455, 15th 2 830, 16th 3 240, 17th 3 640, 18th 4 055, 19th 4 455, 20th 4 855 EUR; same amounts on the EPO page 'Cost of a Unitary Patent' (https://www.epo.org/en/applying/european/unitary/unitary-patent/cost, table 'Unitary Patent' column, page based on national fees as of 1 April 2026). The fee decisions list (https://www.epo.org/en/applying/fees/unitary-patent-fees/decisions) shows no Select Committee change to Art. 2 since SC/D 2/15: today's amounts used for every future due date. UP renewals 4085. Translation compensation: UPR Rule 8(1) (https://www.epo.org/en/legal/up-upc/2022/upr_8.html): proprietors of a European patent with unitary effect whose application was filed in an official EU language other than English, French or German, with residence or principal place of business in an EU member state, and in a Rule 8(2) category: (a) SMEs per Commission Recommendation 2003/361/EC, (b) natural persons, (c) non-profit organisations, universities, public research organisations; Rule 8(3): with several proprietors each must qualify. Amount: RFeesUPP Art. 4(1) lump sum EUR 500 (https://www.epo.org/en/legal/official-journal/2022/04/a42.html; UPR Rule 11, https://www.epo.org/en/legal/up-upc/2022/upr_11.html). Date: the law sets no payment date. The request is filed together with the request for unitary effect (UPR Rule 9(1), https://www.epo.org/en/legal/up-upc/2022/upr_9.html), which is due no later than one month after publication of the mention of grant (UPR Rule 6(1), https://www.epo.org/en/legal/up-upc/2022/upr_6.html); it can be granted only once unitary effect is registered (UPR Rule 10(1), https://www.epo.org/en/legal/up-upc/2022/upr_10.html; UP Guidelines 2026 section 4.3.1, https://www.epo.org/en/legal/guidelines-up/2026/section_4_3_1 : paid as a lump sum into the deposit account named on the request, handled as a refund). Calculator dates it at grant + 1 month = 2030-08-01 (the latest filing date of the request), priced at the amount in force then (EUR 500). Here: filed in Italian (official EU language), natural person (Rule 8(2)(b)), residence Italy (EU member state), single proprietor: granted, credit -500. Total EUR 9121 + 4085 - 500 = 12706.",
+    "author": "independent",
+    "checked_on": "2026-12-16"
+  },
+  {
+    "id": "UP-4",
+    "title": "Direct European filing in Italian, large Italian company, 10 years, unitary effect, translation compensation refused",
+    "scenario": {
+      "id": "up-4",
+      "label": "Direct EP 10 years + UP, large Italian company, filed in Italian",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "it",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IT company",
+          "kind": "company",
+          "nationality": "IT",
+          "residence": "IT",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": true,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_6",
+          "amount": 475,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_7",
+          "amount": 630,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_8",
+          "amount": 815,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_9",
+          "amount": 990,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_10",
+          "amount": 1175,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "translation_compensation",
+          "amount": 0,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 13875
+      }
+    },
+    "worked": "EPO lines: copied unchanged from data/examples/EP.json EP-7 (verified; EUR 9790): the EPC language reduction (Rule 6(4) EPC, https://www.epo.org/en/legal/epc/2020/r6.html) is only for SMEs, natural persons, non-profits, universities and public research organisations, and the micro-entity reduction (Rule 7a EPC) is excluded by 20 prior filings; a company with 1000 employees is no SME. UP renewal dates: Rules relating to Unitary Patent Protection (UPR) Rule 13(1) (https://www.epo.org/en/legal/up-upc/2022/upr_13.html): UP renewal fees are paid to the EPO and are due for the years following the year in which the mention of grant is published; Rule 13(2): due on the last day of the month containing the anniversary of the filing date. Filing 2026-06-01 (direct route: filing = priority), grant (mention published) 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose renewal (5th year, due 2030-06-30) is the EPO's under EPC Art. 86(2) (copied EPO line renewal_5). First UP renewal = year 6, starting 2031-06-01, due 2031-06-30; year N due on 30 June of 2026 + N - 1 (year 10: 2035-06-30; year 20: 2045-06-30). Rule 13(5) (fee falling due between mention of grant and the Rule 7(1) registration notice is due on the notice date) does not bite: the first UP due date is about 11 months after grant. Window as UP-2: years 6 to 10. UP renewal amounts: Rules relating to Fees for Unitary Patent Protection (RFeesUPP, SC/D 2/15, version applicable from 1 June 2023), Art. 2(1), https://www.epo.org/en/legal/official-journal/2022/04/a42.html : 6th 475, 7th 630, 8th 815, 9th 990, 10th 1 175, 11th 1 460, 12th 1 775, 13th 2 105, 14th 2 455, 15th 2 830, 16th 3 240, 17th 3 640, 18th 4 055, 19th 4 455, 20th 4 855 EUR; same amounts on the EPO page 'Cost of a Unitary Patent' (https://www.epo.org/en/applying/european/unitary/unitary-patent/cost, table 'Unitary Patent' column, page based on national fees as of 1 April 2026). The fee decisions list (https://www.epo.org/en/applying/fees/unitary-patent-fees/decisions) shows no Select Committee change to Art. 2 since SC/D 2/15: today's amounts used for every future due date. UP renewals 4085. Translation compensation: UPR Rule 8(1) (https://www.epo.org/en/legal/up-upc/2022/upr_8.html): proprietors of a European patent with unitary effect whose application was filed in an official EU language other than English, French or German, with residence or principal place of business in an EU member state, and in a Rule 8(2) category: (a) SMEs per Commission Recommendation 2003/361/EC, (b) natural persons, (c) non-profit organisations, universities, public research organisations; Rule 8(3): with several proprietors each must qualify. Amount: RFeesUPP Art. 4(1) lump sum EUR 500 (https://www.epo.org/en/legal/official-journal/2022/04/a42.html; UPR Rule 11, https://www.epo.org/en/legal/up-upc/2022/upr_11.html). Date: the law sets no payment date. The request is filed together with the request for unitary effect (UPR Rule 9(1), https://www.epo.org/en/legal/up-upc/2022/upr_9.html), which is due no later than one month after publication of the mention of grant (UPR Rule 6(1), https://www.epo.org/en/legal/up-upc/2022/upr_6.html); it can be granted only once unitary effect is registered (UPR Rule 10(1), https://www.epo.org/en/legal/up-upc/2022/upr_10.html; UP Guidelines 2026 section 4.3.1, https://www.epo.org/en/legal/guidelines-up/2026/section_4_3_1 : paid as a lump sum into the deposit account named on the request, handled as a refund). Calculator dates it at grant + 1 month = 2030-08-01 (the latest filing date of the request), priced at the amount in force then (EUR 500). Here: filed in Italian, residence Italy, but a company with 1000 employees and turnover EUR 500 000 000 is not an SME under Recommendation 2003/361/EC (Annex Art. 2(1): fewer than 250 persons, turnover not above EUR 50 million or balance sheet not above EUR 43 million; referenced by UP Guidelines 2026 section 4.1.2, https://www.epo.org/en/legal/guidelines-up/2026/section_4_1_2, and OJ EPO 2024 A8) and in no other Rule 8(2) category: credit withheld, line amount 0. Total EUR 9790 + 4085 + 0 = 13875.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

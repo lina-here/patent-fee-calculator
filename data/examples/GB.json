@@ -1,0 +1,310 @@
+[
+  {
+    "id": "GB-1",
+    "title": "Direct European filing validated in the United Kingdom, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "gb-1",
+      "label": "Direct EP 20 years + validation GB",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "GB"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 120,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 230,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 250,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 290,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 340,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 400,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 480,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 560,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 620,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 690,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 760,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 810,
+          "currency": "GBP"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 8255,
+        "GBP": 6070
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-9 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first GB fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. United Kingdom: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, United Kingdom https://www.epo.org/en/legal/national-law/2026/iv/uk.html: 'No translation required under Art. 65(1) EPC', s. 77(6),(9) PA, r. 56(9),(10) PR). First renewal of a European patent (UK): Patents Rules 2007 r. 37(4) https://www.legislation.gov.uk/uksi/2007/3291/rule/37: grant mentioned in the Bulletin after the 4th anniversary -> first renewal date is the later of (A) the last day of the three months beginning immediately after the mention (2030-07-02 + 3 months -> 2030-10-01) and (B) the next anniversary of filing after the mention (2031-06-01); later = B, 2031-06-01, the 5th anniversary, which starts year 6; renewal period ends on the last day of that month: 2031-06-30. Later years: r. 38, renewal date = each anniversary, period ending on the last day of the anniversary month (EPO National law 2026, table VI.A, United Kingdom https://www.epo.org/en/legal/national-law/2026/via/uk.html item 2(a)): same as the calculator's month-end date. Amounts: Patents (Fees) Rules 2007 Sch. 2 Pt. 1 https://www.legislation.gov.uk/uksi/2007/3292/schedule/2, sums substituted from 2026-04-01 by S.I. 2026/183 Sch. 3 Pt. 1 Table 3; the table is keyed by 'Anniversary of date of filing', the fee paid at the (N-1)th anniversary being year N's: 5th anniversary (year 6) 120, 6th 150, 7th 170, 8th 200, 9th 230, 10th 250, 11th 290, 12th 340, 13th 400, 14th 480, 15th 560, 16th 620, 17th 690, 18th 760, 19th (year 20) 810 GBP; same per year on GOV.UK https://www.gov.uk/renew-patent ('6th GBP 120' ... '20th GBP 810'). EPO National law 2026 table VI.A UK still shows the pre-2026-04-01 amounts (6th 90 ... 20th 610): superseded. No later amounts published: 2026-04-01 rates used for every future due date.  Window: dues before filing 2026-06-01 + 20 years = 2046-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = GBP 120; year 7 due 2032-06-30 = GBP 150; year 8 due 2033-06-30 = GBP 170; year 9 due 2034-06-30 = GBP 200; year 10 due 2035-06-30 = GBP 230; year 11 due 2036-06-30 = GBP 250; year 12 due 2037-06-30 = GBP 290; year 13 due 2038-06-30 = GBP 340; year 14 due 2039-06-30 = GBP 400; year 15 due 2040-06-30 = GBP 480; year 16 due 2041-06-30 = GBP 560; year 17 due 2042-06-30 = GBP 620; year 18 due 2043-06-30 = GBP 690; year 19 due 2044-06-30 = GBP 760; year 20 due 2045-06-30 = GBP 810. Total: EUR 8255 (EPO lines, verified example EP-9); GBP 120 + 150 + 170 + 200 + 230 + 250 + 290 + 340 + 400 + 480 + 560 + 620 + 690 + 760 + 810 = 6070.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "GB-2",
+    "title": "Direct European filing validated in the United Kingdom, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "gb-2",
+      "label": "Direct EP 20 claims 40 pages + validation GB",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "GB"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 120,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "GBP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 230,
+          "currency": "GBP"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9790,
+        "GBP": 870
+      }
+    },
+    "worked": "EPO lines copied unchanged from verified example EP-7 (same scenario facts; data/examples/EP.json): filing 2026-06-01 (direct first filing), grant 2030-07-01, EPO renewals years 3-5; grant falls in year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2) https://www.epo.org/en/legal/epc/2020/a86.html). National renewals: EPC Art. 141(1) https://www.epo.org/en/legal/epc/2020/a141.html 'Renewal fees for a European patent may only be imposed for the years which follow that referred to in Article 86, paragraph 2' -> first GB fee = year 6 (starts 2031-06-01, 5th anniversary). Art. 141(2): fees falling due within two months of the mention of grant may be paid in that period: year 6 due 2031-06-30 is 12 months after grant, not affected. United Kingdom: no translation and no validation fee (EPO National law relating to the EPC 2026, table IV, United Kingdom https://www.epo.org/en/legal/national-law/2026/iv/uk.html: 'No translation required under Art. 65(1) EPC', s. 77(6),(9) PA, r. 56(9),(10) PR). First renewal of a European patent (UK): Patents Rules 2007 r. 37(4) https://www.legislation.gov.uk/uksi/2007/3291/rule/37: grant mentioned in the Bulletin after the 4th anniversary -> first renewal date is the later of (A) the last day of the three months beginning immediately after the mention (2030-07-02 + 3 months -> 2030-10-01) and (B) the next anniversary of filing after the mention (2031-06-01); later = B, 2031-06-01, the 5th anniversary, which starts year 6; renewal period ends on the last day of that month: 2031-06-30. Later years: r. 38, renewal date = each anniversary, period ending on the last day of the anniversary month (EPO National law 2026, table VI.A, United Kingdom https://www.epo.org/en/legal/national-law/2026/via/uk.html item 2(a)): same as the calculator's month-end date. Amounts: Patents (Fees) Rules 2007 Sch. 2 Pt. 1 https://www.legislation.gov.uk/uksi/2007/3292/schedule/2, sums substituted from 2026-04-01 by S.I. 2026/183 Sch. 3 Pt. 1 Table 3; the table is keyed by 'Anniversary of date of filing', the fee paid at the (N-1)th anniversary being year N's: 5th anniversary (year 6) 120, 6th 150, 7th 170, 8th 200, 9th 230, 10th 250, 11th 290, 12th 340, 13th 400, 14th 480, 15th 560, 16th 620, 17th 690, 18th 760, 19th (year 20) 810 GBP; same per year on GOV.UK https://www.gov.uk/renew-patent ('6th GBP 120' ... '20th GBP 810'). EPO National law 2026 table VI.A UK still shows the pre-2026-04-01 amounts (6th 90 ... 20th 610): superseded. No later amounts published: 2026-04-01 rates used for every future due date.  Window: dues before filing 2026-06-01 + 10 years = 2036-06-01 kept. Dates and amounts: year 6 due 2031-06-30 = GBP 120; year 7 due 2032-06-30 = GBP 150; year 8 due 2033-06-30 = GBP 170; year 9 due 2034-06-30 = GBP 200; year 10 due 2035-06-30 = GBP 230. Total: EUR 9790 (EPO lines, verified example EP-7); GBP 120 + 150 + 170 + 200 + 230 = 870.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

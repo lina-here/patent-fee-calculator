@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "watch page off the allowed hosts.",
+ "expect": "recheck/watch[0]: url 'https://www.not-allowed.test/fees' not https on an allowed host",
+ "patch": [
+  {
+   "op": "set",
+   "file": "recheck.json",
+   "path": "watch.0.url",
+   "value": "https://www.not-allowed.test/fees"
+  }
+ ]
+}

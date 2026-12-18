@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "due.day outside same|month_end.",
+ "expect": "day 'end' not in",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.2.due.day",
+   "value": "end"
+  }
+ ]
+}

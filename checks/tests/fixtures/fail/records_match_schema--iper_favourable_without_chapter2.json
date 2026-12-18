@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "iper_favourable only with a Chapter II demand.",
+ "expect": "iper_favourable only with chapter2",
+ "patch": [
+  {
+   "op": "set",
+   "file": "examples/XA.json",
+   "path": "0.scenario.iper_favourable",
+   "value": true
+  }
+ ]
+}

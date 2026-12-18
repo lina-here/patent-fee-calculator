@@ -1,0 +1,206 @@
+[
+  {
+    "id": "ISA-EP-1",
+    "title": "RO/US with ISA EP, XML, 30 sheets, US large company",
+    "scenario": {
+      "id": "isa-ep-1",
+      "label": "RO/US with ISA EP, XML, 30 sheets, US large company",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/US: Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from December 3, 2026) part 'Fees payable to the RO': transmittal fee 285 USD (small entity 114, micro entity 57); international filing fee 1,667 USD; fee per sheet over 30 19 USD; reduction 'Electronic filing (Patent Center with ePCT.zip file)' 251 USD (the larger of the two RO/US e-filing reductions; RO/US offers no item 4(c) reduction, so an XML filing is taken as the ePCT .zip filing). USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1601 transmittal fee 285.00 / 114.00 / 57.00; USPTO fee schedule (same URL), table 'PCT fees to foreign offices': fee 1710 'International filing fee (first 30 pages - filed electronically with ePCT .zip file)' 1,416.00. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row US agrees (285, 1,667, 19, 125, 251). 30 sheets: no sheet fee. International filing fee 1,667 - 251 = 1,416 USD. Annex C(US) lists EP as competent ISA. ISA/EP from RO/US: Annex D(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C part 'Search fee (PCT Rule 16)': 1,885 EUR, 2,237 USD; USPTO fee schedule (same URL), table 'PCT fees to foreign offices': fee 1704 International search (EPO) 2,237.00; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row EP: '(From 1.1.2027: ... USD 2,110)'. Search fee due 2027-07-01, after 1.1.2027: 2,110 USD. Total 285 + 1,416 + 2,110 = 3,811 USD (compare ISA-KR-1, same RO, ISA KR).",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "ISA-EP-2",
+    "title": "RO/EP, ISA EP, XML, 30 sheets, German company",
+    "scenario": {
+      "id": "isa-ep-2",
+      "label": "RO/EP, ISA EP, XML, 30 sheets, German company",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 3151
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/EP: Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from December 1, 2026) part 'Fees payable to the RO': transmittal fee 160 EUR; international filing fee 1,428 EUR; fee per sheet over 30 16 EUR; e-filing reduction with request, description, claims and abstract in character coded format 322 EUR. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row EP agrees (160, 1,428, 16, 107/215/322). 30 sheets: no sheet fee. International filing fee 1,428 - 322 = 1,106 EUR. ISA/EP: Annex C(EP) competent ISA EP; Annex D(EP) part 'Search fee (PCT Rule 16)': 1,885 EUR; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row EP: EUR 1,885, no EUR change announced. Total 160 + 1,106 + 1,885 = 3,151 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "ISA-EP-3",
+    "title": "RO/IB, ISA EP, Moroccan company: EPO 75% search fee reduction (validation state)",
+    "scenario": {
+      "id": "isa-ep-3",
+      "label": "RO/IB, ISA EP, Moroccan company: EPO 75% search fee reductio",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MA company",
+          "kind": "company",
+          "nationality": "MA",
+          "residence": "MA",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 433.5,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1563.5
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/IB: PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row IB: transmittal fee CHF 100 (footnote 14), international filing fee CHF 1,330; page 1: e-filing reductions CHF 100, 200 or 300 under Schedule of Fees item 4(a), (b), (c); XML filing = item 4(c) CHF 300. 30 sheets: no sheet fee. International filing fee 1,330 - 300 = 1,030 CHF; transmittal fee 100 CHF (no 90% exemption: a company from Morocco is not in part 2 of WIPO list https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf (applicable on or after 7 January 2025)). ISA/EP: competent at RO/IB for a Moroccan applicant because Annex D(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C lists MA among the receiving Offices it serves (Fee Tables footnote 15: RO/IB uses the ISAs competent for the applicant's State). Annex D(EP) part 'Search fee (PCT Rule 16)': 1,734 CHF; 'also reduced by 75% where the applicant ... is a natural or legal person who ... is a national of and resident in a state in which a validation agreement with the European Patent Organisation is in force'. EPO list https://link.epo.org/web/low_income_states_en.pdf ('75% reduction of PCT fees due to the EPO (as of 1 July 2026)') part II: validation states as of 1.6.2026 include Morocco. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row EP: CHF 1,734, no CHF change announced; footnote 33. Arithmetic: 1,734 x 25% = 433.50 CHF (exact, no rounding). Total 100 + 1,030 + 433.50 = 1,563.50 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

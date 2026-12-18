@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "include_renewals is true or false.",
+ "expect": "include_renewals true or false",
+ "patch": [
+  {
+   "op": "set",
+   "file": "examples/XA.json",
+   "path": "0.scenario.include_renewals",
+   "value": "no"
+  }
+ ]
+}

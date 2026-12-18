@@ -1,0 +1,68 @@
+name: Exchange rates refresh
+on:
+  schedule:
+    - cron: "0 7 1 * *"  # 07:00 UTC on the 1st of each month
+  workflow_dispatch:
+
+# Fetches the ECB reference rates (scripts/fetch_rates.py) and, when data/rates.json changed, opens a pull request from
+# branch rates/<rate date>. The site reads rates at run time from site/data/rates.json (site/src/engine/load.ts), so
+# the data copy is refreshed and no npm build is needed. Branch and commits are made through the GitHub API (no git
+# credentials on the runner). Needs repo setting Actions > General > "Allow GitHub Actions to create and approve pull
+# requests". Pull requests opened with the job token start no CI: close and reopen one to run CI.
+# Actions pinned to full commit SHAs (checks/tests/test_repo.py).
+permissions: {}
+
+concurrency:
+  group: rates
+  cancel-in-progress: false
+
+jobs:
+  rates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write       # create the rates branch and its commits
+      pull-requests: write  # open the pull request
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.10"
+      - run: python scripts/fetch_rates.py
+      - run: python scripts/copy_data.py
+      - name: Open a pull request when the rates changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          BASE: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/rates.json; then
+            echo "Rates unchanged: no pull request."
+            exit 0
+          fi
+          rate_date=$(python -c 'import json; print(json.load(open("data/rates.json"))["date"])')
+          branch="rates/$rate_date"
+          existing=$(gh pr list --head "$branch" --state all --json number --jq '.[0].number // empty')
+          if [ -n "$existing" ]; then
+            echo "Pull request #$existing exists for $branch."
+            exit 0
+          fi
+          # branch left by a run whose pull request failed (e.g. the setting was off): reuse it, then open the PR
+          if ! gh api "repos/$GH_REPO/branches/$branch" --silent 2>/dev/null; then
+            base_sha=$(gh api "repos/$GH_REPO/git/ref/heads/$BASE" --jq .object.sha)
+            gh api "repos/$GH_REPO/git/refs" -f ref="refs/heads/$branch" -f sha="$base_sha" --silent
+          fi
+          for path in data/rates.json site/data/rates.json; do
+            file_sha=$(gh api "repos/$GH_REPO/contents/$path?ref=$branch" --jq .sha)
+            if [ "$file_sha" = "$(git hash-object "$path")" ]; then
+              continue  # already on the branch
+            fi
+            gh api --method PUT "repos/$GH_REPO/contents/$path" --silent \
+              -f message="data: ECB exchange rates of $rate_date" -f branch="$branch" -f sha="$file_sha" \
+              -f content="$(base64 -w0 "$path")"
+          done
+          gh pr create --base "$BASE" --head "$branch" --title "Exchange rates of $rate_date" \
+            --body "ECB euro reference rates of $rate_date (scripts/fetch_rates.py), copied to site/data. Close and reopen this pull request to run CI."

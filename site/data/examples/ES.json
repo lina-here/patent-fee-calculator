@@ -1,0 +1,328 @@
+[
+  {
+    "id": "ES-1",
+    "title": "Direct European filing validated in Spain, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "es-1",
+      "label": "Direct EP 20 years + ES",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "ES"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation",
+          "amount": 278.28,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation_pages",
+          "amount": 89.52,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 66.41,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 109.63,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 136.47,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 171.26,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 220.4,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 276.27,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 324.37,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 372.39,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 420.86,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 449.45,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 468.07,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 499.85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 499.85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 499.85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 499.85,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 13637.78
+      }
+    },
+    "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, which falls in renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2)) and the EPO lines are those of EP-9 unchanged (see EP-9 worked). National renewals start with year 6 (starts 2031-06-01). Translation publication fee (Art. 155 Ley 24/2015; [A],[C],[D]): due when the translation is filed, at the latest 3 months after the EPB mention of grant = 2030-10-01. The fee counts pages of the published Spanish translation (fascículo): base covers up to 22 pages, each page from the 23rd costs extra; the calculator counts pages_total of the application = 30. Pages over 22 = 30 - 22 = 8. Electronic filing (scenario filing_format xml; electronic amounts used): 278.28 + 8 x 11.19 = 278.28 + 89.52 = 367.8 EUR (paper would be 327.38 + 8 x 13.16 = 432.66). Optional claims publication (provisional protection, ET01/ET02) not included: not required for validation. Renewal due dates: Art. 184(2) Ley 24/2015 = last day of the month of the anniversary of the filing date, paid in advance for the year it starts; EPO VI.A ES confirms (no later national date for the first fee; Art. 141(2) EPC grace for fees falling due within 2 months of the grant mention does not apply: year 6 falls due 2031-06-30, 11 months after grant). Year N due 30 June of 2026+N-1: year 6 2031-06-30 ... Window: dues before 2026-06-01 + 20 years = 2046-06-01 kept: year 20 due 2045-06-30 kept; year 20 is the last year of the patent term. National renewals ([B],[D]; amounts in force today used for every future due date, no later amounts published): year 6 2031-06-30 66.41; year 7 2032-06-30 109.63; year 8 2033-06-30 136.47; year 9 2034-06-30 171.26; year 10 2035-06-30 220.4; year 11 2036-06-30 276.27; year 12 2037-06-30 324.37; year 13 2038-06-30 372.39; year 14 2039-06-30 420.86; year 15 2040-06-30 449.45; year 16 2041-06-30 468.07; year 17 2042-06-30 499.85; year 18 2043-06-30 499.85; year 19 2044-06-30 499.85; year 20 2045-06-30 499.85; sum = 5014.98. Total EUR = EPO lines of EP-9 8255 + translation 367.8 + national renewals 5014.98 = 13637.78. Large company: no reductions. Sources (fetched 2026-12-11): [A] OEPM fee table 'Patentes europeas. Publicación de la traducción en España', https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_PATENTES_EUROPEAS.pdf p.7: Publ. fascículo (protección definitiva) ET04 electronic 278,28 EUR + 11,19 EUR per additional page from page 23 (ET03 paper 327,38 + 13,16). [B] OEPM annuities table, https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_PATENTES_Y_MODELOS_DE_UTILIDAD.pdf p.6 'Anualidades de patentes y modelos de utilidad' (tables updated 1 April 2026), no electronic/paper split: IP06 66,41; IP07 109,63; IP08 136,47; IP09 171,26; IP10 220,40; IP11 276,27; IP12 324,37; IP13 372,39; IP14 420,86; IP15 449,45; IP16 468,07; IP17-IP20 499,85. [C] Ley 24/2015 de Patentes, https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328: Art. 155(1)-(3) translation into Spanish within 3 months of the EPB mention of grant, no effect in Spain without translation and publication fee; Art. 184(2) annuities paid in advance, devengo = last day of the month of the anniversary of the filing date; Anexo Tarifa cuarta 4.1 'Publicación de un fascículo (hasta 22 páginas)' 320,93 + 'Página adicional fascículo' 12,90 (base amounts, since updated: [A]). [D] EPO National law relating to the EPC (January 2026): IV Spain https://www.epo.org/en/legal/national-law/2026/iv/es.htm (not London Agreement; fee 327.38 + 13.16 per page of the translation in excess of 22 on paper, 278.28 + 11.19 electronic; due when filing the translation, Art. 155 NPL); VI.A Spain https://www.epo.org/en/legal/national-law/2026/via/es.htm (same annuity amounts as [B]; due date last day of the month in which the date of filing occurred; first fee see Art. 141(2) EPC).  Reconciled 2026-12-11: the translation publication fee is listed as two lines, the base fee (validation_translation) and the per-page part (validation_translation_pages); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "ES-2",
+    "title": "Direct European filing validated in Spain, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "es-2",
+      "label": "Direct EP 20 claims 40 pages + ES",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "ES"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation",
+          "amount": 278.28,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_translation_pages",
+          "amount": 201.42,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 66.41,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 109.63,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 136.47,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 171.26,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 220.4,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 10973.87
+      }
+    },
+    "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, which falls in renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2)) and the EPO lines are those of EP-7 unchanged (see EP-7 worked). National renewals start with year 6 (starts 2031-06-01). Translation publication fee (Art. 155 Ley 24/2015; [A],[C],[D]): due when the translation is filed, at the latest 3 months after the EPB mention of grant = 2030-10-01. The fee counts pages of the published Spanish translation (fascículo): base covers up to 22 pages, each page from the 23rd costs extra; the calculator counts pages_total of the application = 40. Pages over 22 = 40 - 22 = 18. Electronic filing (scenario filing_format xml; electronic amounts used): 278.28 + 18 x 11.19 = 278.28 + 201.42 = 479.7 EUR (paper would be 327.38 + 18 x 13.16 = 564.26). Optional claims publication (provisional protection, ET01/ET02) not included: not required for validation. Renewal due dates: Art. 184(2) Ley 24/2015 = last day of the month of the anniversary of the filing date, paid in advance for the year it starts; EPO VI.A ES confirms (no later national date for the first fee; Art. 141(2) EPC grace for fees falling due within 2 months of the grant mention does not apply: year 6 falls due 2031-06-30, 11 months after grant). Year N due 30 June of 2026+N-1: year 6 2031-06-30 ... Window: dues before 2026-06-01 + 10 years = 2036-06-01 kept: year 10 due 2035-06-30 kept, year 11 due 2036-06-30 dropped. National renewals ([B],[D]; amounts in force today used for every future due date, no later amounts published): year 6 2031-06-30 66.41; year 7 2032-06-30 109.63; year 8 2033-06-30 136.47; year 9 2034-06-30 171.26; year 10 2035-06-30 220.4; sum = 704.17. Total EUR = EPO lines of EP-7 9790 + translation 479.7 + national renewals 704.17 = 10973.87. Large company: no reductions. Sources (fetched 2026-12-11): [A] OEPM fee table 'Patentes europeas. Publicación de la traducción en España', https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_PATENTES_EUROPEAS.pdf p.7: Publ. fascículo (protección definitiva) ET04 electronic 278,28 EUR + 11,19 EUR per additional page from page 23 (ET03 paper 327,38 + 13,16). [B] OEPM annuities table, https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_PATENTES_Y_MODELOS_DE_UTILIDAD.pdf p.6 'Anualidades de patentes y modelos de utilidad' (tables updated 1 April 2026), no electronic/paper split: IP06 66,41; IP07 109,63; IP08 136,47; IP09 171,26; IP10 220,40; IP11 276,27; IP12 324,37; IP13 372,39; IP14 420,86; IP15 449,45; IP16 468,07; IP17-IP20 499,85. [C] Ley 24/2015 de Patentes, https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328: Art. 155(1)-(3) translation into Spanish within 3 months of the EPB mention of grant, no effect in Spain without translation and publication fee; Art. 184(2) annuities paid in advance, devengo = last day of the month of the anniversary of the filing date; Anexo Tarifa cuarta 4.1 'Publicación de un fascículo (hasta 22 páginas)' 320,93 + 'Página adicional fascículo' 12,90 (base amounts, since updated: [A]). [D] EPO National law relating to the EPC (January 2026): IV Spain https://www.epo.org/en/legal/national-law/2026/iv/es.htm (not London Agreement; fee 327.38 + 13.16 per page of the translation in excess of 22 on paper, 278.28 + 11.19 electronic; due when filing the translation, Art. 155 NPL); VI.A Spain https://www.epo.org/en/legal/national-law/2026/via/es.htm (same annuity amounts as [B]; due date last day of the month in which the date of filing occurred; first fee see Art. 141(2) EPC).  Reconciled 2026-12-11: the translation publication fee is listed as two lines, the base fee (validation_translation) and the per-page part (validation_translation_pages); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

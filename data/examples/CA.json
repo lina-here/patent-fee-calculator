@@ -1,0 +1,909 @@
+[
+  {
+    "id": "CA-1",
+    "title": "PCT national phase, RO/US, ISA US, large US company, 20 claims, 50 pages, 5 years",
+    "scenario": {
+      "id": "ca-1",
+      "label": "PCT national phase, RO/US, ISA US, large US company, 20 claims, 50 pages, 5 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 50,
+        "pages_description": 45,
+        "sheets": 50,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "include_renewals": true,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 380,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_basic_fee",
+          "amount": 605.18,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1210.36,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_2",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_3",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_4",
+          "amount": 136.3,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4481.0,
+        "CAD": 2224.44
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (1 priority claim), national entry 2028-12-01. CIPO fees: standard (1,000 employees). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. RO/US and ISA/US lines reused from verified ISA-US-1 (same RO, ISA, entity size; international filing 2027-06-01): transmittal 285, international filing fee 1416, search fee 2400 USD; intl_sheet_fee: (50-30) x 19 USD = 380 (USPTO fee schedule fee 1703, as in US-1); nat_basic_fee: national entry 2026-06-01 + 30 months = 2028-12-01, 2027 list 'Basic national fee' 605.18; exam_fee: request at the deadline 2027-06-01 + 48 months = 2031-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 1210.36 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 20 claims, none over 20; grant 2034-04-01 is not before the window end 2032-06-01: no final fee; application_maintenance_2: 2029-06-01, before grant, 136.3; application_maintenance_3: 2030-06-01, before grant, 136.3; application_maintenance_4: 2031-06-01, before grant, 136.3; window ends 2032-06-01 (start + 5 years): later anniversaries not listed. Totals: USD 4481.0, CAD 2224.44.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "CA-2",
+    "title": "PCT national phase, RO/US, ISA EP, large US company, 25 claims, 120 pages, 10 years",
+    "scenario": {
+      "id": "ca-2",
+      "label": "PCT national phase, RO/US, ISA EP, large US company, 25 claims, 120 pages, 10 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 120,
+        "pages_description": 115,
+        "sheets": 120,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 1710,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_basic_fee",
+          "amount": 605.18,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1210.36,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_excess_claims",
+          "amount": 599.7,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "final_fee",
+          "amount": 453.61,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "final_fee_pages",
+          "amount": 174.6,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_2",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_3",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_4",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_5",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_6",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_7",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_8",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_9",
+          "amount": 302.05,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 5521.0,
+        "CAD": 4962.6
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (1 priority claim), national entry 2028-12-01. CIPO fees: standard (1,000 employees). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. RO/US and ISA/EP lines reused from verified ISA-EP-1 (same RO, ISA, entity size; international filing 2027-06-01): transmittal 285, international filing fee 1416, search fee 2110 USD; intl_sheet_fee: (120-30) x 19 USD = 1710 (USPTO fee schedule fee 1703, as in US-1); nat_basic_fee: national entry 2026-06-01 + 30 months = 2028-12-01, 2027 list 'Basic national fee' 605.18; exam_fee: request at the deadline 2027-06-01 + 48 months = 2031-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 1210.36 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 25-20=5 claims x 119.94 = 599.7, with the request 2031-06-01; final_fee: grant = 2031-06-01 + 34 months = 2034-04-01, 2027 list 'Final fee, Basic Fee' 453.61; final_fee_pages: 120-100=20 pages x 8.73 = 174.6 at grant 2034-04-01; final fee claims over 20: none (all excess claims paid with the examination request); application_maintenance_2: 2029-06-01, before grant, 136.3; application_maintenance_3: 2030-06-01, before grant, 136.3; application_maintenance_4: 2031-06-01, before grant, 136.3; application_maintenance_5: 2032-06-01, before grant, 302.05; application_maintenance_6: 2033-06-01, before grant, 302.05; patent_maintenance_7: 2034-06-01, after grant, 302.05; patent_maintenance_8: 2035-06-01, after grant, 302.05; patent_maintenance_9: 2036-06-01, after grant, 302.05; window ends 2037-06-01 (start + 10 years): later anniversaries not listed. Totals: USD 5521.0, CAD 4962.6.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "CA-3",
+    "title": "PCT national phase, RO/US, ISA US, small company (5 employees), 22 claims, 20 years",
+    "scenario": {
+      "id": "ca-3",
+      "label": "PCT national phase, RO/US, ISA US, small company (5 employees), 22 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US small company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 5,
+          "gross_income_usd": 2000000,
+          "prior_us_applications": 10,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 22,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 114,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 960,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_basic_fee",
+          "amount": 245.34,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 490.68,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_excess_claims",
+          "amount": 119.94,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "final_fee",
+          "amount": 184.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_2",
+          "amount": 61.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_3",
+          "amount": 61.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_4",
+          "amount": 61.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_5",
+          "amount": 109.04,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_6",
+          "amount": 109.04,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_7",
+          "amount": 109.04,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_8",
+          "amount": 109.04,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_9",
+          "amount": 109.04,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_10",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_11",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_12",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_13",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_14",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_15",
+          "amount": 275.87,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_16",
+          "amount": 275.87,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_17",
+          "amount": 275.87,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_18",
+          "amount": 275.87,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_19",
+          "amount": 275.87,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2490.0,
+        "CAD": 3830.13
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (1 priority claim), national entry 2028-12-01. CIPO fees: small entity (5 employees, fewer than 100, not licensed to a large entity; no control by a large entity assumed). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. RO/US and ISA/US lines reused from verified ISA-US-2 (same RO, ISA, entity size; international filing 2027-06-01): transmittal 114, international filing fee 1416, search fee 960 USD; nat_basic_fee: national entry 2026-06-01 + 30 months = 2028-12-01, 2027 list 'Basic national fee' 245.34; exam_fee: request at the deadline 2027-06-01 + 48 months = 2031-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 490.68 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 22-20=2 claims x 59.97 = 119.94, with the request 2031-06-01; final_fee: grant = 2031-06-01 + 34 months = 2034-04-01, 2027 list 'Final fee, Basic Fee' 184.28; final fee claims over 20: none (all excess claims paid with the examination request); application_maintenance_2: 2029-06-01, before grant, 61.28; application_maintenance_3: 2030-06-01, before grant, 61.28; application_maintenance_4: 2031-06-01, before grant, 61.28; application_maintenance_5: 2032-06-01, before grant, 109.04; application_maintenance_6: 2033-06-01, before grant, 109.04; patent_maintenance_7: 2034-06-01, after grant, 109.04; patent_maintenance_8: 2035-06-01, after grant, 109.04; patent_maintenance_9: 2036-06-01, after grant, 109.04; patent_maintenance_10: 2037-06-01, after grant, 136.3; patent_maintenance_11: 2038-06-01, after grant, 136.3; patent_maintenance_12: 2039-06-01, after grant, 136.3; patent_maintenance_13: 2040-06-01, after grant, 136.3; patent_maintenance_14: 2041-06-01, after grant, 136.3; patent_maintenance_15: 2042-06-01, after grant, 275.87; patent_maintenance_16: 2043-06-01, after grant, 275.87; patent_maintenance_17: 2044-06-01, after grant, 275.87; patent_maintenance_18: 2045-06-01, after grant, 275.87; patent_maintenance_19: 2046-06-01, after grant, 275.87; window ends 2047-06-01 (start + 20 years): later anniversaries not listed. Totals: USD 2490.0, CAD 3830.13.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "CA-4",
+    "title": "PCT national phase, RO/US, ISA US, natural person, 20 claims, 8 years",
+    "scenario": {
+      "id": "ca-4",
+      "label": "PCT national phase, RO/US, ISA US, natural person, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US inventor",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "gross_income_usd": 500000,
+          "prior_us_applications": 10,
+          "licensed_to_large": false,
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 114,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 960,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_basic_fee",
+          "amount": 605.18,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1210.36,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "final_fee",
+          "amount": 453.61,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_2",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_3",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_4",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_5",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_6",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_7",
+          "amount": 302.05,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2490.0,
+        "CAD": 3584.2
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (1 priority claim), national entry 2028-12-01. CIPO fees: standard. A natural person is not named as eligible in the sources read (Rules: 'an entity that has fewer than 100 employees'; fees page: 'entities with fewer than 100 employees and universities'; MOPOP 10.02 could not be fetched), so standard fees are budgeted; see report. USPTO: natural person budgeted as small entity (37 CFR 1.27(a)(1)), not micro (10 earlier US applications). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. RO/US and ISA/US lines reused from verified ISA-US-2 (same RO, ISA, entity size; international filing 2027-06-01): transmittal 114, international filing fee 1416, search fee 960 USD; nat_basic_fee: national entry 2026-06-01 + 30 months = 2028-12-01, 2027 list 'Basic national fee' 605.18; exam_fee: request at the deadline 2027-06-01 + 48 months = 2031-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 1210.36 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 20 claims, none over 20; final_fee: grant = 2031-06-01 + 34 months = 2034-04-01, 2027 list 'Final fee, Basic Fee' 453.61; final fee claims over 20: none (all excess claims paid with the examination request); application_maintenance_2: 2029-06-01, before grant, 136.3; application_maintenance_3: 2030-06-01, before grant, 136.3; application_maintenance_4: 2031-06-01, before grant, 136.3; application_maintenance_5: 2032-06-01, before grant, 302.05; application_maintenance_6: 2033-06-01, before grant, 302.05; patent_maintenance_7: 2034-06-01, after grant, 302.05; window ends 2035-06-01 (start + 8 years): later anniversaries not listed. Totals: USD 2490.0, CAD 3584.2.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "CA-5",
+    "title": "Direct Canadian first filing, large Canadian company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ca-5",
+      "label": "Direct Canadian first filing, large Canadian company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "CA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Canadian large company",
+          "kind": "company",
+          "nationality": "CA",
+          "residence": "CA",
+          "employees": 1000,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "application_fee",
+          "amount": 595.06,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1210.36,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "final_fee",
+          "amount": 453.61,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_2",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_3",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_4",
+          "amount": 136.3,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_5",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_6",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_7",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_8",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_9",
+          "amount": 302.05,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_10",
+          "amount": 378.37,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_11",
+          "amount": 378.37,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_12",
+          "amount": 378.37,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_13",
+          "amount": 378.37,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_14",
+          "amount": 378.37,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_15",
+          "amount": 680.42,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_16",
+          "amount": 680.42,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_17",
+          "amount": 680.42,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_18",
+          "amount": 680.42,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "patent_maintenance_19",
+          "amount": 680.42,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "CAD": 9472.13
+      }
+    },
+    "worked": "Dates: direct first filing 2026-06-01 (no priority). CIPO fees: standard (1,000 employees). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. application_fee: due at filing 2026-06-01, 2026 list 'Application fee' 595.06; exam_fee: request at the deadline 2026-06-01 + 48 months = 2030-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 1210.36 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 15 claims, none over 20; final_fee: grant = 2030-06-01 + 34 months = 2033-04-01, 2027 list 'Final fee, Basic Fee' 453.61; final fee claims over 20: none (all excess claims paid with the examination request); application_maintenance_2: 2028-06-01, before grant, 136.3; application_maintenance_3: 2029-06-01, before grant, 136.3; application_maintenance_4: 2030-06-01, before grant, 136.3; application_maintenance_5: 2031-06-01, before grant, 302.05; application_maintenance_6: 2032-06-01, before grant, 302.05; patent_maintenance_7: 2033-06-01, after grant, 302.05; patent_maintenance_8: 2034-06-01, after grant, 302.05; patent_maintenance_9: 2035-06-01, after grant, 302.05; patent_maintenance_10: 2036-06-01, after grant, 378.37; patent_maintenance_11: 2037-06-01, after grant, 378.37; patent_maintenance_12: 2038-06-01, after grant, 378.37; patent_maintenance_13: 2039-06-01, after grant, 378.37; patent_maintenance_14: 2040-06-01, after grant, 378.37; patent_maintenance_15: 2041-06-01, after grant, 680.42; patent_maintenance_16: 2042-06-01, after grant, 680.42; patent_maintenance_17: 2043-06-01, after grant, 680.42; patent_maintenance_18: 2044-06-01, after grant, 680.42; patent_maintenance_19: 2045-06-01, after grant, 680.42; window ends 2046-06-01 (start + 20 years): later anniversaries not listed. Totals: CAD 9472.13.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "CA-6",
+    "title": "Direct Canadian first filing, small Canadian company (5 employees), 30 claims, 6 years",
+    "scenario": {
+      "id": "ca-6",
+      "label": "Direct Canadian first filing, small Canadian company (5 employees), 30 claims, 6 years",
+      "route": "direct",
+      "ro": "CA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Canadian small company",
+          "kind": "company",
+          "nationality": "CA",
+          "residence": "CA",
+          "employees": 5,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 30,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 6,
+      "include_renewals": true,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "application_fee",
+          "amount": 241.24,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 490.68,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_excess_claims",
+          "amount": 599.7,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_2",
+          "amount": 61.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_3",
+          "amount": 61.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_4",
+          "amount": 61.28,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "application_maintenance_5",
+          "amount": 109.04,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "CAD": 1624.5
+      }
+    },
+    "worked": "Dates: direct first filing 2026-06-01 (no priority). CIPO fees: small entity (5 employees, fewer than 100, not licensed to a large entity; no control by a large entity assumed). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. application_fee: due at filing 2026-06-01, 2026 list 'Application fee' 241.24; exam_fee: request at the deadline 2026-06-01 + 48 months = 2030-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 490.68 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 30-20=10 claims x 59.97 = 599.7, with the request 2030-06-01; grant 2033-04-01 is not before the window end 2032-06-01: no final fee; application_maintenance_2: 2028-06-01, before grant, 61.28; application_maintenance_3: 2029-06-01, before grant, 61.28; application_maintenance_4: 2030-06-01, before grant, 61.28; application_maintenance_5: 2031-06-01, before grant, 109.04; window ends 2032-06-01 (start + 6 years): later anniversaries not listed. Totals: CAD 1624.5.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "CA-7",
+    "title": "PCT national phase, RO/US, ISA US, large US company, 21 claims, maintenance fees excluded",
+    "scenario": {
+      "id": "ca-7",
+      "label": "PCT national phase, RO/US, ISA US, large US company, 21 claims, maintenance fees excluded",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 21,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": false,
+      "display_currency": "CAD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_basic_fee",
+          "amount": 605.18,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1210.36,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "exam_excess_claims",
+          "amount": 119.94,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "final_fee",
+          "amount": 453.61,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101.0,
+        "CAD": 2389.09
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (1 priority claim), national entry 2028-12-01. CIPO fees: standard (1,000 employees). Sources: CIPO Patent fees https://ised-isde.canada.ca/site/canadian-intellectual-property-office/en/patents/patent-fees (date modified 2026-12-16), lists '2026 list of fees for patents' and '2027 list of fees for patents' (2027: +1.7% on 1 January 2027, 'subject to change'; amount owed = amount in force when paid, here the due date); PCT Applicant's Guide, Canada national chapter (valid as from August 31, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en: Summary 'Under PCT Article 22(1): 30 months from the priority date'; CA.08 maintenance fees due on each anniversary of the international filing date from the 2nd, earlier ones payable at entry; CA.10 examination within four years from the international filing date; CA.11 fee for each claim over 20 with the request; CA.12 final fee, each page over 100, claims over 20 not paid with the request; Annex CA.I (2026 amounts agree with the CIPO 2026 list). Entity size: Patent Rules s.44(2)(a)/(b) as amended by SOR/2023-113 https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html (in force 2024-01-01): small entity = applicant that on the filing date (PCT: national entry date) is an entity with fewer than 100 employees or a university, not controlled by, and not having transferred or licensed rights to, an entity (other than a university) with 100 employees or more; CIPO fees page 'Eligible applicants include entities with fewer than 100 employees and universities', valid declaration required. RO/US and ISA/US lines reused from verified ISA-US-1 (same RO, ISA, entity size; international filing 2027-06-01): transmittal 285, international filing fee 1416, search fee 2400 USD; nat_basic_fee: national entry 2026-06-01 + 30 months = 2028-12-01, 2027 list 'Basic national fee' 605.18; exam_fee: request at the deadline 2027-06-01 + 48 months = 2031-06-01, 2027 list 'Request for examination fee, Basic Fee, in any other case' 1210.36 (the CIPO-as-ISA rate does not apply: the search was not done by CIPO); exam_excess_claims: 21-20=1 claims x 119.94 = 119.94, with the request 2031-06-01; final_fee: grant = 2031-06-01 + 34 months = 2034-04-01, 2027 list 'Final fee, Basic Fee' 453.61; final fee claims over 20: none (all excess claims paid with the examination request); include_renewals false: no maintenance fee lines (application or patent). Totals: USD 4101.0, CAD 2389.09.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

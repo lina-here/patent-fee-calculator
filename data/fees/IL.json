@@ -1,0 +1,445 @@
+{
+  "office": "IL",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 41,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (IL), Summary, Time limits applicable for entry into the national phase: under PCT Article 22(1) and 39(1)(a), 30 months from the priority date; IL.07: extendible only for interruptions in the mail service or unavoidable loss or delay in the mail",
+        "page_updated": "2026-06-11"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/il.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025, Israel (WIPO statistics database, last updated 11/2026): National IP office - grant delay in months 40.3. Start event not stated; taken from national phase entry (PCT) or filing (direct). grant_after_months 41 = 40.3 rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      },
+      {
+        "url": "https://www.wipo.int/wipolex/en/text/495413",
+        "part": "Patents Law 5727-1967 as consolidated 2014 (WIPO translation), Sec. 17: the examiner examines the application (no request for examination); Sec. 26: publication of acceptance; Sec. 30: three months for opposition; Sec. 35: patent granted where no opposition",
+        "page_updated": "2014-01-01"
+      }
+    ],
+    "checked_on": "2026-12-17"
+  },
+  "rounding": {
+    "ILS": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I: all amounts in whole new Israeli sheqels, paid in New Israeli sheqels; no rounding rule stated (minor unit agora, 0.01)",
+          "page_updated": "2026-06-11"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 2402,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Summary, National fees: Filing fee 2,402 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 2402
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026): Filing fee 2,402 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 2402
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf",
+          "part": "Official Notices (PCT Gazette) 8 January 2026, p.6, Designated (or elected) Offices, IL Israel: new amount of the national filing fee applicable since 1 January 2026, ILS 2,402",
+          "page_updated": "2026-01-08",
+          "amount": 2402
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf",
+          "part": "Official Notices (PCT Gazette) 8 January 2026, p. 6, Israel: national filing fee ILS 2,402 from 1 January 2026; footnote: 40% reduction for applications first filed in Israel by an individual or a corporate entity with a turnover below ILS 10 million",
+          "page_updated": "2026-01-08"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Claim fee for the 51st and each subsequent claim",
+      "versions": [
+        {
+          "amount": 616,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026): Claim fee for the 51st and each subsequent claim 616 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 616
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "nat_size_fee",
+      "stage": "entry",
+      "name": "Application size fee for each additional 50 sheets that exceed 100 sheets",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 100,
+        "block": 50,
+        "whole_blocks": true
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026): Application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 2402,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026): Filing fee 2,402 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 2402
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf",
+          "part": "Official Notices (PCT Gazette) 8 January 2026, p. 6, Israel: national filing fee ILS 2,402 from 1 January 2026; footnote: 40% reduction for applications first filed in Israel by an individual or a corporate entity with a turnover below ILS 10 million",
+          "page_updated": "2026-01-08"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Claim fee for the 51st and each subsequent claim",
+      "versions": [
+        {
+          "amount": 616,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026): Claim fee for the 51st and each subsequent claim 616 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 616
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "size_fee",
+      "stage": "filing",
+      "name": "Application size fee for each additional 50 sheets that exceed 100 sheets",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 100,
+        "block": 50,
+        "whole_blocks": true
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026): Application size fee for each additional 50 sheets that exceed 100 sheets 300 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_first",
+      "stage": "renewal",
+      "name": "Renewal fee for the period of six years from the international filing date (due three months after grant)",
+      "versions": [
+        {
+          "amount": 961,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026), Renewal fees, before the expiry of three months from the date of grant of the patent: (b) for the period of six years from the international filing date (due three months after grant) 961 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 961
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), IL.05 Renewal fees (PL Sec. 56, 57): first renewal fee due within three months from the date of grant; second due six years from the international filing date; thereafter on the 10th, 14th and 18th anniversaries",
+          "page_updated": "2026-06-11"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee before the expiry of the 6th year from the international filing date, for the following four years",
+      "versions": [
+        {
+          "amount": 1921,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026), Renewal fees: before the expiry of the 6th year from the international filing date, for the following four years 1,921 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 1921
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), IL.05 Renewal fees (PL Sec. 56, 57): first renewal fee due within three months from the date of grant; second due six years from the international filing date; thereafter on the 10th, 14th and 18th anniversaries",
+          "page_updated": "2026-06-11"
+        },
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/495413",
+          "part": "Patents Law 5727-1967 as consolidated 2014 (WIPO translation), Sec. 56: patent in effect for the whole period where the renewal fee is paid at the prescribed times; Sec. 57: six months' grace with an additional fee",
+          "page_updated": "2014-01-01"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee before the expiry of the 10th year from the international filing date, for the following four years",
+      "versions": [
+        {
+          "amount": 2882,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026), Renewal fees: before the expiry of the 10th year from the international filing date, for the following four years 2,882 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 2882
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), IL.05 Renewal fees (PL Sec. 56, 57): first renewal fee due within three months from the date of grant; second due six years from the international filing date; thereafter on the 10th, 14th and 18th anniversaries",
+          "page_updated": "2026-06-11"
+        },
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/495413",
+          "part": "Patents Law 5727-1967 as consolidated 2014 (WIPO translation), Sec. 56: patent in effect for the whole period where the renewal fee is paid at the prescribed times; Sec. 57: six months' grace with an additional fee",
+          "page_updated": "2014-01-01"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee before the expiry of the 14th year from the international filing date, for the following four years",
+      "versions": [
+        {
+          "amount": 4803,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026), Renewal fees: before the expiry of the 14th year from the international filing date, for the following four years 4,803 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 4803
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), IL.05 Renewal fees (PL Sec. 56, 57): first renewal fee due within three months from the date of grant; second due six years from the international filing date; thereafter on the 10th, 14th and 18th anniversaries",
+          "page_updated": "2026-06-11"
+        },
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/495413",
+          "part": "Patents Law 5727-1967 as consolidated 2014 (WIPO translation), Sec. 56: patent in effect for the whole period where the renewal fee is paid at the prescribed times; Sec. 57: six months' grace with an additional fee",
+          "page_updated": "2014-01-01"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee before the expiry of the 18th year from the international filing date, for the following two years",
+      "versions": [
+        {
+          "amount": 6725,
+          "currency": "ILS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), Annex IL.I Fees (version applicable from 1 August 2026), Renewal fees: before the expiry of the 18th year from the international filing date, for the following two years 6,725 ILS",
+          "page_updated": "2026-06-11",
+          "amount": 6725
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IL), IL.05 Renewal fees (PL Sec. 56, 57): first renewal fee due within three months from the date of grant; second due six years from the international filing date; thereafter on the 10th, 14th and 18th anniversaries",
+          "page_updated": "2026-06-11"
+        },
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/495413",
+          "part": "Patents Law 5727-1967 as consolidated 2014 (WIPO translation), Sec. 56: patent in effect for the whole period where the renewal fee is paid at the prescribed times; Sec. 57: six months' grace with an additional fee",
+          "page_updated": "2014-01-01"
+        }
+      ],
+      "checked_on": "2026-12-17"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase (filing fee at entry, 30 months from priority) and direct filing (same filing fee at filing). The Guide's Annex IL.I lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: filing fee 2,402 ILS applicable since 1 January 2026 (Official Notices (PCT Gazette) 8 January 2026). The other amounts are those of the Guide's Annex IL.I (version applicable from 1 August 2026), taken as in force since 1 January 2026, the date of the Office's last notified fee update; the Annex gives no date per fee. No later change was notified in the 2026 Official Notices up to 10 December 2026. Israeli fees are revised from time to time; a 2027 update was not published on the pages read.",
+    "The Israel Patent Office fee pages on gov.il refused automated access; amounts come from the PCT Applicant's Guide and the PCT Gazette, both official WIPO publications of the Office's notifications.",
+    "No examination fee: the examiner examines every application without a request (Patents Law Sec. 17); the Guide lists no examination fee.",
+    "No acceptance, publication or grant fee: the Guide's Annex IL.I lists none. Acceptance is published (Sec. 26), opposition runs three months (Sec. 30), then the patent is granted (Sec. 35).",
+    "Claims over 50: a fee for each claim. Size fee: for each full block of 50 sheets over 100, counted on the total number of pages entered (description, claims, abstract and drawings); a part block is not charged, as the Guide's Annex IL.I line has no 'or part thereof' (unlike its extension-of-time line).",
+    "Renewal fees counted from the international filing date (PCT) or the filing date (direct): first fee due three months after grant, covering the period up to six years; then fees before the end of the 6th, 10th and 14th years (four years each) and the 18th year (two years); each is due once, on that anniversary. A period already begun at grant is taken as due at grant: the Guide does not say how it is charged.",
+    "Not included: the single renewal fee for the whole life of the patent, payable within three months of grant, as the period fees are budgeted instead.",
+    "Grant assumed 41 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 40.3 months (WIPO statistical country profile 2025), rounded up. WIPO does not state the start event; if counted from the international filing date, a PCT grant would come about 18 months sooner. You can change this under the office's assumptions.",
+    "Reduction not applied: a 40% reduction of the filing fee for applications first filed in Israel by an individual applicant or by a small company (PCT Gazette, Official Notices of 8 January 2026, footnote to the national filing fee). The calculator cannot yet tell whether a direct filing claims a foreign priority, so whether it is first filed in Israel, and does not ask a company's turnover in shekels: an individual filing first in Israel pays 40% less on the filing fee than shown here.",
+    "Not included: extension of time, late renewal (six months' grace, Sec. 57), reinstatement, amendment of the specification, restoration, oppositions, appeals, translations into English or Hebrew, attorney fees."
+  ]
+}

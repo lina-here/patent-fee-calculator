@@ -1,0 +1,17 @@
+{
+ "_fixture": "hand-made",
+ "about": "extension_state entry with its own approval: it is covered through EP.",
+ "expect": "extension_state gate must stay null",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "2.gate",
+   "value": {
+    "approved_on": "2026-12-01",
+    "approved_by": "Lina",
+    "sheet": "gates/XB.md"
+   }
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "_fixture": "hand-made",
+ "about": "EP file without timing while validation states exist: every validation and Unitary Patent line would be dropped.",
+ "expect": "EP: no timing, but validation states and the Unitary Patent take their dates from EP",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/EP.json",
+   "value": {
+    "office": "EP",
+    "rounding": {},
+    "fees": [],
+    "reductions": [],
+    "assumptions": []
+   }
+  }
+ ]
+}

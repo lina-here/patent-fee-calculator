@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "validation_state entry without its translation requirement.",
+ "expect": "validation_state needs translation",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "offices.json",
+   "path": "3.translation"
+  }
+ ]
+}

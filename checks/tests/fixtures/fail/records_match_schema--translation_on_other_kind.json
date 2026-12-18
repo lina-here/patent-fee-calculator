@@ -1,0 +1,23 @@
+{
+ "_fixture": "hand-made",
+ "about": "translation on an office that is not a validation state.",
+ "expect": "translation only on validation_state entries",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.translation",
+   "value": {
+    "requirement": "none",
+    "text": "No translation.",
+    "sources": [
+     {
+      "url": "https://www.example.org/translation/xa",
+      "part": "Translation rule",
+      "page_updated": "2026-12-01"
+     }
+    ]
+   }
+  }
+ ]
+}

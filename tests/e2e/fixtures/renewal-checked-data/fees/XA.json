@@ -1,0 +1,365 @@
+{
+  "office": "XA",
+  "rounding": {
+    "USD": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Rounding rule",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 36,
+    "sources": [
+      {
+        "url": "https://fees.example.org/xa",
+        "part": "Timing",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-01"
+  },
+  "fees": [
+    {
+      "id": "filing",
+      "stage": "filing",
+      "name": "Filing fee (basic)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Fee schedule, item 1 (filing)",
+          "page_updated": "2026-12-01"
+        },
+        {
+          "url": "https://notices.example.org/xa",
+          "part": "Official notice 2026/3",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "search",
+      "stage": "search",
+      "name": "Search fee",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 4
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item search",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-09-01"
+    },
+    {
+      "id": "search_refund",
+      "stage": "search",
+      "name": "Search fee refund",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 8
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item search_refund",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01",
+      "credit": true
+    },
+    {
+      "id": "claims",
+      "stage": "filing",
+      "name": "Claims fee",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item claims",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01",
+      "held": {
+        "reason": "sources disagree"
+      }
+    },
+    {
+      "id": "publication",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "USD",
+          "valid_from": "2040-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 12
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item publication",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee, year 2",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 2
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item renewal_2",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee, year 3",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 4
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item renewal_3",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-11-01"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee, year 4",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 6
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item renewal_4",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee, year 5",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 8
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item renewal_5",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee, year 6",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 10
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item renewal_6",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "small",
+      "applies_to": [
+        "filing"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "applicant.employees",
+        "lt": 500
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.employees"
+      ],
+      "explain": "Half fee for applicants with fewer than 500 employees",
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Reduction rule",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "micro",
+      "applies_to": [
+        "search"
+      ],
+      "pct": 80,
+      "eligibility": {
+        "fact": "applicant.employees",
+        "lt": 10
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.employees"
+      ],
+      "explain": "Micro entity reduction",
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Reduction rule",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01",
+      "name": "Micro reduction"
+    },
+    {
+      "id": "online",
+      "applies_to": [
+        "filing"
+      ],
+      "pct": 20,
+      "eligibility": {
+        "fact": "applicant.employees",
+        "lt": 500
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.employees"
+      ],
+      "explain": "Online discount. Only for electronic filings.",
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Reduction rule",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "assumptions": [
+    "Grant is assumed 36 months after filing.",
+    "Renewals are paid on the due date."
+  ]
+}

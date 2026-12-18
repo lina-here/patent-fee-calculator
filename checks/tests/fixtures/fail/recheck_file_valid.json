@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "reminder month outside 1-12.",
+ "expect": "recheck/reminders[0]: month must be a whole number 1-12",
+ "patch": [
+  {
+   "op": "set",
+   "file": "recheck.json",
+   "path": "reminders.0.month",
+   "value": 13
+  }
+ ]
+}

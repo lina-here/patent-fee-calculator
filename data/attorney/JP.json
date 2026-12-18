@@ -1,0 +1,56 @@
+{
+  "office": "JP",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 300000,
+      "high": 500000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Writing and filing one application in Japan. Reference values for a simple case.",
+      "source": {
+        "publisher": "Nippon Medical School TLO",
+        "kind": "university",
+        "url": "https://tlo.nms.ac.jp/wp-content/uploads/2023/06/2_12.pdf",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "特許出願 弁理士費用 30万～50万円 (300,000 to 500,000 yen)"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 100000,
+      "high": 100000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Written opinion in reply to one refusal. Amending the application is charged about the same again.",
+      "source": {
+        "publisher": "Nippon Medical School TLO",
+        "kind": "university",
+        "url": "https://tlo.nms.ac.jp/wp-content/uploads/2023/06/2_12.pdf",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "意見書提出 弁理士費用 10万円程度 (about 100,000 yen)"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 150000,
+      "high": 150000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Handling the registration of the patent.",
+      "source": {
+        "publisher": "Nippon Medical School TLO",
+        "kind": "university",
+        "url": "https://tlo.nms.ac.jp/wp-content/uploads/2023/06/2_12.pdf",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "特許登録料 弁理士費用 15万円程度 (about 150,000 yen)"
+      }
+    }
+  ]
+}

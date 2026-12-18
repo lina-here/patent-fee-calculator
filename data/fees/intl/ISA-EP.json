@@ -1,0 +1,712 @@
+{
+  "office": "ISA-EP",
+  "rounding": {
+    "CHF": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Search fee (no rounding rule stated; reduced amounts kept to the CHF minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-12-07"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "CNY": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Search fee (no rounding rule stated; reduced amounts kept to the CNY minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-12-07"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Search fee (no rounding rule stated; reduced amounts kept to the EUR minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-12-07"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "JPY": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Search fee (amounts quoted in whole JPY; no rounding rule stated)",
+          "page_updated": "2026-12-07"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Search fee (no rounding rule stated; reduced amounts kept to the USD minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-12-07"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  },
+  "fees": [
+    {
+      "id": "search_fee_USD",
+      "stage": "search",
+      "name": "International search fee (EPO)",
+      "versions": [
+        {
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 2110,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "US"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-US",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP (From 1.1.2027)",
+          "page_updated": "2026-11-01",
+          "amount": 2110,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 February 2026, page 35: EPO search fee equivalent USD, applicable from 1 April 2026",
+          "page_updated": "2026-02-19",
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 12 November 2026, page 158: EPO search fee equivalent USD, applicable from 1 January 2027",
+          "page_updated": "2026-11-12",
+          "amount": 2110,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_EUR",
+      "stage": "search",
+      "name": "International search fee (EPO)",
+      "versions": [
+        {
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "EP"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-EP",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 12 February 2026, page 27: EPO fees as ISA applicable from 1 April 2026, search fee",
+          "page_updated": "2026-02-12",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), code 003, Search fee, EPO as ISA (Rule 16 PCT)",
+          "page_updated": "2026-04-01",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2 (international search fee, Rule 16.1 PCT); in force 1 April 2026, for payments on or after that date (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_JPY",
+      "stage": "search",
+      "name": "International search fee (EPO)",
+      "versions": [
+        {
+          "amount": 345900,
+          "currency": "JPY",
+          "valid_from": "2026-04-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "JP"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-JP",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 345900,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 345900,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 February 2026, page 34: EPO search fee equivalent JPY, applicable from 1 April 2026",
+          "page_updated": "2026-02-19",
+          "amount": 345900,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_CNY",
+      "stage": "search",
+      "name": "International search fee (EPO)",
+      "versions": [
+        {
+          "amount": 14870,
+          "currency": "CNY",
+          "valid_from": "2026-08-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 13840,
+          "currency": "CNY",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "CN"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-CN",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 14870,
+          "currency": "CNY",
+          "valid_from": "2026-08-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 14870,
+          "currency": "CNY",
+          "valid_from": "2026-08-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 18 June 2026, page 95: EPO search fee equivalent CNY, applicable from 1 August 2026",
+          "page_updated": "2026-06-18",
+          "amount": 14870,
+          "currency": "CNY",
+          "valid_from": "2026-08-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 167: EPO search fee equivalent CNY, applicable from 1 February 2027",
+          "page_updated": "2026-12-03",
+          "amount": 13840,
+          "currency": "CNY",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_IB",
+      "stage": "search",
+      "name": "International search fee (EPO)",
+      "versions": [
+        {
+          "amount": 1734,
+          "currency": "CHF",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 2110,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "IB"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-IB",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 1734,
+          "currency": "CHF",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+          "part": "Annex D (EP), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-07",
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 1734,
+          "currency": "CHF",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP",
+          "page_updated": "2026-11-01",
+          "amount": 2237,
+          "currency": "USD",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row EP (From 1.1.2027)",
+          "page_updated": "2026-11-01",
+          "amount": 2110,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 February 2026, page 35: EPO search fee equivalent CHF, applicable from 1 April 2026",
+          "page_updated": "2026-02-19",
+          "amount": 1734,
+          "currency": "CHF",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 12 February 2026, page 27: EPO search fee applicable from 1 April 2026",
+          "page_updated": "2026-02-12",
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 12 November 2026, page 158: EPO search fee equivalent USD, applicable from 1 January 2027",
+          "page_updated": "2026-11-12",
+          "amount": 2110,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/international-fees/important-fees",
+          "part": "Fees for international applications (applicable as of 1 April 2026), code 003, Search fee, EPO as ISA (Rule 16 PCT)",
+          "page_updated": "2026-04-01",
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2026/01/a2",
+          "part": "Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2 (international search fee, Rule 16.1 PCT); in force 1 April 2026, for payments on or after that date (Article 4)",
+          "page_updated": "2026-01-30",
+          "amount": 1885,
+          "currency": "EUR",
+          "valid_from": "2026-04-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "reduction_75",
+      "applies_to": [
+        "search_fee_USD",
+        "search_fee_EUR",
+        "search_fee_JPY",
+        "search_fee_CNY",
+        "search_fee_IB"
+      ],
+      "pct": 75,
+      "eligibility": {
+        "any": [
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AF",
+                  "AO",
+                  "BD",
+                  "BF",
+                  "BI",
+                  "BJ",
+                  "BO",
+                  "BT",
+                  "CD",
+                  "CF",
+                  "CG",
+                  "CI",
+                  "CM",
+                  "DJ",
+                  "EG",
+                  "ER",
+                  "ET",
+                  "GH",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HT",
+                  "IN",
+                  "KE",
+                  "KG",
+                  "KH",
+                  "KI",
+                  "KM",
+                  "KP",
+                  "LA",
+                  "LB",
+                  "LR",
+                  "LS",
+                  "MA",
+                  "MG",
+                  "ML",
+                  "MM",
+                  "MR",
+                  "MW",
+                  "MZ",
+                  "NA",
+                  "NE",
+                  "NG",
+                  "NI",
+                  "NP",
+                  "PG",
+                  "PK",
+                  "RW",
+                  "SB",
+                  "SD",
+                  "SL",
+                  "SN",
+                  "SO",
+                  "SS",
+                  "ST",
+                  "SY",
+                  "SZ",
+                  "TD",
+                  "TG",
+                  "TJ",
+                  "TL",
+                  "TN",
+                  "TZ",
+                  "UG",
+                  "UZ",
+                  "VU",
+                  "YE",
+                  "ZM",
+                  "ZW"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AF",
+                  "AO",
+                  "BD",
+                  "BF",
+                  "BI",
+                  "BJ",
+                  "BO",
+                  "BT",
+                  "CD",
+                  "CF",
+                  "CG",
+                  "CI",
+                  "CM",
+                  "DJ",
+                  "EG",
+                  "ER",
+                  "ET",
+                  "GH",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HT",
+                  "IN",
+                  "KE",
+                  "KG",
+                  "KH",
+                  "KI",
+                  "KM",
+                  "KP",
+                  "LA",
+                  "LB",
+                  "LR",
+                  "LS",
+                  "MA",
+                  "MG",
+                  "ML",
+                  "MM",
+                  "MR",
+                  "MW",
+                  "MZ",
+                  "NA",
+                  "NE",
+                  "NG",
+                  "NI",
+                  "NP",
+                  "PG",
+                  "PK",
+                  "RW",
+                  "SB",
+                  "SD",
+                  "SL",
+                  "SN",
+                  "SO",
+                  "SS",
+                  "ST",
+                  "SY",
+                  "SZ",
+                  "TD",
+                  "TG",
+                  "TJ",
+                  "TL",
+                  "TN",
+                  "TZ",
+                  "UG",
+                  "UZ",
+                  "VU",
+                  "YE",
+                  "ZM",
+                  "ZW"
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "KH",
+                  "MA",
+                  "TN",
+                  "GE",
+                  "LA"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "KH",
+                  "MA",
+                  "TN",
+                  "GE",
+                  "LA"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": true,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "EPO 75% reduction of the international search fee (Decision CA/D 13/19, OJ EPO 2020, A4): every applicant a natural person national of and resident in a World Bank low-income or lower-middle-income State on the EPO list, or a natural or legal person national of and resident in a validation State.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2020/01/a4",
+          "part": "Decision of the Administrative Council of 12 December 2019 (CA/D 13/19), Article 1(1)(a) and (b) (75% reduction of the international search, supplementary international search and international preliminary examination fees), Article 1(2) (each applicant must qualify), Article 2 (in force 1 April 2020)",
+          "page_updated": "2020-01-31"
+        },
+        {
+          "url": "https://link.epo.org/web/low_income_states_en.pdf",
+          "part": "75% reduction of PCT fees due to the EPO (as of 1 July 2026): I. States listed as low-income and lower-middle-income economies by the World Bank; II. Validation States as of 1.6.2026 (Cambodia, Morocco, Tunisia, Georgia, Lao PDR)",
+          "page_updated": "2026-07-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "assumptions": [
+    "Rounding: no rule stated in the sources; reduced amounts are kept to the currency's minor unit (cents for CHF, CNY, EUR, USD; whole units for JPY, KRW), half up",
+    "Search fee due one month from receipt of the international application (PCT Rule 16.1(f)), counted from the international filing date; paid to the receiving Office in its currency.",
+    "One record per receiving Office currency: RO/US USD, RO/EP EUR, RO/JP JPY, RO/KR KRW, RO/CN CNY; RO/IB one record with concurrent CHF, EUR and USD versions (display currency picks).",
+    "Reference-currency amounts valid from 2026-01-01 = equivalent-amount table of Official Notices (PCT Gazette) 13 November 2025 (amounts with effect from 1 January 2026); the amount may be older.",
+    "not included: additional search fee for lack of unity (PCT Rule 40.2).",
+    "not included: protest fee (PCT Rule 40.2(e)).",
+    "not included: late payment fee (PCT Rule 16bis.2).",
+    "not included: late furnishing fee for sequence listings (PCT Rule 13ter.1(c)).",
+    "not included: restoration of the right of priority (fee belongs to the receiving Office).",
+    "not included: cost of copies of cited documents (PCT Rules 44.3, 94.1ter).",
+    "Competence (which receiving Office may use this Authority) per Annex C of each receiving Office: an Office not competent has no record; quotas and language limits on competence are not checked.",
+    "Competent for receiving Offices US, EP, JP (international applications in English), CN (in English, pilot limited to 3,000 per year) and IB; not KR.",
+    "75% reduction (CA/D 13/19): State list as of 1 July 2026 (EPO table, published once a year); the list in force on the date that counts (filing date for the search fee; payment date for the supplementary search and preliminary examination fees) decides.",
+    "75% reduction: nationality and residence are each checked against the list; the rule that both must be the same State is not checked.",
+    "75% reduction: reduced amount = 25% of the fee in the currency paid, rounded per this file's rule (whole units; the EPO quotes euro amounts to the cent, e.g. EUR 1,885 x 25% = EUR 471.25, shown as 471)."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "up_participant set to something other than true or false.",
+ "expect": "up_participant must be true or false",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "3.up_participant",
+   "value": "yes"
+  }
+ ]
+}

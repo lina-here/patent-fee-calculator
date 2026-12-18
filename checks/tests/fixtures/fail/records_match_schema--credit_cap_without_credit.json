@@ -1,0 +1,15 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_cap on a fee that is not a credit.",
+ "expect": "credit_cap only with credit true",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_cap",
+   "value": [
+    "XA-claims"
+   ]
+  }
+ ]
+}

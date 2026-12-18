@@ -1,0 +1,741 @@
+[
+  {
+    "id": "AU-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 5 years",
+    "scenario": {
+      "id": "au-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 5 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "include_renewals": true,
+      "display_currency": "AUD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_phase_fee",
+          "amount": 400,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_4",
+          "amount": 300,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "AUD": 700
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused unchanged from verified example ISA-US-1 (data/examples/ISA-US.json: RO/US, ISA US, XML, 30 sheets, US large company, 1,000 employees; filed 2027-06-01): transmittal fee 285 USD, international filing fee 1,667 - 251 ePCT e-filing reduction = 1,416 USD, ISA/US search fee 2,400 USD (large entity); 30 sheets: no sheet fee. Dates: priority 2026-06-01, international filing 2027-06-01 (priority claimed, 1 priority claim). AU national phase entry at 31 months from priority (Guide summary, PCT Art. 22(3)) = 2029-01-01: national phase entry fee (item 214A(a)) 400 AUD due then; no separate item 203 filing fee on the PCT route (item 214A is the PCT entry filing fee; the Guide lists one 'Filing fee' 400 AUD for entry). Examination request budgeted at the deadline 60 months from the international filing date = 2032-06-01 (after entry, so not moved): item 205 550 AUD (no IPER by the Australian Patent Office: chapter2 false, so item 204 / exam_fee_au_iper does not apply). 20 claims: not more than 20, no item 203A excess claims fee. Acceptance (grant) budgeted at examination request + 19 months = 2034-01-01: item 213 = 300 + claims component = 300 less item 203A paid 0 = 300 AUD (minimum 300; claim count unchanged since the first report). Continuation fees (item 211, Nth anniversary of the international filing date; none falls before entry 2029-01-01, so none moves to entry): 4th 2031-06-01 300 = 300 AUD. Window: years_budgeted 5 -> only dues before international filing date 2027-06-01 + 5 years = 2032-06-01 (strictly before). Outside the window (due on or after 2032-06-01): exam_fee due 2032-06-01, acceptance_fee due 2034-01-01, continuation_5 due 2032-06-01, continuation_6 due 2033-06-01, continuation_7 due 2034-06-01, continuation_8 due 2035-06-01, continuation_9 due 2036-06-01, continuation_10 due 2037-06-01, continuation_11 due 2038-06-01, continuation_12 due 2039-06-01, continuation_13 due 2040-06-01, continuation_14 due 2041-06-01, continuation_15 due 2042-06-01, continuation_16 due 2043-06-01, continuation_17 due 2044-06-01, continuation_18 due 2045-06-01, continuation_19 due 2046-06-01. Totals: USD 285 + 1416 + 2400 = 4101; AUD 400 + 300 = 700. Sources (all read 2026-12-17). Patents Regulations 1991 (Cth), Compilation No. 75, compilation date 14 October 2024, Authorised Version F2024C00944 (the latest compilation listed at https://www.legislation.gov.au/F1996B02697/latest/text; text https://www.legislation.gov.au/F1996B02697/2024-10-14/2024-10-14/text/original/pdf/2), Schedule 7 Part 2 table: item 203(a) filing a request for a standard patent with a complete specification by preferred means 400 AUD; item 203A more than 20 potential claims at the first examination report date: (a) 21-30 claims 125 AUD per claim over 20, (b) 31 or more: 1,250 AUD + 250 AUD per claim over 30; item 204 examination request where the Australian Patent Office established the IPER 350 AUD; item 205 examination request where item 204 does not apply 550 AUD; item 211 continuation fee (s. 142(2)(d)) / renewal fee (s. 143(a)), preferred means: 4th 300, 5th 315, 6th 345, 7th 380, 8th 420, 9th 465, 10th 540, 11th 645, 12th 780, 13th 945, 14th 1,140, 15th 1,385, 16th 1,675, 17th 2,010, 18th 2,390, 19th 2,815 AUD; item 213 acceptance: (a) never more than 20 potential claims 300 AUD, (b) 21 or more: 300 + 125 per claim 21st-30th + 250 per claim over 30, less any amount paid under item 203A, minimum 300 AUD; item 214A national phase entry of a PCT application under s. 29A(5)(b), preferred means 400 AUD. Agreeing: IP Australia https://www.ipaustralia.gov.au/patents/timeframes-and-fees ('Standard patent application' 400 online / 600 postal; 'Examination request' 550; 'Claim fee charges at first examination report stage' 125 per claim 21-30, 250 per claim over 30 plus 125 per claim 21-30; acceptance 300, per-claim amounts 'less that already paid at first report stage'); IP Australia https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right table 'Standard patent renewal fees', column 'Fee (via online services)', 4th-19th anniversary as above; PCT Applicant's Guide Australia (valid as from August 20, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en: 'Summary of requirements for entry into the national phase' 'Under PCT Article 22(3): 31 months from the priority date'; 'National fees: Filing fee' 400 AUD preferred means (600 other); 'Exemptions, reductions or refunds of fees: None'; AU.05 first continuation fee four years from the international filing date, then each anniversary; AU.07 examination to be requested within five years from the international filing date; Annex AU.I same amounts as Schedule 7 (national phase entry 400, examination 350 IPER by AU / 550 others, excess claims 125 / 250, acceptance minimum 300, continuation 4th-19th as above). Online (preferred means) amounts used throughout. ",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "AU-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 25 claims, 10 years",
+    "scenario": {
+      "id": "au-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 25 claims, 10 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "AUD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_phase_fee",
+          "amount": 400,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 550,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "excess_claims_21_30",
+          "amount": 625,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "acceptance_fee",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_4",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_5",
+          "amount": 315,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_6",
+          "amount": 345,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_7",
+          "amount": 380,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_8",
+          "amount": 420,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_9",
+          "amount": 465,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "AUD": 4100
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused unchanged from verified example ISA-EP-1 (data/examples/ISA-EP.json: RO/US, ISA EP, XML, 30 sheets, US large company, 1,000 employees; filed 2027-06-01): transmittal fee 285 USD, international filing fee 1,416 USD, ISA/EP search fee 2,110 USD; 30 sheets: no sheet fee. Dates: priority 2026-06-01, international filing 2027-06-01 (priority claimed, 1 priority claim). AU national phase entry at 31 months from priority (Guide summary, PCT Art. 22(3)) = 2029-01-01: national phase entry fee (item 214A(a)) 400 AUD due then; no separate item 203 filing fee on the PCT route (item 214A is the PCT entry filing fee; the Guide lists one 'Filing fee' 400 AUD for entry). Examination request budgeted at the deadline 60 months from the international filing date = 2032-06-01 (after entry, so not moved): item 205 550 AUD (no IPER by the Australian Patent Office: chapter2 false, so item 204 / exam_fee_au_iper does not apply). Excess claims (item 203A, counted on the 25 claims as filed at the first examination report) due examination request + 12 months = 2033-06-01: (min(25, 30) - 20) = 5 x 125 = 625 AUD. Acceptance (grant) budgeted at examination request + 19 months = 2034-01-01: item 213 = 300 + claims component = 925 less item 203A paid 625 = 300 AUD (minimum 300; claim count unchanged since the first report). Continuation fees (item 211, Nth anniversary of the international filing date; none falls before entry 2029-01-01, so none moves to entry): 4th 2031-06-01 300, 5th 2032-06-01 315, 6th 2033-06-01 345, 7th 2034-06-01 380, 8th 2035-06-01 420, 9th 2036-06-01 465 = 2225 AUD. Window: years_budgeted 10 -> only dues before international filing date 2027-06-01 + 10 years = 2037-06-01 (strictly before). Outside the window (due on or after 2037-06-01): continuation_10 due 2037-06-01, continuation_11 due 2038-06-01, continuation_12 due 2039-06-01, continuation_13 due 2040-06-01, continuation_14 due 2041-06-01, continuation_15 due 2042-06-01, continuation_16 due 2043-06-01, continuation_17 due 2044-06-01, continuation_18 due 2045-06-01, continuation_19 due 2046-06-01. Totals: USD 285 + 1416 + 2110 = 3811; AUD 400 + 550 + 625 + 300 + 300 + 315 + 345 + 380 + 420 + 465 = 4100. Sources (all read 2026-12-17). Patents Regulations 1991 (Cth), Compilation No. 75, compilation date 14 October 2024, Authorised Version F2024C00944 (the latest compilation listed at https://www.legislation.gov.au/F1996B02697/latest/text; text https://www.legislation.gov.au/F1996B02697/2024-10-14/2024-10-14/text/original/pdf/2), Schedule 7 Part 2 table: item 203(a) filing a request for a standard patent with a complete specification by preferred means 400 AUD; item 203A more than 20 potential claims at the first examination report date: (a) 21-30 claims 125 AUD per claim over 20, (b) 31 or more: 1,250 AUD + 250 AUD per claim over 30; item 204 examination request where the Australian Patent Office established the IPER 350 AUD; item 205 examination request where item 204 does not apply 550 AUD; item 211 continuation fee (s. 142(2)(d)) / renewal fee (s. 143(a)), preferred means: 4th 300, 5th 315, 6th 345, 7th 380, 8th 420, 9th 465, 10th 540, 11th 645, 12th 780, 13th 945, 14th 1,140, 15th 1,385, 16th 1,675, 17th 2,010, 18th 2,390, 19th 2,815 AUD; item 213 acceptance: (a) never more than 20 potential claims 300 AUD, (b) 21 or more: 300 + 125 per claim 21st-30th + 250 per claim over 30, less any amount paid under item 203A, minimum 300 AUD; item 214A national phase entry of a PCT application under s. 29A(5)(b), preferred means 400 AUD. Agreeing: IP Australia https://www.ipaustralia.gov.au/patents/timeframes-and-fees ('Standard patent application' 400 online / 600 postal; 'Examination request' 550; 'Claim fee charges at first examination report stage' 125 per claim 21-30, 250 per claim over 30 plus 125 per claim 21-30; acceptance 300, per-claim amounts 'less that already paid at first report stage'); IP Australia https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right table 'Standard patent renewal fees', column 'Fee (via online services)', 4th-19th anniversary as above; PCT Applicant's Guide Australia (valid as from August 20, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en: 'Summary of requirements for entry into the national phase' 'Under PCT Article 22(3): 31 months from the priority date'; 'National fees: Filing fee' 400 AUD preferred means (600 other); 'Exemptions, reductions or refunds of fees: None'; AU.05 first continuation fee four years from the international filing date, then each anniversary; AU.07 examination to be requested within five years from the international filing date; Annex AU.I same amounts as Schedule 7 (national phase entry 400, examination 350 IPER by AU / 550 others, excess claims 125 / 250, acceptance minimum 300, continuation 4th-19th as above). Online (preferred means) amounts used throughout. ",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "AU-3",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 35 claims, 20 years",
+    "scenario": {
+      "id": "au-3",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 35 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 35,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "AUD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_phase_fee",
+          "amount": 400,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 550,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "excess_claims_21_30",
+          "amount": 1250,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "excess_claims_over_30",
+          "amount": 1250,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "acceptance_fee",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_4",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_5",
+          "amount": 315,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_6",
+          "amount": 345,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_7",
+          "amount": 380,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_8",
+          "amount": 420,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_9",
+          "amount": 465,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_10",
+          "amount": 540,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_11",
+          "amount": 645,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_12",
+          "amount": 780,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_13",
+          "amount": 945,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_14",
+          "amount": 1140,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_15",
+          "amount": 1385,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_16",
+          "amount": 1675,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_17",
+          "amount": 2010,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_18",
+          "amount": 2390,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_19",
+          "amount": 2815,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "AUD": 20300
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused unchanged from verified example ISA-US-1 (data/examples/ISA-US.json: RO/US, ISA US, XML, 30 sheets, US large company, 1,000 employees; filed 2027-06-01): transmittal fee 285 USD, international filing fee 1,667 - 251 ePCT e-filing reduction = 1,416 USD, ISA/US search fee 2,400 USD (large entity); 30 sheets: no sheet fee. Dates: priority 2026-06-01, international filing 2027-06-01 (priority claimed, 1 priority claim). AU national phase entry at 31 months from priority (Guide summary, PCT Art. 22(3)) = 2029-01-01: national phase entry fee (item 214A(a)) 400 AUD due then; no separate item 203 filing fee on the PCT route (item 214A is the PCT entry filing fee; the Guide lists one 'Filing fee' 400 AUD for entry). Examination request budgeted at the deadline 60 months from the international filing date = 2032-06-01 (after entry, so not moved): item 205 550 AUD (no IPER by the Australian Patent Office: chapter2 false, so item 204 / exam_fee_au_iper does not apply). Excess claims (item 203A, counted on the 35 claims as filed at the first examination report) due examination request + 12 months = 2033-06-01: (min(35, 30) - 20) = 10 x 125 = 1250 AUD; (35 - 30) = 5 x 250 = 1250 AUD. Acceptance (grant) budgeted at examination request + 19 months = 2034-01-01: item 213 = 300 + claims component = 2800 less item 203A paid 2500 = 300 AUD (minimum 300; claim count unchanged since the first report). Continuation fees (item 211, Nth anniversary of the international filing date; none falls before entry 2029-01-01, so none moves to entry): 4th 2031-06-01 300, 5th 2032-06-01 315, 6th 2033-06-01 345, 7th 2034-06-01 380, 8th 2035-06-01 420, 9th 2036-06-01 465, 10th 2037-06-01 540, 11th 2038-06-01 645, 12th 2039-06-01 780, 13th 2040-06-01 945, 14th 2041-06-01 1140, 15th 2042-06-01 1385, 16th 2043-06-01 1675, 17th 2044-06-01 2010, 18th 2045-06-01 2390, 19th 2046-06-01 2815 = 16550 AUD. Window: years_budgeted 20 -> only dues before international filing date 2027-06-01 + 20 years = 2047-06-01 (strictly before). Totals: USD 285 + 1416 + 2400 = 4101; AUD 400 + 550 + 1250 + 1250 + 300 + 300 + 315 + 345 + 380 + 420 + 465 + 540 + 645 + 780 + 945 + 1140 + 1385 + 1675 + 2010 + 2390 + 2815 = 20300. Sources (all read 2026-12-17). Patents Regulations 1991 (Cth), Compilation No. 75, compilation date 14 October 2024, Authorised Version F2024C00944 (the latest compilation listed at https://www.legislation.gov.au/F1996B02697/latest/text; text https://www.legislation.gov.au/F1996B02697/2024-10-14/2024-10-14/text/original/pdf/2), Schedule 7 Part 2 table: item 203(a) filing a request for a standard patent with a complete specification by preferred means 400 AUD; item 203A more than 20 potential claims at the first examination report date: (a) 21-30 claims 125 AUD per claim over 20, (b) 31 or more: 1,250 AUD + 250 AUD per claim over 30; item 204 examination request where the Australian Patent Office established the IPER 350 AUD; item 205 examination request where item 204 does not apply 550 AUD; item 211 continuation fee (s. 142(2)(d)) / renewal fee (s. 143(a)), preferred means: 4th 300, 5th 315, 6th 345, 7th 380, 8th 420, 9th 465, 10th 540, 11th 645, 12th 780, 13th 945, 14th 1,140, 15th 1,385, 16th 1,675, 17th 2,010, 18th 2,390, 19th 2,815 AUD; item 213 acceptance: (a) never more than 20 potential claims 300 AUD, (b) 21 or more: 300 + 125 per claim 21st-30th + 250 per claim over 30, less any amount paid under item 203A, minimum 300 AUD; item 214A national phase entry of a PCT application under s. 29A(5)(b), preferred means 400 AUD. Agreeing: IP Australia https://www.ipaustralia.gov.au/patents/timeframes-and-fees ('Standard patent application' 400 online / 600 postal; 'Examination request' 550; 'Claim fee charges at first examination report stage' 125 per claim 21-30, 250 per claim over 30 plus 125 per claim 21-30; acceptance 300, per-claim amounts 'less that already paid at first report stage'); IP Australia https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right table 'Standard patent renewal fees', column 'Fee (via online services)', 4th-19th anniversary as above; PCT Applicant's Guide Australia (valid as from August 20, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en: 'Summary of requirements for entry into the national phase' 'Under PCT Article 22(3): 31 months from the priority date'; 'National fees: Filing fee' 400 AUD preferred means (600 other); 'Exemptions, reductions or refunds of fees: None'; AU.05 first continuation fee four years from the international filing date, then each anniversary; AU.07 examination to be requested within five years from the international filing date; Annex AU.I same amounts as Schedule 7 (national phase entry 400, examination 350 IPER by AU / 550 others, excess claims 125 / 250, acceptance minimum 300, continuation 4th-19th as above). Online (preferred means) amounts used throughout. ",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "AU-4",
+    "title": "Direct Australian first filing, Australian company, 10 claims, 20 years",
+    "scenario": {
+      "id": "au-4",
+      "label": "Direct Australian first filing, Australian company, 10 claims, 20 years",
+      "route": "direct",
+      "ro": "AU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "AU company",
+          "kind": "company",
+          "nationality": "AU",
+          "residence": "AU",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "AUD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 400,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 550,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "acceptance_fee",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_4",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_5",
+          "amount": 315,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_6",
+          "amount": 345,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_7",
+          "amount": 380,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_8",
+          "amount": 420,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_9",
+          "amount": 465,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_10",
+          "amount": 540,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_11",
+          "amount": 645,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_12",
+          "amount": 780,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_13",
+          "amount": 945,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_14",
+          "amount": 1140,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_15",
+          "amount": 1385,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_16",
+          "amount": 1675,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_17",
+          "amount": 2010,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_18",
+          "amount": 2390,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_19",
+          "amount": 2815,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "AUD": 17800
+      }
+    },
+    "worked": "Dates: direct Australian first filing, filing date = priority date 2026-06-01 (no priority claimed, 0 priority claims): item 203(a) filing fee 400 AUD due 2026-06-01. Examination request budgeted at the deadline 60 months from filing = 2031-06-01: item 205 550 AUD (item 204 is for PCT applications with an IPER by AU only). 10 claims: not more than 20, no item 203A excess claims fee. Acceptance (grant) budgeted at examination request + 19 months = 2033-01-01: item 213 = 300 + claims component = 300 less item 203A paid 0 = 300 AUD (minimum 300; claim count unchanged since the first report). Continuation fees (item 211, Nth anniversary of the filing date; none falls before filing): 4th 2030-06-01 300, 5th 2031-06-01 315, 6th 2032-06-01 345, 7th 2033-06-01 380, 8th 2034-06-01 420, 9th 2035-06-01 465, 10th 2036-06-01 540, 11th 2037-06-01 645, 12th 2038-06-01 780, 13th 2039-06-01 945, 14th 2040-06-01 1140, 15th 2041-06-01 1385, 16th 2042-06-01 1675, 17th 2043-06-01 2010, 18th 2044-06-01 2390, 19th 2045-06-01 2815 = 16550 AUD. Window: years_budgeted 20 -> only dues before filing date 2026-06-01 + 20 years = 2046-06-01 (strictly before). Totals: AUD 400 + 550 + 300 + 300 + 315 + 345 + 380 + 420 + 465 + 540 + 645 + 780 + 945 + 1140 + 1385 + 1675 + 2010 + 2390 + 2815 = 17800. Sources (all read 2026-12-17). Patents Regulations 1991 (Cth), Compilation No. 75, compilation date 14 October 2024, Authorised Version F2024C00944 (the latest compilation listed at https://www.legislation.gov.au/F1996B02697/latest/text; text https://www.legislation.gov.au/F1996B02697/2024-10-14/2024-10-14/text/original/pdf/2), Schedule 7 Part 2 table: item 203(a) filing a request for a standard patent with a complete specification by preferred means 400 AUD; item 203A more than 20 potential claims at the first examination report date: (a) 21-30 claims 125 AUD per claim over 20, (b) 31 or more: 1,250 AUD + 250 AUD per claim over 30; item 204 examination request where the Australian Patent Office established the IPER 350 AUD; item 205 examination request where item 204 does not apply 550 AUD; item 211 continuation fee (s. 142(2)(d)) / renewal fee (s. 143(a)), preferred means: 4th 300, 5th 315, 6th 345, 7th 380, 8th 420, 9th 465, 10th 540, 11th 645, 12th 780, 13th 945, 14th 1,140, 15th 1,385, 16th 1,675, 17th 2,010, 18th 2,390, 19th 2,815 AUD; item 213 acceptance: (a) never more than 20 potential claims 300 AUD, (b) 21 or more: 300 + 125 per claim 21st-30th + 250 per claim over 30, less any amount paid under item 203A, minimum 300 AUD; item 214A national phase entry of a PCT application under s. 29A(5)(b), preferred means 400 AUD. Agreeing: IP Australia https://www.ipaustralia.gov.au/patents/timeframes-and-fees ('Standard patent application' 400 online / 600 postal; 'Examination request' 550; 'Claim fee charges at first examination report stage' 125 per claim 21-30, 250 per claim over 30 plus 125 per claim 21-30; acceptance 300, per-claim amounts 'less that already paid at first report stage'); IP Australia https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right table 'Standard patent renewal fees', column 'Fee (via online services)', 4th-19th anniversary as above; PCT Applicant's Guide Australia (valid as from August 20, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en: 'Summary of requirements for entry into the national phase' 'Under PCT Article 22(3): 31 months from the priority date'; 'National fees: Filing fee' 400 AUD preferred means (600 other); 'Exemptions, reductions or refunds of fees: None'; AU.05 first continuation fee four years from the international filing date, then each anniversary; AU.07 examination to be requested within five years from the international filing date; Annex AU.I same amounts as Schedule 7 (national phase entry 400, examination 350 IPER by AU / 550 others, excess claims 125 / 250, acceptance minimum 300, continuation 4th-19th as above). Online (preferred means) amounts used throughout. ",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "AU-5",
+    "title": "Direct Australian first filing, Australian inventor, 31 claims, 8 years",
+    "scenario": {
+      "id": "au-5",
+      "label": "Direct Australian first filing, Australian inventor, 31 claims, 8 years",
+      "route": "direct",
+      "ro": "AU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "AU inventor",
+          "kind": "natural_person",
+          "nationality": "AU",
+          "residence": "AU",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 31,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "AUD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 400,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 550,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "excess_claims_21_30",
+          "amount": 1250,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "excess_claims_over_30",
+          "amount": 250,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "acceptance_fee",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_4",
+          "amount": 300,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_5",
+          "amount": 315,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_6",
+          "amount": 345,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "continuation_7",
+          "amount": 380,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "AUD": 4090
+      }
+    },
+    "worked": "Dates: direct Australian first filing, filing date = priority date 2026-06-01 (no priority claimed, 0 priority claims): item 203(a) filing fee 400 AUD due 2026-06-01. Examination request budgeted at the deadline 60 months from filing = 2031-06-01: item 205 550 AUD (item 204 is for PCT applications with an IPER by AU only). Excess claims (item 203A, counted on the 31 claims as filed at the first examination report) due examination request + 12 months = 2032-06-01: (min(31, 30) - 20) = 10 x 125 = 1250 AUD; (31 - 30) = 1 x 250 = 250 AUD. Acceptance (grant) budgeted at examination request + 19 months = 2033-01-01: item 213 = 300 + claims component = 1800 less item 203A paid 1500 = 300 AUD (minimum 300; claim count unchanged since the first report). Continuation fees (item 211, Nth anniversary of the filing date; none falls before filing): 4th 2030-06-01 300, 5th 2031-06-01 315, 6th 2032-06-01 345, 7th 2033-06-01 380 = 1340 AUD. Window: years_budgeted 8 -> only dues before filing date 2026-06-01 + 8 years = 2034-06-01 (strictly before). Outside the window (due on or after 2034-06-01): continuation_8 due 2034-06-01, continuation_9 due 2035-06-01, continuation_10 due 2036-06-01, continuation_11 due 2037-06-01, continuation_12 due 2038-06-01, continuation_13 due 2039-06-01, continuation_14 due 2040-06-01, continuation_15 due 2041-06-01, continuation_16 due 2042-06-01, continuation_17 due 2043-06-01, continuation_18 due 2044-06-01, continuation_19 due 2045-06-01. Totals: AUD 400 + 550 + 1250 + 250 + 300 + 300 + 315 + 345 + 380 = 4090. Sources (all read 2026-12-17). Patents Regulations 1991 (Cth), Compilation No. 75, compilation date 14 October 2024, Authorised Version F2024C00944 (the latest compilation listed at https://www.legislation.gov.au/F1996B02697/latest/text; text https://www.legislation.gov.au/F1996B02697/2024-10-14/2024-10-14/text/original/pdf/2), Schedule 7 Part 2 table: item 203(a) filing a request for a standard patent with a complete specification by preferred means 400 AUD; item 203A more than 20 potential claims at the first examination report date: (a) 21-30 claims 125 AUD per claim over 20, (b) 31 or more: 1,250 AUD + 250 AUD per claim over 30; item 204 examination request where the Australian Patent Office established the IPER 350 AUD; item 205 examination request where item 204 does not apply 550 AUD; item 211 continuation fee (s. 142(2)(d)) / renewal fee (s. 143(a)), preferred means: 4th 300, 5th 315, 6th 345, 7th 380, 8th 420, 9th 465, 10th 540, 11th 645, 12th 780, 13th 945, 14th 1,140, 15th 1,385, 16th 1,675, 17th 2,010, 18th 2,390, 19th 2,815 AUD; item 213 acceptance: (a) never more than 20 potential claims 300 AUD, (b) 21 or more: 300 + 125 per claim 21st-30th + 250 per claim over 30, less any amount paid under item 203A, minimum 300 AUD; item 214A national phase entry of a PCT application under s. 29A(5)(b), preferred means 400 AUD. Agreeing: IP Australia https://www.ipaustralia.gov.au/patents/timeframes-and-fees ('Standard patent application' 400 online / 600 postal; 'Examination request' 550; 'Claim fee charges at first examination report stage' 125 per claim 21-30, 250 per claim over 30 plus 125 per claim 21-30; acceptance 300, per-claim amounts 'less that already paid at first report stage'); IP Australia https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right table 'Standard patent renewal fees', column 'Fee (via online services)', 4th-19th anniversary as above; PCT Applicant's Guide Australia (valid as from August 20, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en: 'Summary of requirements for entry into the national phase' 'Under PCT Article 22(3): 31 months from the priority date'; 'National fees: Filing fee' 400 AUD preferred means (600 other); 'Exemptions, reductions or refunds of fees: None'; AU.05 first continuation fee four years from the international filing date, then each anniversary; AU.07 examination to be requested within five years from the international filing date; Annex AU.I same amounts as Schedule 7 (national phase entry 400, examination 350 IPER by AU / 550 others, excess claims 125 / 250, acceptance minimum 300, continuation 4th-19th as above). Online (preferred means) amounts used throughout. ",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "AU-6",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 22 claims, renewals off, 20 years",
+    "scenario": {
+      "id": "au-6",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 22 claims, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 22,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "AUD",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_phase_fee",
+          "amount": 400,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 550,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "excess_claims_21_30",
+          "amount": 250,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "acceptance_fee",
+          "amount": 300,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "AUD": 1500
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused unchanged from verified example ISA-EP-1 (data/examples/ISA-EP.json: RO/US, ISA EP, XML, 30 sheets, US large company, 1,000 employees; filed 2027-06-01): transmittal fee 285 USD, international filing fee 1,416 USD, ISA/EP search fee 2,110 USD; 30 sheets: no sheet fee. Dates: priority 2026-06-01, international filing 2027-06-01 (priority claimed, 1 priority claim). AU national phase entry at 31 months from priority (Guide summary, PCT Art. 22(3)) = 2029-01-01: national phase entry fee (item 214A(a)) 400 AUD due then; no separate item 203 filing fee on the PCT route (item 214A is the PCT entry filing fee; the Guide lists one 'Filing fee' 400 AUD for entry). Examination request budgeted at the deadline 60 months from the international filing date = 2032-06-01 (after entry, so not moved): item 205 550 AUD (no IPER by the Australian Patent Office: chapter2 false, so item 204 / exam_fee_au_iper does not apply). Excess claims (item 203A, counted on the 22 claims as filed at the first examination report) due examination request + 12 months = 2033-06-01: (min(22, 30) - 20) = 2 x 125 = 250 AUD. Acceptance (grant) budgeted at examination request + 19 months = 2034-01-01: item 213 = 300 + claims component = 550 less item 203A paid 250 = 300 AUD (minimum 300; claim count unchanged since the first report). include_renewals false: no continuation fee lines (continuation fees are the renewal-stage records); the other dates are unchanged. Window: years_budgeted 20 -> only dues before international filing date 2027-06-01 + 20 years = 2047-06-01 (strictly before). Totals: USD 285 + 1416 + 2110 = 3811; AUD 400 + 550 + 250 + 300 = 1500. Sources (all read 2026-12-17). Patents Regulations 1991 (Cth), Compilation No. 75, compilation date 14 October 2024, Authorised Version F2024C00944 (the latest compilation listed at https://www.legislation.gov.au/F1996B02697/latest/text; text https://www.legislation.gov.au/F1996B02697/2024-10-14/2024-10-14/text/original/pdf/2), Schedule 7 Part 2 table: item 203(a) filing a request for a standard patent with a complete specification by preferred means 400 AUD; item 203A more than 20 potential claims at the first examination report date: (a) 21-30 claims 125 AUD per claim over 20, (b) 31 or more: 1,250 AUD + 250 AUD per claim over 30; item 204 examination request where the Australian Patent Office established the IPER 350 AUD; item 205 examination request where item 204 does not apply 550 AUD; item 211 continuation fee (s. 142(2)(d)) / renewal fee (s. 143(a)), preferred means: 4th 300, 5th 315, 6th 345, 7th 380, 8th 420, 9th 465, 10th 540, 11th 645, 12th 780, 13th 945, 14th 1,140, 15th 1,385, 16th 1,675, 17th 2,010, 18th 2,390, 19th 2,815 AUD; item 213 acceptance: (a) never more than 20 potential claims 300 AUD, (b) 21 or more: 300 + 125 per claim 21st-30th + 250 per claim over 30, less any amount paid under item 203A, minimum 300 AUD; item 214A national phase entry of a PCT application under s. 29A(5)(b), preferred means 400 AUD. Agreeing: IP Australia https://www.ipaustralia.gov.au/patents/timeframes-and-fees ('Standard patent application' 400 online / 600 postal; 'Examination request' 550; 'Claim fee charges at first examination report stage' 125 per claim 21-30, 250 per claim over 30 plus 125 per claim 21-30; acceptance 300, per-claim amounts 'less that already paid at first report stage'); IP Australia https://www.ipaustralia.gov.au/manage-my-ip/how-to-renew-my-ip-right table 'Standard patent renewal fees', column 'Fee (via online services)', 4th-19th anniversary as above; PCT Applicant's Guide Australia (valid as from August 20, 2026) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en: 'Summary of requirements for entry into the national phase' 'Under PCT Article 22(3): 31 months from the priority date'; 'National fees: Filing fee' 400 AUD preferred means (600 other); 'Exemptions, reductions or refunds of fees: None'; AU.05 first continuation fee four years from the international filing date, then each anniversary; AU.07 examination to be requested within five years from the international filing date; Annex AU.I same amounts as Schedule 7 (national phase entry 400, examination 350 IPER by AU / 550 others, excess claims 125 / 250, acceptance minimum 300, continuation 4th-19th as above). Online (preferred means) amounts used throughout. ",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

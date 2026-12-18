@@ -1,0 +1,8 @@
+{
+ "_fixture": "hand-made",
+ "about": "Engine code holds a threshold that belongs in data/.",
+ "engine": {
+  "calc.ts": "export const staleDays = 45;\n"
+ },
+ "expect": "number literal 45"
+}

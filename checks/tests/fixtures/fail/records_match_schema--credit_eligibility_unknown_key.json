@@ -1,0 +1,46 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_eligibility with a stray key.",
+ "expect": "credit_eligibility: unknown key stray",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility",
+   "value": {
+    "eligibility": {
+     "any": [
+      {
+       "fact": "applicant.employees",
+       "lt": 10
+      },
+      {
+       "fact": "applicant.kind",
+       "in": [
+        "natural_person"
+       ]
+      }
+     ]
+    },
+    "join": "all",
+    "facts_needed": [
+     "applicant.employees",
+     "applicant.kind"
+    ],
+    "explain": "Small applicants."
+   }
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility.stray",
+   "value": 1
+  }
+ ]
+}

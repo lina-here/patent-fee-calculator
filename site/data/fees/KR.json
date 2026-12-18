@@ -1,0 +1,2118 @@
+{
+  "office": "KR",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Time limits applicable for entry into the national phase: PCT Article 22(3) and 39(1)(b), 31 months from the priority date",
+        "page_updated": "2026-10-22"
+      },
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (KR), KR.07 Time limit for requesting examination (PL Sec. 59(2)): within three years from the international filing date",
+        "page_updated": "2026-10-22"
+      },
+      {
+        "url": "https://link.epo.org/ip52024stats",
+        "part": "IP5 Statistics Report 2024 Edition (December 2025), Key Numbers PDF p.7: KIPO (MOIP) final action pendency 23.1 months in 2024, patents and utility models; Annex 2 p.114: counted from the date of the request for examination. grant_after_months 24 = 23.1 rounded up; an average, not a guarantee.",
+        "page_updated": "2026-02-04"
+      }
+    ],
+    "checked_on": "2026-12-11",
+    "grant_base": "examination_request"
+  },
+  "rounding": {
+    "KRW": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees: all amounts in whole won; no rounding rule stated",
+          "page_updated": "2026-02-10"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "National fee on entry into the national phase in Korea (Korean translation furnished, electronic form)",
+      "versions": [
+        {
+          "amount": 46000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, National fees, Patents, Filing fee when a translation has been furnished: in electronic form 46,000 KRW; Annex KR.I, National fee",
+          "page_updated": "2026-10-22",
+          "amount": 46000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Application Fee: Patent Application (Electronic) 46,000",
+          "page_updated": "2026-02-10",
+          "amount": 46000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "filing_fee_ko",
+      "stage": "filing",
+      "name": "Patent application fee, Korean language, electronic filing",
+      "versions": [
+        {
+          "amount": 46000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "language",
+            "eq": "ko"
+          }
+        ]
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 출원료, 특허, 전자출원(온라인) 기본료 국어 46,000원 (특허료 등의 징수규칙 제2조제1항)",
+          "page_updated": "2026-07-16",
+          "amount": 46000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Application Fee: Patent Application (Electronic) 46,000",
+          "page_updated": "2026-02-10",
+          "amount": 46000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "filing_fee_foreign",
+      "stage": "filing",
+      "name": "Patent application fee, foreign language (English), electronic filing",
+      "versions": [
+        {
+          "amount": 73000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ko"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 출원료, 특허, 전자출원(온라인) 기본료 외국어 73,000원; 외국어 특허출원은 영어만 가능",
+          "page_updated": "2026-07-16",
+          "amount": 73000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Request for examination, basic fee",
+      "versions": [
+        {
+          "amount": 166000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Fee for request for examination 166,000 KRW, for each claim plus 51,000 KRW; KR.08 (PL Sec. 82); Annex KR.I",
+          "page_updated": "2026-10-22",
+          "amount": 166000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Request for substantive examination: a. Basic fee 166,000; b. Additional fee for each patent claim 51,000",
+          "page_updated": "2026-02-10",
+          "amount": 166000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 심사청구료, 특허: 기본료 166,000원, 가산료 51,000원 (청구범위 1항마다)",
+          "page_updated": "2026-07-16",
+          "amount": 166000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_fee_claims",
+      "stage": "examination",
+      "name": "Request for examination, per claim",
+      "versions": [
+        {
+          "amount": 51000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Fee for request for examination 166,000 KRW, for each claim plus 51,000 KRW; KR.08 (PL Sec. 82); Annex KR.I",
+          "page_updated": "2026-10-22",
+          "amount": 51000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Request for substantive examination: a. Basic fee 166,000; b. Additional fee for each patent claim 51,000",
+          "page_updated": "2026-02-10",
+          "amount": 51000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 심사청구료, 특허: 기본료 166,000원, 가산료 51,000원 (청구범위 1항마다)",
+          "page_updated": "2026-07-16",
+          "amount": 51000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "registration_year_1",
+      "stage": "grant",
+      "name": "Registration fee, year 1 (years 1-3 paid together at registration), basic",
+      "versions": [
+        {
+          "amount": 13000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Annual fees from the 1st to the 3rd year: per year 13,000 KRW, for each claim plus 12,000 KRW; KR.09 (PL Sec. 79(1)): paid all at one time within three months after receipt of the decision to grant",
+          "page_updated": "2026-10-22",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 1 to 3 years (Grant fee is included): a. Annual basic fee 13,000; b. Annual additional fee for each claim 12,000",
+          "page_updated": "2026-02-10",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 설정등록료 (1~3년분), 특허: 기본료 매년 13,000원, 가산료 (청구범위 1항마다) 매년 12,000원; 정상납부 기간: 특허결정 등본을 받은 날부터 3개월 이내",
+          "page_updated": "2026-07-16",
+          "amount": 13000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "registration_year_1_claims",
+      "stage": "grant",
+      "name": "Registration fee, year 1 (years 1-3 paid together at registration), per claim",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Annual fees from the 1st to the 3rd year: per year 13,000 KRW, for each claim plus 12,000 KRW; KR.09 (PL Sec. 79(1)): paid all at one time within three months after receipt of the decision to grant",
+          "page_updated": "2026-10-22",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 1 to 3 years (Grant fee is included): a. Annual basic fee 13,000; b. Annual additional fee for each claim 12,000",
+          "page_updated": "2026-02-10",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 설정등록료 (1~3년분), 특허: 기본료 매년 13,000원, 가산료 (청구범위 1항마다) 매년 12,000원; 정상납부 기간: 특허결정 등본을 받은 날부터 3개월 이내",
+          "page_updated": "2026-07-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "registration_year_2",
+      "stage": "grant",
+      "name": "Registration fee, year 2 (years 1-3 paid together at registration), basic",
+      "versions": [
+        {
+          "amount": 13000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Annual fees from the 1st to the 3rd year: per year 13,000 KRW, for each claim plus 12,000 KRW; KR.09 (PL Sec. 79(1)): paid all at one time within three months after receipt of the decision to grant",
+          "page_updated": "2026-10-22",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 1 to 3 years (Grant fee is included): a. Annual basic fee 13,000; b. Annual additional fee for each claim 12,000",
+          "page_updated": "2026-02-10",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 설정등록료 (1~3년분), 특허: 기본료 매년 13,000원, 가산료 (청구범위 1항마다) 매년 12,000원; 정상납부 기간: 특허결정 등본을 받은 날부터 3개월 이내",
+          "page_updated": "2026-07-16",
+          "amount": 13000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "registration_year_2_claims",
+      "stage": "grant",
+      "name": "Registration fee, year 2 (years 1-3 paid together at registration), per claim",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Annual fees from the 1st to the 3rd year: per year 13,000 KRW, for each claim plus 12,000 KRW; KR.09 (PL Sec. 79(1)): paid all at one time within three months after receipt of the decision to grant",
+          "page_updated": "2026-10-22",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 1 to 3 years (Grant fee is included): a. Annual basic fee 13,000; b. Annual additional fee for each claim 12,000",
+          "page_updated": "2026-02-10",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 설정등록료 (1~3년분), 특허: 기본료 매년 13,000원, 가산료 (청구범위 1항마다) 매년 12,000원; 정상납부 기간: 특허결정 등본을 받은 날부터 3개월 이내",
+          "page_updated": "2026-07-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "registration_year_3",
+      "stage": "grant",
+      "name": "Registration fee, year 3 (years 1-3 paid together at registration), basic",
+      "versions": [
+        {
+          "amount": 13000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Annual fees from the 1st to the 3rd year: per year 13,000 KRW, for each claim plus 12,000 KRW; KR.09 (PL Sec. 79(1)): paid all at one time within three months after receipt of the decision to grant",
+          "page_updated": "2026-10-22",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 1 to 3 years (Grant fee is included): a. Annual basic fee 13,000; b. Annual additional fee for each claim 12,000",
+          "page_updated": "2026-02-10",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 설정등록료 (1~3년분), 특허: 기본료 매년 13,000원, 가산료 (청구범위 1항마다) 매년 12,000원; 정상납부 기간: 특허결정 등본을 받은 날부터 3개월 이내",
+          "page_updated": "2026-07-16",
+          "amount": 13000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "registration_year_3_claims",
+      "stage": "grant",
+      "name": "Registration fee, year 3 (years 1-3 paid together at registration), per claim",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Annual fees from the 1st to the 3rd year: per year 13,000 KRW, for each claim plus 12,000 KRW; KR.09 (PL Sec. 79(1)): paid all at one time within three months after receipt of the decision to grant",
+          "page_updated": "2026-10-22",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 1 to 3 years (Grant fee is included): a. Annual basic fee 13,000; b. Annual additional fee for each claim 12,000",
+          "page_updated": "2026-02-10",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 설정등록료 (1~3년분), 특허: 기본료 매년 13,000원, 가산료 (청구범위 1항마다) 매년 12,000원; 정상납부 기간: 특허결정 등본을 받은 날부터 3개월 이내",
+          "page_updated": "2026-07-16",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_4",
+      "stage": "renewal",
+      "name": "Annual fee, year 4, basic",
+      "versions": [
+        {
+          "amount": 36000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 4th to the 6th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 36000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 4 to 6 years: a. Annual basic fee 36,000; b. Annual additional fee for each claim 20,000",
+          "page_updated": "2026-02-10",
+          "amount": 36000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 4~6년 기본료 매년 36,000원, 가산료 (청구범위 1항마다) 매년 20,000원",
+          "page_updated": "2026-07-16",
+          "amount": 36000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_4_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 4, per claim",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 4th to the 6th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 4 to 6 years: a. Annual basic fee 36,000; b. Annual additional fee for each claim 20,000",
+          "page_updated": "2026-02-10",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 4~6년 기본료 매년 36,000원, 가산료 (청구범위 1항마다) 매년 20,000원",
+          "page_updated": "2026-07-16",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_5",
+      "stage": "renewal",
+      "name": "Annual fee, year 5, basic",
+      "versions": [
+        {
+          "amount": 36000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 4th to the 6th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 36000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 4 to 6 years: a. Annual basic fee 36,000; b. Annual additional fee for each claim 20,000",
+          "page_updated": "2026-02-10",
+          "amount": 36000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 4~6년 기본료 매년 36,000원, 가산료 (청구범위 1항마다) 매년 20,000원",
+          "page_updated": "2026-07-16",
+          "amount": 36000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_5_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 5, per claim",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 4th to the 6th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 4 to 6 years: a. Annual basic fee 36,000; b. Annual additional fee for each claim 20,000",
+          "page_updated": "2026-02-10",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 4~6년 기본료 매년 36,000원, 가산료 (청구범위 1항마다) 매년 20,000원",
+          "page_updated": "2026-07-16",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_6",
+      "stage": "renewal",
+      "name": "Annual fee, year 6, basic",
+      "versions": [
+        {
+          "amount": 36000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 4th to the 6th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 36000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 4 to 6 years: a. Annual basic fee 36,000; b. Annual additional fee for each claim 20,000",
+          "page_updated": "2026-02-10",
+          "amount": 36000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 4~6년 기본료 매년 36,000원, 가산료 (청구범위 1항마다) 매년 20,000원",
+          "page_updated": "2026-07-16",
+          "amount": 36000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_6_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 6, per claim",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 4th to the 6th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 4 to 6 years: a. Annual basic fee 36,000; b. Annual additional fee for each claim 20,000",
+          "page_updated": "2026-02-10",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 4~6년 기본료 매년 36,000원, 가산료 (청구범위 1항마다) 매년 20,000원",
+          "page_updated": "2026-07-16",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_7",
+      "stage": "renewal",
+      "name": "Annual fee, year 7, basic",
+      "versions": [
+        {
+          "amount": 90000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 7th to the 9th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 90000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 7 to 9 years: a. Annual basic fee 90,000; b. Annual additional fee for each claim 34,000",
+          "page_updated": "2026-02-10",
+          "amount": 90000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 7~9년 기본료 매년 90,000원, 가산료 (청구범위 1항마다) 매년 34,000원",
+          "page_updated": "2026-07-16",
+          "amount": 90000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_7_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 7, per claim",
+      "versions": [
+        {
+          "amount": 34000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 7th to the 9th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 34000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 7 to 9 years: a. Annual basic fee 90,000; b. Annual additional fee for each claim 34,000",
+          "page_updated": "2026-02-10",
+          "amount": 34000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 7~9년 기본료 매년 90,000원, 가산료 (청구범위 1항마다) 매년 34,000원",
+          "page_updated": "2026-07-16",
+          "amount": 34000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_8",
+      "stage": "renewal",
+      "name": "Annual fee, year 8, basic",
+      "versions": [
+        {
+          "amount": 90000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 7th to the 9th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 90000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 7 to 9 years: a. Annual basic fee 90,000; b. Annual additional fee for each claim 34,000",
+          "page_updated": "2026-02-10",
+          "amount": 90000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 7~9년 기본료 매년 90,000원, 가산료 (청구범위 1항마다) 매년 34,000원",
+          "page_updated": "2026-07-16",
+          "amount": 90000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_8_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 8, per claim",
+      "versions": [
+        {
+          "amount": 34000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 7th to the 9th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 34000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 7 to 9 years: a. Annual basic fee 90,000; b. Annual additional fee for each claim 34,000",
+          "page_updated": "2026-02-10",
+          "amount": 34000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 7~9년 기본료 매년 90,000원, 가산료 (청구범위 1항마다) 매년 34,000원",
+          "page_updated": "2026-07-16",
+          "amount": 34000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_9",
+      "stage": "renewal",
+      "name": "Annual fee, year 9, basic",
+      "versions": [
+        {
+          "amount": 90000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 7th to the 9th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 90000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 7 to 9 years: a. Annual basic fee 90,000; b. Annual additional fee for each claim 34,000",
+          "page_updated": "2026-02-10",
+          "amount": 90000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 7~9년 기본료 매년 90,000원, 가산료 (청구범위 1항마다) 매년 34,000원",
+          "page_updated": "2026-07-16",
+          "amount": 90000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_9_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 9, per claim",
+      "versions": [
+        {
+          "amount": 34000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 7th to the 9th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 34000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 7 to 9 years: a. Annual basic fee 90,000; b. Annual additional fee for each claim 34,000",
+          "page_updated": "2026-02-10",
+          "amount": 34000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 7~9년 기본료 매년 90,000원, 가산료 (청구범위 1항마다) 매년 34,000원",
+          "page_updated": "2026-07-16",
+          "amount": 34000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_10",
+      "stage": "renewal",
+      "name": "Annual fee, year 10, basic",
+      "versions": [
+        {
+          "amount": 216000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 10th to the 12th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 216000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 10 to 12 years: a. Annual basic fee 216,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 216000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 10~12년 기본료 매년 216,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 216000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_10_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 10, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 10th to the 12th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 10 to 12 years: a. Annual basic fee 216,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 10~12년 기본료 매년 216,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_11",
+      "stage": "renewal",
+      "name": "Annual fee, year 11, basic",
+      "versions": [
+        {
+          "amount": 216000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 10th to the 12th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 216000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 10 to 12 years: a. Annual basic fee 216,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 216000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 10~12년 기본료 매년 216,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 216000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_11_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 11, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 10th to the 12th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 10 to 12 years: a. Annual basic fee 216,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 10~12년 기본료 매년 216,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_12",
+      "stage": "renewal",
+      "name": "Annual fee, year 12, basic",
+      "versions": [
+        {
+          "amount": 216000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 10th to the 12th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 216000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 10 to 12 years: a. Annual basic fee 216,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 216000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 10~12년 기본료 매년 216,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 216000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_12_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 12, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 10th to the 12th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 10 to 12 years: a. Annual basic fee 216,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 10~12년 기본료 매년 216,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_13",
+      "stage": "renewal",
+      "name": "Annual fee, year 13, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 13 to 15 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_13_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 13, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 13 to 15 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_14",
+      "stage": "renewal",
+      "name": "Annual fee, year 14, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 13 to 15 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_14_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 14, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 13 to 15 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_15",
+      "stage": "renewal",
+      "name": "Annual fee, year 15, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 13 to 15 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_15_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 15, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 13 to 15 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_16",
+      "stage": "renewal",
+      "name": "Annual fee, year 16, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_16_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 16, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_17",
+      "stage": "renewal",
+      "name": "Annual fee, year 17, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_17_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 17, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_18",
+      "stage": "renewal",
+      "name": "Annual fee, year 18, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_18_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 18, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_19",
+      "stage": "renewal",
+      "name": "Annual fee, year 19, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_19_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 19, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_20",
+      "stage": "renewal",
+      "name": "Annual fee, year 20, basic",
+      "versions": [
+        {
+          "amount": 324000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 324000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 324000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "annuity_20_claims",
+      "stage": "renewal",
+      "name": "Annual fee, year 20, per claim",
+      "versions": [
+        {
+          "amount": 49000,
+          "currency": "KRW",
+          "valid_from": "2023-08-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Annex KR.I, Annual fees, for the 13th to the 25th year, per year; for each claim; KR.09: fees for the 4th and later years paid before the anniversary",
+          "page_updated": "2026-10-22",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.kipo.go.kr/en/HtmlApp?c=92004&",
+          "part": "Fees and Payments, Patent fees, Annual Fee, 16 to 25 years: a. Annual basic fee 324,000; b. Annual additional fee for each claim 49,000",
+          "page_updated": "2026-02-10",
+          "amount": 49000
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "수수료 정보안내 (2023.08.01 기준), 연차등록료, 특허: 13~25년 기본료 매년 324,000원, 가산료 (청구범위 1항마다) 매년 49,000원",
+          "page_updated": "2026-07-16",
+          "amount": 49000
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "individual_inventor_filing",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee_ko",
+        "filing_fee_foreign"
+      ],
+      "pct": 30,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "fact": "applicant.is_inventor",
+            "eq": true
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.is_inventor"
+      ],
+      "explain": "30% off the filing (national) fee when every applicant is a natural person who is also the inventor. KIPO gives 70% to such individuals filing up to 20 applications a year and 30% above that; the yearly count is not asked, so the 30% everyone gets is applied.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Exemptions, reductions or refunds of fees: filing fee, examination fee and annual fees 1st-3rd year reduced by 70% where the applicant is a natural person and also the inventor; application fee reduced by 30% only if more than 20 applications a year",
+          "page_updated": "2026-10-22"
+        },
+        {
+          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+          "part": "수수료 감면제도, 세부감면대상자 및 수수료 표: 개인 출원료·심사청구료·설정등록료(최초 3년분) 70% 감면 (연간 20건 초과시 출원료 30%감면); 연차등록료(4년차분 이후) 50% 감면 (4년~존속기간)",
+          "page_updated": "2026-02-03"
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "특허료, 등록료 및 수수료의 감면 안내: 70% 감면대상 1. 개인 (발명자가 출원인·특허권자와 같은 경우에 한함), 연간 20건 초과시 30% 감면; 4~존속기간까지 특허(등록)료 50% 감면대상 1. 개인; 평균감면 제도: 공동출원인 모두 감면대상인 경우만 적용 (특허료 등의 징수규칙 제7조제5항)",
+          "page_updated": "2026-07-16"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "individual_inventor_exam_registration",
+      "applies_to": [
+        "exam_fee",
+        "exam_fee_claims",
+        "registration_year_1",
+        "registration_year_1_claims",
+        "registration_year_2",
+        "registration_year_2_claims",
+        "registration_year_3",
+        "registration_year_3_claims"
+      ],
+      "pct": 70,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "fact": "applicant.is_inventor",
+            "eq": true
+          }
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.is_inventor"
+      ],
+      "explain": "70% off the examination fee and the registration fee for years 1-3 when every applicant is a natural person who is also the inventor.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Exemptions, reductions or refunds of fees: filing fee, examination fee and annual fees 1st-3rd year reduced by 70% where the applicant is a natural person and also the inventor; application fee reduced by 30% only if more than 20 applications a year",
+          "page_updated": "2026-10-22"
+        },
+        {
+          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+          "part": "수수료 감면제도, 세부감면대상자 및 수수료 표: 개인 출원료·심사청구료·설정등록료(최초 3년분) 70% 감면 (연간 20건 초과시 출원료 30%감면); 연차등록료(4년차분 이후) 50% 감면 (4년~존속기간)",
+          "page_updated": "2026-02-03"
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "특허료, 등록료 및 수수료의 감면 안내: 70% 감면대상 1. 개인 (발명자가 출원인·특허권자와 같은 경우에 한함), 연간 20건 초과시 30% 감면; 4~존속기간까지 특허(등록)료 50% 감면대상 1. 개인; 평균감면 제도: 공동출원인 모두 감면대상인 경우만 적용 (특허료 등의 징수규칙 제7조제5항)",
+          "page_updated": "2026-07-16"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "individual_inventor_annuities",
+      "applies_to": [
+        "annuity_4",
+        "annuity_4_claims",
+        "annuity_5",
+        "annuity_5_claims",
+        "annuity_6",
+        "annuity_6_claims",
+        "annuity_7",
+        "annuity_7_claims",
+        "annuity_8",
+        "annuity_8_claims",
+        "annuity_9",
+        "annuity_9_claims",
+        "annuity_10",
+        "annuity_10_claims",
+        "annuity_11",
+        "annuity_11_claims",
+        "annuity_12",
+        "annuity_12_claims",
+        "annuity_13",
+        "annuity_13_claims",
+        "annuity_14",
+        "annuity_14_claims",
+        "annuity_15",
+        "annuity_15_claims",
+        "annuity_16",
+        "annuity_16_claims",
+        "annuity_17",
+        "annuity_17_claims",
+        "annuity_18",
+        "annuity_18_claims",
+        "annuity_19",
+        "annuity_19_claims",
+        "annuity_20",
+        "annuity_20_claims"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "fact": "applicant.is_inventor",
+            "eq": true
+          }
+        ]
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.is_inventor"
+      ],
+      "explain": "50% off the annual fees from year 4 to the end of the term when every applicant is a natural person who is also the inventor.",
+      "sources": [
+        {
+          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+          "part": "수수료 감면제도, 세부감면대상자 및 수수료 표: 개인 출원료·심사청구료·설정등록료(최초 3년분) 70% 감면 (연간 20건 초과시 출원료 30%감면); 연차등록료(4년차분 이후) 50% 감면 (4년~존속기간)",
+          "page_updated": "2026-02-03"
+        },
+        {
+          "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
+          "part": "특허료, 등록료 및 수수료의 감면 안내: 70% 감면대상 1. 개인 (발명자가 출원인·특허권자와 같은 경우에 한함), 연간 20건 초과시 30% 감면; 4~존속기간까지 특허(등록)료 50% 감면대상 1. 개인; 평균감면 제도: 공동출원인 모두 감면대상인 경우만 적용 (특허료 등의 징수규칙 제7조제5항)",
+          "page_updated": "2026-07-16"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "kipo_search_or_ipe_exam",
+      "applies_to": [
+        "exam_fee",
+        "exam_fee_claims"
+      ],
+      "pct": 70,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "any": [
+              {
+                "fact": "isa",
+                "eq": "KR"
+              },
+              {
+                "all": [
+                  {
+                    "fact": "chapter2",
+                    "eq": true
+                  },
+                  {
+                    "fact": "ipea",
+                    "eq": "KR"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 4,
+      "stacks": false,
+      "facts_needed": [
+        "route",
+        "isa",
+        "chapter2",
+        "ipea"
+      ],
+      "explain": "70% off the examination fee on a PCT national-phase entry whose international search report or international preliminary examination report was established by the Korean Office.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KR), Summary, Exemptions, reductions or refunds of fees: the fee for request for examination is reduced by 70% where the international search report and/or the international preliminary examination report has been established by MOIP",
+          "page_updated": "2026-10-22"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "epo_search_report_exam",
+      "applies_to": [
+        "exam_fee",
+        "exam_fee_claims"
+      ],
+      "pct": 10,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "EP"
+          }
+        ]
+      },
+      "join": "all",
+      "order": 5,
+      "stacks": false,
+      "facts_needed": [
+        "route",
+        "isa"
+      ],
+      "explain": "10% off the examination fee when an international search report by the European Patent Office (the only foreign office KIPO has agreed) is filed with the examination request.",
+      "sources": [
+        {
+          "url": "https://www.law.go.kr/법령/특허료등의징수규칙",
+          "part": "특허료 등의 징수규칙 (in force 2026-02-27), Art. 10(5)(iii): 10% reduction of the examination request fee where an international search report by a foreign office named by KIPO notice is attached",
+          "page_updated": "2026-02-27"
+        },
+        {
+          "url": "https://www.moip.go.kr/ko/kpoContentView.do?menuCd=SCD0200129",
+          "part": "PCT national phase page: search report reduction, currently only the European Patent Office is agreed",
+          "page_updated": "2025-10-15"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase (national fee at entry) and direct filing (application fee at filing); examination request, registration and annual fees on both routes.",
+    "Amounts: fee schedule in effect since 1 August 2023 (KIPO English fee page; patent.go.kr fee table '2023.08.01 기준'); no later change published on the pages read on 2026-12-11. A proposed 2026 amendment to the individual reduction limits was reported but not found adopted on an official page read: not modelled.",
+    "All filings electronic. Paper filing (66,000 KRW; 93,000 KRW foreign language) and the paper-only page fee (1,000 KRW per page over 20) not modelled: the filing format chosen describes the international application, not the national filing.",
+    "Direct route: language 'ko' = Korean application (46,000 KRW); any other language = foreign-language application (73,000 KRW; English is the only foreign language accepted), Korean translation filed later; translation cost not included.",
+    "Examination budgeted at the deadline, three years from the (international) filing date (Guide KR.07, Patent Act Sec. 59(2)); many applicants request earlier. Examination fee per claim uses the number of claims, assumed unchanged from filing.",
+    "Registration fee years 1-3 paid together within three months of receiving the decision to grant (Guide KR.09); the registration date is taken as the grant date. Year N >= 4 due before the anniversary of registration = grant + (N-1) years, the start of year N. Patent term 20 years from filing: years after 20 are not included.",
+    "Not included: 10,000 KRW deduction from the registration fee for an electronic certificate; 10% deduction when three or more annual fees are paid at once; late payment surcharges (3%-18%); amendments, re-examination, appeals, translations, attorney fees.",
+    "Reductions modelled: individual inventors only (natural person who is the inventor, every applicant). Not modelled (facts cannot show eligibility): SMEs (70%/50%), public research institutes, technology licensing offices, local governments (50%), mid-sized companies (30%), ages 19-29 and 65+ (85%), exemptions (students, disabled persons, veterans and others), joint SME research (50%). Mixed applicants with different rates use the average rate under KIPO rules; here only identical rates apply.",
+    "PCT: 70% examination fee reduction when the Korean Office was ISA or IPEA (Guide KR Summary). A reduction for search reports by other offices is not stated in the Guide: none applied.",
+    "Reductions do not combine (stacks false): an individual inventor whose search was done by the Korean Office gets one 70% reduction on the examination fee.",
+    "Rounding: whole won; no rule stated on the pages read; all modelled reduced amounts are whole hundreds of won.",
+    "Grant is budgeted 24 months after the request for examination (KIPO average total pendency, 23.1 months in 2024, IP5 Statistics Report). You can change this under the office's assumptions.",
+    "The EPO search report is assumed to be filed with the examination request, so the 10% examination fee reduction applies when the EPO was the International Searching Authority. Reductions on the examination fee do not combine: the larger one applies.",
+    "A priority claim fee (18,000 KRW per claim, Enforcement Rule on Patent Fees Art. 2(1)(v)) may be charged and is not included."
+  ]
+}

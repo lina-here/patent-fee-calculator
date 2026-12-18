@@ -1,0 +1,8 @@
+{
+ "_fixture": "hand-made",
+ "about": "Only the exact markers exempt a line: 'per unit' is not '// unit'.",
+ "expect": "number literal 100",
+ "engine": {
+  "calc.ts": "export const percent = 100; // per unit\n"
+ }
+}

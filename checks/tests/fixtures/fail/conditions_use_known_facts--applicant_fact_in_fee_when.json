@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fee when on an applicant fact: entity-dependent amounts are reductions.",
+ "expect": "applicant fact",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.when.all.2.any.1",
+   "value": {
+    "fact": "applicant.employees",
+    "gte": 0
+   }
+  }
+ ]
+}

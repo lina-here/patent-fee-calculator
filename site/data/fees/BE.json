@@ -1,0 +1,825 @@
+{
+  "office": "BE",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "AR 18.12.1986 Annexe 2: annual fees set in whole EUR; no rounding rule needed (no reduction applied); minor unit 0.01",
+          "page_updated": "2022-08-30"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 3rd year",
+      "versions": [
+        {
+          "amount": 40,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Troisième annuité 40 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 40
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 3rd year EUR 40 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 40
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 3rd year EUR 40",
+          "page_updated": "2015-12-23",
+          "amount": 40
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 4th year",
+      "versions": [
+        {
+          "amount": 55,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Quatrième annuité 55 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 55
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 4th year EUR 55 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 55
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 4th year EUR 55",
+          "page_updated": "2015-12-23",
+          "amount": 55
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 5th year",
+      "versions": [
+        {
+          "amount": 75,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Cinquième annuité 75 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 75
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 5th year EUR 75 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 75
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 5th year EUR 75",
+          "page_updated": "2015-12-23",
+          "amount": 75
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 6th year",
+      "versions": [
+        {
+          "amount": 95,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Sixième annuité 95 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 95
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 6th year EUR 95 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 95
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 6th year EUR 95",
+          "page_updated": "2015-12-23",
+          "amount": 95
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 7th year",
+      "versions": [
+        {
+          "amount": 110,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Septième annuité 110 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 110
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 7th year EUR 110 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 110
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 7th year EUR 110",
+          "page_updated": "2015-12-23",
+          "amount": 110
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 8th year",
+      "versions": [
+        {
+          "amount": 135,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Huitième annuité 135 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 135
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 8th year EUR 135 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 135
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 8th year EUR 135",
+          "page_updated": "2015-12-23",
+          "amount": 135
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 9th year",
+      "versions": [
+        {
+          "amount": 165,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Neuvième annuité 165 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 165
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 9th year EUR 165 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 165
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 9th year EUR 165",
+          "page_updated": "2015-12-23",
+          "amount": 165
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 10th year",
+      "versions": [
+        {
+          "amount": 185,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Dixième annuité 185 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 185
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 10th year EUR 185 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 185
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 10th year EUR 185",
+          "page_updated": "2015-12-23",
+          "amount": 185
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 11th year",
+      "versions": [
+        {
+          "amount": 215,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Onzième annuité 215 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 215
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 11th year EUR 215 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 215
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 11th year EUR 215",
+          "page_updated": "2015-12-23",
+          "amount": 215
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 12th year",
+      "versions": [
+        {
+          "amount": 240,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Douzième annuité 240 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 12th year EUR 240 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 12th year EUR 240",
+          "page_updated": "2015-12-23",
+          "amount": 240
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 13th year",
+      "versions": [
+        {
+          "amount": 275,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Treizième annuité 275 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 275
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 13th year EUR 275 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 275
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 13th year EUR 275",
+          "page_updated": "2015-12-23",
+          "amount": 275
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 14th year",
+      "versions": [
+        {
+          "amount": 320,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Quatorzième annuité 320 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 320
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 14th year EUR 320 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 320
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 14th year EUR 320",
+          "page_updated": "2015-12-23",
+          "amount": 320
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 15th year",
+      "versions": [
+        {
+          "amount": 360,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Quinzième annuité 360 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 360
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 15th year EUR 360 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 360
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 15th year EUR 360",
+          "page_updated": "2015-12-23",
+          "amount": 360
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 16th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Seizième annuité 400 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 400
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 16th year EUR 400 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 400
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 16th year EUR 400",
+          "page_updated": "2015-12-23",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 17th year",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Dix-septième annuité 450 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 450
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 17th year EUR 450 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 450
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 17th year EUR 450",
+          "page_updated": "2015-12-23",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 18th year",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Dix-huitième annuité 500 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 500
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 18th year EUR 500 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 500
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 18th year EUR 500",
+          "page_updated": "2015-12-23",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 19th year",
+      "versions": [
+        {
+          "amount": 555,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Dix-neuvième annuité 555 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 555
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 19th year EUR 555 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 555
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 19th year EUR 555",
+          "page_updated": "2015-12-23",
+          "amount": 555
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee (taxe annuelle / jaartaks) for the European patent in Belgium, 20th year",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "EUR",
+          "valid_from": "2016-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+          "part": "Arrêté royal du 18 décembre 1986 relatif aux taxes et taxes supplémentaires dues en matière de brevets d'invention, consolidated text (Justel, mise à jour au 30-08-2022), Art. 3 and Annexe 2 (inserted by AR 9.11.2015, in force 1.1.2016): Vingtième annuité 600 EUR; Art. 14: same rates for patents applied for or granted earlier",
+          "page_updated": "2022-08-30",
+          "amount": 600
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/be.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Belgium: 20th year EUR 600 (Art. XI.48 ELC, Art. 1 RD of 9.11.15); due on the last day of the month in which the date of filing of the European patent application occurred; no surcharge-free period; grace 6 months with surcharge; for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 600
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2015/12/a108.html",
+          "part": "OJ EPO 2015, A108, Belgium, New fee rates (Royal Decree of 9 November 2015, Moniteur belge 25.11.2015): renewal fees from 1 January 2016, 20th year EUR 600",
+          "page_updated": "2015-12-23",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Classic validation only: Belgium takes part in the Unitary Patent; a patent with unitary effect has no Belgian part to renew. Belgian lines apply only when unitary effect is not requested.",
+    "No validation or translation fee: Belgium is a London Agreement state with French and German, EPO official languages, among its own; no translation under Art. 65(1) EPC (National Law relating to the EPC 2026, Table IV, Belgium).",
+    "Annual fees only for the years after the year in which the mention of grant is published (EPC Art. 141(1)); that year and earlier ones are EPO renewal fees. Year N due on the last day of the month of the filing-date anniversary (EPO brochure VI.A, Belgium, Art. XI.48 ELC). EPC Art. 141(2) (a fee falling due within two months of the mention of grant may be paid within those two months): not modelled.",
+    "Amounts valid from 1 January 2016 (Royal Decree of 9 November 2015); unchanged in the consolidated decree (Justel update 30.08.2022) and in the EPO brochure of January 2026. Fees due before 2016 are not priced.",
+    "Reduction not applied: a 50 % reduction of fees (AR 18.12.1986 Art. 12, Art. XI.48 § 3 ELC) needs a written request with an income certificate and a ministerial decision; the calculator cannot decide eligibility.",
+    "Not included: late-payment surcharge (EUR 85 for years 3-10, EUR 230 for years 11-20, within 6 months of the due date); re-establishment of rights (EUR 350); recording of transfers or licences (no fee); representative and bank charges. No local representative is needed to pay renewal fees."
+  ]
+}

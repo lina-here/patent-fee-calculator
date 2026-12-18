@@ -1,0 +1,8 @@
+{
+ "_fixture": "hand-made",
+ "about": "Regex literal with a quote must not hide a later number.",
+ "expect": "number literal 45",
+ "engine": {
+  "calc.ts": "export const quote = /'/;\nexport const home = 'https://example.org'; export const limit = 45;\n"
+ }
+}

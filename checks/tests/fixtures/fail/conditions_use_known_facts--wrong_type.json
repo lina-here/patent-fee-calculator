@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Boolean fact compared with a string.",
+ "expect": "needs a boolean",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.when.all.1.not.eq",
+   "value": "true"
+  }
+ ]
+}

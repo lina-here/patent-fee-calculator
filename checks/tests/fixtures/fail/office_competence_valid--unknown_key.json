@@ -1,0 +1,15 @@
+{
+ "_fixture": "hand-made",
+ "about": "Competence with a key outside ro, isa, isa_excluded.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "1.competence.quota",
+   "value": [
+    "XA"
+   ]
+  }
+ ],
+ "expect": "unknown key quota"
+}

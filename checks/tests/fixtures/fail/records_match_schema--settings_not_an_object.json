@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "settings.json is a list: reported as a problem, not a crash.",
+ "expect": "settings: not an object",
+ "patch": [
+  {
+   "op": "set",
+   "file": "settings.json",
+   "value": []
+  }
+ ]
+}

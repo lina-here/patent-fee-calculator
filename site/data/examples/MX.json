@@ -1,0 +1,755 @@
+[
+  {
+    "id": "MX-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 10 claims, 30 pages, 1 priority, 8 years",
+    "scenario": {
+      "id": "mx-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 10 claims, 30 pages, 1 priority, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MX"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "display_currency": "MXN",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee_chapter1",
+          "amount": 3650.52,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "nat_priority_claim_fee",
+          "amount": 1236.76,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 3595.81,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 1578.4,
+          "currency": "MXN"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "MXN": 13218.29
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, settings priority_months; RO fees due then); PCT entry = priority + 30 months (PCT Art. 22(1)/39(1)(a); Guide MX '30 months from the priority date') = 2028-12-01; grant budgeted entry + 46 months = 2032-10-01; window = 2028-12-01 + 8 years, dues before 2036-12-01; annuity year N due at the (N-1)th anniversary of the international filing date 2027-06-01.  International phase reused from verified examples with the same facts (data/examples/RO-US.json RO-US-1, ISA-US.json ISA-US-1; Annex C/D(US) of the Guide and the USPTO fee schedule as cited there): transmittal 285 + international filing 1,416 (1,667 - 251 e-filing reduction) + search 2,400 (ISA US) USD (30 sheets: no sheet fee) = 4101 USD.  Sources (read 2026-12-17): IMPI Tarifa, consolidated text on gob.mx https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf (header 'Ultima reforma publicada DOF: 15-03-2024'); amending acuerdo DOF 12-11-2026 https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026 (reforms only arts 1 f, 1 g, 1 h, 16, 32, 34 and Disposicion General CUARTA, adds 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter; in force next business day 13-11-2026; arts 1 a-1 c, 1 e, 2, 28 unchanged); PCT Applicant's Guide MX https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en Annex MX.I (version applicable from December 17, 2026: PCT entry Art. 22 3,147 / Art. 39(1) 1,500, 61 per sheet over 30, priority claim 1,066.17, annual fees 1-5 1,161.90, 6-10 1,360.69, 11+ 1,536.99 MXN; 30 months from priority; 'no request is necessary and no special fee is required' for examination; 'Fees are subject to a national tax of 16%'). Tarifa Disposicion SEXTA: IVA applies to the tariff amounts (amounts below are tariff x 1.16, rounded half up to 0.01 per line; the Tarifa rounds only the total payable, Ley Monetaria, not modelled). No examination fee exists in Titulo Segundo of the Tarifa (arts 1 a-1 j: filing, entry, early publication, title, changes), so none is charged.  Fees: Art. 1 b entry, Chapter I, up to 30 sheets: 3,147.00 x 1.16 = 3650.52; Art. 28 (and Guide Annex MX.I): 1 x 1,066.17 x 1.16 = 1236.76 (art. 28 is outside CUARTA's 50% list); Art. 1 e title: 3,099.84 x 1.16 = 3,595.8144 -> 3595.81; Annuities (Tarifa art. 2, Disposicion SEGUNDA): applications owe none before grant; the title fee covers annuities 'a partir de la fecha de presentacion hasta, e inclusive, el ano calendario inmediato anterior' to grant, so years 1-5 (calendar years 2027-2031) are covered; year 6 (calendar 2032, the grant year) is due at grant 2032-10-01, then year N due at filing anniversary 2027-06-01 + (N-1) years; patent term 20 years from filing (any fee for a 21st calendar year would fall after the end of the 20-year budget); annuity_6 due 2032-10-01: 1360.69 x 1.16 = 1578.40; annuity_7 due 2033-06-01: 1360.69 x 1.16 = 1578.40; annuity_8 due 2034-06-01: 1360.69 x 1.16 = 1578.40; annuity_9 due 2035-06-01: 1360.69 x 1.16 = 1578.40; annuity_10 due 2036-06-01: 1360.69 x 1.16 = 1578.40. MXN total 16375.09. Correction after the engine comparison: the budget window runs from the international filing date (as for every office), so annuity_10, annuity_9 fall outside it and are removed.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "MX-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 40 pages, 2 priority claims, 12 years",
+    "scenario": {
+      "id": "mx-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 40 pages, 2 priority claims, 12 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5,
+        "priority_claims": 2
+      },
+      "offices": [
+        "MX"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "display_currency": "MXN",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 190,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee_chapter1",
+          "amount": 3650.52,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "nat_entry_fee_chapter1_sheets",
+          "amount": 707.6,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "nat_priority_claim_fee",
+          "amount": 2473.52,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 3595.81,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 1782.91,
+          "currency": "MXN"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4001,
+        "MXN": 21885.27
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, settings priority_months; RO fees due then); PCT entry = priority + 30 months (PCT Art. 22(1)/39(1)(a); Guide MX '30 months from the priority date') = 2028-12-01; grant budgeted entry + 46 months = 2032-10-01; window = 2028-12-01 + 12 years, dues before 2040-12-01; annuity year N due at the (N-1)th anniversary of the international filing date 2027-06-01.  International phase reused from verified examples with the same facts (data/examples/RO-US.json RO-US-1, ISA-EP.json ISA-EP-1; Annex C/D(US) of the Guide and the USPTO fee schedule as cited there): transmittal 285 + international filing 1,416 (1,667 - 251 e-filing reduction) + search 2,110 (ISA EP, due after 1.1.2027) USD, sheet fee (40-30) x 19 = 190 USD = 4001 USD.  Sources (read 2026-12-17): IMPI Tarifa, consolidated text on gob.mx https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf (header 'Ultima reforma publicada DOF: 15-03-2024'); amending acuerdo DOF 12-11-2026 https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026 (reforms only arts 1 f, 1 g, 1 h, 16, 32, 34 and Disposicion General CUARTA, adds 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter; in force next business day 13-11-2026; arts 1 a-1 c, 1 e, 2, 28 unchanged); PCT Applicant's Guide MX https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en Annex MX.I (version applicable from December 17, 2026: PCT entry Art. 22 3,147 / Art. 39(1) 1,500, 61 per sheet over 30, priority claim 1,066.17, annual fees 1-5 1,161.90, 6-10 1,360.69, 11+ 1,536.99 MXN; 30 months from priority; 'no request is necessary and no special fee is required' for examination; 'Fees are subject to a national tax of 16%'). Tarifa Disposicion SEXTA: IVA applies to the tariff amounts (amounts below are tariff x 1.16, rounded half up to 0.01 per line; the Tarifa rounds only the total payable, Ley Monetaria, not modelled). No examination fee exists in Titulo Segundo of the Tarifa (arts 1 a-1 j: filing, entry, early publication, title, changes), so none is charged.  Fees: Art. 1 b entry, Chapter I, up to 30 sheets: 3,147.00 x 1.16 = 3650.52; Art. 1 b bis: 10 sheets over 30 x 61.00 x 1.16 = 707.60 (Disposicion SEGUNDA counts every sheet of form, description, claims, abstract, drawings); Art. 28 (and Guide Annex MX.I): 2 x 1,066.17 x 1.16 = 2473.51 (art. 28 is outside CUARTA's 50% list); Art. 1 e title: 3,099.84 x 1.16 = 3,595.8144 -> 3595.81; Annuities (Tarifa art. 2, Disposicion SEGUNDA): applications owe none before grant; the title fee covers annuities 'a partir de la fecha de presentacion hasta, e inclusive, el ano calendario inmediato anterior' to grant, so years 1-5 (calendar years 2027-2031) are covered; year 6 (calendar 2032, the grant year) is due at grant 2032-10-01, then year N due at filing anniversary 2027-06-01 + (N-1) years; patent term 20 years from filing (any fee for a 21st calendar year would fall after the end of the 20-year budget); annuity_6 due 2032-10-01: 1360.69 x 1.16 = 1578.40; annuity_7 due 2033-06-01: 1360.69 x 1.16 = 1578.40; annuity_8 due 2034-06-01: 1360.69 x 1.16 = 1578.40; annuity_9 due 2035-06-01: 1360.69 x 1.16 = 1578.40; annuity_10 due 2036-06-01: 1360.69 x 1.16 = 1578.40; annuity_11 due 2037-06-01: 1536.99 x 1.16 = 1782.91; annuity_12 due 2038-06-01: 1536.99 x 1.16 = 1782.91; annuity_13 due 2039-06-01: 1536.99 x 1.16 = 1782.91; annuity_14 due 2040-06-01: 1536.99 x 1.16 = 1782.91. MXN total 25451.08. Correction after the engine comparison: the budget window runs from the international filing date (as for every office), so annuity_13, annuity_14 fall outside it and are removed. The calculator rounds IVA per fee unit (1,066.17 x 1.16 = 1,236.76 per priority claim, x 2 = 2,473.52); the Tarifa rounds only the total payable (2,473.51): a one-centavo difference, stated in the office's assumptions.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "MX-3",
+    "title": "PCT Chapter II national phase, RO/US, ISA US, IPEA US, US large company, 30 pages, 1 priority, 20 years",
+    "scenario": {
+      "id": "mx-3",
+      "label": "PCT Chapter II national phase, RO/US, ISA US, IPEA US, US large company, 30 pages, 1 priority, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "ipea": "US",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MX"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "MXN",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "prelim_exam_fee_USD",
+          "amount": 705,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "handling_fee_USD",
+          "amount": 251,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee_chapter2",
+          "amount": 1740,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "nat_priority_claim_fee",
+          "amount": 1236.76,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 3595.81,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_16",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_17",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_18",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_19",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_20",
+          "amount": 1782.91,
+          "currency": "MXN"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 5057,
+        "MXN": 32293.67
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, settings priority_months; RO fees due then); PCT entry = priority + 30 months (PCT Art. 22(1)/39(1)(a); Guide MX '30 months from the priority date') = 2028-12-01; grant budgeted entry + 46 months = 2032-10-01; window = 2028-12-01 + 20 years, dues before 2048-12-01; annuity year N due at the (N-1)th anniversary of the international filing date 2027-06-01.  International phase reused from verified examples with the same facts (data/examples/RO-US.json RO-US-1, ISA-US.json ISA-US-1; IPEA-US.json IPEA-US-1; Annex C/D/E(US) of the Guide and the USPTO fee schedule as cited there): transmittal 285 + international filing 1,416 (1,667 - 251 e-filing reduction) + search 2,400 (ISA US) USD (30 sheets: no sheet fee), preliminary examination 705 (US was ISA) + handling 251 = 5057 USD.  Sources (read 2026-12-17): IMPI Tarifa, consolidated text on gob.mx https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf (header 'Ultima reforma publicada DOF: 15-03-2024'); amending acuerdo DOF 12-11-2026 https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026 (reforms only arts 1 f, 1 g, 1 h, 16, 32, 34 and Disposicion General CUARTA, adds 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter; in force next business day 13-11-2026; arts 1 a-1 c, 1 e, 2, 28 unchanged); PCT Applicant's Guide MX https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en Annex MX.I (version applicable from December 17, 2026: PCT entry Art. 22 3,147 / Art. 39(1) 1,500, 61 per sheet over 30, priority claim 1,066.17, annual fees 1-5 1,161.90, 6-10 1,360.69, 11+ 1,536.99 MXN; 30 months from priority; 'no request is necessary and no special fee is required' for examination; 'Fees are subject to a national tax of 16%'). Tarifa Disposicion SEXTA: IVA applies to the tariff amounts (amounts below are tariff x 1.16, rounded half up to 0.01 per line; the Tarifa rounds only the total payable, Ley Monetaria, not modelled). No examination fee exists in Titulo Segundo of the Tarifa (arts 1 a-1 j: filing, entry, early publication, title, changes), so none is charged.  Fees: Art. 1 c entry, Chapter II, up to 30 sheets: 1,500.00 x 1.16 = 1740.00; Art. 28 (and Guide Annex MX.I): 1 x 1,066.17 x 1.16 = 1236.76 (art. 28 is outside CUARTA's 50% list); Art. 1 e title: 3,099.84 x 1.16 = 3,595.8144 -> 3595.81; Annuities (Tarifa art. 2, Disposicion SEGUNDA): applications owe none before grant; the title fee covers annuities 'a partir de la fecha de presentacion hasta, e inclusive, el ano calendario inmediato anterior' to grant, so years 1-5 (calendar years 2027-2031) are covered; year 6 (calendar 2032, the grant year) is due at grant 2032-10-01, then year N due at filing anniversary 2027-06-01 + (N-1) years; patent term 20 years from filing (any fee for a 21st calendar year would fall after the end of the 20-year budget); annuity_6 due 2032-10-01: 1360.69 x 1.16 = 1578.40; annuity_7 due 2033-06-01: 1360.69 x 1.16 = 1578.40; annuity_8 due 2034-06-01: 1360.69 x 1.16 = 1578.40; annuity_9 due 2035-06-01: 1360.69 x 1.16 = 1578.40; annuity_10 due 2036-06-01: 1360.69 x 1.16 = 1578.40; annuity_11 due 2037-06-01: 1536.99 x 1.16 = 1782.91; annuity_12 due 2038-06-01: 1536.99 x 1.16 = 1782.91; annuity_13 due 2039-06-01: 1536.99 x 1.16 = 1782.91; annuity_14 due 2040-06-01: 1536.99 x 1.16 = 1782.91; annuity_15 due 2041-06-01: 1536.99 x 1.16 = 1782.91; annuity_16 due 2042-06-01: 1536.99 x 1.16 = 1782.91; annuity_17 due 2043-06-01: 1536.99 x 1.16 = 1782.91; annuity_18 due 2044-06-01: 1536.99 x 1.16 = 1782.91; annuity_19 due 2045-06-01: 1536.99 x 1.16 = 1782.91; annuity_20 due 2046-06-01: 1536.99 x 1.16 = 1782.91. MXN total 32293.67.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "MX-4",
+    "title": "Direct filing, MX large company, 35 pages, no priority, 20 years",
+    "scenario": {
+      "id": "mx-4",
+      "label": "Direct filing, MX large company, 35 pages, no priority, 20 years",
+      "route": "direct",
+      "ro": "MX",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MX large company",
+          "kind": "company",
+          "nationality": "MX",
+          "residence": "MX",
+          "employees": 1000,
+          "turnover_eur": 200000000,
+          "balance_sheet_eur": 150000000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "MX"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "MXN",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 5278,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "filing_fee_sheets",
+          "amount": 353.8,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 3595.81,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 1347.8,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 1578.4,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_16",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_17",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_18",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_19",
+          "amount": 1782.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_20",
+          "amount": 1782.91,
+          "currency": "MXN"
+        }
+      ],
+      "total_by_currency": {
+        "MXN": 36296.51
+      }
+    },
+    "worked": "Direct route: no RO/ISA lines. Dates: MX filing 2026-06-01 (priority_date = filing date, no priority claim); grant budgeted filing + 46 months = 2030-04-01; window = 2026-06-01 + 20 years, dues before 2046-06-01; annuity year N due at the (N-1)th anniversary of the filing date.  Sources (read 2026-12-17): IMPI Tarifa, consolidated text on gob.mx https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf (header 'Ultima reforma publicada DOF: 15-03-2024'); amending acuerdo DOF 12-11-2026 https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026 (reforms only arts 1 f, 1 g, 1 h, 16, 32, 34 and Disposicion General CUARTA, adds 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter; in force next business day 13-11-2026; arts 1 a-1 c, 1 e, 2, 28 unchanged); PCT Applicant's Guide MX https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en Annex MX.I (version applicable from December 17, 2026: PCT entry Art. 22 3,147 / Art. 39(1) 1,500, 61 per sheet over 30, priority claim 1,066.17, annual fees 1-5 1,161.90, 6-10 1,360.69, 11+ 1,536.99 MXN; 30 months from priority; 'no request is necessary and no special fee is required' for examination; 'Fees are subject to a national tax of 16%'). Tarifa Disposicion SEXTA: IVA applies to the tariff amounts (amounts below are tariff x 1.16, rounded half up to 0.01 per line; the Tarifa rounds only the total payable, Ley Monetaria, not modelled). No examination fee exists in Titulo Segundo of the Tarifa (arts 1 a-1 j: filing, entry, early publication, title, changes), so none is charged.  Fees: Art. 1 a filing, up to 30 sheets: 4,550.00 x 1.16 = 5278.00; Art. 1 a bis: 5 sheets over 30 x 61.00 x 1.16 = 353.80 (Disposicion SEGUNDA counts every sheet of form, description, claims, abstract, drawings); Art. 1 e title: 3,099.84 x 1.16 = 3,595.8144 -> 3595.81; Annuities (Tarifa art. 2, Disposicion SEGUNDA): applications owe none before grant; the title fee covers annuities 'a partir de la fecha de presentacion hasta, e inclusive, el ano calendario inmediato anterior' to grant, so years 1-4 (calendar years 2026-2029) are covered; year 5 (calendar 2030, the grant year) is due at grant 2030-04-01, then year N due at filing anniversary 2026-06-01 + (N-1) years; patent term 20 years from filing (any fee for a 21st calendar year would fall after the end of the 20-year budget); annuity_5 due 2030-04-01: 1161.90 x 1.16 = 1347.80; annuity_6 due 2031-06-01: 1360.69 x 1.16 = 1578.40; annuity_7 due 2032-06-01: 1360.69 x 1.16 = 1578.40; annuity_8 due 2033-06-01: 1360.69 x 1.16 = 1578.40; annuity_9 due 2034-06-01: 1360.69 x 1.16 = 1578.40; annuity_10 due 2035-06-01: 1360.69 x 1.16 = 1578.40; annuity_11 due 2036-06-01: 1536.99 x 1.16 = 1782.91; annuity_12 due 2037-06-01: 1536.99 x 1.16 = 1782.91; annuity_13 due 2038-06-01: 1536.99 x 1.16 = 1782.91; annuity_14 due 2039-06-01: 1536.99 x 1.16 = 1782.91; annuity_15 due 2040-06-01: 1536.99 x 1.16 = 1782.91; annuity_16 due 2041-06-01: 1536.99 x 1.16 = 1782.91; annuity_17 due 2042-06-01: 1536.99 x 1.16 = 1782.91; annuity_18 due 2043-06-01: 1536.99 x 1.16 = 1782.91; annuity_19 due 2044-06-01: 1536.99 x 1.16 = 1782.91; annuity_20 due 2045-06-01: 1536.99 x 1.16 = 1782.91. MXN total 36296.51.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "MX-5",
+    "title": "Direct filing, MX natural person inventor (50% reduction), 30 pages, no priority, 10 years",
+    "scenario": {
+      "id": "mx-5",
+      "label": "Direct filing, MX natural person inventor (50% reduction), 30 pages, no priority, 10 years",
+      "route": "direct",
+      "ro": "MX",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MX inventor",
+          "kind": "natural_person",
+          "nationality": "MX",
+          "residence": "MX",
+          "is_inventor": true,
+          "is_student": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "MX"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "MXN",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2639,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1797.91,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 673.9,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 789.2,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 789.2,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 789.2,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 789.2,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 789.2,
+          "currency": "MXN"
+        }
+      ],
+      "total_by_currency": {
+        "MXN": 9056.81
+      }
+    },
+    "worked": "Direct route: no RO/ISA lines. Dates: MX filing 2026-06-01 (priority_date = filing date, no priority claim); grant budgeted filing + 46 months = 2030-04-01; window = 2026-06-01 + 10 years, dues before 2036-06-01; annuity year N due at the (N-1)th anniversary of the filing date.  Sources (read 2026-12-17): IMPI Tarifa, consolidated text on gob.mx https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf (header 'Ultima reforma publicada DOF: 15-03-2024'); amending acuerdo DOF 12-11-2026 https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026 (reforms only arts 1 f, 1 g, 1 h, 16, 32, 34 and Disposicion General CUARTA, adds 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter; in force next business day 13-11-2026; arts 1 a-1 c, 1 e, 2, 28 unchanged); PCT Applicant's Guide MX https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en Annex MX.I (version applicable from December 17, 2026: PCT entry Art. 22 3,147 / Art. 39(1) 1,500, 61 per sheet over 30, priority claim 1,066.17, annual fees 1-5 1,161.90, 6-10 1,360.69, 11+ 1,536.99 MXN; 30 months from priority; 'no request is necessary and no special fee is required' for examination; 'Fees are subject to a national tax of 16%'). Tarifa Disposicion SEXTA: IVA applies to the tariff amounts (amounts below are tariff x 1.16, rounded half up to 0.01 per line; the Tarifa rounds only the total payable, Ley Monetaria, not modelled). No examination fee exists in Titulo Segundo of the Tarifa (arts 1 a-1 j: filing, entry, early publication, title, changes), so none is charged.  Fees: Art. 1 a filing, up to 30 sheets: 4,550.00 x 1.16 = 5278.00 x 50% (Disposicion CUARTA) = 2639.00; Art. 1 e title: 3,099.84 x 1.16 = 3,595.8144 x 50% = 1,797.9072 -> 1797.91; Annuities (Tarifa art. 2, Disposicion SEGUNDA): applications owe none before grant; the title fee covers annuities 'a partir de la fecha de presentacion hasta, e inclusive, el ano calendario inmediato anterior' to grant, so years 1-4 (calendar years 2026-2029) are covered; year 5 (calendar 2030, the grant year) is due at grant 2030-04-01, then year N due at filing anniversary 2026-06-01 + (N-1) years; patent term 20 years from filing (any fee for a 21st calendar year would fall after the end of the 20-year budget); annuity_5 due 2030-04-01: 1161.90 x 1.16 = 1347.80 x 50% = 673.90; annuity_6 due 2031-06-01: 1360.69 x 1.16 = 1578.40 x 50% = 789.20; annuity_7 due 2032-06-01: 1360.69 x 1.16 = 1578.40 x 50% = 789.20; annuity_8 due 2033-06-01: 1360.69 x 1.16 = 1578.40 x 50% = 789.20; annuity_9 due 2034-06-01: 1360.69 x 1.16 = 1578.40 x 50% = 789.20; annuity_10 due 2035-06-01: 1360.69 x 1.16 = 1578.40 x 50% = 789.20. MXN total 9056.81. Reduction cuarta_50: Disposicion CUARTA as reformed by the DOF 12-11-2026 acuerdo ('podran pagar unicamente el 50% de las cuotas de la Tarifa' for natural-person inventors; articles 1 a to 1 f ter, 2 to 5), applied to the tax-included amount and rounded.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "MX-6",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 30 pages, 1 priority, renewals off, 20 years",
+    "scenario": {
+      "id": "mx-6",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 30 pages, 1 priority, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MX"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "MXN",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee_chapter1",
+          "amount": 3650.52,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "nat_priority_claim_fee",
+          "amount": 1236.76,
+          "currency": "MXN"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 3595.81,
+          "currency": "MXN"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "MXN": 8483.09
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing 2027-06-01 (priority + 12 months, settings priority_months; RO fees due then); PCT entry = priority + 30 months (PCT Art. 22(1)/39(1)(a); Guide MX '30 months from the priority date') = 2028-12-01; grant budgeted entry + 46 months = 2032-10-01; window = 2028-12-01 + 20 years, dues before 2048-12-01; annuity year N due at the (N-1)th anniversary of the international filing date 2027-06-01.  International phase reused from verified examples with the same facts (data/examples/RO-US.json RO-US-1, ISA-EP.json ISA-EP-1; Annex C/D(US) of the Guide and the USPTO fee schedule as cited there): transmittal 285 + international filing 1,416 (1,667 - 251 e-filing reduction) + search 2,110 (ISA EP, due after 1.1.2027) USD (30 sheets: no sheet fee) = 3811 USD.  Sources (read 2026-12-17): IMPI Tarifa, consolidated text on gob.mx https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf (header 'Ultima reforma publicada DOF: 15-03-2024'); amending acuerdo DOF 12-11-2026 https://dof.gob.mx/nota_detalle.php?codigo=5803630&fecha=12/11/2026 (reforms only arts 1 f, 1 g, 1 h, 16, 32, 34 and Disposicion General CUARTA, adds 1 a ter, 1 f bis, 1 f ter, 13 bis, 13 ter; in force next business day 13-11-2026; arts 1 a-1 c, 1 e, 2, 28 unchanged); PCT Applicant's Guide MX https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en Annex MX.I (version applicable from December 17, 2026: PCT entry Art. 22 3,147 / Art. 39(1) 1,500, 61 per sheet over 30, priority claim 1,066.17, annual fees 1-5 1,161.90, 6-10 1,360.69, 11+ 1,536.99 MXN; 30 months from priority; 'no request is necessary and no special fee is required' for examination; 'Fees are subject to a national tax of 16%'). Tarifa Disposicion SEXTA: IVA applies to the tariff amounts (amounts below are tariff x 1.16, rounded half up to 0.01 per line; the Tarifa rounds only the total payable, Ley Monetaria, not modelled). No examination fee exists in Titulo Segundo of the Tarifa (arts 1 a-1 j: filing, entry, early publication, title, changes), so none is charged.  Fees: Art. 1 b entry, Chapter I, up to 30 sheets: 3,147.00 x 1.16 = 3650.52; Art. 28 (and Guide Annex MX.I): 1 x 1,066.17 x 1.16 = 1236.76 (art. 28 is outside CUARTA's 50% list); Art. 1 e title: 3,099.84 x 1.16 = 3,595.8144 -> 3595.81. MXN total 8483.09.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

@@ -1,0 +1,27 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit capped by another credit.",
+ "expect": "credit_cap 'XA-claims' is itself a credit",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_cap",
+   "value": [
+    "XA-claims"
+   ]
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.credit",
+   "value": true
+  }
+ ]
+}

@@ -1,0 +1,803 @@
+[
+  {
+    "id": "IN-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 10 claims, 30 pages, 1 priority, 5 years",
+    "scenario": {
+      "id": "in-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 10 claims, 30 pages, 1 priority, 5 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "include_renewals": true,
+      "display_currency": "INR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 20000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 4000,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "INR": 40000
+      }
+    },
+    "worked": "RO/ISA lines reused from the verified international-phase examples (data/examples/RO-US.json, ISA-US.json, ISA-EP.json, same facts): Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C, PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf, USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule. ISA-US-1: transmittal 285 + intl filing 1416 (30 sheets, no sheet fee) + ISA/US search 2400 = 4101 USD. Dates: priority 2026-06-01, international filing 2027-06-01 (RO/ISA fees due then); IN entry = priority + 31 months = 2028-12-01 (filing fees due then); examination request paid at its deadline, priority + 31 months = 2028-12-01; grant = request + 38 months = 2032-02-01; renewal year N due at international filing date + (N-1) years, years due before grant paid at grant; window = 2027-06-01 + 5 years, ends 2032-06-01, dues strictly before it; renewal years 3, 4, 5 due 2029-06-01, 2030-06-01, 2031-06-01, all before grant, paid at grant 2032-02-01 (inside the window); year 6 due 2032-06-01 is not before the end. Sources: PCT Applicant's Guide, India national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en (applicable as from July 1, 2026, last updated November 16, 2026): Summary of requirements, 'Filing fee' (up to 30 sheets and 10 claims, each additional priority, each sheet beyond 30, each claim beyond 10), time limit 31 months from the priority date (PCT Art. 22(3)); IN.12 request for examination within 31 months from the priority date; Annex IN.I Form 18 under Section 11B; IN.06 and Annex IN.I renewal fees. Rules: The Patents (Amendment) Rules, 2024 (G.S.R. 211(E), 15 March 2024, WIPO Lex IN195 https://www.wipo.int/wipolex/en/legislation/details/23105, text PDF linked there) clause 15, substituted Table I of the First Schedule, e-filing columns: entry 1 (application, Form 1: 1600 / 8000, multiple of that for every multiple priority; each sheet over 30: 160 / 800; each claim over 10: 320 / 1600), entry 18 (renewal section 53, 'before the expiration of the (N-1)th year in respect of the Nth year'), entry 28(i) (request for examination under section 11B and rule 24B, Form 18: 4000 / 20000). Column 'Natural person or startup or small entity or educational institution' = reduction natural_person; column 'Other(s), alone or with natural person or startup or small entity or educational institution' = large company (no reduction). Rule 24B(1) as amended (clause 4): 31 months from priority or filing date, whichever is earlier. Amounts in INR, e-filing. Entry 28(ii), rule 20(4)(ii) fee (5600 / 28000) is for examination before 31 months and is not used. Applicant column: Other(s) column (large company, no reduction). India: filing 8000; examination request 20000 = 28000 INR before renewals. Renewals: year 3 4000, year 4 4000, year 5 4000 = 12000 INR. India total 40000 INR; total_by_currency {\"USD\": 4101, \"INR\": 40000}.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IN-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 15 claims, 40 pages, 2 priority claims, 12 years",
+    "scenario": {
+      "id": "in-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 15 claims, 40 pages, 2 priority claims, 12 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 35,
+        "sheets": 40,
+        "drawings_sheets": 5,
+        "priority_claims": 2
+      },
+      "offices": [
+        "IN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "INR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 190,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "nat_multiple_priority_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "nat_extra_sheets_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "nat_extra_claims_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 20000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 24000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 24000,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4001,
+        "INR": 164000
+      }
+    },
+    "worked": "RO/ISA lines reused from the verified international-phase examples (data/examples/RO-US.json, ISA-US.json, ISA-EP.json, same facts): Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C, PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf, USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule. ISA-EP-1 and US-1 pattern: transmittal 285 + intl filing 1416 + ISA/EP search 2110 (due 2027-07-01, after 1.1.2027) + sheet fee (40 - 30) x 19 = 190 as its own line = 4001 USD. Dates: priority 2026-06-01, international filing 2027-06-01 (RO/ISA fees due then); IN entry = priority + 31 months = 2028-12-01 (filing fees due then); examination request paid at its deadline, priority + 31 months = 2028-12-01; grant = request + 38 months = 2032-02-01; renewal year N due at international filing date + (N-1) years, years due before grant paid at grant; window = 2027-06-01 + 12 years, ends 2039-06-01, dues strictly before it; renewal years 3, 4, 5 (due 2029-06-01 to 2031-06-01) paid at grant 2032-02-01; years 6 to 12 due 2032-06-01 to 2038-06-01 at their anniversaries; year 13 due 2039-06-01 is not before the end. Sources: PCT Applicant's Guide, India national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en (applicable as from July 1, 2026, last updated November 16, 2026): Summary of requirements, 'Filing fee' (up to 30 sheets and 10 claims, each additional priority, each sheet beyond 30, each claim beyond 10), time limit 31 months from the priority date (PCT Art. 22(3)); IN.12 request for examination within 31 months from the priority date; Annex IN.I Form 18 under Section 11B; IN.06 and Annex IN.I renewal fees. Rules: The Patents (Amendment) Rules, 2024 (G.S.R. 211(E), 15 March 2024, WIPO Lex IN195 https://www.wipo.int/wipolex/en/legislation/details/23105, text PDF linked there) clause 15, substituted Table I of the First Schedule, e-filing columns: entry 1 (application, Form 1: 1600 / 8000, multiple of that for every multiple priority; each sheet over 30: 160 / 800; each claim over 10: 320 / 1600), entry 18 (renewal section 53, 'before the expiration of the (N-1)th year in respect of the Nth year'), entry 28(i) (request for examination under section 11B and rule 24B, Form 18: 4000 / 20000). Column 'Natural person or startup or small entity or educational institution' = reduction natural_person; column 'Other(s), alone or with natural person or startup or small entity or educational institution' = large company (no reduction). Rule 24B(1) as amended (clause 4): 31 months from priority or filing date, whichever is earlier. Amounts in INR, e-filing. Entry 28(ii), rule 20(4)(ii) fee (5600 / 28000) is for examination before 31 months and is not used. Applicant column: Other(s) column (large company, no reduction). India: filing 8000; 1 additional priority x 8000 = 8000; 10 sheets over 30 x 800 = 8000; 5 claims over 10 x 1600 = 8000; examination request 20000 = 52000 INR before renewals. Renewals: year 3 4000, year 4 4000, year 5 4000, year 6 4000, year 7 12000, year 8 12000, year 9 12000, year 10 12000, year 11 24000, year 12 24000 = 112000 INR. India total 164000 INR; total_by_currency {\"USD\": 4001, \"INR\": 164000}.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IN-3",
+    "title": "PCT national phase, RO/US, ISA US, US natural person, 12 claims, 32 pages, 1 priority, 20 years",
+    "scenario": {
+      "id": "in-3",
+      "label": "PCT national phase, RO/US, ISA US, US natural person, 12 claims, 32 pages, 1 priority, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "gross_income_usd": 200000,
+          "prior_us_applications": 10,
+          "licensed_to_large": false,
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 12,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 32,
+        "pages_description": 27,
+        "sheets": 32,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "INR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 114,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 960,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 38,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1600,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "nat_extra_sheets_fee",
+          "amount": 320,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "nat_extra_claims_fee",
+          "amount": 640,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2400,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2400,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2400,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2400,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 4800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 4800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 4800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 4800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 8000,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2528,
+        "INR": 83360
+      }
+    },
+    "worked": "RO/ISA lines reused from the verified international-phase examples (data/examples/RO-US.json, ISA-US.json, ISA-EP.json, same facts): Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C, PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf, USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule. US natural person: small entity under 37 CFR 1.27(a)(1) (no licence to a large entity), not micro (10 earlier US applications): as ISA-US-2, transmittal 114 + intl filing 1416 (same for every entity) + ISA/US search 960 + sheet fee (32 - 30) x 19 = 38 = 2528 USD. India applicant category the First Schedule uses for a natural person: 'Natural person or startup or small entity or educational institution' (reduced column, e-filing). Dates: priority 2026-06-01, international filing 2027-06-01 (RO/ISA fees due then); IN entry = priority + 31 months = 2028-12-01 (filing fees due then); examination request paid at its deadline, priority + 31 months = 2028-12-01; grant = request + 38 months = 2032-02-01; renewal year N due at international filing date + (N-1) years, years due before grant paid at grant; window = 2027-06-01 + 20 years, ends 2047-06-01, dues strictly before it; renewal years 3, 4, 5 paid at grant 2032-02-01, years 6 to 20 due 2032-06-01 to 2046-06-01; year 21 not budgeted. Sources: PCT Applicant's Guide, India national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en (applicable as from July 1, 2026, last updated November 16, 2026): Summary of requirements, 'Filing fee' (up to 30 sheets and 10 claims, each additional priority, each sheet beyond 30, each claim beyond 10), time limit 31 months from the priority date (PCT Art. 22(3)); IN.12 request for examination within 31 months from the priority date; Annex IN.I Form 18 under Section 11B; IN.06 and Annex IN.I renewal fees. Rules: The Patents (Amendment) Rules, 2024 (G.S.R. 211(E), 15 March 2024, WIPO Lex IN195 https://www.wipo.int/wipolex/en/legislation/details/23105, text PDF linked there) clause 15, substituted Table I of the First Schedule, e-filing columns: entry 1 (application, Form 1: 1600 / 8000, multiple of that for every multiple priority; each sheet over 30: 160 / 800; each claim over 10: 320 / 1600), entry 18 (renewal section 53, 'before the expiration of the (N-1)th year in respect of the Nth year'), entry 28(i) (request for examination under section 11B and rule 24B, Form 18: 4000 / 20000). Column 'Natural person or startup or small entity or educational institution' = reduction natural_person; column 'Other(s), alone or with natural person or startup or small entity or educational institution' = large company (no reduction). Rule 24B(1) as amended (clause 4): 31 months from priority or filing date, whichever is earlier. Amounts in INR, e-filing. Entry 28(ii), rule 20(4)(ii) fee (5600 / 28000) is for examination before 31 months and is not used. Applicant column: natural person column (reduction natural_person). India: filing 1600; 2 sheets over 30 x 160 = 320; 2 claims over 10 x 320 = 640; examination request 4000 = 6560 INR before renewals. Renewals: year 3 800, year 4 800, year 5 800, year 6 800, year 7 2400, year 8 2400, year 9 2400, year 10 2400, year 11 4800, year 12 4800, year 13 4800, year 14 4800, year 15 4800, year 16 8000, year 17 8000, year 18 8000, year 19 8000, year 20 8000 = 76800 INR. India total 83360 INR; total_by_currency {\"USD\": 2528, \"INR\": 83360}.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IN-4",
+    "title": "Direct filing at IN, IN large company, 10 claims, 30 pages, no priority, 20 years",
+    "scenario": {
+      "id": "in-4",
+      "label": "Direct filing at IN, IN large company, 10 claims, 30 pages, no priority, 20 years",
+      "route": "direct",
+      "ro": "IN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2027-01-01",
+      "applicants": [
+        {
+          "name": "IN large company",
+          "kind": "company",
+          "nationality": "IN",
+          "residence": "IN",
+          "employees": 1000,
+          "turnover_eur": 200000000,
+          "balance_sheet_eur": 150000000
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "IN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "INR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 20000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 12000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 24000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 24000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 24000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 24000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 24000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 40000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 40000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 40000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 40000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 40000,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "INR": 412000
+      }
+    },
+    "worked": "Direct route: no RO/ISA lines. Large company (1,000 employees; not a startup or small entity): Other(s) column. Dates: direct filing 2027-01-01 (priority date = filing date, no priority); filing fee due then; examination request paid at its deadline, filing + 31 months = 2029-08-01; grant = request + 38 months = 2032-10-01; renewal year N due at filing + (N-1) years, years due before grant paid at grant 2032-10-01; window = 2027-01-01 + 20 years, ends 2047-01-01; renewal years 3 to 6 due 2029-01-01 to 2032-01-01 paid at grant, years 7 to 20 due 2033-01-01 to 2045-01-01. Sources: PCT Applicant's Guide, India national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en (applicable as from July 1, 2026, last updated November 16, 2026): Summary of requirements, 'Filing fee' (up to 30 sheets and 10 claims, each additional priority, each sheet beyond 30, each claim beyond 10), time limit 31 months from the priority date (PCT Art. 22(3)); IN.12 request for examination within 31 months from the priority date; Annex IN.I Form 18 under Section 11B; IN.06 and Annex IN.I renewal fees. Rules: The Patents (Amendment) Rules, 2024 (G.S.R. 211(E), 15 March 2024, WIPO Lex IN195 https://www.wipo.int/wipolex/en/legislation/details/23105, text PDF linked there) clause 15, substituted Table I of the First Schedule, e-filing columns: entry 1 (application, Form 1: 1600 / 8000, multiple of that for every multiple priority; each sheet over 30: 160 / 800; each claim over 10: 320 / 1600), entry 18 (renewal section 53, 'before the expiration of the (N-1)th year in respect of the Nth year'), entry 28(i) (request for examination under section 11B and rule 24B, Form 18: 4000 / 20000). Column 'Natural person or startup or small entity or educational institution' = reduction natural_person; column 'Other(s), alone or with natural person or startup or small entity or educational institution' = large company (no reduction). Rule 24B(1) as amended (clause 4): 31 months from priority or filing date, whichever is earlier. Amounts in INR, e-filing. Entry 28(ii), rule 20(4)(ii) fee (5600 / 28000) is for examination before 31 months and is not used. Applicant column: Other(s) column (large company, no reduction). India: filing 8000; examination request 20000 = 28000 INR before renewals. Renewals: year 3 4000, year 4 4000, year 5 4000, year 6 4000, year 7 12000, year 8 12000, year 9 12000, year 10 12000, year 11 24000, year 12 24000, year 13 24000, year 14 24000, year 15 24000, year 16 40000, year 17 40000, year 18 40000, year 19 40000, year 20 40000 = 384000 INR. India total 412000 INR; total_by_currency {\"INR\": 412000}.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IN-5",
+    "title": "Direct filing at IN, IN natural person, 11 claims, 31 pages, no priority, 8 years",
+    "scenario": {
+      "id": "in-5",
+      "label": "Direct filing at IN, IN natural person, 11 claims, 31 pages, no priority, 8 years",
+      "route": "direct",
+      "ro": "IN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2027-01-01",
+      "applicants": [
+        {
+          "name": "IN natural person",
+          "kind": "natural_person",
+          "nationality": "IN",
+          "residence": "IN",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 11,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 31,
+        "pages_description": 26,
+        "sheets": 31,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "IN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "INR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1600,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "extra_sheets_fee",
+          "amount": 160,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "extra_claims_fee",
+          "amount": 320,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 4000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 800,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2400,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2400,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "INR": 14080
+      }
+    },
+    "worked": "Direct route: no RO/ISA lines. Natural person: 'Natural person or startup or small entity or educational institution' column (reduction natural_person). Dates: direct filing 2027-01-01 (priority date = filing date, no priority); filing fee due then; examination request paid at its deadline, filing + 31 months = 2029-08-01; grant = request + 38 months = 2032-10-01; renewal year N due at filing + (N-1) years, years due before grant paid at grant 2032-10-01; window = 2027-01-01 + 8 years, ends 2035-01-01; renewal years 3 to 6 due 2029-01-01 to 2032-01-01 paid at grant 2032-10-01, years 7 and 8 due 2033-01-01 and 2034-01-01; year 9 due 2035-01-01 is not before the end. Sources: PCT Applicant's Guide, India national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en (applicable as from July 1, 2026, last updated November 16, 2026): Summary of requirements, 'Filing fee' (up to 30 sheets and 10 claims, each additional priority, each sheet beyond 30, each claim beyond 10), time limit 31 months from the priority date (PCT Art. 22(3)); IN.12 request for examination within 31 months from the priority date; Annex IN.I Form 18 under Section 11B; IN.06 and Annex IN.I renewal fees. Rules: The Patents (Amendment) Rules, 2024 (G.S.R. 211(E), 15 March 2024, WIPO Lex IN195 https://www.wipo.int/wipolex/en/legislation/details/23105, text PDF linked there) clause 15, substituted Table I of the First Schedule, e-filing columns: entry 1 (application, Form 1: 1600 / 8000, multiple of that for every multiple priority; each sheet over 30: 160 / 800; each claim over 10: 320 / 1600), entry 18 (renewal section 53, 'before the expiration of the (N-1)th year in respect of the Nth year'), entry 28(i) (request for examination under section 11B and rule 24B, Form 18: 4000 / 20000). Column 'Natural person or startup or small entity or educational institution' = reduction natural_person; column 'Other(s), alone or with natural person or startup or small entity or educational institution' = large company (no reduction). Rule 24B(1) as amended (clause 4): 31 months from priority or filing date, whichever is earlier. Amounts in INR, e-filing. Entry 28(ii), rule 20(4)(ii) fee (5600 / 28000) is for examination before 31 months and is not used. Applicant column: natural person column (reduction natural_person). India: filing 1600; 1 sheets over 30 x 160 = 160; 1 claims over 10 x 320 = 320; examination request 4000 = 6080 INR before renewals. Renewals: year 3 800, year 4 800, year 5 800, year 6 800, year 7 2400, year 8 2400 = 8000 INR. India total 14080 INR; total_by_currency {\"INR\": 14080}.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "IN-6",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 20 claims, renewals off, 20 years",
+    "scenario": {
+      "id": "in-6",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 20 claims, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 25,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "INR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 8000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "nat_extra_claims_fee",
+          "amount": 16000,
+          "currency": "INR"
+        },
+        {
+          "fee_id": "exam_request_fee",
+          "amount": 20000,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "INR": 44000
+      }
+    },
+    "worked": "RO/ISA lines reused from the verified international-phase examples (data/examples/RO-US.json, ISA-US.json, ISA-EP.json, same facts): Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C, PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf, USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule. ISA-EP-1: transmittal 285 + intl filing 1416 + ISA/EP search 2110 (due 2027-07-01) = 3811 USD. Dates: priority 2026-06-01, international filing 2027-06-01 (RO/ISA fees due then); IN entry = priority + 31 months = 2028-12-01 (filing fees due then); examination request paid at its deadline, priority + 31 months = 2028-12-01; grant = request + 38 months = 2032-02-01; renewal year N due at international filing date + (N-1) years, years due before grant paid at grant; window = 2027-06-01 + 20 years, ends 2047-06-01, dues strictly before it; renewals not budgeted (include_renewals false). Sources: PCT Applicant's Guide, India national chapter https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en (applicable as from July 1, 2026, last updated November 16, 2026): Summary of requirements, 'Filing fee' (up to 30 sheets and 10 claims, each additional priority, each sheet beyond 30, each claim beyond 10), time limit 31 months from the priority date (PCT Art. 22(3)); IN.12 request for examination within 31 months from the priority date; Annex IN.I Form 18 under Section 11B; IN.06 and Annex IN.I renewal fees. Rules: The Patents (Amendment) Rules, 2024 (G.S.R. 211(E), 15 March 2024, WIPO Lex IN195 https://www.wipo.int/wipolex/en/legislation/details/23105, text PDF linked there) clause 15, substituted Table I of the First Schedule, e-filing columns: entry 1 (application, Form 1: 1600 / 8000, multiple of that for every multiple priority; each sheet over 30: 160 / 800; each claim over 10: 320 / 1600), entry 18 (renewal section 53, 'before the expiration of the (N-1)th year in respect of the Nth year'), entry 28(i) (request for examination under section 11B and rule 24B, Form 18: 4000 / 20000). Column 'Natural person or startup or small entity or educational institution' = reduction natural_person; column 'Other(s), alone or with natural person or startup or small entity or educational institution' = large company (no reduction). Rule 24B(1) as amended (clause 4): 31 months from priority or filing date, whichever is earlier. Amounts in INR, e-filing. Entry 28(ii), rule 20(4)(ii) fee (5600 / 28000) is for examination before 31 months and is not used. Applicant column: Other(s) column (large company, no reduction). India: filing 8000; 10 claims over 10 x 1600 = 16000; examination request 20000 = 44000 INR before renewals. include_renewals false: no renewal lines. India total 44000 INR; total_by_currency {\"USD\": 3811, \"INR\": 44000}.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

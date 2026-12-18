@@ -1,0 +1,738 @@
+{
+  "office": "IT",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007, Tabella A): amounts stated in EUR with two decimals (e.g. 60,00); no rounding rule stated; amounts kept to the EUR minor unit, 0.01 (no reductions apply)",
+          "page_updated": "2007-04-06"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 5th year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 5th year EUR 60; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 60
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 5° anno 60,00",
+          "page_updated": "2025-06-03",
+          "amount": 60
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quinto anno 60,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 60
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 6th year",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 6th year EUR 90; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 90
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 6° anno 90,00",
+          "page_updated": "2025-06-03",
+          "amount": 90
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: sesto anno 90,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 90
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 7th year",
+      "versions": [
+        {
+          "amount": 120,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 7th year EUR 120; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 120
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 7° anno 120,00",
+          "page_updated": "2025-06-03",
+          "amount": 120
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: settimo anno 120,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 120
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 8th year",
+      "versions": [
+        {
+          "amount": 170,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 8th year EUR 170; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 170
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 8° anno 170,00",
+          "page_updated": "2025-06-03",
+          "amount": 170
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: ottavo anno 170,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 170
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 9th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 9th year EUR 200; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 200
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 9° anno 200,00",
+          "page_updated": "2025-06-03",
+          "amount": 200
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: nono anno 200,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 10th year",
+      "versions": [
+        {
+          "amount": 230,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 10th year EUR 230; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 230
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 10° anno 230,00",
+          "page_updated": "2025-06-03",
+          "amount": 230
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: decimo anno 230,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 230
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 11th year",
+      "versions": [
+        {
+          "amount": 310,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 11th year EUR 310; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 310
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 11° anno 310,00",
+          "page_updated": "2025-06-03",
+          "amount": 310
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: undicesimo anno 310,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 310
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 12th year",
+      "versions": [
+        {
+          "amount": 410,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 12th year EUR 410; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 410
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 12° anno 410,00",
+          "page_updated": "2025-06-03",
+          "amount": 410
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: dodicesimo anno 410,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 410
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 13th year",
+      "versions": [
+        {
+          "amount": 530,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 13th year EUR 530; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 530
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 13° anno 530,00",
+          "page_updated": "2025-06-03",
+          "amount": 530
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: tredicesimo anno 530,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 530
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 14th year",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 14th year EUR 600; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 600
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 14° anno 600,00",
+          "page_updated": "2025-06-03",
+          "amount": 600
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quattordicesimo anno 600,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 15th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 15th year EUR 650; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 15° anno e successivi (fino al 20° anno) 650,00",
+          "page_updated": "2025-06-03",
+          "amount": 650
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quindicesimo anno e successivi fino al ventesimo 650,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 16th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 16th year EUR 650; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 15° anno e successivi (fino al 20° anno) 650,00",
+          "page_updated": "2025-06-03",
+          "amount": 650
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quindicesimo anno e successivi fino al ventesimo 650,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 17th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 17th year EUR 650; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 15° anno e successivi (fino al 20° anno) 650,00",
+          "page_updated": "2025-06-03",
+          "amount": 650
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quindicesimo anno e successivi fino al ventesimo 650,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 18th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 18th year EUR 650; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 15° anno e successivi (fino al 20° anno) 650,00",
+          "page_updated": "2025-06-03",
+          "amount": 650
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quindicesimo anno e successivi fino al ventesimo 650,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 19th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 19th year EUR 650; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 15° anno e successivi (fino al 20° anno) 650,00",
+          "page_updated": "2025-06-03",
+          "amount": 650
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quindicesimo anno e successivi fino al ventesimo 650,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Italy, 20th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "EUR",
+          "valid_from": "2007-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/it.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Italy: 20th year EUR 650; legal basis Min. Decr. of 2.4.2007; due on the last day of the month in which the filing date occurred; grace period 6 months, surcharge EUR 100; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://uibm.mise.gov.it/attachments/article/2036043/Istruzioni%20per%20la%20protezione%20di%20un%20brevetto%20europeo%20In%20Italia_Giugno%202025.pdf",
+          "part": "UIBM, Istruzioni per la protezione di un brevetto europeo in Italia (versione aprile 2025), 4. Mantenimento in vita: diritti annuali paid to the UIBM after validation, by the last day of the month of the European filing date (F24 code C301); table: Per il 15° anno e successivi (fino al 20° anno) 650,00",
+          "page_updated": "2025-06-03",
+          "amount": 650
+        },
+        {
+          "url": "https://www.gazzettaufficiale.it/eli/gu/2007/04/06/81/sg/pdf",
+          "part": "D.M. 2 aprile 2007 (GU Serie generale n. 81 of 6 April 2007), Tabella A) A), Diritti per mantenere in vita il brevetto oltre il quarto anno: quindicesimo anno e successivi fino al ventesimo 650,00; Art. 3: maintenance fees due for due dates from 1 January 2007, from the fifth year for invention patents; Art. 4: paid in advance by the last day of the month of the filing date, or within the next six months with surcharge",
+          "page_updated": "2007-04-06",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Classic validation only: Italy takes part in the Unitary Patent, and a patent with unitary effect has no separate Italian part; Italian lines apply only when unitary effect is not requested. Unitary effect requested but refused or withdrawn (translation period then runs from that decision) is not modelled.",
+    "No official fee for filing the Italian translation online (UIBM online filing). Paper filing by post or at a chamber of commerce costs a EUR 40 secretariat fee (EUR 43 plus EUR 16 stamp duty with a certified copy); not included.",
+    "Translation cost not included: a full Italian translation of the granted patent is due within 3 months of the mention of grant (CPI Art. 56(4)); further processing EUR 300 if missed (not included).",
+    "Renewal years after the year in which the mention of grant is published (EPC Art. 141(1)); that year and earlier ones are EPO renewal fees. Italy charges from the 5th year (D.M. 2.4.2007 Art. 3): a patent granted before year 5 starts pays nothing in Italy until then.",
+    "Year N due on the last day of the anniversary month of the European filing date; no surcharge-free period after it. EPC Art. 141(2): a fee due within two months of the mention of grant may be paid within those two months; the payment window is not modelled.",
+    "Amounts unchanged since D.M. 2.4.2007 (same table in the 2007 Gazzetta Ufficiale, the UIBM guide of 2025 and the EPO's 2026 summary); later decrees (2012, 2013, 2022) not read in full.",
+    "Not included: late-payment surcharge EUR 100 (within 6 months), restitutio, further processing, registration of transfers, representative and bank charges."
+  ]
+}

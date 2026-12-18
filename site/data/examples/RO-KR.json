@@ -1,0 +1,64 @@
+[
+  {
+    "id": "RO-KR-1",
+    "title": "RO/KR, XML filing in Korean, 30 sheets, large company",
+    "scenario": {
+      "id": "ro-kr-1",
+      "label": "RO/KR XML 30 sheets",
+      "route": "pct",
+      "ro": "KR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ko",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "KR company",
+          "kind": "company",
+          "nationality": "KR",
+          "residence": "KR",
+          "employees": 5000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "KRW",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 45000,
+          "currency": "KRW"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "KRW": 45000,
+        "CHF": 1030
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(KR) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from December 1, 2026): transmittal fee 45,000 KRW; international filing fee 1,330 CHF (Annex C(KR) lists it in CHF); fee per sheet over 30 15 CHF; reductions item 4: request not in character coded format 100 CHF, request, description, claims and abstract in character coded format 300 CHF. Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax items 1 and 4(c) give the same CHF amounts. Arithmetic: 30 sheets -> no sheet fee. International filing fee 1,330 - 300 = 1,030 CHF. Transmittal fee 45,000 KRW. Totals per currency: 1,030 CHF and 45,000 KRW (no conversion).",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

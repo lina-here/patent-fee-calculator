@@ -1,0 +1,320 @@
+[
+ {
+  "id": "SE-1",
+  "title": "Direct European filing validated in Sweden, German company, 15 claims, 30 pages, 20 years",
+  "scenario": {
+   "id": "se-1",
+   "label": "Direct EP 20 years + SE",
+   "route": "direct",
+   "ro": "EP",
+   "chapter2": false,
+   "filing_format": "xml",
+   "language": "en",
+   "priority_date": "2026-06-01",
+   "applicants": [
+    {
+     "name": "DE company",
+     "kind": "company",
+     "nationality": "DE",
+     "residence": "DE",
+     "employees": 1000,
+     "turnover_eur": 500000000,
+     "balance_sheet_eur": 800000000,
+     "prior_filings_ep_5y": 20
+    }
+   ],
+   "counts": {
+    "claims_total": 15,
+    "claims_independent": 2,
+    "claims_multiple_dependent": 0,
+    "pages_total": 30,
+    "pages_description": 19,
+    "sheets": 30,
+    "drawings_sheets": 5
+   },
+   "offices": [
+    "EP"
+   ],
+   "ep_states": [
+    "SE"
+   ],
+   "ext_states": [],
+   "up_requested": false,
+   "entry_extended": {},
+   "years_budgeted": 20,
+   "display_currency": "EUR",
+   "overrides": {}
+  },
+  "today": "2026-12-11",
+  "expected": {
+   "lines": [
+    {
+     "fee_id": "filing_fee",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "search_fee",
+     "amount": 1595,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "designation_fee",
+     "amount": 720,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "exam_fee",
+     "amount": 2010,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_3",
+     "amount": 725,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_4",
+     "amount": 885,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "grant_fee",
+     "amount": 1135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_5",
+     "amount": 1050,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "validation_publication",
+     "amount": 3000,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_6",
+     "amount": 2200,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_7",
+     "amount": 2400,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_8",
+     "amount": 2900,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_9",
+     "amount": 3200,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_10",
+     "amount": 3500,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_11",
+     "amount": 4000,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_12",
+     "amount": 4400,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_13",
+     "amount": 4900,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_14",
+     "amount": 5400,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_15",
+     "amount": 5800,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_16",
+     "amount": 6300,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_17",
+     "amount": 6700,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_18",
+     "amount": 7200,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_19",
+     "amount": 7600,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_20",
+     "amount": 8000,
+     "currency": "SEK"
+    }
+   ],
+   "total_by_currency": {
+    "EUR": 8255,
+    "SEK": 77500
+   }
+  },
+  "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, inside renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2), Art. 141(1)) and the EPO lines are those of EP-9 unchanged (see EP-9 worked). National renewals start with year 6 (starts 2031-06-01). Year N starts 2026+N-1-06-01 and is dated at the end of that month: year 6 2031-06-30 ... year N (2025+N)-06-30. Sources: [A] Patentförordning (2024:1020), consolidated text 't.o.m. SFS 2025:958', https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/ 8 kap. 2 § (annual fees = Bilaga avdelning B), 8 kap. 5 § (fee for PRV's publication of a translation under 11 kap. 10 § patentlagen = same amount as the meddelandeavgift under 4 kap. 27 §), Bilaga avdelning A ('Meddelandeavgift enligt 4 kap. 27 § patentlagen och avgift enligt 11 kap. 6 § patentlagen: grundavgift för offentliggörande 3 000'), avdelning B (år 3 1 600, 4 1 800, 5 2 000, 6 2 200, 7 2 400, 8 2 900, 9 3 200, 10 3 500, 11 4 000, 12 4 400, 13 4 900, 14 5 400, 15 5 800, 16 6 300, 17 6 700, 18 7 200, 19 7 600, 20 8 000 kronor; late payment +20 %). [B] Patentlag (2024:945), https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/ 11 kap. 6 § (validation within three months of the EPO's announcement of grant: file the translation and pay the publication fee; claims always into Swedish; description only if granted in German or French), 12 kap. 3 § (fee year counted from the filing date), 5 § (fee paid at the latest on the last day of the calendar month in which the fee year begins), 11 § (European patent: a fee for each fee year beginning after the fee year in which grant was announced; the first fee need not be paid earlier than three months after the announcement). [C] EPO National law relating to the EPC (situation January 2026): https://www.epo.org/en/legal/national-law/2026/iv/se.html Table IV (claims into Swedish; no further requirement if granted in English; item 5: basic publication fee SEK 2 500) and https://www.epo.org/en/legal/national-law/2026/via/se.html Table VI.A (amounts identical to [A] avd. B; due: before expiry of the month in which the fee year starts). [A] is newer than [C] item 5 (2 500): the consolidated ordinance (transitional provision SFS 2025:30, in force 2025-03-15) gives 3 000, used here. prv.se could not be reached in this run (DNS failure); svenskforfattningssamling.se refused automated fetches (403): not used. Translation publication fee: due with the Swedish translation of the claims, at the latest 3 months after the EPB mention of grant = 2030-10-01 ([B] 11 kap. 6 §). Amount SEK 3 000 flat ([A] 8 kap. 5 § + avd. A grundavgift): the law has no per-page part, so the page count does not matter (here pages_total = 30: still 3 000). The avd. A 'tilläggsavgift' of 150 per claim added after the filing date beyond the claims paid with the (Swedish) application fee is not applied: no Swedish application fee exists for a European patent, and [C] lists only the basic fee. Renewal due dates: [B] 12 kap. 3, 5 §§: fee year 6 begins 2031-06-01, fee due 2031-06-30 = the calculator date. First national fee: [B] 12 kap. 11 §: not earlier than 3 months after the grant announcement (2030-10-01); year 6 due 2031-06-30 is later, so no change. Window: dues before 2026-06-01 + 20 years = 2046-06-01 kept: year 20 due 2045-06-30 kept, year 21 due 2046-06-30 dropped. National lines (SEK): renewals years 6-20: 2200 + 2400 + 2900 + 3200 + 3500 + 4000 + 4400 + 4900 + 5400 + 5800 + 6300 + 6700 + 7200 + 7600 + 8000 = 74500; validation_translation 3000; national total 77500. Rates: amounts in force today (2026-12-11); no later amounts published, so today's amounts are used for every future due date. Total: EUR 8255 (= EP-9 EPO lines), SEK 77500 (national lines, in the currency the law sets; not converted). Large company: no reduction applies.",
+  "author": "independent",
+  "checked_on": "2026-12-11"
+ },
+ {
+  "id": "SE-2",
+  "title": "Direct European filing validated in Sweden, German company, 20 claims, 40 pages, 10 years",
+  "scenario": {
+   "id": "se-2",
+   "label": "Direct EP 20 claims 40 pages + SE",
+   "route": "direct",
+   "ro": "EP",
+   "chapter2": false,
+   "filing_format": "xml",
+   "language": "en",
+   "priority_date": "2026-06-01",
+   "applicants": [
+    {
+     "name": "DE company",
+     "kind": "company",
+     "nationality": "DE",
+     "residence": "DE",
+     "employees": 1000,
+     "turnover_eur": 500000000,
+     "balance_sheet_eur": 800000000,
+     "prior_filings_ep_5y": 20
+    }
+   ],
+   "counts": {
+    "claims_total": 20,
+    "claims_independent": 2,
+    "claims_multiple_dependent": 0,
+    "pages_total": 40,
+    "pages_description": 29,
+    "sheets": 40,
+    "drawings_sheets": 5
+   },
+   "offices": [
+    "EP"
+   ],
+   "ep_states": [
+    "SE"
+   ],
+   "ext_states": [],
+   "up_requested": false,
+   "entry_extended": {},
+   "years_budgeted": 10,
+   "display_currency": "EUR",
+   "overrides": {}
+  },
+  "today": "2026-12-11",
+  "expected": {
+   "lines": [
+    {
+     "fee_id": "filing_fee",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "pages_fee",
+     "amount": 85,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "search_fee",
+     "amount": 1595,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "designation_fee",
+     "amount": 720,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "exam_fee",
+     "amount": 2010,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "claims_fee_16_50",
+     "amount": 1450,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_3",
+     "amount": 725,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_4",
+     "amount": 885,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "grant_fee",
+     "amount": 1135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_5",
+     "amount": 1050,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "validation_publication",
+     "amount": 3000,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_6",
+     "amount": 2200,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_7",
+     "amount": 2400,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_8",
+     "amount": 2900,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_9",
+     "amount": 3200,
+     "currency": "SEK"
+    },
+    {
+     "fee_id": "renewal_10",
+     "amount": 3500,
+     "currency": "SEK"
+    }
+   ],
+   "total_by_currency": {
+    "EUR": 9790,
+    "SEK": 17200
+   }
+  },
+  "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, inside renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2), Art. 141(1)) and the EPO lines are those of EP-7 unchanged (see EP-7 worked). National renewals start with year 6 (starts 2031-06-01). Year N starts 2026+N-1-06-01 and is dated at the end of that month: year 6 2031-06-30 ... year N (2025+N)-06-30. Sources: [A] Patentförordning (2024:1020), consolidated text 't.o.m. SFS 2025:958', https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/ 8 kap. 2 § (annual fees = Bilaga avdelning B), 8 kap. 5 § (fee for PRV's publication of a translation under 11 kap. 10 § patentlagen = same amount as the meddelandeavgift under 4 kap. 27 §), Bilaga avdelning A ('Meddelandeavgift enligt 4 kap. 27 § patentlagen och avgift enligt 11 kap. 6 § patentlagen: grundavgift för offentliggörande 3 000'), avdelning B (år 3 1 600, 4 1 800, 5 2 000, 6 2 200, 7 2 400, 8 2 900, 9 3 200, 10 3 500, 11 4 000, 12 4 400, 13 4 900, 14 5 400, 15 5 800, 16 6 300, 17 6 700, 18 7 200, 19 7 600, 20 8 000 kronor; late payment +20 %). [B] Patentlag (2024:945), https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/ 11 kap. 6 § (validation within three months of the EPO's announcement of grant: file the translation and pay the publication fee; claims always into Swedish; description only if granted in German or French), 12 kap. 3 § (fee year counted from the filing date), 5 § (fee paid at the latest on the last day of the calendar month in which the fee year begins), 11 § (European patent: a fee for each fee year beginning after the fee year in which grant was announced; the first fee need not be paid earlier than three months after the announcement). [C] EPO National law relating to the EPC (situation January 2026): https://www.epo.org/en/legal/national-law/2026/iv/se.html Table IV (claims into Swedish; no further requirement if granted in English; item 5: basic publication fee SEK 2 500) and https://www.epo.org/en/legal/national-law/2026/via/se.html Table VI.A (amounts identical to [A] avd. B; due: before expiry of the month in which the fee year starts). [A] is newer than [C] item 5 (2 500): the consolidated ordinance (transitional provision SFS 2025:30, in force 2025-03-15) gives 3 000, used here. prv.se could not be reached in this run (DNS failure); svenskforfattningssamling.se refused automated fetches (403): not used. Translation publication fee: due with the Swedish translation of the claims, at the latest 3 months after the EPB mention of grant = 2030-10-01 ([B] 11 kap. 6 §). Amount SEK 3 000 flat ([A] 8 kap. 5 § + avd. A grundavgift): the law has no per-page part, so the page count does not matter (here pages_total = 40: still 3 000). The avd. A 'tilläggsavgift' of 150 per claim added after the filing date beyond the claims paid with the (Swedish) application fee is not applied: no Swedish application fee exists for a European patent, and [C] lists only the basic fee. Renewal due dates: [B] 12 kap. 3, 5 §§: fee year 6 begins 2031-06-01, fee due 2031-06-30 = the calculator date. First national fee: [B] 12 kap. 11 §: not earlier than 3 months after the grant announcement (2030-10-01); year 6 due 2031-06-30 is later, so no change. Window: dues before 2026-06-01 + 10 years = 2036-06-01 kept: year 10 due 2035-06-30 kept, year 11 due 2036-06-30 dropped. National lines (SEK): renewals years 6-10: 2200 + 2400 + 2900 + 3200 + 3500 = 14200; validation_translation 3000; national total 17200. Rates: amounts in force today (2026-12-11); no later amounts published, so today's amounts are used for every future due date. Total: EUR 9790 (= EP-7 EPO lines), SEK 17200 (national lines, in the currency the law sets; not converted). Large company: no reduction applies.",
+  "author": "independent",
+  "checked_on": "2026-12-11"
+ }
+]

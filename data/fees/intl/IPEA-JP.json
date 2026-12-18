@@ -1,0 +1,700 @@
+{
+  "office": "IPEA-JP",
+  "rounding": {
+    "JPY": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+          "part": "Annex E (JP), fees (amounts quoted in whole JPY; no rounding rule stated)",
+          "page_updated": "2026-09-22"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  },
+  "fees": [
+    {
+      "id": "prelim_exam_fee_JPY_ja",
+      "stage": "examination",
+      "name": "Preliminary examination fee (JPO, Japanese)",
+      "versions": [
+        {
+          "amount": 34000,
+          "currency": "JPY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "chapter2",
+            "eq": true
+          },
+          {
+            "fact": "language",
+            "eq": "ja"
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 22
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+          "part": "Annex E (JP), Fees payable to the IPEA, Preliminary examination fee (PCT Rule 58) (Japanese)",
+          "page_updated": "2026-09-22",
+          "amount": 34000,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table II Preliminary examination fees, row JP, For IAs in Japanese",
+          "page_updated": "2026-11-01",
+          "amount": 34000,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r54bis",
+          "part": "Rule 54bis.1(a) (demand within 3 months from transmittal of ISR/written opinion or 22 months from priority, whichever later)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r57",
+          "part": "Rule 57.3 (handling fee due within one month from the demand or 22 months from priority, whichever later)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r58",
+          "part": "Rule 58.1(b) (preliminary examination fee due within the time limit of Rule 57.3)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "prelim_exam_fee_JPY_en",
+      "stage": "examination",
+      "name": "Preliminary examination fee (JPO, English)",
+      "versions": [
+        {
+          "amount": 69000,
+          "currency": "JPY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "chapter2",
+            "eq": true
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ja"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "priority",
+        "months": 22
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+          "part": "Annex E (JP), Fees payable to the IPEA, Preliminary examination fee (PCT Rule 58) (preliminary examinations carried out in English)",
+          "page_updated": "2026-09-22",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table II Preliminary examination fees, row JP, For IAs in English",
+          "page_updated": "2026-11-01",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r54bis",
+          "part": "Rule 54bis.1(a) (demand within 3 months from transmittal of ISR/written opinion or 22 months from priority, whichever later)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r57",
+          "part": "Rule 57.3 (handling fee due within one month from the demand or 22 months from priority, whichever later)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r58",
+          "part": "Rule 58.1(b) (preliminary examination fee due within the time limit of Rule 57.3)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "handling_fee_JPY",
+      "stage": "examination",
+      "name": "Handling fee (collected by the JPO for the IB)",
+      "versions": [
+        {
+          "amount": 39800,
+          "currency": "JPY",
+          "valid_from": "2026-05-01"
+        }
+      ],
+      "when": {
+        "fact": "chapter2",
+        "eq": true
+      },
+      "due": {
+        "base": "priority",
+        "months": 22
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+          "part": "Annex E (JP), Handling fee (PCT Rule 57.1)",
+          "page_updated": "2026-09-22",
+          "amount": 39800,
+          "currency": "JPY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 March 2026, page 41: JPO handling fee equivalent JPY, applicable from 1 May 2026",
+          "page_updated": "2026-03-05",
+          "amount": 39800,
+          "currency": "JPY",
+          "valid_from": "2026-05-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table II, row JP, Handling fee: still shows JPY 37,700 (the amount before 1 May 2026, Gazette 13 November 2025 Table 1); superseded by the dated Gazette notice of 5 March 2026, not compared",
+          "page_updated": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r54bis",
+          "part": "Rule 54bis.1(a) (demand within 3 months from transmittal of ISR/written opinion or 22 months from priority, whichever later)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r57",
+          "part": "Rule 57.3 (handling fee due within one month from the demand or 22 months from priority, whichever later)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r58",
+          "part": "Rule 58.1(b) (preliminary examination fee due within the time limit of Rule 57.3)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "reduction_90",
+      "applies_to": [
+        "handling_fee_JPY"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "any": [
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AL",
+                  "DZ",
+                  "AO",
+                  "AG",
+                  "AM",
+                  "AZ",
+                  "BH",
+                  "BB",
+                  "BY",
+                  "BZ",
+                  "BJ",
+                  "BA",
+                  "BW",
+                  "BR",
+                  "BG",
+                  "BF",
+                  "CV",
+                  "KH",
+                  "CM",
+                  "CF",
+                  "TD",
+                  "CL",
+                  "CN",
+                  "CO",
+                  "KM",
+                  "CG",
+                  "CR",
+                  "CI",
+                  "HR",
+                  "CU",
+                  "CZ",
+                  "KP",
+                  "DJ",
+                  "DM",
+                  "DO",
+                  "EC",
+                  "EG",
+                  "SV",
+                  "GQ",
+                  "EE",
+                  "SZ",
+                  "GA",
+                  "GM",
+                  "GE",
+                  "GH",
+                  "GR",
+                  "GD",
+                  "GT",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HU",
+                  "IN",
+                  "ID",
+                  "IR",
+                  "IQ",
+                  "JM",
+                  "JO",
+                  "KZ",
+                  "KE",
+                  "KW",
+                  "KG",
+                  "LA",
+                  "LV",
+                  "LS",
+                  "LR",
+                  "LY",
+                  "LT",
+                  "MG",
+                  "MW",
+                  "MY",
+                  "ML",
+                  "MT",
+                  "MR",
+                  "MU",
+                  "MX",
+                  "MN",
+                  "ME",
+                  "MA",
+                  "MZ",
+                  "NA",
+                  "NI",
+                  "NE",
+                  "NG",
+                  "MK",
+                  "OM",
+                  "PA",
+                  "PG",
+                  "PE",
+                  "PH",
+                  "PL",
+                  "PT",
+                  "MD",
+                  "RO",
+                  "RU",
+                  "RW",
+                  "KN",
+                  "LC",
+                  "VC",
+                  "WS",
+                  "ST",
+                  "SA",
+                  "SN",
+                  "RS",
+                  "SC",
+                  "SL",
+                  "SK",
+                  "SI",
+                  "ZA",
+                  "LK",
+                  "SD",
+                  "SY",
+                  "TJ",
+                  "TH",
+                  "TG",
+                  "TT",
+                  "TN",
+                  "TR",
+                  "TM",
+                  "UG",
+                  "UA",
+                  "TZ",
+                  "UY",
+                  "UZ",
+                  "VN",
+                  "ZM",
+                  "ZW",
+                  "AF",
+                  "AR",
+                  "BS",
+                  "BD",
+                  "BT",
+                  "BO",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "FJ",
+                  "GY",
+                  "HT",
+                  "KI",
+                  "LB",
+                  "MV",
+                  "MH",
+                  "FM",
+                  "MM",
+                  "NR",
+                  "NP",
+                  "PK",
+                  "PW",
+                  "PY",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "SR",
+                  "TL",
+                  "TO",
+                  "TV",
+                  "VU",
+                  "VE",
+                  "YE"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AL",
+                  "DZ",
+                  "AO",
+                  "AG",
+                  "AM",
+                  "AZ",
+                  "BH",
+                  "BB",
+                  "BY",
+                  "BZ",
+                  "BJ",
+                  "BA",
+                  "BW",
+                  "BR",
+                  "BG",
+                  "BF",
+                  "CV",
+                  "KH",
+                  "CM",
+                  "CF",
+                  "TD",
+                  "CL",
+                  "CN",
+                  "CO",
+                  "KM",
+                  "CG",
+                  "CR",
+                  "CI",
+                  "HR",
+                  "CU",
+                  "CZ",
+                  "KP",
+                  "DJ",
+                  "DM",
+                  "DO",
+                  "EC",
+                  "EG",
+                  "SV",
+                  "GQ",
+                  "EE",
+                  "SZ",
+                  "GA",
+                  "GM",
+                  "GE",
+                  "GH",
+                  "GR",
+                  "GD",
+                  "GT",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HU",
+                  "IN",
+                  "ID",
+                  "IR",
+                  "IQ",
+                  "JM",
+                  "JO",
+                  "KZ",
+                  "KE",
+                  "KW",
+                  "KG",
+                  "LA",
+                  "LV",
+                  "LS",
+                  "LR",
+                  "LY",
+                  "LT",
+                  "MG",
+                  "MW",
+                  "MY",
+                  "ML",
+                  "MT",
+                  "MR",
+                  "MU",
+                  "MX",
+                  "MN",
+                  "ME",
+                  "MA",
+                  "MZ",
+                  "NA",
+                  "NI",
+                  "NE",
+                  "NG",
+                  "MK",
+                  "OM",
+                  "PA",
+                  "PG",
+                  "PE",
+                  "PH",
+                  "PL",
+                  "PT",
+                  "MD",
+                  "RO",
+                  "RU",
+                  "RW",
+                  "KN",
+                  "LC",
+                  "VC",
+                  "WS",
+                  "ST",
+                  "SA",
+                  "SN",
+                  "RS",
+                  "SC",
+                  "SL",
+                  "SK",
+                  "SI",
+                  "ZA",
+                  "LK",
+                  "SD",
+                  "SY",
+                  "TJ",
+                  "TH",
+                  "TG",
+                  "TT",
+                  "TN",
+                  "TR",
+                  "TM",
+                  "UG",
+                  "UA",
+                  "TZ",
+                  "UY",
+                  "UZ",
+                  "VN",
+                  "ZM",
+                  "ZW",
+                  "AF",
+                  "AR",
+                  "BS",
+                  "BD",
+                  "BT",
+                  "BO",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "FJ",
+                  "GY",
+                  "HT",
+                  "KI",
+                  "LB",
+                  "MV",
+                  "MH",
+                  "FM",
+                  "MM",
+                  "NR",
+                  "NP",
+                  "PK",
+                  "PW",
+                  "PY",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "SR",
+                  "TL",
+                  "TO",
+                  "TV",
+                  "VU",
+                  "VE",
+                  "YE"
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AO",
+                  "BJ",
+                  "BF",
+                  "KH",
+                  "CF",
+                  "TD",
+                  "KM",
+                  "DJ",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "LA",
+                  "LS",
+                  "LR",
+                  "MG",
+                  "MW",
+                  "ML",
+                  "MR",
+                  "MZ",
+                  "NE",
+                  "RW",
+                  "ST",
+                  "SN",
+                  "SL",
+                  "SD",
+                  "TG",
+                  "UG",
+                  "TZ",
+                  "ZM",
+                  "AF",
+                  "BD",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "HT",
+                  "KI",
+                  "MM",
+                  "NP",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "TL",
+                  "TV",
+                  "YE"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AO",
+                  "BJ",
+                  "BF",
+                  "KH",
+                  "CF",
+                  "TD",
+                  "KM",
+                  "DJ",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "LA",
+                  "LS",
+                  "LR",
+                  "MG",
+                  "MW",
+                  "ML",
+                  "MR",
+                  "MZ",
+                  "NE",
+                  "RW",
+                  "ST",
+                  "SN",
+                  "SL",
+                  "SD",
+                  "TG",
+                  "UG",
+                  "TZ",
+                  "ZM",
+                  "AF",
+                  "BD",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "HT",
+                  "KI",
+                  "MM",
+                  "NP",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "TL",
+                  "TV",
+                  "YE"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": true,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "90% off the handling fee when every applicant is either a natural person who is a national of and resides in a State on WIPO list 1, or any applicant who is a national of and resides in a least developed country on WIPO list 2 (Schedule of Fees, item 5).",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+          "part": "Schedule of Fees, item 5 (90% reduction of items 2 and 3)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf",
+          "part": "Applicability of 90% Reduction in Certain PCT Fees (applicable on or after 7 January 2025), lists 1(a), 1(b), 2(a), 2(b)",
+          "page_updated": "2025-01-07"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+          "part": "Annex E (JP), handling fee (reduced by 90% if certain conditions apply)",
+          "page_updated": "2026-09-22"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "assumptions": [
+    "Rounding: no rule stated in the sources; step 1 (smallest unit the sources quote), half up.",
+    "Fees apply only when a demand for international preliminary examination is filed (chapter2).",
+    "Handling fee and preliminary examination fee budgeted at 22 months from priority: due one month from the demand or 22 months from priority, whichever later (PCT Rules 54bis.1, 57.3, 58.1(b)); a demand filed later than 21 months from priority moves the due date.",
+    "Handling fee (Schedule of Fees item 3) collected by the IPEA for the International Bureau, in the IPEA currency (Annex E).",
+    "Amounts valid from 2026-01-01 without a dated Gazette notice found in this run: the amount may be older (Annex E page date given in the source reference).",
+    "90% reduction: nationality and residence are each checked against the list; the beneficial-owner proviso (Fee Tables note 2) is not checked.",
+    "not included: additional preliminary examination fee for lack of unity (PCT Rule 68.3).",
+    "not included: protest fee (PCT Rule 68.3(e)).",
+    "not included: late payment fee (PCT Rule 58bis.2).",
+    "not included: late furnishing fee for sequence listings (PCT Rule 13ter.2).",
+    "not included: cost of copies (PCT Rules 71.2, 94.2).",
+    "JPO competent as IPEA only if the JPO was ISA (Annex E (JP)).",
+    "Language: 'ja' = application in Japanese (Japanese fee); any other language = English fee.",
+    "not applied: JPO reduction of the Japanese-language preliminary examination fee for SMEs, micro enterprises and academic institutions (eligibility needs facts not in facts.json): full amount shown.",
+    "Handling fee JPY 39,800 from 2026-05-01 per Official Notices (PCT Gazette) 5 March 2026, page 41 (checked in this run; no later JPY handling fee notice in the 2026 Gazette to 3 December 2026); the PCT Fee Tables of 1 November 2026 still show the earlier JPY 37,700: a dated Gazette notice outranks a compilation that predates applying it."
+  ]
+}

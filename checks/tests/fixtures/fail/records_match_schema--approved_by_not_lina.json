@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Approved by someone else.",
+ "expect": "approved_by",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.gate.approved_by",
+   "value": "Someone"
+  }
+ ]
+}

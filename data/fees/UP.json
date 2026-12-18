@@ -1,0 +1,1044 @@
+{
+  "office": "UP",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "RFeesUPP Art. 2(1): amounts in whole EUR; no rounding rule stated; kept to the EUR minor unit, 0.01",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "up_renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 2nd year",
+      "versions": [
+        {
+          "amount": 35,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  2nd year: EUR 35",
+          "page_updated": "2026-12-11",
+          "amount": 35
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 2nd year",
+          "page_updated": "2026-12-11",
+          "amount": 35
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 3rd year",
+      "versions": [
+        {
+          "amount": 105,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  3rd year: EUR 105",
+          "page_updated": "2026-12-11",
+          "amount": 105
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 3rd year",
+          "page_updated": "2026-12-11",
+          "amount": 105
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 4th year",
+      "versions": [
+        {
+          "amount": 145,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  4th year: EUR 145",
+          "page_updated": "2026-12-11",
+          "amount": 145
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 4th year",
+          "page_updated": "2026-12-11",
+          "amount": 145
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 5th year",
+      "versions": [
+        {
+          "amount": 315,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  5th year: EUR 315",
+          "page_updated": "2026-12-11",
+          "amount": 315
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 5th year",
+          "page_updated": "2026-12-11",
+          "amount": 315
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 6th year",
+      "versions": [
+        {
+          "amount": 475,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  6th year: EUR 475",
+          "page_updated": "2026-12-11",
+          "amount": 475
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 6th year",
+          "page_updated": "2026-12-11",
+          "amount": 475
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 7th year",
+      "versions": [
+        {
+          "amount": 630,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  7th year: EUR 630",
+          "page_updated": "2026-12-11",
+          "amount": 630
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 7th year",
+          "page_updated": "2026-12-11",
+          "amount": 630
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 8th year",
+      "versions": [
+        {
+          "amount": 815,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  8th year: EUR 815",
+          "page_updated": "2026-12-11",
+          "amount": 815
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 8th year",
+          "page_updated": "2026-12-11",
+          "amount": 815
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 9th year",
+      "versions": [
+        {
+          "amount": 990,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  9th year: EUR 990",
+          "page_updated": "2026-12-11",
+          "amount": 990
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 9th year",
+          "page_updated": "2026-12-11",
+          "amount": 990
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 10th year",
+      "versions": [
+        {
+          "amount": 1175,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  10th year: EUR 1 175",
+          "page_updated": "2026-12-11",
+          "amount": 1175
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 10th year",
+          "page_updated": "2026-12-11",
+          "amount": 1175
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 11th year",
+      "versions": [
+        {
+          "amount": 1460,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  11th year: EUR 1 460",
+          "page_updated": "2026-12-11",
+          "amount": 1460
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 11th year",
+          "page_updated": "2026-12-11",
+          "amount": 1460
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 12th year",
+      "versions": [
+        {
+          "amount": 1775,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  12th year: EUR 1 775",
+          "page_updated": "2026-12-11",
+          "amount": 1775
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 12th year",
+          "page_updated": "2026-12-11",
+          "amount": 1775
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 13th year",
+      "versions": [
+        {
+          "amount": 2105,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  13th year: EUR 2 105",
+          "page_updated": "2026-12-11",
+          "amount": 2105
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 13th year",
+          "page_updated": "2026-12-11",
+          "amount": 2105
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 14th year",
+      "versions": [
+        {
+          "amount": 2455,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  14th year: EUR 2 455",
+          "page_updated": "2026-12-11",
+          "amount": 2455
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 14th year",
+          "page_updated": "2026-12-11",
+          "amount": 2455
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 15th year",
+      "versions": [
+        {
+          "amount": 2830,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  15th year: EUR 2 830",
+          "page_updated": "2026-12-11",
+          "amount": 2830
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 15th year",
+          "page_updated": "2026-12-11",
+          "amount": 2830
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 16th year",
+      "versions": [
+        {
+          "amount": 3240,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  16th year: EUR 3 240",
+          "page_updated": "2026-12-11",
+          "amount": 3240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 16th year",
+          "page_updated": "2026-12-11",
+          "amount": 3240
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 17th year",
+      "versions": [
+        {
+          "amount": 3640,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  17th year: EUR 3 640",
+          "page_updated": "2026-12-11",
+          "amount": 3640
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 17th year",
+          "page_updated": "2026-12-11",
+          "amount": 3640
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 18th year",
+      "versions": [
+        {
+          "amount": 4055,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  18th year: EUR 4 055",
+          "page_updated": "2026-12-11",
+          "amount": 4055
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 18th year",
+          "page_updated": "2026-12-11",
+          "amount": 4055
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 19th year",
+      "versions": [
+        {
+          "amount": 4455,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  19th year: EUR 4 455",
+          "page_updated": "2026-12-11",
+          "amount": 4455
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 19th year",
+          "page_updated": "2026-12-11",
+          "amount": 4455
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "up_renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent with unitary effect, 20th year",
+      "versions": [
+        {
+          "amount": 4855,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_2.html",
+          "part": "Rules relating to Fees for Unitary Patent Protection (RFeesUPP) Art. 2(1) item 1: renewal fees for the European patent with unitary effect (Rule 13(1) UPR)  calculated from the date of filing of the application  20th year: EUR 4 855",
+          "page_updated": "2026-12-11",
+          "amount": 4855
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP as adopted by the Select Committee decision SC/D 2/15 of 15 December 2015 (in force on the date of application of Regulations (EU) No 1257/2012 and 1260/2012), Art. 2(1) item 1, 20th year",
+          "page_updated": "2026-12-11",
+          "amount": 4855
+        },
+        {
+          "url": "https://www.epo.org/en/applying/fees/unitary-patent-fees",
+          "part": "EPO Unitary Patent fees page, Legal information: Rules relating to Unitary Patent Fees, version and amounts as applicable from 1 June 2023",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_13.html",
+          "part": "Rules relating to Unitary Patent Protection (UPR) Rule 13(1): renewal fees paid to the EPO, due for the years following the year in which the mention of grant is published in the European Patent Bulletin; Rule 13(2): due on the last day of the month containing the anniversary of the filing date of the European patent application; not validly paid more than three months before",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "translation_compensation",
+      "stage": "grant",
+      "name": "Compensation for translation costs (lump sum paid by the EPO, Rule 11 UPR)",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "EUR",
+          "valid_from": "2023-06-01"
+        }
+      ],
+      "when": {
+        "fact": "language",
+        "in": [
+          "bg",
+          "cs",
+          "da",
+          "el",
+          "es",
+          "et",
+          "fi",
+          "ga",
+          "hr",
+          "hu",
+          "it",
+          "lt",
+          "lv",
+          "mt",
+          "nl",
+          "pl",
+          "pt",
+          "ro",
+          "sk",
+          "sl",
+          "sv"
+        ]
+      },
+      "due": {
+        "base": "grant",
+        "months": 1
+      },
+      "payable": "after_grant",
+      "credit": true,
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upf_4.html",
+          "part": "RFeesUPP Art. 4(1): the lump sum provided for in Rule 11 UPR shall be EUR 500",
+          "page_updated": "2026-12-11",
+          "amount": 500
+        },
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2022/04/a42.html",
+          "part": "OJ EPO 2022, A42: RFeesUPP (SC/D 2/15) Art. 4(1): lump sum EUR 500",
+          "page_updated": "2026-12-11",
+          "amount": 500
+        },
+        {
+          "url": "https://www.epo.org/en/applying/european/unitary/unitary-patent/compensation",
+          "part": "EPO page Translation arrangements and compensation scheme: compensation set at EUR 500, for SMEs, natural persons, non-profit organisations, universities and public research organisations with residence or principal place of business in an EU member state, whose European or Euro-PCT application leading to the Unitary Patent was filed in an official EU language other than English, French or German; request filed with the request for unitary effect",
+          "page_updated": "2026-12-11",
+          "amount": 500
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_8.html",
+          "part": "UPR Rule 8(1)-(5): beneficiaries; residence or principal place of business in an EU member state; categories (a) SMEs (Recommendation 2003/361/EC), (b) natural persons, (c) non-profit organisations, universities, public research organisations; every proprietor must qualify (8(3)); after a transfer before the request, initial applicant too (8(4)); Euro-PCT applications filed at a receiving Office in such a language (8(5))",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/up-upc/2022/upr_9.html",
+          "part": "UPR Rule 9(1): request for compensation filed together with the request for unitary effect",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-up/2026/section_4_1_1",
+          "part": "Unitary Patent Guidelines (2026) 4.1.1: residence or principal place of business in an EU Member State; it does not matter if that state does not participate in the Unitary Patent system",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-up/2026/section_4_1_4",
+          "part": "Unitary Patent Guidelines (2026) 4.1.4: application filed in an official EU language other than English, French or German (Regulation (EU) No 1); also Euro-PCT applications originally filed at a receiving Office in such a language (Rule 8(5) UPR)",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/guidelines-up/2026/section_4_2",
+          "part": "Unitary Patent Guidelines (2026) 4.2: request for compensation filed with the request for unitary effect, at the latest one month after publication of the mention of grant",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11",
+      "credit_eligibility": {
+        "eligibility": {
+          "all": [
+            {
+              "fact": "applicant.residence",
+              "in": [
+                "AT",
+                "BE",
+                "BG",
+                "HR",
+                "CY",
+                "CZ",
+                "DK",
+                "EE",
+                "FI",
+                "FR",
+                "DE",
+                "GR",
+                "HU",
+                "IE",
+                "IT",
+                "LV",
+                "LT",
+                "LU",
+                "MT",
+                "NL",
+                "PL",
+                "PT",
+                "RO",
+                "SK",
+                "SI",
+                "ES",
+                "SE"
+              ]
+            },
+            {
+              "any": [
+                {
+                  "fact": "applicant.kind",
+                  "in": [
+                    "natural_person",
+                    "university",
+                    "public_research",
+                    "nonprofit"
+                  ]
+                },
+                {
+                  "all": [
+                    {
+                      "fact": "applicant.kind",
+                      "eq": "company"
+                    },
+                    {
+                      "fact": "applicant.employees",
+                      "lt": 250
+                    },
+                    {
+                      "any": [
+                        {
+                          "fact": "applicant.turnover_eur",
+                          "lte": 50000000
+                        },
+                        {
+                          "fact": "applicant.balance_sheet_eur",
+                          "lte": 43000000
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        "join": "all",
+        "facts_needed": [
+          "applicant.kind",
+          "applicant.residence",
+          "applicant.employees",
+          "applicant.turnover_eur",
+          "applicant.balance_sheet_eur"
+        ],
+        "explain": "every applicant is a small or medium-sized company, a natural person, a non-profit organisation, a university or a public research organisation, resident or with its principal place of business in an EU member state (Rule 8 UPR)"
+      }
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Unitary Patent fees are paid to the EPO in euros. Dates follow the European patent: grant is the budgeted EP grant date, taken as the date the mention of grant is published in the European Patent Bulletin.",
+    "Renewal fees (Rule 13 UPR; RFeesUPP Art. 2(1) item 1) for the 2nd to the 20th year: due on the last day of the month containing the anniversary of the filing date (Rule 13(2) UPR), for the years after the year in which the mention of grant is published (Rule 13(1) UPR). The year in which grant is published is paid to the EPO as a renewal fee for the European patent application (Art. 86(2) EPC): the EP office's records.",
+    "Not modelled: a renewal fee that falls due between the publication of the mention of grant and the notification of the registration of unitary effect is due on the date of that notification and may be paid within three months without additional fee (Rule 13(5) UPR); a fee falling due within three months of that notification may also be paid within those three months (Rule 13(4) UPR). The calculator shows the anniversary due date.",
+    "Request for unitary effect: no fee; the request is free of charge (no filing, examination or registration fee; Unitary Patent Guidelines 3.1). It must be filed within one month after publication of the mention of grant (Rule 6(1) UPR).",
+    "Compensation for translation costs (Rules 8-11 UPR; RFeesUPP Art. 4(1)): a EUR 500 lump sum paid by the EPO, on request filed with the request for unitary effect, shown as a credit one month after grant. Paid only when every applicant qualifies (Rule 8(1)-(3) UPR); the calculator checks the applicants entered and shows no credit when a fact is missing. The calculator uses the filing language as the language of the European application (direct route) or of the international application (Euro-PCT, Rule 8(5) UPR).",
+    "Translation compensation: an applicant who acquired the application before the request for unitary effect must qualify too, and so must the original applicant (Rule 8(4) UPR); the calculator checks the applicants entered.",
+    "Translation compensation: the SME test uses the applicant's own staff, turnover and balance sheet; partner and linked enterprises (Recommendation 2003/361/EC) are not added up, so a member of a larger group may be shown the compensation without being entitled to it.",
+    "not applied: 15% reduction of renewal fees for a statement on licences of right (Rule 12(1) UPR; RFeesUPP Art. 3); the calculator does not ask whether one is filed.",
+    "not applied: the EPO micro-entity reduction (Rule 7a(3) EPC) covers renewal fees for the European patent application only, not Unitary Patent renewal fees; the RFeesUPP provide no such reduction.",
+    "Amounts valid from 2023-06-01 = start of the Unitary Patent system; RFeesUPP amounts unchanged since adoption (SC/D 2/15, OJ EPO 2016, A40; consolidated OJ EPO 2022, A42); last amendment SC/D 1/25 of 9 October 2025 (OJ EPO 2025, A62) changed wording only (gender-neutral language). No change to amounts found in the Official Journal up to the November 2026 issue, checked on 2026-12-11.",
+    "not included: additional fee for late payment of a renewal fee, 50% of the belated fee (Rule 13(3) UPR; RFeesUPP Art. 2(1) item 2); re-establishment of rights; administrative fee for compensation granted on a false declaration (RFeesUPP Art. 4(2)); fees for registering transfers or licences (RFeesUPP Art. 5).",
+    "Translation costs for the request for unitary effect (transitional translation, Art. 6 Regulation (EU) No 1260/2012; Rule 6(2)(d) UPR) and attorney fees are not included."
+  ]
+}

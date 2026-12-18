@@ -1,0 +1,73 @@
+{
+  "office": "US",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 10000,
+      "high": 15000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat fee to write and file an application: basic or standard technology. Drawings extra.",
+      "source": {
+        "publisher": "Klemchuk PLLC",
+        "kind": "law_firm",
+        "url": "https://www.klemchuk.com/flat-fee-utility-patent-application-lp",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "Basic Utility Patent: $10,000*; Standard Utility Patent: $15,000*; *Government filing fees are billed separately"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 6800,
+      "high": 12000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat fee to write and file an application, from low to high complexity; each is a starting price.",
+      "source": {
+        "publisher": "Innovation Capital Law Group",
+        "kind": "law_firm",
+        "url": "https://patenttrademarkblog.com/costs",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "Low complexity: Flat fee starting at $6,800 plus USPTO and vendor fees … High complexity: Flat fee starting at $12,000 plus USPTO and vendor fees"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 650,
+      "high": 650,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat fee to file a US national stage application. An information disclosure statement costs extra.",
+      "source": {
+        "publisher": "Innovation Capital Law Group",
+        "kind": "law_firm",
+        "url": "https://www.patenttrademarkblog.com/?p=1083",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "our firm charges a flat rate of $650 for filing a US national stage application"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1800,
+      "high": 3000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Reply to one complex office action.",
+      "source": {
+        "publisher": "Innovation Capital Law Group",
+        "kind": "law_firm",
+        "url": "https://www.patenttrademarkblog.com/?p=882",
+        "published": null,
+        "checked_on": "2026-12-18",
+        "quote": "$1,800 to $3,000 at our firm, not including USPTO fees"
+      }
+    }
+  ]
+}

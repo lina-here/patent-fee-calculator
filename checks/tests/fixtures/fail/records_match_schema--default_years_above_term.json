@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "default budget longer than the patent term.",
+ "expect": "settings/default_years: above patent_term_years",
+ "patch": [
+  {
+   "op": "set",
+   "file": "settings.json",
+   "path": "default_years",
+   "value": 25
+  }
+ ]
+}

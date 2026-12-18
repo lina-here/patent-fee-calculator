@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-EP-1",
+    "title": "RO/EP, XML filing, 30 sheets, German company",
+    "scenario": {
+      "id": "ro-ep-1",
+      "label": "RO/EP XML 30 sheets",
+      "route": "pct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 1266
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from December 1, 2026): transmittal fee 160 EUR; international filing fee 1,428 EUR; fee per sheet over 30 16 EUR; reduction item 4 'request, description, claims and abstract in character coded format' 322 EUR. Arithmetic: 30 sheets -> no sheet fee. International filing fee 1,428 - 322 = 1,106 EUR. Transmittal fee 160 EUR. Total 160 + 1,106 = 1,266 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "RO-EP-2",
+    "title": "RO/EP, XML filing, 45 sheets (15 over 30), German company",
+    "scenario": {
+      "id": "ro-ep-2",
+      "label": "RO/EP XML 45 sheets",
+      "route": "pct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 45,
+        "pages_description": 34,
+        "sheets": 45,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 240,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 1506
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from December 1, 2026): transmittal fee 160 EUR; international filing fee 1,428 EUR; fee per sheet in excess of 30 16 EUR; reduction item 4(c) 322 EUR. Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax item 1 (fee per sheet in excess of 30 sheets); item 4 reduces the international filing fee by a fixed amount, not the sheet fee. Arithmetic: 45 - 30 = 15 extra sheets x 16 = 240 EUR. International filing fee 1,428 - 322 = 1,106 EUR. Transmittal fee 160 EUR. Total 160 + 1,106 + 240 = 1,506 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

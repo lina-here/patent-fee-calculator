@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fact without a label: the gate sheet could not put its conditions into words.",
+ "expect": "label empty",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "facts.json",
+   "path": "chapter2.label"
+  }
+ ]
+}

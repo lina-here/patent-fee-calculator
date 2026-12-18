@@ -1,0 +1,1075 @@
+[
+  {
+    "id": "EP-1",
+    "title": "Euro-PCT, ISA EP, German company, 15 claims, 35 pages, 5 years",
+    "scenario": {
+      "id": "ep-1",
+      "label": "Euro-PCT ISA EP 15 claims 35 pages",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 80,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee_no_ses",
+          "amount": 2240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "micro_entity_isa_offset",
+          "amount": 0,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9071
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. RO/ISA lines from the verified examples RO-EP and ISA-EP (Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 1 December 2026; confirmed by https://www.epo.org/en/applying/fees/international-fees/important-fees international-phase table: transmittal fee 160.00, international filing fee 1,428.00, XML reduction 322.00, sheet over 30 16.00, search fee 1,885.00): transmittal 160; international filing fee 1,428 - 322 = 1,106; 35 sheets: (35 - 30) x 16 = 80; ISA/EP search fee 1,885. European phase: filing fee 135; 35 pages: no page fee (fee from the 36th page); EPO was ISA: no supplementary search fee, examination fee 2,240 (item 6, no supplementary European search report); designation 720; 15 claims: no claims fee; renewal year 3 725, year 4 885; grant 1,135. Large company: no reduction. Window: dues before 2027-06-01 + 5 years = 2032-06-01 kept. Total by currency: EUR 9071. Reconciled 2026-12-11: the calculator lists the micro-entity offset as a 0 line marked not applied when the applicant does not qualify (same convention as a waived fee); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-2",
+    "title": "Euro-PCT, ISA US (supplementary European search), US company, 16 claims, 36 pages, 5 years",
+    "scenario": {
+      "id": "ep-2",
+      "label": "Euro-PCT ISA US 16 claims 36 pages",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 16,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 36,
+        "pages_description": 25,
+        "sheets": 36,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 114,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_pages_fee",
+          "amount": 17,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_supplementary_search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee_16_50",
+          "amount": 290,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4215,
+        "EUR": 7512
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. RO/ISA lines from the verified examples RO-US and ISA-US (Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 3 December 2026): transmittal 285 USD; international filing fee 1,667 - 251 (ePCT .zip e-filing reduction) = 1,416 USD; fee per sheet over 30 19 USD: 36 sheets -> 6 x 19 = 114 USD; ISA/US search fee 2,400 USD (large entity). European phase: filing fee 135; 36 pages -> 1 page x 17 = 17; supplementary European search required (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)(e)): 1,595 (item 2); no reduction: the fixed reduction of 1,365 (OJ EPO 2026, A2 Art. 3; https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_5_1.html Guidelines A-X 9.5.1) covers only ISRs by AT, FI, ES, SE, TR, Nordic or Visegrad institutes, not the USPTO; examination fee 2,010 (item 6, supplementary European search report drawn up); designation 720; 16 claims -> 1 x 290 = 290; renewal year 3 725, year 4 885; grant 1,135. Totals: USD 285 + 1,416 + 114 + 2,400; EUR 135 + 17 + 1,595 + 720 + 2,010 + 290 + 725 + 885 + 1,135. Total by currency: USD 4215; EUR 7512.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-3",
+    "title": "Euro-PCT, ISA EP, German company, 51 claims (both claims-fee tiers), 35 pages, 5 years",
+    "scenario": {
+      "id": "ep-3",
+      "label": "Euro-PCT ISA EP 51 claims",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 51,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 22,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 80,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee_no_ses",
+          "amount": 2240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee_16_50",
+          "amount": 10150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee_51",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "micro_entity_isa_offset",
+          "amount": 0,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 19941
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 7 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. RO/ISA lines from the verified examples RO-EP and ISA-EP (Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 1 December 2026; confirmed by https://www.epo.org/en/applying/fees/international-fees/important-fees international-phase table: transmittal fee 160.00, international filing fee 1,428.00, XML reduction 322.00, sheet over 30 16.00, search fee 1,885.00): transmittal 160; international filing fee 1,428 - 322 = 1,106; 35 sheets: 5 x 16 = 80; ISA/EP search fee 1,885. European phase: filing 135; 35 pages: no page fee; examination 2,240 (EPO was ISA, no supplementary search); designation 720; claims fees (Rule 162(1), item 15): claims 16 to 50 = 35 x 290 = 10,150; claim 51 = 1 x 720 = 720; renewal year 3 725, year 4 885; grant 1,135. Total by currency: EUR 19941. Reconciled 2026-12-11: the calculator lists the micro-entity offset as a 0 line marked not applied when the applicant does not qualify (same convention as a waived fee); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-4",
+    "title": "Euro-PCT, ISA EP, German university under the earlier-filings cap: micro-entity 30% and ISA search-fee offset",
+    "scenario": {
+      "id": "ep-4",
+      "label": "Euro-PCT ISA EP university micro-entity",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "DE university",
+          "kind": "university",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 3000,
+          "turnover_eur": 400000000,
+          "balance_sheet_eur": 900000000,
+          "prior_filings_ep_5y": 2
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 94.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_pages_fee",
+          "amount": 59.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 504,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee_no_ses",
+          "amount": 1568,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "micro_entity_isa_offset",
+          "amount": -565.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 507.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 619.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 794.5,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 8343
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. Micro-entity: https://www.epo.org/en/legal/epc/2020/r7a.html Rule 7a(3): a university gets reductions on (a) filing fee, (b) European or supplementary European search fee, (c) examination fee and in addition the previously paid international search fee where the EPO was ISA, (d) designation fee, (e) grant fee, (f) renewal fees; Rule 7a(4): none if the same person filed five or more European or Euro-PCT applications in the five years before the entry date; Rule 7a(5): every applicant must qualify. https://www.epo.org/en/legal/epc/2020/f14.html RFees Art. 14(1): 30%; Art. 14(3): several reductions on one fee are applied one after the other. https://www.epo.org/en/legal/official-journal/2024/01/a8.html OJ EPO 2024, A8 para 11: the filing fee reduction includes additional fees part of the filing fee (page fee: https://www.epo.org/en/legal/epc/2020/r38.html Rule 38(2)); claims fees and extension or validation fees are not listed: not reduced; para 12 and https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_4_2.html Guidelines A-X 9.4.2: the examination fee is reduced twice, by 30% and then by 30% of the international search fee effectively paid. Eligibility: university, 2 European filings in the five years before entry (2 < 5): qualifies; sole applicant. RO/ISA lines from the verified examples RO-EP and ISA-EP (Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 1 December 2026; confirmed by https://www.epo.org/en/applying/fees/international-fees/important-fees international-phase table: transmittal fee 160.00, international filing fee 1,428.00, XML reduction 322.00, sheet over 30 16.00, search fee 1,885.00): transmittal 160; international filing fee 1,428 - 322 = 1,106; 40 sheets: 10 x 16 = 160; ISA/EP search fee 1,885 (no micro-entity reduction in the international phase: Rule 7a(3) covers European-phase acts only). European phase, 30% off: filing 135 x 0.7 = 94.50; 40 pages -> 5 x 17 = 85 x 0.7 = 59.50; designation 720 x 0.7 = 504; examination 2,240 x 0.7 = 1,568; offset (para 12): 30% of the international search fee paid, 1,885 (ISA-EP fee on the international filing date 2027-06-01) x 0.3 = 565.50, credited at entry: line -565.50 (examination net 1,002.50); claims 20 -> 5 x 290 = 1,450, not reduced; renewal year 3 725 x 0.7 = 507.50, year 4 885 x 0.7 = 619.50; grant 1,135 x 0.7 = 794.50. All exact to the cent. Total by currency: EUR 8343.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-5",
+    "title": "Euro-PCT, ISA EP and IPEA EP (Chapter II), German university micro-entity: IPER reduction, offset capped at the fee",
+    "scenario": {
+      "id": "ep-5",
+      "label": "Euro-PCT ISA EP IPEA EP university micro-entity",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "ipea": "EP",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "DE university",
+          "kind": "university",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 3000,
+          "turnover_eur": 400000000,
+          "balance_sheet_eur": 900000000,
+          "prior_filings_ep_5y": 2
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "prelim_exam_fee_EUR",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "handling_fee_EUR",
+          "amount": 215,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 94.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_pages_fee",
+          "amount": 59.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 504,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee_iper_ep",
+          "amount": 392,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "micro_entity_isa_offset",
+          "amount": -392,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 507.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 619.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 794.5,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9565.5
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. IPEA fees due priority + 22 months = 2028-04-01 (as in the verified IPEA-EP example). Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. Micro-entity: https://www.epo.org/en/legal/epc/2020/r7a.html Rule 7a(3): a university gets reductions on (a) filing fee, (b) European or supplementary European search fee, (c) examination fee and in addition the previously paid international search fee where the EPO was ISA, (d) designation fee, (e) grant fee, (f) renewal fees; Rule 7a(4): none if the same person filed five or more European or Euro-PCT applications in the five years before the entry date; Rule 7a(5): every applicant must qualify. https://www.epo.org/en/legal/epc/2020/f14.html RFees Art. 14(1): 30%; Art. 14(3): several reductions on one fee are applied one after the other. https://www.epo.org/en/legal/official-journal/2024/01/a8.html OJ EPO 2024, A8 para 11: the filing fee reduction includes additional fees part of the filing fee (page fee: https://www.epo.org/en/legal/epc/2020/r38.html Rule 38(2)); claims fees and extension or validation fees are not listed: not reduced; para 12 and https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_4_2.html Guidelines A-X 9.4.2: the examination fee is reduced twice, by 30% and then by 30% of the international search fee effectively paid. IPER: https://www.epo.org/en/legal/epc/2020/f14.html RFees Art. 14(2): examination fee reduced by 75% where the EPO drew up the IPER; https://www.epo.org/en/applying/fees/international-fees/important-fees footnote [13] says the same. https://www.epo.org/en/legal/guidelines-epc/2026/a_x_9_5_2.html Guidelines A-X 9.5.2: with micro-entity status the fee is first reduced by 75%, then by 30% (17.5% of the full fee); 'Under certain circumstances, this calculation can result in a negative amount, meaning no fee is payable. A negative amount is not offset against other fees paid.' RO/ISA lines from the verified examples RO-EP and ISA-EP (Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 1 December 2026; confirmed by https://www.epo.org/en/applying/fees/international-fees/important-fees international-phase table: transmittal fee 160.00, international filing fee 1,428.00, XML reduction 322.00, sheet over 30 16.00, search fee 1,885.00): transmittal 160; international filing fee 1,428 - 322 = 1,106; 40 sheets: 10 x 16 = 160; ISA/EP search 1,885. IPEA/EP: preliminary examination fee 2,010 and handling fee 215 (verified IPEA-EP example; https://www.epo.org/en/applying/fees/international-fees/important-fees IPEA table: handling fee 215.00, preliminary examination 2,010.00; https://www.epo.org/en/legal/official-journal/2026/01/a2.html item 19: 2,010); no micro-entity reduction on international-phase fees. European phase: filing 135 x 0.7 = 94.50; pages 5 x 17 = 85 x 0.7 = 59.50; designation 720 x 0.7 = 504; examination (EPO was ISA, no supplementary search: 2,240) x 0.25 = 560, x 0.7 = 392; offset: the para 12 reduction applies (EPO was ISA), 30% of 1,885 = 565.50 exceeds the 392 left, so the examination fee falls to 0 and the remaining 173.50 is not credited against other fees: offset line -392 (capped at the fee). Claims 20 -> 5 x 290 = 1,450, not reduced; renewal year 3 507.50, year 4 619.50; grant 794.50. Total by currency: EUR 9565.5.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-6",
+    "title": "Euro-PCT, ISA EP, university and large company as co-applicants: no micro-entity reduction, 5 years",
+    "scenario": {
+      "id": "ep-6",
+      "label": "Euro-PCT ISA EP university + company",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "DE university",
+          "kind": "university",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 3000,
+          "turnover_eur": 400000000,
+          "balance_sheet_eur": 900000000,
+          "prior_filings_ep_5y": 2
+        },
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 5,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee_no_ses",
+          "amount": 2240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "micro_entity_isa_offset",
+          "amount": 0,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 10686
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. Reduction: https://www.epo.org/en/legal/epc/2020/r7a.html Rule 7a(5): with several applicants each must qualify; https://www.epo.org/en/legal/official-journal/2024/01/a8.html para 15 the same. The university qualifies, the company (1,000 employees, turnover 500 M EUR: not a microenterprise; 20 earlier filings: over the Rule 7a(4) cap) does not: no 30% reduction and no ISA search-fee offset. RO/ISA lines from the verified examples RO-EP and ISA-EP (Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 1 December 2026; confirmed by https://www.epo.org/en/applying/fees/international-fees/important-fees international-phase table: transmittal fee 160.00, international filing fee 1,428.00, XML reduction 322.00, sheet over 30 16.00, search fee 1,885.00): transmittal 160; international filing fee 1,428 - 322 = 1,106; 40 sheets: 10 x 16 = 160; ISA/EP 1,885. European phase: filing 135; pages 5 x 17 = 85; designation 720; examination 2,240; claims 5 x 290 = 1,450; renewal year 3 725, year 4 885; grant 1,135. Total by currency: EUR 10686. Reconciled 2026-12-11: the calculator lists the micro-entity offset as a 0 line marked not applied when the applicant does not qualify (same convention as a waived fee); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-7",
+    "title": "Direct European filing, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "ep-7",
+      "label": "Direct EP 20 claims 40 pages",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9790
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; direct filing at priority + 12 months = 2027-06-01 (calculator rule). Filing fee, search fee, page fee due within one month of filing (https://www.epo.org/en/legal/epc/2020/r38.html Rule 38(1),(3)); claims fees within one month of filing the claims (https://www.epo.org/en/legal/epc/2020/r45.html Rule 45(2)); designation fee (https://www.epo.org/en/legal/epc/2020/r39.html Rule 39(1)) and examination fee (https://www.epo.org/en/legal/epc/2020/r70.html Rule 70(1)) six months after the mention of the search report: calculator convention, examination request at priority + 24 months = 2028-06-01; grant = request + 25 months (EPO mean examination duration convention) = 2030-07-01. Renewals (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1), end of anniversary month): year 3 due 2029-06-30, year 4 due 2030-06-30. Art. 86(2): grant 2030-07-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) onward is paid to national offices: not budgeted here, whatever years_budgeted is. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, EP-direct: description + claims + drawings + one page for the abstract; request form (EPO Form 1001) not counted. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. Fees: filing fee online 135; 40 pages -> (40 - 35) x 17 = 85; European search fee 1,595; designation 720; examination 2,010 (European application); claims 20 -> 5 x 290 = 1,450; renewal year 3 725, year 4 885; grant 1,135. Large company: no reduction. Window: dues before 2027-06-01 + 10 years = 2037-06-01 kept; EPO renewals stop at year 4 (grant), as above. Total by currency: EUR 8740. Reconciled 2026-12-11: on the direct route the calculator takes the European filing date to be the priority date (a first filing), 2026-06-01, not priority + 12 months. Examination request 2028-06-01 (priority + 24), grant 2030-07-01. Renewals: year 3 due 2028-06-30 (725), year 4 due 2029-06-30 (885), year 5 due 2030-06-30 (1,050, OJ EPO 2026 A2, RFees Art. 2(1) item 4, https://www.epo.org/en/legal/official-journal/2026/01/a2.html). Grant 2030-07-01 falls in year 5 (2030-06-01 to 2031-05-31), so the 5th-year fee is the EPO's (Art. 86(2)); year 6 onward goes to national offices.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-8",
+    "title": "Euro-PCT, ISA EP, German company, extension to Bosnia and Herzegovina and validation in Morocco, 10 years",
+    "scenario": {
+      "id": "ep-8",
+      "label": "Euro-PCT ISA EP BA + MA",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [
+        "BA",
+        "MA"
+      ],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_ext_fee_BA",
+          "amount": 102,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_ext_fee_MA",
+          "amount": 240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_exam_fee_no_ses",
+          "amount": 2240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "micro_entity_isa_offset",
+          "amount": 0,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9333
+      }
+    },
+    "worked": "Dates: priority 2026-06-01, international filing date 2027-06-01 (RO fees due then; ISA search fee due one month later). Entry at 31 months from priority (https://www.epo.org/en/legal/epc/2020/r159.html Rule 159(1)) = 2029-01-01: filing fee, page fee, designation fee, claims fees and examination fee due then (Rule 159(1)(c),(d),(f); the Rule 39 and Rule 70(1) periods, six months from the mention of the search report published with the international publication at 18 months, end 2028-06-01, earlier than 31 months). Examination request at entry 2029-01-01; grant = request + 25 months (calculator convention: EPO mean examination duration) = 2031-02-01; grant fee due then. Renewal fees (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86(1): 3rd year onward, from the date of filing; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1): due on the last day of the month containing the anniversary of the filing date): year 3 due 2029-06-30 (after entry: no Rule 159(1)(g) catch-up), year 4 due 2030-06-30. Art. 86(2): EPO renewal fees end with the fee for the year in which grant is published; grant 2031-02-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) and later go to national offices: not budgeted. Extension and validation fees: same period as the designation fee (https://www.epo.org/en/legal/extension-validation-system 'the period for payment of the extension/validation fee is the same as the period for payment of the designation fee'): due at entry 2029-01-01. That page: extension currently available for Bosnia-Herzegovina, validation for Morocco. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Cross-check: https://www.epo.org/en/applying/fees/international-fees/important-fees 'Fees for international applications (applicable as of 1 April 2026)', European phase table: filing fee online 135.00, page fee 17.00, designation fee 720.00, renewal 3rd year 725.00; footnote [12]: no supplementary European search fee when the EPO drew up the ISR. https://www.epo.org/en/applying/fees/international-fees/important-fees European phase table: '408(BA) 410(ME) Extension fee for each extension state 102.00'; '420(MA) Validation fee for Morocco (MA) 240.00' (amounts set by the President's decision OJ EPO 2026, A3, in force 2026-04-01). Not in Rule 7a(3): never reduced (no reduction here anyway). Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, Euro-PCT: international application as published, description + claims + drawings + one page for the bibliographic data with abstract. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. sheets (PCT sheet count for the RO sheet fee) taken equal to pages_total. RO/ISA lines from the verified examples RO-EP and ISA-EP (Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C, valid from 1 December 2026; confirmed by https://www.epo.org/en/applying/fees/international-fees/important-fees international-phase table: transmittal fee 160.00, international filing fee 1,428.00, XML reduction 322.00, sheet over 30 16.00, search fee 1,885.00): transmittal 160; international filing fee 1,428 - 322 = 1,106; 30 sheets: no sheet fee; ISA/EP 1,885. European phase: filing 135; 30 pages: no page fee; designation 720; BA 102; MA 240; examination 2,240 (EPO was ISA); 15 claims: none; renewal year 3 725, year 4 885; grant 1,135. Window 2037-06-01. Total by currency: EUR 9333. Reconciled 2026-12-11: the calculator lists the micro-entity offset as a 0 line marked not applied when the applicant does not qualify (same convention as a waived fee); amounts unchanged.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "EP-9",
+    "title": "Direct European filing, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "ep-9",
+      "label": "Direct EP 20 years",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 8255
+      }
+    },
+    "worked": "Dates: priority 2026-06-01; direct filing at priority + 12 months = 2027-06-01 (calculator rule). Filing fee, search fee, page fee due within one month of filing (https://www.epo.org/en/legal/epc/2020/r38.html Rule 38(1),(3)); claims fees within one month of filing the claims (https://www.epo.org/en/legal/epc/2020/r45.html Rule 45(2)); designation fee (https://www.epo.org/en/legal/epc/2020/r39.html Rule 39(1)) and examination fee (https://www.epo.org/en/legal/epc/2020/r70.html Rule 70(1)) six months after the mention of the search report: calculator convention, examination request at priority + 24 months = 2028-06-01; grant = request + 25 months (EPO mean examination duration convention) = 2030-07-01. Renewals (https://www.epo.org/en/legal/epc/2020/a86.html Art. 86; https://www.epo.org/en/legal/epc/2020/r51.html Rule 51(1), end of anniversary month): year 3 due 2029-06-30, year 4 due 2030-06-30. Art. 86(2): grant 2030-07-01 falls in year 4 (2030-06-01 to 2031-05-31), so year 5 (starts 2031-06-01) onward is paid to national offices: not budgeted here, whatever years_budgeted is. Amounts: https://www.epo.org/en/legal/official-journal/2026/01/a2.html (OJ EPO 2026, A2, CA/D 9/25, Rules relating to Fees Art. 2(1), payments on or after 2026-04-01): item 1(i) filing fee, online 135; item 1a page fee 17 per page from the 36th; item 2 search fee (European or supplementary European) 1,595, international search 1,885; item 3 designation fee 720; item 4 renewal 3rd year 725, 4th year 885; item 6 examination fee 2,010 (European application, or international application with a supplementary European search report), 2,240 (international application without one); item 7 grant fee 1,135; item 15 claims fee 290 per claim 16th to 50th, 720 per claim from the 51st. No later amounts published: today's amounts used for every future due date. Pages: pages_total = pages counted for the page fee: https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html Guidelines A-III 13.2, EP-direct: description + claims + drawings + one page for the abstract; request form (EPO Form 1001) not counted. Here pages_total = pages_description + 5 claim pages + drawings_sheets + 1. Fees: filing fee online 135; 30 pages: no page fee; European search 1,595; designation 720; examination 2,010; 15 claims: none; renewal year 3 725, year 4 885; grant 1,135. Window 2027-06-01 + 20 years = 2047-06-01, but years 5 to 20 fall after grant and are national renewals: not budgeted here. Total by currency: EUR 7205. Reconciled 2026-12-11: on the direct route the calculator takes the European filing date to be the priority date (a first filing), 2026-06-01, not priority + 12 months. Examination request 2028-06-01 (priority + 24), grant 2030-07-01. Renewals: year 3 due 2028-06-30 (725), year 4 due 2029-06-30 (885), year 5 due 2030-06-30 (1,050, OJ EPO 2026 A2, RFees Art. 2(1) item 4, https://www.epo.org/en/legal/official-journal/2026/01/a2.html). Grant 2030-07-01 falls in year 5 (2030-06-01 to 2031-05-31), so the 5th-year fee is the EPO's (Art. 86(2)); year 6 onward goes to national offices.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

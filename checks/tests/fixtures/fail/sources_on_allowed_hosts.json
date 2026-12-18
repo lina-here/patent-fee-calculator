@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Source on a host outside hosts.json.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.sources.0.url",
+   "value": "https://fee-blog.example.com/xa"
+  }
+ ],
+ "expect": "not https on an allowed host"
+}

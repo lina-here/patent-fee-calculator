@@ -1,0 +1,1338 @@
+{
+  "office": "US",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 29,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Time limits applicable for entry into the national phase: PCT Article 22(1) and 39(1)(a), 30 months from the priority date",
+        "page_updated": "2026-12-03"
+      },
+      {
+        "url": "https://www.uspto.gov/dashboard/patents/pendency.html",
+        "part": "Patents Dashboard, Pendency: Traditional total pendency 28.6 months (October 2026, average of applications disposed over three months, RCEs excluded; data file dashboard/data/patents/patents-main.csv, reportDate 2026-10-01); rounded to 29 months; labelled assumption",
+        "page_updated": "2026-10-01"
+      }
+    ],
+    "checked_on": "2026-12-11"
+  },
+  "rounding": {
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026): amounts stated in whole dollars with cents (e.g. 350.00); no rounding rule stated; reduced amounts kept to the USD minor unit, 0.01",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_basic_fee",
+      "stage": "entry",
+      "name": "Basic national stage fee",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1631/2631/3631, 37 CFR 1.492(a), Basic national stage fee (350.00 / 140.00 / 70.00)",
+          "page_updated": "2026-11-01",
+          "amount": 350
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (a) basic national fee",
+          "page_updated": "2026-12-08",
+          "amount": 350
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Basic national fee (paid within the time limit under PCT Article 22 or 39(1))",
+          "page_updated": "2026-12-03",
+          "amount": 350
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_search_fee_iper_fav",
+      "stage": "search",
+      "name": "National stage search fee - U.S. was the ISA or IPEA and all claims satisfy PCT Article 33(1)-(4)",
+      "versions": [
+        {
+          "amount": 0,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "all": [
+              {
+                "fact": "iper_favourable",
+                "eq": true
+              },
+              {
+                "any": [
+                  {
+                    "fact": "isa",
+                    "eq": "US"
+                  },
+                  {
+                    "all": [
+                      {
+                        "fact": "chapter2",
+                        "eq": true
+                      },
+                      {
+                        "fact": "ipea",
+                        "eq": "US"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, 37 CFR 1.492(b)(1), no fee code (0.00 / 0.00 / 0.00)",
+          "page_updated": "2026-11-01",
+          "amount": 0
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (b)(1): IPER by the US IPEA or written opinion by the US ISA states Art. 33(1)-(4) satisfied for all claims",
+          "page_updated": "2026-12-08",
+          "amount": 0
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Search fee, first case",
+          "page_updated": "2026-12-03",
+          "amount": 0
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_search_fee_usisa",
+      "stage": "search",
+      "name": "National stage search fee - U.S. was the ISA",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "US"
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "iper_favourable",
+                  "eq": true
+                },
+                {
+                  "any": [
+                    {
+                      "fact": "isa",
+                      "eq": "US"
+                    },
+                    {
+                      "all": [
+                        {
+                          "fact": "chapter2",
+                          "eq": true
+                        },
+                        {
+                          "fact": "ipea",
+                          "eq": "US"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1641/2641/3641, 37 CFR 1.492(b)(2) (150.00 / 60.00 / 30.00)",
+          "page_updated": "2026-11-01",
+          "amount": 150
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (b)(2): search fee under 1.445(a)(2) paid to the USPTO as ISA",
+          "page_updated": "2026-12-08",
+          "amount": 150
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Search fee, international search fee paid to the USPTO as ISA",
+          "page_updated": "2026-12-03",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_search_fee",
+      "stage": "search",
+      "name": "National stage search fee - search report prepared and provided to USPTO",
+      "versions": [
+        {
+          "amount": 580,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "isa",
+              "eq": "US"
+            }
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "iper_favourable",
+                  "eq": true
+                },
+                {
+                  "any": [
+                    {
+                      "fact": "isa",
+                      "eq": "US"
+                    },
+                    {
+                      "all": [
+                        {
+                          "fact": "chapter2",
+                          "eq": true
+                        },
+                        {
+                          "fact": "ipea",
+                          "eq": "US"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1642/2642/3642, 37 CFR 1.492(b)(3) (580.00 / 232.00 / 116.00)",
+          "page_updated": "2026-11-01",
+          "amount": 580
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (b)(3): international search report by an ISA other than the US ISA, provided or communicated by the IB",
+          "page_updated": "2026-12-08",
+          "amount": 580
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Search fee, search report prepared by an ISA other than the US",
+          "page_updated": "2026-12-03",
+          "amount": 580
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_exam_fee_iper_fav",
+      "stage": "examination",
+      "name": "National stage examination fee - U.S. was the ISA or IPEA and all claims satisfy PCT Article 33(1)-(4)",
+      "versions": [
+        {
+          "amount": 0,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "all": [
+              {
+                "fact": "iper_favourable",
+                "eq": true
+              },
+              {
+                "any": [
+                  {
+                    "fact": "isa",
+                    "eq": "US"
+                  },
+                  {
+                    "all": [
+                      {
+                        "fact": "chapter2",
+                        "eq": true
+                      },
+                      {
+                        "fact": "ipea",
+                        "eq": "US"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, 37 CFR 1.492(c)(1), no fee code (0.00 / 0.00 / 0.00)",
+          "page_updated": "2026-11-01",
+          "amount": 0
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (c)(1): IPER by the US IPEA or written opinion by the US ISA states Art. 33(1)-(4) satisfied for all claims",
+          "page_updated": "2026-12-08",
+          "amount": 0
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Examination fee, first case",
+          "page_updated": "2026-12-03",
+          "amount": 0
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_exam_fee",
+      "stage": "examination",
+      "name": "National stage examination fee - all other situations",
+      "versions": [
+        {
+          "amount": 880,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "all": [
+                {
+                  "fact": "iper_favourable",
+                  "eq": true
+                },
+                {
+                  "any": [
+                    {
+                      "fact": "isa",
+                      "eq": "US"
+                    },
+                    {
+                      "all": [
+                        {
+                          "fact": "chapter2",
+                          "eq": true
+                        },
+                        {
+                          "fact": "ipea",
+                          "eq": "US"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1633/2633/3633, 37 CFR 1.492(c)(2) (880.00 / 352.00 / 176.00)",
+          "page_updated": "2026-11-01",
+          "amount": 880
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (c)(2): all situations not in (c)(1)",
+          "page_updated": "2026-12-08",
+          "amount": 880
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Examination fee, all other situations",
+          "page_updated": "2026-12-03",
+          "amount": 880
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_excess_independent_claims",
+      "stage": "entry",
+      "name": "Each independent claim in excess of three",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 3
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1614/2614/3614, 37 CFR 1.492(d) (600.00 / 240.00 / 120.00)",
+          "page_updated": "2026-11-01",
+          "amount": 600
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (d)",
+          "page_updated": "2026-12-08",
+          "amount": 600
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Additional fee for each claim in independent form in excess of three",
+          "page_updated": "2026-12-03",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_excess_claims",
+      "stage": "entry",
+      "name": "Each claim in excess of 20",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1615/2615/3615, 37 CFR 1.492(e) (200.00 / 80.00 / 40.00)",
+          "page_updated": "2026-11-01",
+          "amount": 200
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (e): each claim, dependent or independent, over 20; multiple dependent claims counted per 1.75(c)",
+          "page_updated": "2026-12-08",
+          "amount": 200
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Additional fee for each claim in excess of 20",
+          "page_updated": "2026-12-03",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_multiple_dependent_claim",
+      "stage": "entry",
+      "name": "Multiple dependent claim",
+      "versions": [
+        {
+          "amount": 925,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_multiple_dependent",
+        "over": 0,
+        "upto": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1616/2616/3616, 37 CFR 1.492(f) (925.00 / 370.00 / 185.00)",
+          "page_updated": "2026-11-01",
+          "amount": 925
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (f): per application, if any multiple dependent claim",
+          "page_updated": "2026-12-08",
+          "amount": 925
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Multiple dependent claims, per application",
+          "page_updated": "2026-12-03",
+          "amount": 925
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "nat_size_fee",
+      "stage": "entry",
+      "name": "National stage application size fee - for each additional 50 sheets that exceeds 100 sheets",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 100,
+        "block": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), PCT fees - national stage, fee code 1681/2681/3681, 37 CFR 1.492(j) (450.00 / 180.00 / 90.00)",
+          "page_updated": "2026-11-01",
+          "amount": 450
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.492",
+          "part": "37 CFR 1.492 (eCFR, up to date as of 2026-12-08), (j): specification and drawings over 100 sheets, each 50 sheets or fraction; sheets per 1.52(f): sequence and computer program listings filed as text/XML files excluded; electronic filing counts 75% of rendered sheets",
+          "page_updated": "2026-12-08",
+          "amount": 450
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Each 50 sheets or fraction of specification and drawings over 100 (sequence and computer program listings in electronic medium excluded)",
+          "page_updated": "2026-12-03",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Basic filing fee - Utility",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent application filing fees, fee code 1011/2011/3011, 37 CFR 1.16(a) (350.00 / 140.00 / 70.00; fee code 4011: small entity filing electronically 70.00)",
+          "page_updated": "2026-11-01",
+          "amount": 350
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (a): basic filing fee, original utility; small entity filing via the USPTO electronic filing system (1.27(b)(2)) 70.00",
+          "page_updated": "2026-12-08",
+          "amount": 350
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "search_fee",
+      "stage": "search",
+      "name": "Utility search fee",
+      "versions": [
+        {
+          "amount": 770,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent search fees, fee code 1111/2111/3111, 37 CFR 1.16(k) (770.00 / 308.00 / 154.00)",
+          "page_updated": "2026-11-01",
+          "amount": 770
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (k)",
+          "page_updated": "2026-12-08",
+          "amount": 770
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Utility examination fee",
+      "versions": [
+        {
+          "amount": 880,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent examination fees, fee code 1311/2311/3311, 37 CFR 1.16(o) (880.00 / 352.00 / 176.00)",
+          "page_updated": "2026-11-01",
+          "amount": 880
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (o)",
+          "page_updated": "2026-12-08",
+          "amount": 880
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "excess_independent_claims",
+      "stage": "filing",
+      "name": "Each independent claim in excess of three",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 3
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent application filing fees, fee code 1201/2201/3201, 37 CFR 1.16(h) (600.00 / 240.00 / 120.00)",
+          "page_updated": "2026-11-01",
+          "amount": 600
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (h)",
+          "page_updated": "2026-12-08",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "excess_claims",
+      "stage": "filing",
+      "name": "Each claim in excess of 20",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent application filing fees, fee code 1202/2202/3202, 37 CFR 1.16(i) (200.00 / 80.00 / 40.00)",
+          "page_updated": "2026-11-01",
+          "amount": 200
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (i): multiple dependent claims counted per 1.75(c)",
+          "page_updated": "2026-12-08",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "multiple_dependent_claim",
+      "stage": "filing",
+      "name": "Multiple dependent claim",
+      "versions": [
+        {
+          "amount": 925,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_multiple_dependent",
+        "over": 0,
+        "upto": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent application filing fees, fee code 1203/2203/3203, 37 CFR 1.16(j) (925.00 / 370.00 / 185.00)",
+          "page_updated": "2026-11-01",
+          "amount": 925
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (j): per application",
+          "page_updated": "2026-12-08",
+          "amount": 925
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "size_fee",
+      "stage": "filing",
+      "name": "Utility application size fee - for each additional 50 sheets that exceeds 100 sheets",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 100,
+        "block": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent application filing fees, fee code 1081/2081/3081, 37 CFR 1.16(s) (450.00 / 180.00 / 90.00)",
+          "page_updated": "2026-11-01",
+          "amount": 450
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.16",
+          "part": "37 CFR 1.16 (eCFR, up to date as of 2026-12-08), (s): specification (including claims) and drawings over 100 sheets, each 50 sheets or fraction; sheets per 1.52(f): sequence and computer program listings filed as text/XML files excluded; electronic filing counts 75% of rendered sheets",
+          "page_updated": "2026-12-08",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "issue_fee",
+      "stage": "grant",
+      "name": "Utility issue fee",
+      "versions": [
+        {
+          "amount": 1290,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent issue and publication fees, fee code 1501/2501/3501, 37 CFR 1.18(a) (1,290.00 / 516.00 / 258.00); publication fee 1.18(d)(1) 0.00",
+          "page_updated": "2026-11-01",
+          "amount": 1290
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.18",
+          "part": "37 CFR 1.18 (eCFR, up to date as of 2026-12-08), (a)(1) utility issue fee; (d)(1) publication fee 0.00",
+          "page_updated": "2026-12-08",
+          "amount": 1290
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Other fees, utility issue fee 37 CFR 1.18(a)(1); publication fee 1.18(d)(1) 0 USD",
+          "page_updated": "2026-12-03",
+          "amount": 1290
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "maintenance_3_5",
+      "stage": "renewal",
+      "name": "Maintenance fee due at 3.5 years",
+      "versions": [
+        {
+          "amount": 2150,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 42
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent maintenance fees, fee code 1551/2551/3551, 37 CFR 1.20(e) (2,150.00 / 860.00 / 430.00)",
+          "page_updated": "2026-11-01",
+          "amount": 2150
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.20",
+          "part": "37 CFR 1.20 (eCFR, up to date as of 2026-12-08), (e): maintenance fee due at 3.5 years after grant",
+          "page_updated": "2026-12-08",
+          "amount": 2150
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Maintenance fees, 37 CFR 1.20(e)",
+          "page_updated": "2026-12-03",
+          "amount": 2150
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "maintenance_7_5",
+      "stage": "renewal",
+      "name": "Maintenance fee due at 7.5 years",
+      "versions": [
+        {
+          "amount": 4040,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 90
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent maintenance fees, fee code 1552/2552/3552, 37 CFR 1.20(f) (4,040.00 / 1,616.00 / 808.00)",
+          "page_updated": "2026-11-01",
+          "amount": 4040
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.20",
+          "part": "37 CFR 1.20 (eCFR, up to date as of 2026-12-08), (f): maintenance fee due at 7.5 years after grant",
+          "page_updated": "2026-12-08",
+          "amount": 4040
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Maintenance fees, 37 CFR 1.20(f)",
+          "page_updated": "2026-12-03",
+          "amount": 4040
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "maintenance_11_5",
+      "stage": "renewal",
+      "name": "Maintenance fee due at 11.5 years",
+      "versions": [
+        {
+          "amount": 8280,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 138
+      },
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026), Patent maintenance fees, fee code 1553/2553/3553, 37 CFR 1.20(g) (8,280.00 / 3,312.00 / 1,656.00)",
+          "page_updated": "2026-11-01",
+          "amount": 8280
+        },
+        {
+          "url": "https://www.ecfr.gov/current/title-37/chapter-I/subchapter-A/part-1/section-1.20",
+          "part": "37 CFR 1.20 (eCFR, up to date as of 2026-12-08), (g): maintenance fee due at 11.5 years after grant",
+          "page_updated": "2026-12-08",
+          "amount": 8280
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (US), Summary of requirements for entry into the national phase, Maintenance fees, 37 CFR 1.20(g)",
+          "page_updated": "2026-12-03",
+          "amount": 8280
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "small_entity_filing_fee",
+      "name": "Small entity reduction (basic filing fee)",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 70,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large"
+      ],
+      "explain": "USPTO small entity basic filing fee, filed electronically (37 CFR 1.16(a), 1.27(b)(2)): fee code 4011, USD 70.",
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026): small entity and micro entity fee columns for every fee in this file",
+          "page_updated": "2026-11-01"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "small_entity",
+      "name": "Small entity reduction",
+      "applies_to": [
+        "nat_basic_fee",
+        "nat_search_fee_usisa",
+        "nat_search_fee",
+        "nat_exam_fee",
+        "nat_excess_independent_claims",
+        "nat_excess_claims",
+        "nat_multiple_dependent_claim",
+        "nat_size_fee",
+        "search_fee",
+        "exam_fee",
+        "excess_independent_claims",
+        "excess_claims",
+        "multiple_dependent_claim",
+        "size_fee",
+        "issue_fee",
+        "maintenance_3_5",
+        "maintenance_7_5",
+        "maintenance_11_5"
+      ],
+      "pct": 60,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large"
+      ],
+      "explain": "USPTO small entity (37 CFR 1.27): fees 60% less (fee schedule small entity column).",
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026): small entity and micro entity fee columns for every fee in this file",
+          "page_updated": "2026-11-01"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "micro_entity",
+      "name": "Micro entity reduction",
+      "applies_to": [
+        "nat_basic_fee",
+        "nat_search_fee_usisa",
+        "nat_search_fee",
+        "nat_exam_fee",
+        "nat_excess_independent_claims",
+        "nat_excess_claims",
+        "nat_multiple_dependent_claim",
+        "nat_size_fee",
+        "filing_fee",
+        "search_fee",
+        "exam_fee",
+        "excess_independent_claims",
+        "excess_claims",
+        "multiple_dependent_claim",
+        "size_fee",
+        "issue_fee",
+        "maintenance_3_5",
+        "maintenance_7_5",
+        "maintenance_11_5"
+      ],
+      "pct": 80,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "fact": "applicant.prior_us_applications",
+            "lte": 4
+          },
+          {
+            "fact": "applicant.gross_income_usd",
+            "lte": 262380
+          }
+        ]
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large",
+        "applicant.prior_us_applications",
+        "applicant.gross_income_usd"
+      ],
+      "explain": "USPTO micro entity (37 CFR 1.29(a), gross income basis; income limit USD 262,380 from 15 September 2026): fees 80% less (fee schedule micro entity column).",
+      "sources": [
+        {
+          "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+          "part": "USPTO fee schedule (effective January 19, 2025; last revised November 1, 2026): small entity and micro entity fee columns for every fee in this file",
+          "page_updated": "2026-11-01"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/laws/micro-entity-status",
+          "part": "Micro entity status (37 CFR 1.29(a), gross income basis): small entity; no applicant or inventor named on more than four previously filed applications (foreign, provisional and PCT applications without the US basic national fee not counted); gross income in the previous calendar year not above the maximum qualifying gross income, currently USD 262,380 (for fee payments from 15 September 2026; USD 251,190 from 9 September 2025 to 14 September 2026)",
+          "page_updated": "2026-09-17"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national stage (35 USC 371, 37 CFR 1.492) fees due at entry; direct filing (35 USC 111(a), 37 CFR 1.16) fees due at filing; issue and maintenance fees on both routes.",
+    "Excess claims and application size fees: one record per route (1.492(d)-(f), (j) at entry; 1.16(h)-(j), (s) at filing); same amounts.",
+    "Search fee 1.492(b)(4) (no international search report provided) not included: every PCT scenario has an international search report, so (b)(1), (b)(2) or (b)(3) applies.",
+    "Favourable report = the US IPEA's international preliminary examination report or the US ISA's written opinion states novelty, inventive step and industrial applicability (PCT Art. 33(1)-(4)) for all claims entering the national stage; a favourable report from another Authority does not count.",
+    "Claims: multiple dependent claims count as the number of claims they refer to (37 CFR 1.75(c)); the calculator counts the number entered.",
+    "Pages = sheets of specification (description, claims, abstract) and drawings; sequence and computer program listings filed as text or XML files excluded; the 75% paper-size equivalent for electronic filing (37 CFR 1.52(f)(2)) is not applied, so the size fee may be overstated near 100 sheets.",
+    "Direct route: utility application filed electronically in DOCX; no non-electronic filing fee (1.16(t)) and no non-DOCX surcharge (1.16(u)); small entity basic filing fee USD 70 (fee code 4011).",
+    "Publication fee: 1.18(d)(1) is USD 0; not a record.",
+    "Maintenance fees due 3.5, 7.5 and 11.5 years from grant; surcharges for payment in the six-month grace period (1.20(h)) not included.",
+    "Grant: issue fee due at grant (paid in practice within three months of the notice of allowance, before grant).",
+    "Grant assumed 29 months after entry or filing = USPTO Traditional total pendency (28.6 months, October 2026) rounded; an average across all technology centres, counted from entry (PCT) or filing (direct): change it per case.",
+    "not included: continuation, request for continued examination, extension of time, information disclosure statement size fee, terminal disclaimer, attorney fees, foreign filing licence fee.",
+    "not included: surcharge for late search fee, examination fee or oath (1.492(h), 1.16(f)), late translation fee (1.492(i)), other surcharges and late fees.",
+    "Small and micro entity: each applicant must qualify (join all); eligibility as ISA-US.json: 'company' by employees (no more than 500), 'university' and 'nonprofit' as nonprofit organizations (37 CFR 1.27(a)(3)); 'public research body' not treated as small entity; 'invention licensed to a large entity' stands for any assignment, grant, conveyance or licence to a non-small entity.",
+    "Micro entity: gross income basis only (37 CFR 1.29(a)); income limit USD 262,380 from 15 September 2026, changed each year: recheck at payment. Institution of higher education basis (1.29(d)) not modelled.",
+    "Small and micro amounts = full amount less 60% or 80%, rounded to USD 0.01 half up; matches every amount the fee schedule states.",
+    "Amounts valid from 2025-01-19 = effective date of the fee schedule (Setting and Adjusting Patent Fees During Fiscal Year 2025 final rule); no later change announced on the USPTO fee-setting page on 2026-12-11."
+  ]
+}

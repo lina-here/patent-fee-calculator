@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "applicant_discounts must be true or false.",
+ "expect": "settings/applicant_discounts: not true or false",
+ "patch": [
+  {
+   "op": "set",
+   "file": "settings.json",
+   "path": "applicant_discounts",
+   "value": "yes"
+  }
+ ]
+}

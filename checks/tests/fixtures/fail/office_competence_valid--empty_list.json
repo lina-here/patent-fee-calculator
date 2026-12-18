@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Competence with an empty isa list.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "1.competence.isa",
+   "value": []
+  }
+ ],
+ "expect": "isa must be a non-empty list"
+}

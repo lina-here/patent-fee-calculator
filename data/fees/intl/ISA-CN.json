@@ -1,0 +1,250 @@
+{
+  "office": "ISA-CN",
+  "rounding": {
+    "CHF": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Search fee (no rounding rule stated; reduced amounts kept to the CHF minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-09-25"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "CNY": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Search fee (no rounding rule stated; reduced amounts kept to the CNY minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-09-25"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Search fee (no rounding rule stated; reduced amounts kept to the EUR minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-09-25"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Search fee (no rounding rule stated; reduced amounts kept to the USD minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-09-25"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  },
+  "fees": [
+    {
+      "id": "search_fee_CNY",
+      "stage": "search",
+      "name": "International search fee (CNIPA)",
+      "versions": [
+        {
+          "amount": 2100,
+          "currency": "CNY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "CN"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-CN",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-25",
+          "amount": 2100,
+          "currency": "CNY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row CN",
+          "page_updated": "2026-11-01",
+          "amount": 2100,
+          "currency": "CNY"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices25.pdf",
+          "part": "Official Notices (PCT Gazette) 13 November 2025, page 228: equivalent-amount table, CNIPA reference amount CNY 2,100",
+          "page_updated": "2025-11-13",
+          "amount": 2100,
+          "currency": "CNY"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_IB",
+      "stage": "search",
+      "name": "International search fee (CNIPA)",
+      "versions": [
+        {
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        },
+        {
+          "amount": 266,
+          "currency": "EUR",
+          "valid_from": "2026-08-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 286,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "IB"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO-IB",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-25",
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-25",
+          "amount": 266,
+          "currency": "EUR",
+          "valid_from": "2026-08-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-25",
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row CN",
+          "page_updated": "2026-11-01",
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row CN",
+          "page_updated": "2026-11-01",
+          "amount": 266,
+          "currency": "EUR",
+          "valid_from": "2026-08-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row CN",
+          "page_updated": "2026-11-01",
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 30 July 2026, page 117: CNIPA search fee equivalent CHF from 1 September 2026",
+          "page_updated": "2026-07-30",
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 25 June 2026, page 98: CNIPA search fee equivalent EUR from 1 August 2026",
+          "page_updated": "2026-06-25",
+          "amount": 266,
+          "currency": "EUR",
+          "valid_from": "2026-08-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 167: CNIPA search fee equivalent EUR from 1 February 2027",
+          "page_updated": "2026-12-03",
+          "amount": 286,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 6 August 2026, page 121: CNIPA search fee equivalent USD from 1 October 2026",
+          "page_updated": "2026-08-06",
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Rounding: no rule stated in the sources; reduced amounts are kept to the currency's minor unit (cents for CHF, CNY, EUR, USD; whole units for JPY, KRW), half up",
+    "Search fee due one month from receipt of the international application (PCT Rule 16.1(f)), counted from the international filing date; paid to the receiving Office in its currency.",
+    "One record per receiving Office currency: RO/US USD, RO/EP EUR, RO/JP JPY, RO/KR KRW, RO/CN CNY; RO/IB one record with concurrent CHF, EUR and USD versions (display currency picks).",
+    "Reference-currency amounts valid from 2026-01-01 = equivalent-amount table of Official Notices (PCT Gazette) 13 November 2025 (amounts with effect from 1 January 2026); the amount may be older.",
+    "not included: additional search fee for lack of unity (PCT Rule 40.2).",
+    "not included: protest fee (PCT Rule 40.2(e)).",
+    "not included: late payment fee (PCT Rule 16bis.2).",
+    "not included: late furnishing fee for sequence listings (PCT Rule 13ter.1(c)).",
+    "not included: restoration of the right of priority (fee belongs to the receiving Office).",
+    "not included: cost of copies of cited documents (PCT Rules 44.3, 94.1ter).",
+    "Competence (which receiving Office may use this Authority) per Annex C of each receiving Office: an Office not competent has no record; quotas and language limits on competence are not checked.",
+    "not applied: any CNIPA reduction of the international search fee: none stated in Annex D (CN); CNIPA fee page not fetched in this run.",
+    "Competent for receiving Offices CN and IB (applicants from States whose Office names CNIPA); not US, EP, JP, KR."
+  ]
+}

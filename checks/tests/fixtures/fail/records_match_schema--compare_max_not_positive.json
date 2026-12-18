@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "compare_max is zero: the comparison needs at least one scenario.",
+ "expect": "settings/compare_max: must be a positive whole number",
+ "patch": [
+  {
+   "op": "set",
+   "file": "settings.json",
+   "path": "compare_max",
+   "value": 0
+  }
+ ]
+}

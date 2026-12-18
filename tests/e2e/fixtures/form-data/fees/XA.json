@@ -1,0 +1,115 @@
+{
+  "office": "XA",
+  "rounding": {
+    "USD": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "fees": [
+    {
+      "id": "filing",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "extra_claims_total",
+      "stage": "entry",
+      "name": "Additional claims total",
+      "versions": [
+        {
+          "amount": 10,
+          "currency": "USD",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01",
+      "quantity": {
+        "measure": "claims_total",
+        "over": 1
+      }
+    }
+  ],
+  "reductions": [
+    {
+      "id": "small",
+      "applies_to": [
+        "filing"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "applicant.employees",
+        "lte": 500
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.employees"
+      ],
+      "explain": "fixture reduction",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "assumptions": [],
+  "timing": {
+    "entry_months": 30,
+    "entry_months_extended": 31,
+    "grant_after_months": 36,
+    "examination_request_months": 36,
+    "examination_request_base": "priority",
+    "sources": [
+      {
+        "url": "https://fees.example.org/source",
+        "part": "fixture",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-01"
+  }
+}

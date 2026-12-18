@@ -1,0 +1,99 @@
+{
+  "office": "DE",
+  "rounding": {
+    "EUR": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation",
+      "stage": "validation",
+      "name": "Validation fee",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "EUR",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/de",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee, year 6",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "EUR",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://fees.example.org/de",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee, year 7",
+      "versions": [
+        {
+          "amount": 70,
+          "currency": "EUR",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://fees.example.org/de",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "reductions": [],
+  "assumptions": []
+}

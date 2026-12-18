@@ -1,0 +1,57 @@
+{
+ "_fixture": "hand-made",
+ "about": "credit_eligibility condition names an unknown fact.",
+ "expect": "unknown fact 'applicant.nope'",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit",
+   "value": true
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility",
+   "value": {
+    "eligibility": {
+     "any": [
+      {
+       "fact": "applicant.employees",
+       "lt": 10
+      },
+      {
+       "fact": "applicant.kind",
+       "in": [
+        "natural_person"
+       ]
+      }
+     ]
+    },
+    "join": "all",
+    "facts_needed": [
+     "applicant.employees",
+     "applicant.kind"
+    ],
+    "explain": "Small applicants."
+   }
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility.eligibility",
+   "value": {
+    "fact": "applicant.nope",
+    "lt": 10
+   }
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.credit_eligibility.facts_needed",
+   "value": [
+    "applicant.employees"
+   ]
+  }
+ ]
+}

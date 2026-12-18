@@ -1,0 +1,73 @@
+{
+  "office": "KR",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 850,
+      "high": 850,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing an application in Korea. Translation into Korean is charged per word.",
+      "source": {
+        "publisher": "Kiyul",
+        "kind": "law_firm",
+        "url": "https://kiyul.co.kr/en/korean_patent_application",
+        "published": "2026-11-24",
+        "checked_on": "2026-12-18",
+        "quote": "The base fee for filing a patent application is USD 910, including legal fees of USD 850 and official fees of USD 60"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "case",
+      "low": 250,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Managing the examination until grant.",
+      "source": {
+        "publisher": "Kiyul",
+        "kind": "law_firm",
+        "url": "https://kiyul.co.kr/en/korean_patent_application",
+        "published": "2026-11-24",
+        "checked_on": "2026-12-18",
+        "quote": "Upon entering the examination phase, we charge USD 250 for legal fees to manage the prosecution process until the grant"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 480,
+      "high": 480,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Registering the patent.",
+      "source": {
+        "publisher": "Kiyul",
+        "kind": "law_firm",
+        "url": "https://kiyul.co.kr/en/korean_patent_application",
+        "published": "2026-11-24",
+        "checked_on": "2026-12-18",
+        "quote": "Upon registration, we charge a legal fee of USD 480"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 150,
+      "high": 150,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one maintenance fee.",
+      "source": {
+        "publisher": "Kiyul",
+        "kind": "law_firm",
+        "url": "https://kiyul.co.kr/en/korean_patent_application",
+        "published": "2026-11-24",
+        "checked_on": "2026-12-18",
+        "quote": "For paying the maintenance fee for a patent, a service fee of USD 150 is required"
+      }
+    }
+  ]
+}

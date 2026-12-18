@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Reduction with pct and payable_fraction.",
+ "expect": "exactly one of",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.2.pct",
+   "value": 50
+  }
+ ]
+}

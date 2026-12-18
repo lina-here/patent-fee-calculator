@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "settings_sources url on a host outside hosts.json.",
+ "expect": "settings_sources/priority_restoration_months",
+ "patch": [
+  {
+   "op": "set",
+   "file": "settings.json",
+   "path": "settings_sources.priority_restoration_months.0.url",
+   "value": "https://blog.example.net/pct"
+  }
+ ]
+}

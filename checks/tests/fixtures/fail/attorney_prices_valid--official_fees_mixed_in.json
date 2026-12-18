@@ -1,0 +1,12 @@
+{
+  "_fixture": "hand-made",
+  "expect": "not free of official fees",
+  "patch": [
+    {
+      "op": "set",
+      "file": "attorney/XA.json",
+      "path": "figures.0.excludes_official_fees",
+      "value": false
+    }
+  ]
+}

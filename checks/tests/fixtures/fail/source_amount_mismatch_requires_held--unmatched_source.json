@@ -1,0 +1,2 @@
+{"_fixture": "hand-made", "about": "Source amount names a version the fee lacks.", "expect": "matches no version",
+ "patch": [{"op": "set", "file": "fees/XA.json", "path": "fees.0.sources.1.valid_from", "value": "2025-01-01"}]}

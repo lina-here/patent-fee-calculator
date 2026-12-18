@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "Rounding rule without sources.",
+ "expect": "rounding/EUR: no sources",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "fees/XA.json",
+   "path": "rounding.EUR.sources"
+  }
+ ]
+}

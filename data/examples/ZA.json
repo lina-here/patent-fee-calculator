@@ -1,0 +1,721 @@
+[
+  {
+    "id": "ZA-1",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "za-1",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "ZA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 590,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 85,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "ZAR": 1150
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01 (no extension of the period is offered). National fee: same part 'National fees': 'Filing fee 590 ZAR'; Annex ZA.I 'National fee: application accompanied by a complete specification (Section 30(1))' 590 ZAR; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 2 'Application for a patent accompanied by a complete specification in terms section 30(1)' R590; CIPC fee notice says R590 for a 'complete patent application or PCT national entry application'. nat_entry_fee 590 ZAR, due at entry 2029-01-01. Examination, acceptance, sealing: Schedule 1 lists no examination, acceptance or grant (sealing) fee (items 1-16: application, late priority, requests to the Registrar, late documents, renewal extension and restoration, renewal fees, amendments, opposition, recording of transactions, agents), and the Guide's national-phase summary states none; South Africa grants on formal examination only, so no such lines (budget grant entry 2029-01-01 + 15 months = 2030-04-01; no fee is charged then). Renewals: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026) part ZA.06 'RENEWAL FEES' (Sec. 46(1), Reg. 48(1)): 'The first renewal fee is payable before the expiry of the third year from the international filing date and thereafter, annually, till the expiry of the patent'; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 8(a) 'Renewal fees in terms of section 46(1)', Annex ZA.I agrees: before expiration of the 3rd, 4th, 5th year 130 ZAR; 6th, 7th 85; 8th, 9th 100; 10th, 11th 120; 12th, 13th 145; 14th, 15th 164; 16th, 17th 181; 18th, 19th 206 ZAR (Regulation 48(1): paid before the expiration of that year; Regulation 67I(2) late-issue rule not modelled). Convention: renewal_N due on the Nth anniversary of the international filing date 2027-06-01 = 2027-06-01 + N years. Window: 2027-06-01 + 8 years = 2035-06-01, dues strictly before. Dues renewal_3 2030-06-01 through renewal_7 2034-06-01 (renewal_8 would fall due 2035-06-01, not before the window end). None falls due before grant 2030-04-01, so none is paid at grant. Amounts: 3: 130, 4: 130, 5: 130, 6: 85, 7: 85. Sum 560 ZAR. Total ZAR: 590 + 130 + 130 + 130 + 85 + 85 = 1,150 ZAR; USD 4,101. No ZA applicant-based reduction (Guide: 'Exemptions, reductions or refunds of fees: None'). Conventions (calculator rules, not law): entry at 31 months from priority, grant 15 months after entry, renewals at their anniversaries.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "ZA-2",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, 12 years",
+    "scenario": {
+      "id": "za-2",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, 12 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "ZA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 590,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 120,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 120,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "ZAR": 1590
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused from the verified example data/examples/ISA-EP.json (ISA-EP-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD; 285 + 1,416 + 2,110 = 3,811 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01 (no extension of the period is offered). National fee: same part 'National fees': 'Filing fee 590 ZAR'; Annex ZA.I 'National fee: application accompanied by a complete specification (Section 30(1))' 590 ZAR; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 2 'Application for a patent accompanied by a complete specification in terms section 30(1)' R590; CIPC fee notice says R590 for a 'complete patent application or PCT national entry application'. nat_entry_fee 590 ZAR, due at entry 2029-01-01. Examination, acceptance, sealing: Schedule 1 lists no examination, acceptance or grant (sealing) fee (items 1-16: application, late priority, requests to the Registrar, late documents, renewal extension and restoration, renewal fees, amendments, opposition, recording of transactions, agents), and the Guide's national-phase summary states none; South Africa grants on formal examination only, so no such lines (budget grant entry 2029-01-01 + 15 months = 2030-04-01; no fee is charged then). Renewals: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026) part ZA.06 'RENEWAL FEES' (Sec. 46(1), Reg. 48(1)): 'The first renewal fee is payable before the expiry of the third year from the international filing date and thereafter, annually, till the expiry of the patent'; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 8(a) 'Renewal fees in terms of section 46(1)', Annex ZA.I agrees: before expiration of the 3rd, 4th, 5th year 130 ZAR; 6th, 7th 85; 8th, 9th 100; 10th, 11th 120; 12th, 13th 145; 14th, 15th 164; 16th, 17th 181; 18th, 19th 206 ZAR (Regulation 48(1): paid before the expiration of that year; Regulation 67I(2) late-issue rule not modelled). Convention: renewal_N due on the Nth anniversary of the international filing date 2027-06-01 = 2027-06-01 + N years. Window: 2027-06-01 + 12 years = 2039-06-01, dues strictly before. Dues renewal_3 2030-06-01 through renewal_11 2038-06-01 (renewal_12 would fall due 2039-06-01, not before the window end). None falls due before grant 2030-04-01, so none is paid at grant. Amounts: 3: 130, 4: 130, 5: 130, 6: 85, 7: 85, 8: 100, 9: 100, 10: 120, 11: 120. Sum 1,000 ZAR. Total ZAR: 590 + 130 + 130 + 130 + 85 + 85 + 100 + 100 + 120 + 120 = 1,590 ZAR; USD 3,811. No ZA applicant-based reduction (Guide: 'Exemptions, reductions or refunds of fees: None'). Conventions (calculator rules, not law): entry at 31 months from priority, grant 15 months after entry, renewals at their anniversaries.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "ZA-3",
+    "title": "PCT national phase, RO/US, ISA US, US large company, 20 years",
+    "scenario": {
+      "id": "za-3",
+      "label": "PCT national phase, RO/US, ISA US, US large company, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "ZA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 590,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 120,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 120,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 145,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 145,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 164,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 164,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 181,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 181,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 206,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 206,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "ZAR": 2982
+      }
+    },
+    "worked": "RO/US and ISA/US lines reused from the verified example data/examples/ISA-US.json (ISA-US-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/US search fee 2,400 USD; 285 + 1,416 + 2,400 = 4,101 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01 (no extension of the period is offered). National fee: same part 'National fees': 'Filing fee 590 ZAR'; Annex ZA.I 'National fee: application accompanied by a complete specification (Section 30(1))' 590 ZAR; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 2 'Application for a patent accompanied by a complete specification in terms section 30(1)' R590; CIPC fee notice says R590 for a 'complete patent application or PCT national entry application'. nat_entry_fee 590 ZAR, due at entry 2029-01-01. Examination, acceptance, sealing: Schedule 1 lists no examination, acceptance or grant (sealing) fee (items 1-16: application, late priority, requests to the Registrar, late documents, renewal extension and restoration, renewal fees, amendments, opposition, recording of transactions, agents), and the Guide's national-phase summary states none; South Africa grants on formal examination only, so no such lines (budget grant entry 2029-01-01 + 15 months = 2030-04-01; no fee is charged then). Renewals: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026) part ZA.06 'RENEWAL FEES' (Sec. 46(1), Reg. 48(1)): 'The first renewal fee is payable before the expiry of the third year from the international filing date and thereafter, annually, till the expiry of the patent'; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 8(a) 'Renewal fees in terms of section 46(1)', Annex ZA.I agrees: before expiration of the 3rd, 4th, 5th year 130 ZAR; 6th, 7th 85; 8th, 9th 100; 10th, 11th 120; 12th, 13th 145; 14th, 15th 164; 16th, 17th 181; 18th, 19th 206 ZAR (Regulation 48(1): paid before the expiration of that year; Regulation 67I(2) late-issue rule not modelled). Convention: renewal_N due on the Nth anniversary of the international filing date 2027-06-01 = 2027-06-01 + N years. Window: 2027-06-01 + 20 years = 2047-06-01, dues strictly before. Dues renewal_3 2030-06-01 through renewal_19 2046-06-01 (renewal_20 would fall due 2047-06-01, not before the window end). None falls due before grant 2030-04-01, so none is paid at grant. Amounts: 3: 130, 4: 130, 5: 130, 6: 85, 7: 85, 8: 100, 9: 100, 10: 120, 11: 120, 12: 145, 13: 145, 14: 164, 15: 164, 16: 181, 17: 181, 18: 206, 19: 206. Sum 2,392 ZAR. Total ZAR: 590 + 130 + 130 + 130 + 85 + 85 + 100 + 100 + 120 + 120 + 145 + 145 + 164 + 164 + 181 + 181 + 206 + 206 = 2,982 ZAR; USD 4,101. No ZA applicant-based reduction (Guide: 'Exemptions, reductions or refunds of fees: None'). Conventions (calculator rules, not law): entry at 31 months from priority, grant 15 months after entry, renewals at their anniversaries.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "ZA-4",
+    "title": "Direct South African filing, no priority, ZA company, 20 years",
+    "scenario": {
+      "id": "za-4",
+      "label": "Direct South African filing, no priority, ZA company, 20 years",
+      "route": "direct",
+      "ro": "ZA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ZA company",
+          "kind": "company",
+          "nationality": "ZA",
+          "residence": "ZA",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "ZA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 590,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 120,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 120,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 145,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 145,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 164,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 164,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 181,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 181,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 206,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 206,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "ZAR": 2982
+      }
+    },
+    "worked": "Direct South African application with a complete specification, no priority claim: filing date = priority_date 2026-06-01, priority_claims 0. No receiving-Office or search lines: South Africa is both receiving and designated Office, one national fee. Fee: Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 2 'Application for a patent accompanied by a complete specification in terms section 30(1)' R590 (Form P1, P7 and P8); CIPC fee notice (https://www.cipc.co.za/?page_id=7066): 'R590 for complete patent application'; Annex ZA.I of the PCT Applicant's Guide also shows 590 ZAR. filing_fee 590 ZAR, due at filing 2026-06-01. (A provisional specification, item 1, R60, is not modelled.) Examination, acceptance, sealing: Schedule 1 lists no examination, acceptance or grant (sealing) fee (items 1-16: application, late priority, requests to the Registrar, late documents, renewal extension and restoration, renewal fees, amendments, opposition, recording of transactions, agents), and the Guide's national-phase summary states none; South Africa grants on formal examination only, so no such lines (budget grant filing 2026-06-01 + 15 months = 2027-09-01; no fee is charged then). Renewals: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026) part ZA.06 'RENEWAL FEES' (Sec. 46(1), Reg. 48(1)): 'The first renewal fee is payable before the expiry of the third year from the international filing date and thereafter, annually, till the expiry of the patent'; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 8(a) 'Renewal fees in terms of section 46(1)', Annex ZA.I agrees: before expiration of the 3rd, 4th, 5th year 130 ZAR; 6th, 7th 85; 8th, 9th 100; 10th, 11th 120; 12th, 13th 145; 14th, 15th 164; 16th, 17th 181; 18th, 19th 206 ZAR (Regulation 48(1): paid before the expiration of that year; Regulation 67I(2) late-issue rule not modelled). Convention: renewal_N due on the Nth anniversary of the filing date 2026-06-01 = 2026-06-01 + N years. Window: 2026-06-01 + 20 years = 2046-06-01, dues strictly before. Dues renewal_3 2029-06-01 through renewal_19 2045-06-01 (renewal_20 would fall due 2046-06-01, not before the window end). None falls due before grant 2027-09-01, so none is paid at grant. Amounts: 3: 130, 4: 130, 5: 130, 6: 85, 7: 85, 8: 100, 9: 100, 10: 120, 11: 120, 12: 145, 13: 145, 14: 164, 15: 164, 16: 181, 17: 181, 18: 206, 19: 206. Sum 2,392 ZAR. Total ZAR: 590 + 130 + 130 + 130 + 85 + 85 + 100 + 100 + 120 + 120 + 145 + 145 + 164 + 164 + 181 + 181 + 206 + 206 = 2,982 ZAR. Applicant: no fee reduction for any applicant type in Schedule 1 or the CIPC notice (Guide: 'Exemptions, reductions or refunds of fees: None'), so the amounts are the same for a company and a natural person.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "ZA-5",
+    "title": "Direct South African filing, no priority, ZA natural person, 10 years",
+    "scenario": {
+      "id": "za-5",
+      "label": "Direct South African filing, no priority, ZA natural person, 10 years",
+      "route": "direct",
+      "ro": "ZA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ZA natural person",
+          "kind": "natural_person",
+          "nationality": "ZA",
+          "residence": "ZA",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "ZA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 590,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 85,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 100,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 100,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "ZAR": 1350
+      }
+    },
+    "worked": "Direct South African application with a complete specification, no priority claim: filing date = priority_date 2026-06-01, priority_claims 0. No receiving-Office or search lines: South Africa is both receiving and designated Office, one national fee. Fee: Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 2 'Application for a patent accompanied by a complete specification in terms section 30(1)' R590 (Form P1, P7 and P8); CIPC fee notice (https://www.cipc.co.za/?page_id=7066): 'R590 for complete patent application'; Annex ZA.I of the PCT Applicant's Guide also shows 590 ZAR. filing_fee 590 ZAR, due at filing 2026-06-01. (A provisional specification, item 1, R60, is not modelled.) Examination, acceptance, sealing: Schedule 1 lists no examination, acceptance or grant (sealing) fee (items 1-16: application, late priority, requests to the Registrar, late documents, renewal extension and restoration, renewal fees, amendments, opposition, recording of transactions, agents), and the Guide's national-phase summary states none; South Africa grants on formal examination only, so no such lines (budget grant filing 2026-06-01 + 15 months = 2027-09-01; no fee is charged then). Renewals: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026) part ZA.06 'RENEWAL FEES' (Sec. 46(1), Reg. 48(1)): 'The first renewal fee is payable before the expiry of the third year from the international filing date and thereafter, annually, till the expiry of the patent'; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 8(a) 'Renewal fees in terms of section 46(1)', Annex ZA.I agrees: before expiration of the 3rd, 4th, 5th year 130 ZAR; 6th, 7th 85; 8th, 9th 100; 10th, 11th 120; 12th, 13th 145; 14th, 15th 164; 16th, 17th 181; 18th, 19th 206 ZAR (Regulation 48(1): paid before the expiration of that year; Regulation 67I(2) late-issue rule not modelled). Convention: renewal_N due on the Nth anniversary of the filing date 2026-06-01 = 2026-06-01 + N years. Window: 2026-06-01 + 10 years = 2036-06-01, dues strictly before. Dues renewal_3 2029-06-01 through renewal_9 2035-06-01 (renewal_10 would fall due 2036-06-01, not before the window end). None falls due before grant 2027-09-01, so none is paid at grant. Amounts: 3: 130, 4: 130, 5: 130, 6: 85, 7: 85, 8: 100, 9: 100. Sum 760 ZAR. Total ZAR: 590 + 130 + 130 + 130 + 85 + 85 + 100 + 100 = 1,350 ZAR. Applicant: no fee reduction for any applicant type in Schedule 1 or the CIPC notice (Guide: 'Exemptions, reductions or refunds of fees: None'), so the amounts are the same for a company and a natural person.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  },
+  {
+    "id": "ZA-6",
+    "title": "PCT national phase, RO/US, ISA EP, US large company, renewals off, 20 years",
+    "scenario": {
+      "id": "za-6",
+      "label": "PCT national phase, RO/US, ISA EP, US large company, renewals off, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "ZA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": false,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-17",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_entry_fee",
+          "amount": 590,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3811,
+        "ZAR": 590
+      }
+    },
+    "worked": "RO/US and ISA/EP lines reused from the verified example data/examples/ISA-EP.json (ISA-EP-1: same facts, XML, 30 sheets, US large company): transmittal fee 285 USD, international filing fee 1,667 - 251 = 1,416 USD, ISA/EP search fee 2,110 USD; 285 + 1,416 + 2,110 = 3,811 USD. Due 2027-06-01 (filing) and 2027-07-01 (search fee). Dates: priority 2026-06-01, international filing date 2027-06-01. National phase entry: PCT Applicant's Guide, South Africa (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en; applicable as from September 1, 2026, last updated November 16, 2026), part 'Summary of requirements for entry into the national phase': 'Under PCT Article 22(3): 31 months from the priority date' -> 2026-06-01 + 31 months = 2029-01-01 (no extension of the period is offered). National fee: same part 'National fees': 'Filing fee 590 ZAR'; Annex ZA.I 'National fee: application accompanied by a complete specification (Section 30(1))' 590 ZAR; Patent Regulations 1978 (R6247, as amended), Schedule 1 (WIPO Lex copy https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/za/za070en.html), item 2 'Application for a patent accompanied by a complete specification in terms section 30(1)' R590; CIPC fee notice says R590 for a 'complete patent application or PCT national entry application'. nat_entry_fee 590 ZAR, due at entry 2029-01-01. Examination, acceptance, sealing: Schedule 1 lists no examination, acceptance or grant (sealing) fee (items 1-16: application, late priority, requests to the Registrar, late documents, renewal extension and restoration, renewal fees, amendments, opposition, recording of transactions, agents), and the Guide's national-phase summary states none; South Africa grants on formal examination only, so no such lines (budget grant entry 2029-01-01 + 15 months = 2030-04-01; no fee is charged then). include_renewals false: no renewal lines. Total ZAR: 590 = 590 ZAR; USD 3,811. No ZA applicant-based reduction (Guide: 'Exemptions, reductions or refunds of fees: None'). Conventions (calculator rules, not law): entry at 31 months from priority, grant 15 months after entry, renewals at their anniversaries.",
+    "author": "independent",
+    "checked_on": "2026-12-17"
+  }
+]

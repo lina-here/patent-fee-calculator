@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "quantity.measure an empty list.",
+ "expect": "measure list empty",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.quantity.measure",
+   "value": []
+  }
+ ]
+}

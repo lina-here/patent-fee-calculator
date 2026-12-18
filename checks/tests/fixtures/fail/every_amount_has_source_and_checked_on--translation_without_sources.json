@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "translation requirement with no source.",
+ "expect": "offices/XC/translation: no sources",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "3.translation.sources",
+   "value": []
+  }
+ ]
+}

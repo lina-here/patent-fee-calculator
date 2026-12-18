@@ -1,0 +1,620 @@
+{
+ "_fixture": "hand-made",
+ "about": "Small valid dataset: every check passes. Codes XA / ISA-XA and all amounts are invented.",
+ "files": {
+  "settings.json": {
+   "stale_days": 45,
+   "within_bucket_months": 24,
+   "default_years": 20,
+   "rates_source": "ECB",
+   "priority_months": 12,
+   "priority_restoration_months": 2,
+   "compare_max": 4,
+   "settings_sources": {
+    "priority_months": [
+     {
+      "url": "https://www.example.org/paris",
+      "part": "Art. 4C(1)"
+     }
+    ],
+    "priority_restoration_months": [
+     {
+      "url": "https://www.example.org/pct",
+      "part": "Rule 26bis.3(a)"
+     }
+    ],
+    "patent_term_years": [
+     {
+      "url": "https://www.example.org/trips",
+      "part": "Art. 33"
+     }
+    ]
+   },
+   "patent_term_years": 20
+  },
+  "hosts.json": [
+   "example.org"
+  ],
+  "currencies.json": {
+   "standard": "ISO 4217",
+   "codes": [
+    "CHF",
+    "EUR",
+    "JPY",
+    "USD"
+   ]
+  },
+  "facts.json": {
+   "route": {
+    "scope": "scenario",
+    "type": "enum",
+    "values": [
+     "pct",
+     "direct"
+    ],
+    "label": "filing route"
+   },
+   "chapter2": {
+    "scope": "scenario",
+    "type": "boolean",
+    "label": "demand for international preliminary examination (Chapter II)"
+   },
+   "ep_states": {
+    "scope": "scenario",
+    "type": "string[]",
+    "label": "European states chosen for validation"
+   },
+   "applicant.kind": {
+    "scope": "applicant",
+    "type": "enum",
+    "values": [
+     "natural_person",
+     "company"
+    ],
+    "label": "kind of applicant"
+   },
+   "applicant.employees": {
+    "scope": "applicant",
+    "type": "number",
+    "label": "number of employees"
+   },
+   "years_budgeted": {
+    "scope": "scenario",
+    "type": "number",
+    "label": "number of years budgeted"
+   }
+  },
+  "offices.json": [
+   {
+    "code": "XA",
+    "name": "Example Office",
+    "kind": "national",
+    "roles": [
+     "RO",
+     "DO"
+    ],
+    "guide_url": "https://www.example.org/guide/xa",
+    "schedule_url": "https://fees.example.org/xa",
+    "gate": {
+     "approved_on": "2026-12-01",
+     "approved_by": "Lina",
+     "sheet": "gates/XA.md"
+    }
+   },
+   {
+    "code": "ISA-XA",
+    "name": "Example Office as ISA",
+    "kind": "international_authority",
+    "roles": [
+     "ISA"
+    ],
+    "guide_url": "https://www.example.org/guide/isa-xa",
+    "schedule_url": "https://fees.example.org/isa",
+    "gate": {
+     "approved_on": null,
+     "approved_by": null,
+     "sheet": null
+    },
+    "competence": {
+     "ro": [
+      "XA"
+     ]
+    }
+   },
+   {
+    "code": "XB",
+    "name": "Example Extension State",
+    "kind": "extension_state",
+    "roles": [
+     "DO"
+    ],
+    "guide_url": "https://www.example.org/guide/xb",
+    "schedule_url": "https://fees.example.org/xa",
+    "gate": {
+     "approved_on": null,
+     "approved_by": null,
+     "sheet": null
+    }
+   },
+   {
+    "code": "XC",
+    "name": "Example Validation State",
+    "kind": "validation_state",
+    "roles": [
+     "DO"
+    ],
+    "guide_url": "https://www.example.org/guide/xc",
+    "schedule_url": "https://fees.example.org/xc",
+    "gate": {
+     "approved_on": null,
+     "approved_by": null,
+     "sheet": null
+    },
+    "up_participant": true,
+    "translation": {
+     "requirement": "claims",
+     "text": "The claims in the state's language.",
+     "sources": [
+      {
+       "url": "https://www.example.org/translation/xc",
+       "part": "Translation rule",
+       "page_updated": "2026-12-01"
+      }
+     ]
+    }
+   }
+  ],
+  "fees/XA.json": {
+   "office": "XA",
+   "timing": {
+    "entry_months": 30,
+    "grant_after_months": 36,
+    "examination_request_months": 6,
+    "examination_request_base": "entry",
+    "sources": [
+     {
+      "url": "https://www.example.org/guide/xa",
+      "part": "Summary",
+      "page_updated": "2026-11-01"
+     }
+    ],
+    "checked_on": "2026-12-01"
+   },
+   "rounding": {
+    "EUR": {
+     "step": 1,
+     "mode": "half_up",
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Rounding rule",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    }
+   },
+   "fees": [
+    {
+     "id": "XA-filing",
+     "stage": "filing",
+     "name": "Filing fee (one source per version)",
+     "versions": [
+      {
+       "amount": 100,
+       "currency": "EUR",
+       "valid_from": "2024-01-01",
+       "valid_to": "2025-12-31"
+      },
+      {
+       "amount": 110,
+       "currency": "EUR",
+       "valid_from": "2026-01-01"
+      }
+     ],
+     "due": {
+      "base": "filing",
+      "months": 0
+     },
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Item 1",
+       "page_updated": "2026-11-01",
+       "amount": 110,
+       "currency": "EUR",
+       "valid_from": "2026-01-01"
+      },
+      {
+       "url": "https://fees.example.org/xa-2024",
+       "part": "Item 1",
+       "page_updated": "2026-11-01",
+       "amount": 100,
+       "valid_from": "2024-01-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    },
+    {
+     "id": "XA-claims",
+     "stage": "entry",
+     "name": "Claims fee over 10, per block of 5",
+     "versions": [
+      {
+       "amount": 20,
+       "currency": "EUR",
+       "valid_from": "2024-01-01"
+      }
+     ],
+     "quantity": {
+      "measure": "claims_total",
+      "over": 10,
+      "block": 5
+     },
+     "when": {
+      "all": [
+       {
+        "fact": "route",
+        "eq": "pct"
+       },
+       {
+        "not": {
+         "fact": "chapter2",
+         "eq": true
+        }
+       },
+       {
+        "any": [
+         {
+          "fact": "ep_states",
+          "contains": "XC"
+         },
+         {
+          "fact": "years_budgeted",
+          "gte": 0
+         }
+        ]
+       }
+      ]
+     },
+     "due": {
+      "base": "entry",
+      "months": 0
+     },
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Item 2",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    },
+    {
+     "id": "XA-renewal-3",
+     "stage": "renewal",
+     "name": "Renewal fee, year 3",
+     "versions": [
+      {
+       "amount": 50,
+       "currency": "EUR",
+       "valid_from": "2024-01-01"
+      }
+     ],
+     "due": {
+      "renewal_year": 3,
+      "base": "filing",
+      "catch_up": "grant",
+      "day": "month_end"
+     },
+     "payable": "always",
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Item 3",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    },
+    {
+     "id": "XA-grant",
+     "stage": "grant",
+     "name": "Grant fee (sources disagree)",
+     "versions": [
+      {
+       "amount": 300,
+       "currency": "EUR",
+       "valid_from": "2024-01-01"
+      }
+     ],
+     "due": {
+      "base": "grant",
+      "months": 0
+     },
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Item 4",
+       "page_updated": "2026-11-01",
+       "amount": 300
+      },
+      {
+       "url": "https://www.example.org/guide/xa",
+       "part": "Annex",
+       "page_updated": "2026-10-01",
+       "amount": 280
+      }
+     ],
+     "checked_on": "2026-12-01",
+     "held": {
+      "reason": "Guide and schedule disagree; asked the office."
+     }
+    }
+   ],
+   "reductions": [
+    {
+     "id": "XA-small",
+     "applies_to": [
+      "XA-filing"
+     ],
+     "pct": 50,
+     "eligibility": {
+      "any": [
+       {
+        "fact": "applicant.employees",
+        "lt": 10
+       },
+       {
+        "fact": "applicant.kind",
+        "in": [
+         "natural_person"
+        ]
+       }
+      ]
+     },
+     "join": "all",
+     "order": 1,
+     "stacks": false,
+     "facts_needed": [
+      "applicant.employees",
+      "applicant.kind"
+     ],
+     "explain": "Small applicants pay half.",
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Reductions",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    },
+    {
+     "id": "XA-renewal-micro",
+     "applies_to": [
+      "XA-renewal-3"
+     ],
+     "amount_versions": [
+      {
+       "amount": 25,
+       "currency": "EUR",
+       "valid_from": "2024-01-01"
+      }
+     ],
+     "eligibility": {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     "join": "any",
+     "order": 2,
+     "stacks": false,
+     "facts_needed": [
+      "applicant.kind"
+     ],
+     "explain": "Natural persons pay a fixed reduced renewal fee.",
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Reductions",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    },
+    {
+     "id": "XA-thirds",
+     "applies_to": [
+      "XA-claims"
+     ],
+     "payable_fraction": [
+      1,
+      3
+     ],
+     "eligibility": {
+      "fact": "applicant.employees",
+      "lte": 50
+     },
+     "join": "first",
+     "order": 3,
+     "stacks": true,
+     "facts_needed": [
+      "applicant.employees"
+     ],
+     "explain": "Small applicants pay one third of the claims fee.",
+     "sources": [
+      {
+       "url": "https://fees.example.org/xa",
+       "part": "Reductions",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    }
+   ],
+   "assumptions": [
+    "Grant 36 months after filing."
+   ]
+  },
+  "fees/intl/ISA-XA.json": {
+   "office": "ISA-XA",
+   "rounding": {
+    "CHF": {
+     "step": 1,
+     "mode": "down",
+     "sources": [
+      {
+       "url": "https://www.example.org/guide/isa-xa",
+       "part": "Rounding",
+       "page_updated": "2026-11-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    }
+   },
+   "fees": [
+    {
+     "id": "ISA-XA-search",
+     "stage": "international",
+     "name": "Search fee (Schedule in CHF, Annex C in USD)",
+     "versions": [
+      {
+       "amount": 1000,
+       "currency": "CHF",
+       "valid_from": "2025-01-01"
+      }
+     ],
+     "due": {
+      "base": "intl_filing",
+      "months": 1
+     },
+     "sources": [
+      {
+       "url": "https://www.example.org/schedule",
+       "part": "Item 2",
+       "page_updated": "2026-11-01",
+       "amount": 1000,
+       "currency": "CHF"
+      },
+      {
+       "url": "https://www.example.org/guide/annex-c",
+       "part": "Annex C",
+       "page_updated": "2026-11-01",
+       "amount": 1100,
+       "currency": "USD"
+      }
+     ],
+     "checked_on": "2026-12-01",
+     "payer_office": "XA"
+    }
+   ],
+   "reductions": [],
+   "assumptions": []
+  },
+  "examples/XA.json": [
+   {
+    "id": "XA-1",
+    "title": "Direct filing, one applicant",
+    "scenario": {
+     "id": "s1",
+     "label": "Example",
+     "route": "direct",
+     "chapter2": false,
+     "filing_format": "pdf",
+     "language": "en",
+     "priority_date": "2026-01-15",
+     "applicants": [
+      {
+       "kind": "company",
+       "nationality": "CH",
+       "residence": "CH",
+       "employees": 5
+      }
+     ],
+     "counts": {
+      "claims_total": 12,
+      "claims_independent": 1,
+      "claims_multiple_dependent": 0,
+      "pages_total": 30,
+      "pages_description": 20,
+      "sheets": 30,
+      "drawings_sheets": 5
+     },
+     "offices": [
+      "XA"
+     ],
+     "ep_states": [],
+     "ext_states": [],
+     "up_requested": false,
+     "entry_extended": {},
+     "years_budgeted": 5,
+     "display_currency": "EUR",
+     "overrides": {}
+    },
+    "today": "2026-12-01",
+    "expected": {
+     "lines": [
+      {
+       "fee_id": "XA-filing",
+       "amount": 55,
+       "currency": "EUR"
+      },
+      {
+       "fee_id": "XA-renewal-3",
+       "amount": 50,
+       "currency": "EUR"
+      }
+     ],
+     "total_by_currency": {
+      "EUR": 105
+     }
+    },
+    "worked": "Filing fee 110, halved for a small applicant: 55. Renewal year 3 (budget of 5 years): 50, no reduction for a company. Total 105.",
+    "author": "independent",
+    "checked_on": "2026-12-01"
+   }
+  ],
+  "recheck.json": {
+   "reminders": [
+    {
+     "month": 9,
+     "text": "Invented September reminder."
+    },
+    {
+     "text": "Invented every-month reminder."
+    }
+   ],
+   "watch": [
+    {
+     "url": "https://www.example.org/fees",
+     "why": "Invented fee page."
+    }
+   ]
+  },
+  "attorney/XA.json": {
+   "office": "XA",
+   "figures": [
+    {
+     "service": "entry",
+     "unit": "case",
+     "low": 1200,
+     "high": 1500,
+     "currency": "CHF",
+     "excludes_official_fees": true,
+     "basis": "Hand-made price.",
+     "source": {
+      "publisher": "Example Firm",
+      "kind": "law_firm",
+      "url": "https://firm.example.org/prices",
+      "published": "2025-01-01",
+      "checked_on": "2026-12-01",
+      "quote": "from 1,200 to 1,500"
+     }
+    }
+   ]
+  }
+ },
+ "engine": {
+  "calc.ts": "// 45 days in a comment is fine\n/* so is 2026 in a block */\nexport const none = 0;\nexport const one = 1;\nexport const iso4217 = \"EUR\";\nexport const width = 12; // format\nexport const percent = 100; // unit\nexport const pattern = /'\"/;\nexport const home = \"https://example.org\";\n"
+ }
+}

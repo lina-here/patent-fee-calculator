@@ -1,0 +1,15 @@
+{
+ "_fixture": "hand-made",
+ "about": "Competence names a searching Authority that offices.json does not have.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "1.competence.isa_excluded",
+   "value": [
+    "ZZ"
+   ]
+  }
+ ],
+ "expect": "unknown searching Authority 'ZZ'"
+}

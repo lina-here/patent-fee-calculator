@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "One source states an amount other than its version's.",
+ "expect": "amounts differ",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.sources.0.amount",
+   "value": 120
+  }
+ ]
+}

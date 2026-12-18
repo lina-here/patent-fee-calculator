@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "First version open-ended.",
+ "expect": "open-ended but not the last",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "fees/XA.json",
+   "path": "fees.0.versions.0.valid_to"
+  }
+ ]
+}

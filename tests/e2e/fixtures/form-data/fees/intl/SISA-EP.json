@@ -1,0 +1,20 @@
+{
+  "office": "SISA-EP",
+  "rounding": {
+    "EUR": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "fees": [],
+  "reductions": [],
+  "assumptions": []
+}

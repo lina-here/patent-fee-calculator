@@ -1,0 +1,59 @@
+{
+  "office": "XB",
+  "rounding": {
+    "GBP": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Rounding rule",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 36,
+    "sources": [
+      {
+        "url": "https://fees.example.org/xa",
+        "part": "Timing",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-01"
+  },
+  "fees": [
+    {
+      "id": "filing",
+      "stage": "filing",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "GBP",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/xa",
+          "part": "Schedule, item filing",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Office B fees are charged in a currency without an exchange rate here."
+  ]
+}

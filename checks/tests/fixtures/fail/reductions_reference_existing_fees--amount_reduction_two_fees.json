@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "amount_versions reduction on two fees: one reduced amount cannot fit both.",
+ "expect": "amount_versions reduction applies to 2 fees (one only)",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.1.applies_to",
+   "value": [
+    "XA-renewal-3",
+    "XA-filing"
+   ]
+  }
+ ]
+}

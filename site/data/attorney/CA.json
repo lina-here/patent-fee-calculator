@@ -1,0 +1,39 @@
+{
+  "office": "CA",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 15000,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Writing a new application. The firm's general estimate; the page shows $ without naming the currency, read as Canadian dollars.",
+      "source": {
+        "publisher": "Gowling WLG",
+        "kind": "law_firm",
+        "url": "https://gowlingwlg.com/en/insights-resources/articles/2019/how-much-does-a-canadian-patent-cost",
+        "published": "2019-10-24",
+        "checked_on": "2026-12-18",
+        "quote": "You can generally expect to spend anywhere from about $5,000 to about $15,000 for the drafting of a new patent application."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "case",
+      "low": 1000,
+      "high": null,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "The whole examination: about 1,000 or less when it goes smoothly, 10,000 or more when it is long or complex. The page shows $ without naming the currency, read as Canadian dollars.",
+      "source": {
+        "publisher": "Gowling WLG",
+        "kind": "law_firm",
+        "url": "https://gowlingwlg.com/en/insights-resources/articles/2019/how-much-does-a-canadian-patent-cost",
+        "published": "2019-10-24",
+        "checked_on": "2026-12-18",
+        "quote": "prosecution costs may be as little as $1,000 or less. Much more typically, prosecution costs run to $5,000 or even $10,000 or more for particularly lengthy or complex"
+      }
+    }
+  ]
+}

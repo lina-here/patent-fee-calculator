@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "approved_on neither null nor a date.",
+ "expect": "approved_on",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.gate.approved_on",
+   "value": "pending"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "two reductions with one id: the engine keys reductions by id.",
+ "expect": "reduction id 'XA-small' repeated",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.1.id",
+   "value": "XA-small"
+  }
+ ]
+}

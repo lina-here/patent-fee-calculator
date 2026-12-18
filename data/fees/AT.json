@@ -1,0 +1,835 @@
+{
+  "office": "AT",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr: fees stated in whole EUR, surcharged amounts with two decimals (e.g. EUR 124,80); no rounding rule stated; amounts kept to the EUR minor unit, 0.01 (no reductions modelled); page shows no date, fetch date used",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_translation",
+      "stage": "validation",
+      "name": "Publication fee for the German translation of the European patent specification (online filing, including EUR 44 document fee), first 15 pages",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/schutz-anmelden/anmeldegebuehren",
+          "part": "Österreichisches Patentamt, Anmelde- und Veröffentlichungsgebühren, Patente aufgrund des EPÜ: Veröffentlichungsgebühr Übersetzung der Patentschrift oder Berichtigung ONLINEEINREICHUNG, inkl. Schriftengebühr EUR 44: EUR 180 (PAPIEREINREICHUNG EUR 200); page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), IV Translation requirements, Austria: not a London Agreement state; translation of the patent specification into German (§ 5(1) ILPT) within 3 months of publication of the mention of grant; item 5: EUR 200 (including EUR 44 document fees) plus EUR 135 for every 15 pages following the 16th page; fee reduced by EUR 20 for electronic filing; due within the 3-month period (§§ 8, 8a, 27(2) LPOF)",
+          "page_updated": "2026-01-31"
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, consolidated text Fassung vom 11.12.2026, § 8(1): publication fee for each publication of a translation of a European patent specification under the Patentverträge-Einführungsgesetz, base amount EUR 150 plus EUR 130 per 15 pages from the 16th page (raised by PAG-ValV 2014 valorisation); § 8(2): EUR 20 less for electronic filing; § 1(2): current fees including Schriftengebühren published on the Patent Office website",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "validation_translation_pages",
+      "stage": "validation",
+      "name": "Publication fee for the German translation, each block of 15 pages from the 16th page",
+      "versions": [
+        {
+          "amount": 135,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 15,
+        "block": 15
+      },
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/schutz-anmelden/anmeldegebuehren",
+          "part": "Österreichisches Patentamt, Anmelde- und Veröffentlichungsgebühren, Patente aufgrund des EPÜ: Veröffentlichungsgebühr ab der 16. Seite für jeweils 15 Seiten EUR 135; sequence listings forming a separate part of the description counted at no more than 400 pages; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 135
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), IV Translation requirements, Austria, item 5(a): plus EUR 135 for every 15 pages following the 16th page of the translation; sequence listings charged up to 400 pages",
+          "page_updated": "2026-01-31",
+          "amount": 135
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 8(1): zusätzlich, je nach Zahl der Seiten der eingereichten Übersetzung, ab der 16. Seite für jeweils 15 Seiten (base amount EUR 130 before valorisation); § 8a: sequence listings counted at no more than 400 pages",
+          "page_updated": "2026-12-11"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 6th year",
+      "versions": [
+        {
+          "amount": 104,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 6. Jahr EUR 104; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 104
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 6th year EUR 104; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 104
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 7th year",
+      "versions": [
+        {
+          "amount": 208,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 7. Jahr EUR 208; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 208
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 7th year EUR 208; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 208
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 8th year",
+      "versions": [
+        {
+          "amount": 313,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 8. Jahr EUR 313; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 313
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 8th year EUR 313; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 313
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 9th year",
+      "versions": [
+        {
+          "amount": 417,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 9. Jahr EUR 417; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 417
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 9th year EUR 417; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 417
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 10th year",
+      "versions": [
+        {
+          "amount": 522,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 10. Jahr EUR 522; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 522
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 10th year EUR 522; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 522
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 11th year",
+      "versions": [
+        {
+          "amount": 626,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 11. Jahr EUR 626; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 626
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 11th year EUR 626; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 626
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 12th year",
+      "versions": [
+        {
+          "amount": 731,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 12. Jahr EUR 731; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 731
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 12th year EUR 731; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 731
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 13th year",
+      "versions": [
+        {
+          "amount": 835,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 13. Jahr EUR 835; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 835
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 13th year EUR 835; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 835
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 14th year",
+      "versions": [
+        {
+          "amount": 940,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 14. Jahr EUR 940; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 940
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 14th year EUR 940; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 940
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 15th year",
+      "versions": [
+        {
+          "amount": 1044,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 15. Jahr EUR 1.044; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 1044
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 15th year EUR 1 044; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 1044
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 16th year",
+      "versions": [
+        {
+          "amount": 1148,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 16. Jahr EUR 1.148; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 1148
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 16th year EUR 1 148; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 1148
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 17th year",
+      "versions": [
+        {
+          "amount": 1253,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 17. Jahr EUR 1.253; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 1253
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 17th year EUR 1 253; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 1253
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 18th year",
+      "versions": [
+        {
+          "amount": 1357,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 18. Jahr EUR 1.357; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 1357
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 18th year EUR 1 357; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 1357
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 19th year",
+      "versions": [
+        {
+          "amount": 1566,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 19. Jahr EUR 1.566; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 1566
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 19th year EUR 1 566; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 1566
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee (Jahresgebühr) for the European patent in Austria, 20th year",
+      "versions": [
+        {
+          "amount": 1775,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+          "part": "Österreichisches Patentamt, Jahresgebühr, Europäisches Patent mit Gültigkeit in Österreich: 20. Jahr EUR 1.775; first annual fee in the 6th year; payable at the earliest 3 months before and at the latest 6 months after the due date; 20% surcharge after the due date, except the first fee paid within 3 months; page shows no date, fetch date used",
+          "page_updated": "2026-12-11",
+          "amount": 1775
+        },
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/at.html",
+          "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Austria: 20th year EUR 1 775; legal basis § 9 LPOF, §§ 6(2), 9(2) LPOF; due on the last day of the month in which the date of filing occurred; first fee payable without surcharge within 3 months of the due date, later fees by the due date; footnote: for the first renewal fee see Art. 141(2) EPC",
+          "page_updated": "2026-01-31",
+          "amount": 1775
+        },
+        {
+          "url": "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=Bundesnormen&Gesetzesnummer=20003819",
+          "part": "Patentamtsgebührengesetz, Fassung vom 11.12.2026, § 9(1): annual fees to the Patent Office for European patents for the years following the year referred to in Art. 86(2) EPC; § 9(2): amounts per § 6(2) for the 6th to 20th year (statutory base amounts, raised by PAG-ValV 2014 valorisation); § 9(3): due for the coming year on the last day of the month corresponding by name to the month of the filing date; § 9(4)-(5): payable from 3 months before due date; first fee within one year, later fees within 6 months; 20% surcharge, none on the first fee paid within 3 months",
+          "page_updated": "2026-12-11"
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published (Art. 86(2)); Art. 141(2): renewal fees falling due within two months of that publication are validly paid if paid within that period, without national additional fee",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-11"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Classic validation only: Austria takes part in the Unitary Patent, and a patent with unitary effect has no separate Austrian part; Austrian lines apply only when unitary effect is not requested. Unitary effect requested but refused (fees fallen due then payable within 3 months without surcharge, PAG § 9(6)) is not modelled.",
+    "Translation publication fee at the online-filing rate (EUR 180 including the EUR 44 Schriftengebühr); paper filing costs EUR 200 (not modelled). The fee is deemed paid only when proof of payment is duly provided (EPO National Law IV, Austria, item 9).",
+    "Page fee: EUR 135 for each block of 15 pages from the 16th page (PAG § 8(1): 'ab der 16. Seite für jeweils 15 Seiten'), read as one block once the translation reaches 16 pages and one more for each further 15 pages begun (quantity over 15, block 15); the EPO summary's wording 'following the 16th page' differs slightly and no official worked example was found. Page count approximated by the pages of the application as filed; the fee counts pages of the filed German translation. Sequence listings capped at 400 pages not modelled.",
+    "Translation due within 3 months of the mention of grant (§ 5(1) ILPT); translation cost not included. Correction of the translation (same fee) not included.",
+    "Renewal years after the year in which the mention of grant is published (EPC Art. 141(1), PAG § 9(1)); that year and earlier ones are EPO renewal fees. Austria charges from the 6th year (PAG §§ 6(2), 9(2)): a patent granted before year 6 starts pays nothing in Austria until then.",
+    "Year N due on the last day of the anniversary month of the European filing date (PAG § 9(3)). The first fee paid to the Office may be paid without surcharge within 3 months of its due date (PAG § 9(5)), and EPC Art. 141(2) allows a fee due within two months of the mention of grant to be paid within those two months; payment windows not modelled.",
+    "Amounts as published by the Austrian Patent Office (PAG § 1(2)) and in the EPO's January 2026 summary (same amounts); they are the PAG statutory amounts raised by valorisation (PAG-ValV 2014). Start date of these amounts not verified, so versions start 2026-01-01.",
+    "No reductions: none applies to the publication fee or annual fees of a European patent beyond the electronic-filing rate used.",
+    "Not included: 20% late-payment surcharge, restitutio, a professional representative or Austrian-resident person authorised to accept service (required for a proprietor outside Austria, § 24 ILPT), register changes and bank charges."
+  ]
+}

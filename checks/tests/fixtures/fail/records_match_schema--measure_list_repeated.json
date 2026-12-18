@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "quantity.measure list names the same count twice.",
+ "expect": "measure list repeats a count",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.quantity.measure",
+   "value": [
+    "claims_total",
+    "claims_total"
+   ]
+  }
+ ]
+}

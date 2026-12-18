@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "translation text empty: visitors would see nothing.",
+ "expect": "translation text empty",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "3.translation.text",
+   "value": " "
+  }
+ ]
+}

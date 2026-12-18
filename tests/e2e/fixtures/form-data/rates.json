@@ -1,0 +1,9 @@
+{
+  "source": "https://rates.example.org",
+  "date": "2026-12-01",
+  "per_eur": {
+    "USD": 1.05,
+    "KRW": 1500,
+    "CHF": 0.93
+  }
+}

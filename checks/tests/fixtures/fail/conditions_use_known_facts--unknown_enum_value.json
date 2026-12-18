@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Enum fact compared with a value facts.json lacks.",
+ "expect": "has no value",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.when.all.0.eq",
+   "value": "hague"
+  }
+ ]
+}

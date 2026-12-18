@@ -1,0 +1,481 @@
+[
+  {
+    "id": "IT-1",
+    "title": "Direct European filing, German company, 20 years, validated in Italy",
+    "scenario": {
+      "id": "it-1",
+      "label": "Direct EP 20 years + IT",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "IT"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 90,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 120,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 230,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 310,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 410,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 530,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 600,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 650,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 650,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 650,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 650,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 650,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 650,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 14815
+      }
+    },
+    "worked": "Sources: annual fee amounts D.M. 2 aprile 2007 (G.U. n. 81, 6.4.2007), Tabella A) lettera A) 'Diritti per mantenere in vita il brevetto oltre il quarto anno': 5th 60, 6th 90, 7th 120, 8th 170, 9th 200, 10th 230, 11th 310, 12th 410, 13th 530, 14th 600, 15th to 20th 650 EUR; Art. 4: paid in advance by the last day of the month corresponding to the filing month; six months' grace with surcharge. Official text fetched from WIPO Lex https://www.wipo.int/wipolex/en/legislation/details/2542 (uibm.mise.gov.it and gazzettaufficiale.it refused automated fetches). Same amounts and due date for European patents in EPO National law relating to the EPC, VI.A Italy, https://www.epo.org/en/legal/national-law/2024/via/it.html items 1 and 2(a) (legal basis Min. Decr. 2.4.2007; finance status January 2026; grace 6 months, surcharge EUR 100, Art. 227 PL); paid with F24 code C301 'Annualita convalida Brevetto Europeo' (https://www.epo.org/en/legal/national-law/2024/viii/it.html item 2). No later amounts published: these used for every due date. Dates: grant 2030-07-01 falls in year 5 (2030-06-01 to 2031-05-31), the EPO's year (EPC Art. 86(2), https://www.epo.org/en/legal/epc/2020/a86.html; Art. 141(1), https://www.epo.org/en/legal/epc/2020/a141.html), so the first IT fee is year 6, due 2031-06-30. Validation: full translation of the specification into Italian within 3 months of the mention of grant (Art. 56(4) CPI), filed online through UIBM; special fee only for paper filing by post or via a chamber of commerce (EUR 40, or EUR 43 + EUR 16 stamps for a certified copy) (EPO IV Italy https://www.epo.org/en/legal/national-law/2024/iv/it.html items 2, 4, 5, 9). Online filing assumed: no validation fee line; translation cost not a fee. EPO lines: copied unchanged from data/examples/EP.json EP-9 (verified; filing 2026-06-01, grant 2030-07-01, EPO renewals years 3-5, EUR 8255). Window: dues before filing 2026-06-01 + 20 years = 2046-06-01 kept. National dues: year 6 due 2031-06-30 EUR 90; year 7 due 2032-06-30 EUR 120; year 8 due 2033-06-30 EUR 170; year 9 due 2034-06-30 EUR 200; year 10 due 2035-06-30 EUR 230; year 11 due 2036-06-30 EUR 310; year 12 due 2037-06-30 EUR 410; year 13 due 2038-06-30 EUR 530; year 14 due 2039-06-30 EUR 600; year 15 due 2040-06-30 EUR 650; year 16 due 2041-06-30 EUR 650; year 17 due 2042-06-30 EUR 650; year 18 due 2043-06-30 EUR 650; year 19 due 2044-06-30 EUR 650; year 20 due 2045-06-30 EUR 650. Arithmetic: national EUR 90 + 120 + 170 + 200 + 230 + 310 + 410 + 530 + 600 + 650 + 650 + 650 + 650 + 650 + 650 = 6560. Totals: EUR 8255 (EPO) + 6560 = 14815.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "IT-2",
+    "title": "Direct European filing, German company, 10 years, validated in Italy",
+    "scenario": {
+      "id": "it-2",
+      "label": "Direct EP 20 claims 40 pages + IT",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "IT"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 90,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 120,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 230,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 10600
+      }
+    },
+    "worked": "Sources: annual fee amounts D.M. 2 aprile 2007 (G.U. n. 81, 6.4.2007), Tabella A) lettera A) 'Diritti per mantenere in vita il brevetto oltre il quarto anno': 5th 60, 6th 90, 7th 120, 8th 170, 9th 200, 10th 230, 11th 310, 12th 410, 13th 530, 14th 600, 15th to 20th 650 EUR; Art. 4: paid in advance by the last day of the month corresponding to the filing month; six months' grace with surcharge. Official text fetched from WIPO Lex https://www.wipo.int/wipolex/en/legislation/details/2542 (uibm.mise.gov.it and gazzettaufficiale.it refused automated fetches). Same amounts and due date for European patents in EPO National law relating to the EPC, VI.A Italy, https://www.epo.org/en/legal/national-law/2024/via/it.html items 1 and 2(a) (legal basis Min. Decr. 2.4.2007; finance status January 2026; grace 6 months, surcharge EUR 100, Art. 227 PL); paid with F24 code C301 'Annualita convalida Brevetto Europeo' (https://www.epo.org/en/legal/national-law/2024/viii/it.html item 2). No later amounts published: these used for every due date. Dates: grant 2030-07-01 falls in year 5 (2030-06-01 to 2031-05-31), the EPO's year (EPC Art. 86(2), https://www.epo.org/en/legal/epc/2020/a86.html; Art. 141(1), https://www.epo.org/en/legal/epc/2020/a141.html), so the first IT fee is year 6, due 2031-06-30. Validation: full translation of the specification into Italian within 3 months of the mention of grant (Art. 56(4) CPI), filed online through UIBM; special fee only for paper filing by post or via a chamber of commerce (EUR 40, or EUR 43 + EUR 16 stamps for a certified copy) (EPO IV Italy https://www.epo.org/en/legal/national-law/2024/iv/it.html items 2, 4, 5, 9). Online filing assumed: no validation fee line; translation cost not a fee. EPO lines: copied unchanged from data/examples/EP.json EP-7 (verified; filing 2026-06-01, grant 2030-07-01, EPO renewals years 3-5, EUR 9790). Window: dues before filing 2026-06-01 + 10 years = 2036-06-01 kept. National dues: year 6 due 2031-06-30 EUR 90; year 7 due 2032-06-30 EUR 120; year 8 due 2033-06-30 EUR 170; year 9 due 2034-06-30 EUR 200; year 10 due 2035-06-30 EUR 230. Arithmetic: national EUR 90 + 120 + 170 + 200 + 230 = 810. Totals: EUR 9790 (EPO) + 810 = 10600.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  },
+  {
+    "id": "IT-3",
+    "title": "Direct European filing, German company, 20 years, Italy with unitary effect requested",
+    "scenario": {
+      "id": "it-3",
+      "label": "Direct EP 20 years + IT UP",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "IT"
+      ],
+      "ext_states": [],
+      "up_requested": true,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-11",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_6",
+          "amount": 475,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_7",
+          "amount": 630,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_8",
+          "amount": 815,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_9",
+          "amount": 990,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_10",
+          "amount": 1175,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_11",
+          "amount": 1460,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_12",
+          "amount": 1775,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_13",
+          "amount": 2105,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_14",
+          "amount": 2455,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_15",
+          "amount": 2830,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_16",
+          "amount": 3240,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_17",
+          "amount": 3640,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_18",
+          "amount": 4055,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_19",
+          "amount": 4455,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "up_renewal_20",
+          "amount": 4855,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 43210
+      }
+    },
+    "worked": "Unitary Patent: Italy is a participating Member State that ratified the UPC Agreement (EPO National measures relating to the Unitary Patent, I Italy, https://www.epo.org/en/legal/national-measures-up/2022/i/it.html), so a registered unitary effect covers Italy. Where unitary effect is registered and extends to a participating Member State, the European patent is deemed not to have taken effect as a national patent there from the mention of grant (Art. 4(2) Reg. (EU) 1257/2012; EPO Unitary Patent Guide point 36, https://www.epo.org/en/legal/guide-up/2024/uppg_a_iv.html). Hence no Italian validation (the Italian translation period runs only from rejection or withdrawal of unitary effect: EPO National law IV Italy item 4, https://www.epo.org/en/legal/national-law/2024/iv/it.html) and no Italian national renewal fees (D.M. 2.4.2007 annual fees apply to a European patent validated in Italy). Renewal fees for the Unitary Patent (years 6 to 20) are paid to the EPO, due on the last day of the anniversary month for years after the year of the mention of grant (Rule 13(1) UPR; Unitary Patent Guide points 101-102, https://www.epo.org/en/legal/guide-up/2024/uppg_d_i.html): they are UP fees, not IT fees, and are not expected in this file. Expected lines: the EP-9 EPO lines copied unchanged (verified; filing 2026-06-01, grant 2030-07-01, EPO renewals years 3-5, EUR 8255), then the UP renewal lines; no IT line (Italy takes part in the Unitary Patent: normalise drops it from ep_states when up_requested). UP renewal dates: Rules relating to Unitary Patent Protection (UPR) Rule 13(1) (https://www.epo.org/en/legal/up-upc/2022/upr_13.html): UP renewal fees are paid to the EPO and are due for the years following the year in which the mention of grant is published; Rule 13(2): due on the last day of the month containing the anniversary of the filing date. Filing 2026-06-01 (direct route: filing = priority), grant (mention published) 2030-07-01 falls in patent year 5 (2030-06-01 to 2031-05-31), whose renewal (5th year, due 2030-06-30) is the EPO's under EPC Art. 86(2) (copied EPO line renewal_5). First UP renewal = year 6, starting 2031-06-01, due 2031-06-30; year N due on 30 June of 2026 + N - 1 (year 10: 2035-06-30; year 20: 2045-06-30). Rule 13(5) (fee falling due between mention of grant and the Rule 7(1) registration notice is due on the notice date) does not bite: the first UP due date is about 11 months after grant. Window: dues before 2046-06-01 kept: years 6 to 20. UP renewal amounts: Rules relating to Fees for Unitary Patent Protection (RFeesUPP, SC/D 2/15, version applicable from 1 June 2023), Art. 2(1), https://www.epo.org/en/legal/official-journal/2022/04/a42.html : 6th 475, 7th 630, 8th 815, 9th 990, 10th 1 175, 11th 1 460, 12th 1 775, 13th 2 105, 14th 2 455, 15th 2 830, 16th 3 240, 17th 3 640, 18th 4 055, 19th 4 455, 20th 4 855 EUR; same amounts on the EPO page 'Cost of a Unitary Patent' (https://www.epo.org/en/applying/european/unitary/unitary-patent/cost, table 'Unitary Patent' column, page based on national fees as of 1 April 2026). The fee decisions list (https://www.epo.org/en/applying/fees/unitary-patent-fees/decisions) shows no Select Committee change to Art. 2 since SC/D 2/15: today's amounts used for every future due date. UP renewals 4085 + 10625 + 20245 = 34955. Language en: no translation compensation. Total EUR 8255 + 34955 = 43210.",
+    "author": "independent",
+    "checked_on": "2026-12-11"
+  }
+]

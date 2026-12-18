@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "watch page with no reason.",
+ "expect": "recheck/watch[0]: missing why",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "recheck.json",
+   "path": "watch.0.why"
+  }
+ ]
+}

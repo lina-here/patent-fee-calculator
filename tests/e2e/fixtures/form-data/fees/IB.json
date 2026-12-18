@@ -1,0 +1,109 @@
+{
+  "office": "IB",
+  "rounding": {
+    "CHF": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  },
+  "fees": [
+    {
+      "id": "filing",
+      "stage": "international",
+      "name": "International filing fee",
+      "versions": [
+        {
+          "amount": 1330,
+          "currency": "CHF",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    },
+    {
+      "id": "extra_priority_claims",
+      "stage": "international",
+      "name": "Additional priority claims",
+      "versions": [
+        {
+          "amount": 10,
+          "currency": "CHF",
+          "valid_from": "2020-01-01"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01",
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 1
+      }
+    }
+  ],
+  "reductions": [
+    {
+      "id": "country_discount",
+      "applies_to": [
+        "extra_priority_claims"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.nationality",
+            "eq": "KR"
+          },
+          {
+            "fact": "applicant.residence",
+            "eq": "KR"
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "fixture reduction",
+      "sources": [
+        {
+          "url": "https://fees.example.org/source",
+          "part": "fixture",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-01"
+    }
+  ],
+  "assumptions": []
+}

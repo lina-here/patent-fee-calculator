@@ -1,0 +1,1106 @@
+{
+  "office": "RO-US",
+  "rounding": {
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO (no rounding rule stated; reduced amounts kept to the USD minor unit, 0.01, per ISO 4217)",
+          "page_updated": "2026-12-03"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  },
+  "fees": [
+    {
+      "id": "intl_filing_fee",
+      "stage": "international",
+      "name": "International filing fee",
+      "versions": [
+        {
+          "amount": 1667,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO, International filing fee",
+          "page_updated": "2026-12-03",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row US, International filing fee",
+          "page_updated": "2026-11-01",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices25.pdf",
+          "part": "Official Notices (PCT Gazette) 13 November 2025, page 222 (new equivalent amounts with effect from 1 January 2026) and Table 1, page 226, USD",
+          "page_updated": "2025-11-13",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+          "part": "Schedule of Fees, item 1, international filing fee",
+          "page_updated": "2026-01-01",
+          "amount": 1330,
+          "currency": "CHF"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r15",
+          "part": "Rule 15.3 (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "intl_sheet_fee",
+      "stage": "international",
+      "name": "International filing fee: each sheet over 30",
+      "versions": [
+        {
+          "amount": 19,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "sheets",
+        "over": 30
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO, Fee per sheet in excess of 30",
+          "page_updated": "2026-12-03",
+          "amount": 19,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row US, Fee per sheet over 30",
+          "page_updated": "2026-11-01",
+          "amount": 19,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices25.pdf",
+          "part": "Official Notices (PCT Gazette) 13 November 2025, page 222 (new equivalent amounts with effect from 1 January 2026) and Table 1, page 226, USD",
+          "page_updated": "2025-11-13",
+          "amount": 19,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+          "part": "Schedule of Fees, item 1, fee for each sheet in excess of 30",
+          "page_updated": "2026-01-01",
+          "amount": 15,
+          "currency": "CHF"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r15",
+          "part": "Rule 15.3 (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "transmittal_fee",
+      "stage": "international",
+      "name": "Transmittal fee",
+      "versions": [
+        {
+          "amount": 285,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO, Transmittal fee",
+          "page_updated": "2026-12-03",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row US, Transmittal fee",
+          "page_updated": "2026-11-01",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r14",
+          "part": "Rule 14.1(c) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices25.pdf",
+          "part": "Official Notices (PCT Gazette) 16 January 2025, page 13 (USPTO fees applicable from 19 January 2025)",
+          "page_updated": "2025-01-16",
+          "amount": 285,
+          "currency": "USD"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "nonelectronic_filing_fee",
+      "stage": "international",
+      "name": "Transmittal fee: non-electronic filing fee portion (paper filings)",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ],
+      "when": {
+        "fact": "filing_format",
+        "eq": "paper"
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO, Transmittal fee, non-electronic filing fee",
+          "page_updated": "2026-12-03",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices25.pdf",
+          "part": "Official Notices (PCT Gazette) 16 January 2025, page 13, footnote 1",
+          "page_updated": "2025-01-16",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), footnote 26",
+          "page_updated": "2026-11-01",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r14",
+          "part": "Rule 14.1(c)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "efiling_reduction",
+      "applies_to": [
+        "intl_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1416,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "filing_format",
+        "in": [
+          "pdf",
+          "xml"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": true,
+      "facts_needed": [
+        "filing_format"
+      ],
+      "explain": "Electronic filing reduction, Schedule of Fees item 4(b): USD 1,667 - USD 251 = USD 1,416 (filing fee minus the reduction).",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO, Reductions (under Schedule of Fees, item 4), Electronic filing (Patent Center with ePCT.zip file)",
+          "page_updated": "2026-12-03",
+          "amount": 251,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row US, E-filing reduction Item 4(b)",
+          "page_updated": "2026-11-01",
+          "amount": 251,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices25.pdf",
+          "part": "Official Notices (PCT Gazette) 13 November 2025, page 222 (new equivalent amounts with effect from 1 January 2026) and Table 1, page 226, USD",
+          "page_updated": "2025-11-13",
+          "amount": 251,
+          "currency": "USD"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+          "part": "Schedule of Fees, item 4())",
+          "page_updated": "2026-01-01",
+          "amount": 200,
+          "currency": "CHF"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "reduction_90",
+      "applies_to": [
+        "intl_filing_fee",
+        "intl_sheet_fee"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "any": [
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AL",
+                  "DZ",
+                  "AO",
+                  "AG",
+                  "AM",
+                  "AZ",
+                  "BH",
+                  "BB",
+                  "BY",
+                  "BZ",
+                  "BJ",
+                  "BA",
+                  "BW",
+                  "BR",
+                  "BG",
+                  "BF",
+                  "CV",
+                  "KH",
+                  "CM",
+                  "CF",
+                  "TD",
+                  "CL",
+                  "CN",
+                  "CO",
+                  "KM",
+                  "CG",
+                  "CR",
+                  "CI",
+                  "HR",
+                  "CU",
+                  "CZ",
+                  "KP",
+                  "DJ",
+                  "DM",
+                  "DO",
+                  "EC",
+                  "EG",
+                  "SV",
+                  "GQ",
+                  "EE",
+                  "SZ",
+                  "GA",
+                  "GM",
+                  "GE",
+                  "GH",
+                  "GR",
+                  "GD",
+                  "GT",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HU",
+                  "IN",
+                  "ID",
+                  "IR",
+                  "IQ",
+                  "JM",
+                  "JO",
+                  "KZ",
+                  "KE",
+                  "KW",
+                  "KG",
+                  "LA",
+                  "LV",
+                  "LS",
+                  "LR",
+                  "LY",
+                  "LT",
+                  "MG",
+                  "MW",
+                  "MY",
+                  "ML",
+                  "MT",
+                  "MR",
+                  "MU",
+                  "MX",
+                  "MN",
+                  "ME",
+                  "MA",
+                  "MZ",
+                  "NA",
+                  "NI",
+                  "NE",
+                  "NG",
+                  "MK",
+                  "OM",
+                  "PA",
+                  "PG",
+                  "PE",
+                  "PH",
+                  "PL",
+                  "PT",
+                  "MD",
+                  "RO",
+                  "RU",
+                  "RW",
+                  "KN",
+                  "LC",
+                  "VC",
+                  "WS",
+                  "ST",
+                  "SA",
+                  "SN",
+                  "RS",
+                  "SC",
+                  "SL",
+                  "SK",
+                  "SI",
+                  "ZA",
+                  "LK",
+                  "SD",
+                  "SY",
+                  "TJ",
+                  "TH",
+                  "TG",
+                  "TT",
+                  "TN",
+                  "TR",
+                  "TM",
+                  "UG",
+                  "UA",
+                  "TZ",
+                  "UY",
+                  "UZ",
+                  "VN",
+                  "ZM",
+                  "ZW",
+                  "AF",
+                  "AR",
+                  "BS",
+                  "BD",
+                  "BT",
+                  "BO",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "FJ",
+                  "GY",
+                  "HT",
+                  "KI",
+                  "LB",
+                  "MV",
+                  "MH",
+                  "FM",
+                  "MM",
+                  "NR",
+                  "NP",
+                  "PK",
+                  "PW",
+                  "PY",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "SR",
+                  "TL",
+                  "TO",
+                  "TV",
+                  "VU",
+                  "VE",
+                  "YE"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AL",
+                  "DZ",
+                  "AO",
+                  "AG",
+                  "AM",
+                  "AZ",
+                  "BH",
+                  "BB",
+                  "BY",
+                  "BZ",
+                  "BJ",
+                  "BA",
+                  "BW",
+                  "BR",
+                  "BG",
+                  "BF",
+                  "CV",
+                  "KH",
+                  "CM",
+                  "CF",
+                  "TD",
+                  "CL",
+                  "CN",
+                  "CO",
+                  "KM",
+                  "CG",
+                  "CR",
+                  "CI",
+                  "HR",
+                  "CU",
+                  "CZ",
+                  "KP",
+                  "DJ",
+                  "DM",
+                  "DO",
+                  "EC",
+                  "EG",
+                  "SV",
+                  "GQ",
+                  "EE",
+                  "SZ",
+                  "GA",
+                  "GM",
+                  "GE",
+                  "GH",
+                  "GR",
+                  "GD",
+                  "GT",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HU",
+                  "IN",
+                  "ID",
+                  "IR",
+                  "IQ",
+                  "JM",
+                  "JO",
+                  "KZ",
+                  "KE",
+                  "KW",
+                  "KG",
+                  "LA",
+                  "LV",
+                  "LS",
+                  "LR",
+                  "LY",
+                  "LT",
+                  "MG",
+                  "MW",
+                  "MY",
+                  "ML",
+                  "MT",
+                  "MR",
+                  "MU",
+                  "MX",
+                  "MN",
+                  "ME",
+                  "MA",
+                  "MZ",
+                  "NA",
+                  "NI",
+                  "NE",
+                  "NG",
+                  "MK",
+                  "OM",
+                  "PA",
+                  "PG",
+                  "PE",
+                  "PH",
+                  "PL",
+                  "PT",
+                  "MD",
+                  "RO",
+                  "RU",
+                  "RW",
+                  "KN",
+                  "LC",
+                  "VC",
+                  "WS",
+                  "ST",
+                  "SA",
+                  "SN",
+                  "RS",
+                  "SC",
+                  "SL",
+                  "SK",
+                  "SI",
+                  "ZA",
+                  "LK",
+                  "SD",
+                  "SY",
+                  "TJ",
+                  "TH",
+                  "TG",
+                  "TT",
+                  "TN",
+                  "TR",
+                  "TM",
+                  "UG",
+                  "UA",
+                  "TZ",
+                  "UY",
+                  "UZ",
+                  "VN",
+                  "ZM",
+                  "ZW",
+                  "AF",
+                  "AR",
+                  "BS",
+                  "BD",
+                  "BT",
+                  "BO",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "FJ",
+                  "GY",
+                  "HT",
+                  "KI",
+                  "LB",
+                  "MV",
+                  "MH",
+                  "FM",
+                  "MM",
+                  "NR",
+                  "NP",
+                  "PK",
+                  "PW",
+                  "PY",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "SR",
+                  "TL",
+                  "TO",
+                  "TV",
+                  "VU",
+                  "VE",
+                  "YE"
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AO",
+                  "BJ",
+                  "BF",
+                  "KH",
+                  "CF",
+                  "TD",
+                  "KM",
+                  "DJ",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "LA",
+                  "LS",
+                  "LR",
+                  "MG",
+                  "MW",
+                  "ML",
+                  "MR",
+                  "MZ",
+                  "NE",
+                  "RW",
+                  "ST",
+                  "SN",
+                  "SL",
+                  "SD",
+                  "TG",
+                  "UG",
+                  "TZ",
+                  "ZM",
+                  "AF",
+                  "BD",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "HT",
+                  "KI",
+                  "MM",
+                  "NP",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "TL",
+                  "TV",
+                  "YE"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AO",
+                  "BJ",
+                  "BF",
+                  "KH",
+                  "CF",
+                  "TD",
+                  "KM",
+                  "DJ",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "LA",
+                  "LS",
+                  "LR",
+                  "MG",
+                  "MW",
+                  "ML",
+                  "MR",
+                  "MZ",
+                  "NE",
+                  "RW",
+                  "ST",
+                  "SN",
+                  "SL",
+                  "SD",
+                  "TG",
+                  "UG",
+                  "TZ",
+                  "ZM",
+                  "AF",
+                  "BD",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "HT",
+                  "KI",
+                  "MM",
+                  "NP",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "TL",
+                  "TV",
+                  "YE"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": true,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "90% off the international filing fee and the fee per sheet over 30 (after any e-filing reduction) when every applicant is either a natural person who is a national of and resides in a State on WIPO list 1, or any applicant who is a national of and resides in a least developed country on WIPO list 2 (Schedule of Fees, item 5).",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+          "part": "Schedule of Fees, item 5 (90% reduction of item 1 as reduced under item 4)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf",
+          "part": "Applicability of 90% Reduction in Certain PCT Fees (applicable on or after 7 January 2025), lists 1(a), 1(b), 2(a), 2(b)",
+          "page_updated": "2025-01-07"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO, International filing fee (reduced by 90% if certain conditions apply, refer to Annex C(IB))",
+          "page_updated": "2026-12-03"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "small_entity_transmittal_fee",
+      "applies_to": [
+        "transmittal_fee"
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large"
+      ],
+      "explain": "USPTO small entity amount (37 CFR 1.27): USD 114 payable.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO: transmittal fee small entity USD 114, micro entity USD 57; non-electronic filing fee small or micro entity USD 200",
+          "page_updated": "2026-12-03"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11",
+      "amount_versions": [
+        {
+          "amount": 114,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ]
+    },
+    {
+      "id": "small_entity_nonelectronic_filing_fee",
+      "applies_to": [
+        "nonelectronic_filing_fee"
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large"
+      ],
+      "explain": "USPTO small entity amount (37 CFR 1.27): USD 200 payable.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO: transmittal fee small entity USD 114, micro entity USD 57; non-electronic filing fee small or micro entity USD 200",
+          "page_updated": "2026-12-03"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11",
+      "amount_versions": [
+        {
+          "amount": 200,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ]
+    },
+    {
+      "id": "micro_entity_transmittal_fee",
+      "applies_to": [
+        "transmittal_fee"
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "fact": "applicant.prior_us_applications",
+            "lte": 4
+          },
+          {
+            "fact": "applicant.gross_income_usd",
+            "lte": 262380
+          }
+        ]
+      },
+      "join": "all",
+      "order": 4,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large",
+        "applicant.prior_us_applications",
+        "applicant.gross_income_usd"
+      ],
+      "explain": "USPTO micro entity amount (37 CFR 1.29): USD 57 payable.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO: transmittal fee small entity USD 114, micro entity USD 57; non-electronic filing fee small or micro entity USD 200",
+          "page_updated": "2026-12-03"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/laws/micro-entity-status",
+          "part": "Micro entity status (37 CFR 1.29(a), gross income basis): small entity; no applicant or inventor named on more than four previously filed applications (foreign, provisional and PCT applications without the US basic national fee not counted); gross income in the previous calendar year not above the maximum qualifying gross income, currently USD 262,380 (for fee payments from 15 September 2026; USD 251,190 from 9 September 2025 to 14 September 2026)",
+          "page_updated": "2026-09-17"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11",
+      "amount_versions": [
+        {
+          "amount": 57,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ]
+    },
+    {
+      "id": "micro_entity_nonelectronic_filing_fee",
+      "applies_to": [
+        "nonelectronic_filing_fee"
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.licensed_to_large",
+            "eq": false
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "university",
+                  "nonprofit"
+                ]
+              },
+              {
+                "all": [
+                  {
+                    "fact": "applicant.kind",
+                    "eq": "company"
+                  },
+                  {
+                    "fact": "applicant.employees",
+                    "lte": 500
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "fact": "applicant.prior_us_applications",
+            "lte": 4
+          },
+          {
+            "fact": "applicant.gross_income_usd",
+            "lte": 262380
+          }
+        ]
+      },
+      "join": "all",
+      "order": 4,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.employees",
+        "applicant.licensed_to_large",
+        "applicant.prior_us_applications",
+        "applicant.gross_income_usd"
+      ],
+      "explain": "USPTO micro entity amount (37 CFR 1.29): USD 200 payable.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#RO",
+          "part": "Annex C (US), Fees payable to the RO: transmittal fee small entity USD 114, micro entity USD 57; non-electronic filing fee small or micro entity USD 200",
+          "page_updated": "2026-12-03"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/laws/micro-entity-status",
+          "part": "Micro entity status (37 CFR 1.29(a), gross income basis): small entity; no applicant or inventor named on more than four previously filed applications (foreign, provisional and PCT applications without the US basic national fee not counted); gross income in the previous calendar year not above the maximum qualifying gross income, currently USD 262,380 (for fee payments from 15 September 2026; USD 251,190 from 9 September 2025 to 14 September 2026)",
+          "page_updated": "2026-09-17"
+        },
+        {
+          "url": "https://www.uspto.gov/patents/apply/save-on-fees",
+          "part": "Save on fees with small and micro entity status: small entity = a person, a small business (including affiliates, no more than 500 employees) or a nonprofit organization; must not have assigned, granted, conveyed or licensed (or be obliged to) the invention to anyone who does not also qualify; 60% (small) and 80% (micro) discounts",
+          "page_updated": "2023-07-27"
+        },
+        {
+          "url": "https://www.uspto.gov/web/offices/pac/mpep/s509.html",
+          "part": "MPEP 509.02, text of 37 CFR 1.27(a)(1)-(3) (person; small business concern, size standards 13 CFR 121.801-121.805; nonprofit organization incl. a university or other institution of higher education in any country), each with the no-assignment/licence condition",
+          "page_updated": "2024-11-01"
+        }
+      ],
+      "checked_on": "2026-12-11",
+      "amount_versions": [
+        {
+          "amount": 200,
+          "currency": "USD",
+          "valid_from": "2025-01-19"
+        }
+      ]
+    }
+  ],
+  "assumptions": [
+    "RO/US offers item 4(a) (Patent Center without ePCT.zip file, USD 125) and 4(b) (with ePCT.zip file, USD 251), not 4(c): 'pdf' and 'xml' both take 4(b); not included: the 4(a) reduction.",
+    "Rounding: no rule stated in the sources; reduced amounts are kept to the currency's minor unit (cents for CHF, CNY, EUR, USD; whole units for JPY, KRW), half up",
+    "Due one month from receipt of the international application (PCT Rules 14.1(c) and 15.3), counted from the international filing date.",
+    "Filing format 'xml' = request, description, claims and abstract in character coded format (Schedule of Fees item 4(c)); 'pdf' = body in PDF with the request in character coded format (item 4(b)) where this Office offers 4(b), else the PDF-type reduction it offers; 'paper' = no reduction.",
+    "90% reduction: nationality and residence are each checked against the list; the Schedule's beneficial-owner proviso and the rule that at least one applicant must be a national or resident of a PCT Contracting State are not checked.",
+    "not included: fee for priority document (PCT Rule 17.1(b)).",
+    "not included: fee for requesting restoration of the right of priority (PCT Rule 26bis.3(d)).",
+    "not included: late payment fee (PCT Rule 16bis.2).",
+    "not included: search fee (shown under the International Searching Authority).",
+    "Small and micro entity status as in 37 CFR 1.27 and 1.29 (gross income basis); public research bodies are not treated as small entities, and the higher-education basis for micro entity status is not checked."
+  ]
+}

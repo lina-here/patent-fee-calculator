@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "translation source on a host outside hosts.json.",
+ "expect": "offices/XC/translation: source 0 url",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "3.translation.sources.0.url",
+   "value": "https://blog.example.net/xc"
+  }
+ ]
+}

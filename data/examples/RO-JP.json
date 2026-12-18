@@ -1,0 +1,63 @@
+[
+  {
+    "id": "RO-JP-1",
+    "title": "RO/JP, XML filing in Japanese, 30 sheets, large company",
+    "scenario": {
+      "id": "ro-jp-1",
+      "label": "RO/JP XML 30 sheets",
+      "route": "pct",
+      "ro": "JP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "ja",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 5000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 17000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 205100,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 222100
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(JP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from November 1, 2026): transmittal fee 17,000 JPY (reduced only for applicants eligible for JPO fee reductions such as small or medium-sized enterprises, micro enterprises and academic institutions filing in Japanese; a 5000-employee company is taken as not eligible); international filing fee 264,900 JPY; fee per sheet over 30 3,000 JPY; reduction item 4 'request, description, claims and abstract in character coded format' 59,800 JPY (the only item 4 reduction listed). Arithmetic: 30 sheets -> no sheet fee. International filing fee 264,900 - 59,800 = 205,100 JPY. Transmittal fee 17,000 JPY. Total 17,000 + 205,100 = 222,100 JPY.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

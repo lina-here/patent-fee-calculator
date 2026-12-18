@@ -1,0 +1,17 @@
+{
+ "_fixture": "hand-made",
+ "about": "Competence on an office that is not an ISA, IPEA or SISA.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.competence",
+   "value": {
+    "ro": [
+     "XA"
+    ]
+   }
+  }
+ ],
+ "expect": "competence only on ISA, IPEA and SISA entries"
+}

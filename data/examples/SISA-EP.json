@@ -1,0 +1,84 @@
+[
+  {
+    "id": "SISA-EP-1",
+    "title": "RO/US, ISA US, supplementary search by the EPO, US large company",
+    "scenario": {
+      "id": "sisa-ep-1",
+      "label": "RO/US, ISA US, supplementary search by the EPO, US large com",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "sis": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "supp_search_fee_CHF",
+          "amount": 1734,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "supp_search_handling_fee_CHF",
+          "amount": 200,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "CHF": 1934
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/US: Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from December 3, 2026) part 'Fees payable to the RO': transmittal fee 285 USD (small entity 114, micro entity 57); international filing fee 1,667 USD; fee per sheet over 30 19 USD; reduction 'Electronic filing (Patent Center with ePCT.zip file)' 251 USD (the larger of the two RO/US e-filing reductions; RO/US offers no item 4(c) reduction, so an XML filing is taken as the ePCT .zip filing). USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1601 transmittal fee 285.00 / 114.00 / 57.00; USPTO fee schedule (same URL), table 'PCT fees to foreign offices': fee 1710 'International filing fee (first 30 pages - filed electronically with ePCT .zip file)' 1,416.00. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row US agrees (285, 1,667, 19, 125, 251). 30 sheets: no sheet fee. International filing fee 1,667 - 251 = 1,416 USD. ISA/US: Annex D(US) (same page as Annex C(US)) part 'Search fee (PCT Rule 16)': 2,400 USD, small entity 960 USD, micro entity 480 USD; USPTO fee schedule https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule (last revised November 1, 2026), table 'PCT fees - international stage': fee 1602 search fee 2,400.00 / 960.00 / 480.00; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row US agrees. SISA/EP: Annex SISA(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the International Bureau': supplementary search fee 1,734 CHF (fixed in EUR, revised for EUR/CHF), supplementary search handling fee 200 CHF; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(c) row EP: CHF 1,734 / EUR 1,885, handling fee CHF 200; footnote 37: handling fee payable to the IB in Swiss francs. No USD amount exists for either fee, so both lines are in CHF (ids supp_search_fee_CHF / supp_search_handling_fee_CHF). No 75% or 90% reduction (US company). Totals USD 285 + 1,416 + 2,400 = 4,101; CHF 1,734 + 200 = 1,934.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

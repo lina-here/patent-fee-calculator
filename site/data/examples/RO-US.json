@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-US-1",
+    "title": "RO/US, XML filing via Patent Center with ePCT.zip, 30 sheets, large company",
+    "scenario": {
+      "id": "ro-us-1",
+      "label": "RO/US XML 30 sheets",
+      "route": "pct",
+      "ro": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 1701
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from December 3, 2026): transmittal fee 285 USD (undiscounted; applicant has 1000 employees, so not a small or micro entity); international filing fee 1,667 USD; fee per sheet over 30 19 USD; reductions under Schedule of Fees item 4: Patent Center without ePCT.zip 125 USD, Patent Center with ePCT.zip 251 USD (no separate amount for request, description, claims and abstract in character coded format). Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax item 4. Arithmetic: 30 sheets -> 0 extra sheets, no sheet fee. International filing fee 1,667 - 251 (largest e-filing reduction Annex C(US) offers, request in character coded format via ePCT.zip) = 1,416 USD. Transmittal fee 285 USD. Filed electronically -> no non-electronic filing fee. Total 285 + 1,416 = 1,701 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "RO-US-2",
+    "title": "RO/US, paper filing, 30 sheets, large company",
+    "scenario": {
+      "id": "ro-us-2",
+      "label": "RO/US paper 30 sheets",
+      "route": "pct",
+      "ro": "US",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nonelectronic_filing_fee",
+          "amount": 400,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2352
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(US) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from December 3, 2026): transmittal fee 285 USD; 'a non-electronic filing fee applicable to international applications filed other than by the USPTO electronic filing system (Patent Center)' 400 USD (200 USD for small or micro entities; applicant has 1000 employees, so the 400 USD applies); international filing fee 1,667 USD; item 4 e-filing reductions only for Patent Center filings. Arithmetic: paper filing -> no item 4 reduction: international filing fee 1,667 USD. 30 sheets -> no sheet fee. Transmittal fee 285 USD. Non-electronic filing fee 400 USD. Total 285 + 1,667 + 400 = 2,352 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

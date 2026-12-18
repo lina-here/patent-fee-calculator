@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Version in a currency that is not an ISO 4217 code.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.versions.1.currency",
+   "value": "XYZ"
+  }
+ ],
+ "expect": "not ISO 4217"
+}

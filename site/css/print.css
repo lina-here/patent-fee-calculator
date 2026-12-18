@@ -1,0 +1,111 @@
+/* Printed fee calculation (portrait, the printer's paper: A4 or Letter): the print-only section alone, no controls; each part
+   carries its own disclaimer. Linked with media="print". */
+@page {
+  size: portrait;
+  margin: 15mm;
+}
+
+:root {
+  --print-font-size: 10pt;
+  --print-small-size: 9pt;
+}
+
+body {
+  font-size: var(--print-font-size);
+}
+
+#disclaimer,
+#preparation-notice,
+#hash-notice,
+#link-notice,
+#scenario-bar,
+.calculator,
+#compare,
+form,
+button,
+.export-actions,
+.was {
+  display: none !important;
+}
+
+.print-budget {
+  display: block;
+}
+
+.print-scenario + .print-scenario {
+  break-before: page;
+}
+
+.print-budget h2 {
+  font-size: var(--font-size-heading);
+}
+
+.print-budget h3 {
+  font-size: var(--font-size-subheading);
+  margin: var(--space-medium) 0 var(--space-small);
+  break-after: avoid;
+}
+
+.print-budget .table-scroll {
+  overflow: visible;
+}
+
+.print-budget table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--print-small-size);
+}
+
+.print-budget th,
+.print-budget td {
+  padding: var(--table-cell-padding);
+  border-bottom: var(--border-width) solid var(--color-border);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+.print-budget .amount {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.print-budget thead {
+  display: table-header-group;
+}
+
+.print-budget tr {
+  break-inside: avoid;
+}
+
+.print-budget dl {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0 var(--space-medium);
+  margin: 0;
+}
+
+.print-budget dd {
+  margin: 0;
+}
+
+.print-budget ul {
+  margin: 0;
+  padding-left: var(--space-large);
+  overflow-wrap: anywhere;
+}
+
+.print-disclaimer {
+  margin-top: var(--space-medium);
+  font-weight: bold;
+}
+
+.print-budget .stage-heading th,
+.print-budget .renewal-summary th,
+.print-budget .renewal-summary td {
+  font-weight: bold;
+}
+
+.print-budget .renewal-year th {
+  padding-left: var(--space-medium);
+}

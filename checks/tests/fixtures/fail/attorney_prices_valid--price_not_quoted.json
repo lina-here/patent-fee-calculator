@@ -1,0 +1,12 @@
+{
+  "_fixture": "hand-made",
+  "expect": "not in the quote",
+  "patch": [
+    {
+      "op": "set",
+      "file": "attorney/XA.json",
+      "path": "figures.0.low",
+      "value": 1100
+    }
+  ]
+}

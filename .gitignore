@@ -4,3 +4,4 @@ playwright-report/
 build/
 __pycache__/
 .pytest_cache/
+.DS_Store

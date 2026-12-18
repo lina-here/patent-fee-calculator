@@ -1,0 +1,158 @@
+[
+  {
+    "id": "IPEA-JP-1",
+    "title": "RO/JP, ISA JP, IPEA JP, Japanese, JP large company",
+    "scenario": {
+      "id": "ipea-jp-1",
+      "label": "RO/JP, ISA JP, IPEA JP, Japanese, JP large company",
+      "route": "pct",
+      "ro": "JP",
+      "isa": "JP",
+      "ipea": "JP",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "ja",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 17000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 205100,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "search_fee_JPY_ja",
+          "amount": 143000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "prelim_exam_fee_JPY_ja",
+          "amount": 34000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "handling_fee_JPY",
+          "amount": 39800,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 438900
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/JP: Annex C(JP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from November 1, 2026) part 'Fees payable to the RO': transmittal fee 17,000 JPY; international filing fee 264,900 JPY; fee per sheet over 30 3,000 JPY; e-filing reduction (request, description, claims and abstract in character coded format) 59,800 JPY. JPO fee table https://www.jpo.go.jp/system/patent/pct/tesuryo/kokuryo.html (2026年6月1日以降): 国際出願手数料 264,900円, 30枚を超える用紙 3,000円, オンライン出願した場合の減額 59,800円 (international filing date on or after 2026-05-01); 送付手数料 17,000円. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row JP agrees. 30 sheets: no sheet fee. International filing fee 264,900 - 59,800 = 205,100 JPY. ISA/JP from RO/JP: Annex C(JP) lists JP as competent ISA (the English-only note covers EP, IN, SG); Annex D(JP) (same page) part 'Search fee (PCT Rule 16)': filed in Japanese 143,000 JPY, filed in English 169,000 JPY; JPO fee table https://www.jpo.go.jp/system/patent/pct/tesuryo/kokuryo.html (2026年6月1日以降): 調査手数料 ISA/JP 国際出願（日本語）143,000円, 国際出願（英語）169,000円; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row JP agrees. No JPO SME reduction: large company. IPEA/JP: Annex C(JP) competent IPEA includes JP when JP searched; Annex E(JP) (same page) part 'Fees payable to the IPEA': preliminary examination fee 34,000 JPY (Japanese) / 69,000 JPY (examination in English); handling fee 39,800 JPY. JPO fee table https://www.jpo.go.jp/system/patent/pct/tesuryo/kokuryo.html (2026年6月1日以降): 予備審査手数料 IPEA/JP 国際出願（日本語）34,000円, 国際出願（英語）69,000円; 取扱手数料 39,800円 for payment on or after 2026-05-01 (37,700円 before). PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table II row JP still shows handling fee JPY 37,700: superseded by the JPO table and Annex E(JP) for payment in 2028. Japanese. Total 17,000 + 205,100 + 143,000 + 34,000 + 39,800 = 438,900 JPY.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "IPEA-JP-2",
+    "title": "RO/JP, ISA JP, IPEA JP, English, JP large company",
+    "scenario": {
+      "id": "ipea-jp-2",
+      "label": "RO/JP, ISA JP, IPEA JP, English, JP large company",
+      "route": "pct",
+      "ro": "JP",
+      "isa": "JP",
+      "ipea": "JP",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "JP company",
+          "kind": "company",
+          "nationality": "JP",
+          "residence": "JP",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "JPY",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 17000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 205100,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "search_fee_JPY_en",
+          "amount": 169000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "prelim_exam_fee_JPY_en",
+          "amount": 69000,
+          "currency": "JPY"
+        },
+        {
+          "fee_id": "handling_fee_JPY",
+          "amount": 39800,
+          "currency": "JPY"
+        }
+      ],
+      "total_by_currency": {
+        "JPY": 499900
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/JP: Annex C(JP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from November 1, 2026) part 'Fees payable to the RO': transmittal fee 17,000 JPY; international filing fee 264,900 JPY; fee per sheet over 30 3,000 JPY; e-filing reduction (request, description, claims and abstract in character coded format) 59,800 JPY. JPO fee table https://www.jpo.go.jp/system/patent/pct/tesuryo/kokuryo.html (2026年6月1日以降): 国際出願手数料 264,900円, 30枚を超える用紙 3,000円, オンライン出願した場合の減額 59,800円 (international filing date on or after 2026-05-01); 送付手数料 17,000円. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row JP agrees. 30 sheets: no sheet fee. International filing fee 264,900 - 59,800 = 205,100 JPY. ISA/JP from RO/JP: Annex C(JP) lists JP as competent ISA (the English-only note covers EP, IN, SG); Annex D(JP) (same page) part 'Search fee (PCT Rule 16)': filed in Japanese 143,000 JPY, filed in English 169,000 JPY; JPO fee table https://www.jpo.go.jp/system/patent/pct/tesuryo/kokuryo.html (2026年6月1日以降): 調査手数料 ISA/JP 国際出願（日本語）143,000円, 国際出願（英語）169,000円; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row JP agrees. No JPO SME reduction: large company. IPEA/JP: Annex C(JP) competent IPEA includes JP when JP searched; Annex E(JP) (same page) part 'Fees payable to the IPEA': preliminary examination fee 34,000 JPY (Japanese) / 69,000 JPY (examination in English); handling fee 39,800 JPY. JPO fee table https://www.jpo.go.jp/system/patent/pct/tesuryo/kokuryo.html (2026年6月1日以降): 予備審査手数料 IPEA/JP 国際出願（日本語）34,000円, 国際出願（英語）69,000円; 取扱手数料 39,800円 for payment on or after 2026-05-01 (37,700円 before). PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table II row JP still shows handling fee JPY 37,700: superseded by the JPO table and Annex E(JP) for payment in 2028. English. Total 17,000 + 205,100 + 169,000 + 69,000 + 39,800 = 499,900 JPY.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

@@ -1,0 +1,318 @@
+[
+ {
+  "id": "NL-1",
+  "title": "Direct European filing validated in the Netherlands, German company, 15 claims, 30 pages, 20 years",
+  "scenario": {
+   "id": "nl-1",
+   "label": "Direct EP 20 years + NL",
+   "route": "direct",
+   "ro": "EP",
+   "chapter2": false,
+   "filing_format": "xml",
+   "language": "en",
+   "priority_date": "2026-06-01",
+   "applicants": [
+    {
+     "name": "DE company",
+     "kind": "company",
+     "nationality": "DE",
+     "residence": "DE",
+     "employees": 1000,
+     "turnover_eur": 500000000,
+     "balance_sheet_eur": 800000000,
+     "prior_filings_ep_5y": 20
+    }
+   ],
+   "counts": {
+    "claims_total": 15,
+    "claims_independent": 2,
+    "claims_multiple_dependent": 0,
+    "pages_total": 30,
+    "pages_description": 19,
+    "sheets": 30,
+    "drawings_sheets": 5
+   },
+   "offices": [
+    "EP"
+   ],
+   "ep_states": [
+    "NL"
+   ],
+   "ext_states": [],
+   "up_requested": false,
+   "entry_extended": {},
+   "years_budgeted": 20,
+   "display_currency": "EUR",
+   "overrides": {}
+  },
+  "today": "2026-12-11",
+  "expected": {
+   "lines": [
+    {
+     "fee_id": "filing_fee",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "search_fee",
+     "amount": 1595,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "designation_fee",
+     "amount": 720,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "exam_fee",
+     "amount": 2010,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_3",
+     "amount": 725,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_4",
+     "amount": 885,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "grant_fee",
+     "amount": 1135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_5",
+     "amount": 1050,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "validation_translation",
+     "amount": 25,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_6",
+     "amount": 160,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_7",
+     "amount": 220,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_8",
+     "amount": 280,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_9",
+     "amount": 340,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_10",
+     "amount": 400,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_11",
+     "amount": 500,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_12",
+     "amount": 600,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_13",
+     "amount": 700,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_14",
+     "amount": 800,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_15",
+     "amount": 900,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_16",
+     "amount": 1000,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_17",
+     "amount": 1100,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_18",
+     "amount": 1200,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_19",
+     "amount": 1300,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_20",
+     "amount": 1400,
+     "currency": "EUR"
+    }
+   ],
+   "total_by_currency": {
+    "EUR": 19180
+   }
+  },
+  "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, inside renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2), Art. 141(1)) and the EPO lines are those of EP-9 unchanged (see EP-9 worked). National renewals start with year 6 (starts 2031-06-01). Year N starts 2026+N-1-06-01 and is dated at the end of that month: year 6 2031-06-30 ... year N (2025+N)-06-30. Sources: [A] Octrooicentrum Nederland (RVO), 'The Netherlands Patent Office: patent fees' (checked by RVO 12 February 2025), https://english.rvo.nl/topics/patents-intellectual-property-rights/types-ip-rights/patents/system-and-fees-nl/fees annual fees in EUR: years 1-3 0, 4th 40, 5th 100, 6th 160, 7th 220, 8th 280, 9th 340, 10th 400, 11th 500, 12th 600, 13th 700, 14th 800, 15th 900, 16th 1,000, 17th 1,100, 18th 1,200, 19th 1,300, 20th 1,400 (fine 50 % within 6 months); 'pay the annual fee before the expiry date, which is the last day of the month in which you filed your patent application' (example: filed 1 January 2020, first fee before 31 January 2023 = the 4th-year fee at the start of year 4); 'Filing a translation of a European patent granted for the Netherlands into Dutch: 25'. [B] RVO 'Patent Translation in Europe', https://english.rvo.nl/topics/octrooien-ofwel-patenten/octrooi-aanvragen/europa/translation (Dutch translation of the claims within 3 months of grant; description only if not filed in English; 'A sum of EUR 25 must be paid within 3 months for filing the translation'). [C] EPO National law relating to the EPC (January 2026): https://www.epo.org/en/legal/national-law/2026/iv/nl.html Table IV (Art. 52(1) Rijksoctrooiwet 1995; fee EUR 25, Art. 6(6), 23(3) Uitvoeringsbesluit; 3 months after the EPB mention), https://www.epo.org/en/legal/national-law/2026/via/nl.html Table VI.A (Art. 61 ROW, Art. 6(7) Uitvoeringsbesluit: same amounts; 'The fee number corresponds to the patent year as counted from the date of filing'; due on the last day of the month in which the anniversary of the filing date falls). wetten.overheid.nl (Rijksoctrooiwet, Uitvoeringsbesluit) refused the automated fetch (browser check): the statutory text was not read; amounts rest on [A], [B], [C], which agree. Translation fee: due with the Dutch translation of the claims, within 3 months of the EPB mention of grant = 2030-10-01 ([B], [C]). EUR 25 flat: no per-page or per-claim part in [A], [B] or [C], so the page count does not matter (here pages_total = 30: still 25). Renewal due dates: [A], [C]: fee number N = patent year N, due on the last day of the month of the filing anniversary that starts year N: fee 6 due 2031-06-30 = the calculator date. First national fee: Art. 141(1) EPC = year 6; no later date in the sources. Window: dues before 2026-06-01 + 20 years = 2046-06-01 kept: year 20 due 2045-06-30 kept, year 21 due 2046-06-30 dropped. National lines (EUR): renewals years 6-20: 160 + 220 + 280 + 340 + 400 + 500 + 600 + 700 + 800 + 900 + 1000 + 1100 + 1200 + 1300 + 1400 = 10900; validation_translation 25; national total 10925. Rates: amounts in force today (2026-12-11); no later amounts published, so today's amounts are used for every future due date. Total EUR = EP-9 total 8255 + 10925 = 19180. Large company: no reduction applies.",
+  "author": "independent",
+  "checked_on": "2026-12-11"
+ },
+ {
+  "id": "NL-2",
+  "title": "Direct European filing validated in the Netherlands, German company, 20 claims, 40 pages, 10 years",
+  "scenario": {
+   "id": "nl-2",
+   "label": "Direct EP 20 claims 40 pages + NL",
+   "route": "direct",
+   "ro": "EP",
+   "chapter2": false,
+   "filing_format": "xml",
+   "language": "en",
+   "priority_date": "2026-06-01",
+   "applicants": [
+    {
+     "name": "DE company",
+     "kind": "company",
+     "nationality": "DE",
+     "residence": "DE",
+     "employees": 1000,
+     "turnover_eur": 500000000,
+     "balance_sheet_eur": 800000000,
+     "prior_filings_ep_5y": 20
+    }
+   ],
+   "counts": {
+    "claims_total": 20,
+    "claims_independent": 2,
+    "claims_multiple_dependent": 0,
+    "pages_total": 40,
+    "pages_description": 29,
+    "sheets": 40,
+    "drawings_sheets": 5
+   },
+   "offices": [
+    "EP"
+   ],
+   "ep_states": [
+    "NL"
+   ],
+   "ext_states": [],
+   "up_requested": false,
+   "entry_extended": {},
+   "years_budgeted": 10,
+   "display_currency": "EUR",
+   "overrides": {}
+  },
+  "today": "2026-12-11",
+  "expected": {
+   "lines": [
+    {
+     "fee_id": "filing_fee",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "pages_fee",
+     "amount": 85,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "search_fee",
+     "amount": 1595,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "designation_fee",
+     "amount": 720,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "exam_fee",
+     "amount": 2010,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "claims_fee_16_50",
+     "amount": 1450,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_3",
+     "amount": 725,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_4",
+     "amount": 885,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "grant_fee",
+     "amount": 1135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_5",
+     "amount": 1050,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "validation_translation",
+     "amount": 25,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_6",
+     "amount": 160,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_7",
+     "amount": 220,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_8",
+     "amount": 280,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_9",
+     "amount": 340,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_10",
+     "amount": 400,
+     "currency": "EUR"
+    }
+   ],
+   "total_by_currency": {
+    "EUR": 11215
+   }
+  },
+  "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, inside renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2), Art. 141(1)) and the EPO lines are those of EP-7 unchanged (see EP-7 worked). National renewals start with year 6 (starts 2031-06-01). Year N starts 2026+N-1-06-01 and is dated at the end of that month: year 6 2031-06-30 ... year N (2025+N)-06-30. Sources: [A] Octrooicentrum Nederland (RVO), 'The Netherlands Patent Office: patent fees' (checked by RVO 12 February 2025), https://english.rvo.nl/topics/patents-intellectual-property-rights/types-ip-rights/patents/system-and-fees-nl/fees annual fees in EUR: years 1-3 0, 4th 40, 5th 100, 6th 160, 7th 220, 8th 280, 9th 340, 10th 400, 11th 500, 12th 600, 13th 700, 14th 800, 15th 900, 16th 1,000, 17th 1,100, 18th 1,200, 19th 1,300, 20th 1,400 (fine 50 % within 6 months); 'pay the annual fee before the expiry date, which is the last day of the month in which you filed your patent application' (example: filed 1 January 2020, first fee before 31 January 2023 = the 4th-year fee at the start of year 4); 'Filing a translation of a European patent granted for the Netherlands into Dutch: 25'. [B] RVO 'Patent Translation in Europe', https://english.rvo.nl/topics/octrooien-ofwel-patenten/octrooi-aanvragen/europa/translation (Dutch translation of the claims within 3 months of grant; description only if not filed in English; 'A sum of EUR 25 must be paid within 3 months for filing the translation'). [C] EPO National law relating to the EPC (January 2026): https://www.epo.org/en/legal/national-law/2026/iv/nl.html Table IV (Art. 52(1) Rijksoctrooiwet 1995; fee EUR 25, Art. 6(6), 23(3) Uitvoeringsbesluit; 3 months after the EPB mention), https://www.epo.org/en/legal/national-law/2026/via/nl.html Table VI.A (Art. 61 ROW, Art. 6(7) Uitvoeringsbesluit: same amounts; 'The fee number corresponds to the patent year as counted from the date of filing'; due on the last day of the month in which the anniversary of the filing date falls). wetten.overheid.nl (Rijksoctrooiwet, Uitvoeringsbesluit) refused the automated fetch (browser check): the statutory text was not read; amounts rest on [A], [B], [C], which agree. Translation fee: due with the Dutch translation of the claims, within 3 months of the EPB mention of grant = 2030-10-01 ([B], [C]). EUR 25 flat: no per-page or per-claim part in [A], [B] or [C], so the page count does not matter (here pages_total = 40: still 25). Renewal due dates: [A], [C]: fee number N = patent year N, due on the last day of the month of the filing anniversary that starts year N: fee 6 due 2031-06-30 = the calculator date. First national fee: Art. 141(1) EPC = year 6; no later date in the sources. Window: dues before 2026-06-01 + 10 years = 2036-06-01 kept: year 10 due 2035-06-30 kept, year 11 due 2036-06-30 dropped. National lines (EUR): renewals years 6-10: 160 + 220 + 280 + 340 + 400 = 1400; validation_translation 25; national total 1425. Rates: amounts in force today (2026-12-11); no later amounts published, so today's amounts are used for every future due date. Total EUR = EP-7 total 9790 + 1425 = 11215. Large company: no reduction applies.",
+  "author": "independent",
+  "checked_on": "2026-12-11"
+ }
+]

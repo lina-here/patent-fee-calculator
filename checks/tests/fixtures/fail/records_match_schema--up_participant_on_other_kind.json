@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "up_participant on an office that is not a validation state.",
+ "expect": "up_participant only on validation_state entries",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.up_participant",
+   "value": true
+  }
+ ]
+}

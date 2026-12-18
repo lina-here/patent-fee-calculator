@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ISA-CN-1",
+    "title": "RO/CN, ISA CN, XML, 30 sheets, Chinese company",
+    "scenario": {
+      "id": "isa-cn-1",
+      "label": "RO/CN, ISA CN, XML, 30 sheets, Chinese company",
+      "route": "pct",
+      "ro": "CN",
+      "isa": "CN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CN company",
+          "kind": "company",
+          "nationality": "CN",
+          "residence": "CN",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 8690,
+          "currency": "CNY"
+        },
+        {
+          "fee_id": "search_fee_CNY",
+          "amount": 2100,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 10790
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/CN: Annex C(CN) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from October 1, 2026) part 'Fees payable to the RO': transmittal fee none; international filing fee 11,220 CNY; fee per sheet over 30 130 CNY; e-filing reductions 1,690 CNY (request in character coded format) and 2,530 CNY (request, description, claims and abstract in character coded format). PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row CN agrees (none, 11,220, 130, -, 1,690, 2,530). 30 sheets: no sheet fee; RO/CN has no transmittal fee, so no line. International filing fee 11,220 - 2,530 = 8,690 CNY. ISA/CN from RO/CN: Annex C(CN) lists CN as competent ISA; Annex D(CN) (same page) part 'Search fee (PCT Rule 16)': 2,100 CNY; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(b) row CN: CNY 2,100. Company: no 90% reduction (WIPO list https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf (applicable on or after 7 January 2025) part 2 does not list China). Total 8,690 + 2,100 = 10,790 CNY.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

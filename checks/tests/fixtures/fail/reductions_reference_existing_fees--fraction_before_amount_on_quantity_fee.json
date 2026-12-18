@@ -1,0 +1,22 @@
+{
+ "_fixture": "hand-made",
+ "about": "Quantity fee: payable_fraction ordered before an amount-type reduction; the engine applies amount-type per unit first.",
+ "expect": "order 3 not above amount-type",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.1.applies_to",
+   "value": [
+    "XA-renewal-3",
+    "XA-claims"
+   ]
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.1.order",
+   "value": 4
+  }
+ ]
+}

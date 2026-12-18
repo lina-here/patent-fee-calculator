@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fee record with a stage outside the vocabulary.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.stage",
+   "value": "lunch"
+  }
+ ],
+ "expect": "stage 'lunch'"
+}

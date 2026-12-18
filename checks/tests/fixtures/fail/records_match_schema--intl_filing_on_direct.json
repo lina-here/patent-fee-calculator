@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "intl_filing_date on a direct-route scenario.",
+ "expect": "intl_filing_date only on the pct route",
+ "patch": [
+  {
+   "op": "set",
+   "file": "examples/XA.json",
+   "path": "0.scenario.intl_filing_date",
+   "value": "2026-01-15"
+  }
+ ]
+}

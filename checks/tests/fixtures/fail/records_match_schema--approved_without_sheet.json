@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "approved office without the sheet it was approved from (audit trail).",
+ "expect": "gate: sheet required when approved_on is set",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.gate.sheet",
+   "value": null
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "_fixture": "hand-made",
+ "about": "settings.json lacks compare_max (most scenarios compared at once).",
+ "expect": "settings: missing compare_max",
+ "patch": [
+  {
+   "op": "remove",
+   "file": "settings.json",
+   "path": "compare_max"
+  }
+ ]
+}

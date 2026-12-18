@@ -1,0 +1,308 @@
+[
+ {
+  "id": "BE-1",
+  "title": "Direct European filing validated in Belgium, German company, 15 claims, 30 pages, 20 years",
+  "scenario": {
+   "id": "be-1",
+   "label": "Direct EP 20 years + BE",
+   "route": "direct",
+   "ro": "EP",
+   "chapter2": false,
+   "filing_format": "xml",
+   "language": "en",
+   "priority_date": "2026-06-01",
+   "applicants": [
+    {
+     "name": "DE company",
+     "kind": "company",
+     "nationality": "DE",
+     "residence": "DE",
+     "employees": 1000,
+     "turnover_eur": 500000000,
+     "balance_sheet_eur": 800000000,
+     "prior_filings_ep_5y": 20
+    }
+   ],
+   "counts": {
+    "claims_total": 15,
+    "claims_independent": 2,
+    "claims_multiple_dependent": 0,
+    "pages_total": 30,
+    "pages_description": 19,
+    "sheets": 30,
+    "drawings_sheets": 5
+   },
+   "offices": [
+    "EP"
+   ],
+   "ep_states": [
+    "BE"
+   ],
+   "ext_states": [],
+   "up_requested": false,
+   "entry_extended": {},
+   "years_budgeted": 20,
+   "display_currency": "EUR",
+   "overrides": {}
+  },
+  "today": "2026-12-11",
+  "expected": {
+   "lines": [
+    {
+     "fee_id": "filing_fee",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "search_fee",
+     "amount": 1595,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "designation_fee",
+     "amount": 720,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "exam_fee",
+     "amount": 2010,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_3",
+     "amount": 725,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_4",
+     "amount": 885,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "grant_fee",
+     "amount": 1135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_5",
+     "amount": 1050,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_6",
+     "amount": 95,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_7",
+     "amount": 110,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_8",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_9",
+     "amount": 165,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_10",
+     "amount": 185,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_11",
+     "amount": 215,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_12",
+     "amount": 240,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_13",
+     "amount": 275,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_14",
+     "amount": 320,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_15",
+     "amount": 360,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_16",
+     "amount": 400,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_17",
+     "amount": 450,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_18",
+     "amount": 500,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_19",
+     "amount": 555,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_20",
+     "amount": 600,
+     "currency": "EUR"
+    }
+   ],
+   "total_by_currency": {
+    "EUR": 12860
+   }
+  },
+  "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, inside renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2), Art. 141(1)) and the EPO lines are those of EP-9 unchanged (see EP-9 worked). National renewals start with year 6 (starts 2031-06-01). Year N starts 2026+N-1-06-01 and is dated at the end of that month: year 6 2031-06-30 ... year N (2025+N)-06-30. Sources: [A] Code de droit économique (consolidated, Justel), https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=2013022819&table_name=loi Art. XI.83 § 1 (a European patent without unitary effect confers the same rights as a Belgian patent 'indépendamment de la langue officielle de l'Office européen des brevets dans laquelle il est délivré': no translation, no validation fee), § 3 (the Office collects national renewal fees for the years following the year in which grant was mentioned), Art. XI.48 § 1 (annual fees due at the start of the 3rd year and of each following year; 'Le paiement de la taxe annuelle vient à échéance le dernier jour du mois de la date anniversaire du dépôt de la demande de brevet'; grace 6 months with surcharge; § 3: 50 % reduction only for persons under Art. XI.78 § 3, not a large company). [B] Arrêté royal du 18 décembre 1986 relatif aux taxes ..., consolidated, https://www.ejustice.just.fgov.be/eli/arrete/1986/12/18/1986011379/justel Art. 3 + Annexe 2 (as inserted by AR 9 November 2015, https://www.ejustice.just.fgov.be/eli/arrete/2015/11/09/2015011464/justel , in force 2016-01-01; later amendments 2019 and 2022 touch Art. 10, 13 and annex 1 only): annuities in EUR 3rd 40, 4th 55, 5th 75, 6th 95, 7th 110, 8th 135, 9th 165, 10th 185, 11th 215, 12th 240, 13th 275, 14th 320, 15th 360, 16th 400, 17th 450, 18th 500, 19th 555, 20th 600; late surcharge 85 (years 3-10), 230 (11-20). [C] EPO National law relating to the EPC (January 2026): https://www.epo.org/en/legal/national-law/2026/iv/be.html Table IV ('No translation required under Art. 65(1) EPC'), https://www.epo.org/en/legal/national-law/2026/via/be.html Table VI.A (same amounts; due last day of the month of the filing date). Translation: none required ([A] Art. XI.83 § 1, [C] Table IV), so no validation_translation line, whatever the page count (here pages_total = 30: no fee). Renewal due dates: [A] Art. XI.48 § 1: the Nth annuity is due at the start of year N, on the last day of the month of the filing anniversary: annuity 6 due 2031-06-30 = the calculator date. First national fee: [A] Art. XI.83 § 3 = year after the grant-mention year = year 6; no later date in the law (Art. 141(2) EPC two-month rule irrelevant: due 11 months after grant). Window: dues before 2026-06-01 + 20 years = 2046-06-01 kept: year 20 due 2045-06-30 kept, year 21 due 2046-06-30 dropped. National lines (EUR): renewals years 6-20: 95 + 110 + 135 + 165 + 185 + 215 + 240 + 275 + 320 + 360 + 400 + 450 + 500 + 555 + 600 = 4605. Rates: amounts in force today (2026-12-11); no later amounts published, so today's amounts are used for every future due date. Total EUR = EP-9 total 8255 + 4605 = 12860. Large company: no reduction applies.",
+  "author": "independent",
+  "checked_on": "2026-12-11"
+ },
+ {
+  "id": "BE-2",
+  "title": "Direct European filing validated in Belgium, German company, 20 claims, 40 pages, 10 years",
+  "scenario": {
+   "id": "be-2",
+   "label": "Direct EP 20 claims 40 pages + BE",
+   "route": "direct",
+   "ro": "EP",
+   "chapter2": false,
+   "filing_format": "xml",
+   "language": "en",
+   "priority_date": "2026-06-01",
+   "applicants": [
+    {
+     "name": "DE company",
+     "kind": "company",
+     "nationality": "DE",
+     "residence": "DE",
+     "employees": 1000,
+     "turnover_eur": 500000000,
+     "balance_sheet_eur": 800000000,
+     "prior_filings_ep_5y": 20
+    }
+   ],
+   "counts": {
+    "claims_total": 20,
+    "claims_independent": 2,
+    "claims_multiple_dependent": 0,
+    "pages_total": 40,
+    "pages_description": 29,
+    "sheets": 40,
+    "drawings_sheets": 5
+   },
+   "offices": [
+    "EP"
+   ],
+   "ep_states": [
+    "BE"
+   ],
+   "ext_states": [],
+   "up_requested": false,
+   "entry_extended": {},
+   "years_budgeted": 10,
+   "display_currency": "EUR",
+   "overrides": {}
+  },
+  "today": "2026-12-11",
+  "expected": {
+   "lines": [
+    {
+     "fee_id": "filing_fee",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "pages_fee",
+     "amount": 85,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "search_fee",
+     "amount": 1595,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "designation_fee",
+     "amount": 720,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "exam_fee",
+     "amount": 2010,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "claims_fee_16_50",
+     "amount": 1450,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_3",
+     "amount": 725,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_4",
+     "amount": 885,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "grant_fee",
+     "amount": 1135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_5",
+     "amount": 1050,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_6",
+     "amount": 95,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_7",
+     "amount": 110,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_8",
+     "amount": 135,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_9",
+     "amount": 165,
+     "currency": "EUR"
+    },
+    {
+     "fee_id": "renewal_10",
+     "amount": 185,
+     "currency": "EUR"
+    }
+   ],
+   "total_by_currency": {
+    "EUR": 10480
+   }
+  },
+  "worked": "Dates (calculator conventions, as EP-7/EP-9): direct filing = priority 2026-06-01; grant (mention in EPB) 2030-07-01, inside renewal year 5 (2030-06-01 to 2031-05-31), so year 5 is the EPO's (EPC Art. 86(2), Art. 141(1)) and the EPO lines are those of EP-7 unchanged (see EP-7 worked). National renewals start with year 6 (starts 2031-06-01). Year N starts 2026+N-1-06-01 and is dated at the end of that month: year 6 2031-06-30 ... year N (2025+N)-06-30. Sources: [A] Code de droit économique (consolidated, Justel), https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=2013022819&table_name=loi Art. XI.83 § 1 (a European patent without unitary effect confers the same rights as a Belgian patent 'indépendamment de la langue officielle de l'Office européen des brevets dans laquelle il est délivré': no translation, no validation fee), § 3 (the Office collects national renewal fees for the years following the year in which grant was mentioned), Art. XI.48 § 1 (annual fees due at the start of the 3rd year and of each following year; 'Le paiement de la taxe annuelle vient à échéance le dernier jour du mois de la date anniversaire du dépôt de la demande de brevet'; grace 6 months with surcharge; § 3: 50 % reduction only for persons under Art. XI.78 § 3, not a large company). [B] Arrêté royal du 18 décembre 1986 relatif aux taxes ..., consolidated, https://www.ejustice.just.fgov.be/eli/arrete/1986/12/18/1986011379/justel Art. 3 + Annexe 2 (as inserted by AR 9 November 2015, https://www.ejustice.just.fgov.be/eli/arrete/2015/11/09/2015011464/justel , in force 2016-01-01; later amendments 2019 and 2022 touch Art. 10, 13 and annex 1 only): annuities in EUR 3rd 40, 4th 55, 5th 75, 6th 95, 7th 110, 8th 135, 9th 165, 10th 185, 11th 215, 12th 240, 13th 275, 14th 320, 15th 360, 16th 400, 17th 450, 18th 500, 19th 555, 20th 600; late surcharge 85 (years 3-10), 230 (11-20). [C] EPO National law relating to the EPC (January 2026): https://www.epo.org/en/legal/national-law/2026/iv/be.html Table IV ('No translation required under Art. 65(1) EPC'), https://www.epo.org/en/legal/national-law/2026/via/be.html Table VI.A (same amounts; due last day of the month of the filing date). Translation: none required ([A] Art. XI.83 § 1, [C] Table IV), so no validation_translation line, whatever the page count (here pages_total = 40: no fee). Renewal due dates: [A] Art. XI.48 § 1: the Nth annuity is due at the start of year N, on the last day of the month of the filing anniversary: annuity 6 due 2031-06-30 = the calculator date. First national fee: [A] Art. XI.83 § 3 = year after the grant-mention year = year 6; no later date in the law (Art. 141(2) EPC two-month rule irrelevant: due 11 months after grant). Window: dues before 2026-06-01 + 10 years = 2036-06-01 kept: year 10 due 2035-06-30 kept, year 11 due 2036-06-30 dropped. National lines (EUR): renewals years 6-10: 95 + 110 + 135 + 165 + 185 = 690. Rates: amounts in force today (2026-12-11); no later amounts published, so today's amounts are used for every future due date. Total EUR = EP-7 total 9790 + 690 = 10480. Large company: no reduction applies.",
+  "author": "independent",
+  "checked_on": "2026-12-11"
+ }
+]

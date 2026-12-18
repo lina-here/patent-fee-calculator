@@ -1,0 +1,197 @@
+[
+  {
+    "id": "RO-IB-1",
+    "title": "RO/IB, XML filing, 30 sheets, Swiss company",
+    "scenario": {
+      "id": "ro-ib-1",
+      "label": "RO/IB XML 30 sheets",
+      "route": "pct",
+      "ro": "IB",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1130
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(IB) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IB&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from November 1, 2026): transmittal fee 100 CHF; international filing fee 1,330 CHF; fee per sheet over 30 15 CHF; reductions item 4: request not in character coded format 100 CHF, request in character coded format 200 CHF, request, description, claims and abstract in character coded format 300 CHF. Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax items 1 (1,330 CHF plus 15 CHF per sheet over 30) and 4(c) (300 CHF) agree. Arithmetic: 30 sheets -> no sheet fee. International filing fee 1,330 - 300 = 1,030 CHF. Transmittal fee 100 CHF. Total 100 + 1,030 = 1,130 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "RO-IB-2",
+    "title": "RO/IB, 90% reduction: natural person, national and resident of India, XML filing, 40 sheets",
+    "scenario": {
+      "id": "ro-ib-2",
+      "label": "RO/IB 90% reduction",
+      "route": "pct",
+      "ro": "IB",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Indian inventor",
+          "kind": "natural_person",
+          "nationality": "IN",
+          "residence": "IN",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 103,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 15,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 0,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 118
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(IB) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IB&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from November 1, 2026): transmittal fee 100 CHF; international filing fee 1,330 CHF; fee per sheet over 30 15 CHF; reductions item 4: request not in character coded format 100 CHF, request in character coded format 200 CHF, request, description, claims and abstract in character coded format 300 CHF. Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax items 1 (1,330 CHF plus 15 CHF per sheet over 30) and 4(c) (300 CHF) agree. Annex C(IB) same part: the international filing fee and the fee per sheet in excess of 30 are reduced by 90% for an applicant who is a natural person, national of and resident in a listed State; 'Applicants who qualify for the 90% reduction of the international filing fee do not have to pay the transmittal fee'; 'if both the electronic filing reduction and the 90% reduction ... are applicable, the 90% reduction is calculated after the electronic filing reduction'. Schedule of Fees item 5(a). List https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf (applicable on or after 7 January 2025), part 1(a): India listed; footnote 1: the reduction covers the fee per sheet over 30; footnote 4: applicant taken as sole and true owner. Arithmetic: international filing fee (1,330 - 300) x 10% = 1,030 x 0.1 = 103 CHF. Sheets 40 - 30 = 10 x 15 = 150 CHF x 0.1 = 15 CHF. Transmittal fee waived. No rounding needed. Total 103 + 15 = 118 CHF. The waived transmittal fee is listed as a 0 CHF line.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  },
+  {
+    "id": "RO-IB-3",
+    "title": "RO/IB, mixed applicants: Indian natural person and German company, no 90% reduction, XML, 30 sheets",
+    "scenario": {
+      "id": "ro-ib-3",
+      "label": "RO/IB mixed applicants",
+      "route": "pct",
+      "ro": "IB",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Indian inventor",
+          "kind": "natural_person",
+          "nationality": "IN",
+          "residence": "IN",
+          "is_inventor": true
+        },
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1130
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(IB) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IB&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from November 1, 2026): transmittal fee 100 CHF; international filing fee 1,330 CHF; fee per sheet over 30 15 CHF; reductions item 4: request not in character coded format 100 CHF, request in character coded format 200 CHF, request, description, claims and abstract in character coded format 300 CHF. Schedule of Fees https://www.wipo.int/en/web/pct-system/texts/rules/rtax items 1 (1,330 CHF plus 15 CHF per sheet over 30) and 4(c) (300 CHF) agree. Annex C(IB) same part and Schedule of Fees item 5: 'if there are several applicants, each must satisfy the criteria'. List https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf: India in part 1(a); Germany in neither part 1 nor part 2. The German company does not qualify, so no applicant gets the 90% reduction and the transmittal fee is due. Arithmetic: 30 sheets -> no sheet fee. International filing fee 1,330 - 300 = 1,030 CHF. Transmittal fee 100 CHF. Total 100 + 1,030 = 1,130 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

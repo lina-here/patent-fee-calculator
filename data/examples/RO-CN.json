@@ -1,0 +1,58 @@
+[
+  {
+    "id": "RO-CN-1",
+    "title": "RO/CN, XML filing in Chinese, 30 sheets, Chinese company",
+    "scenario": {
+      "id": "ro-cn-1",
+      "label": "RO/CN XML 30 sheets",
+      "route": "pct",
+      "ro": "CN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "zh",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CN company",
+          "kind": "company",
+          "nationality": "CN",
+          "residence": "CN",
+          "employees": 5000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CNY",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 8690,
+          "currency": "CNY"
+        }
+      ],
+      "total_by_currency": {
+        "CNY": 8690
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date given: filed at priority + 12 months = 2027-06-01; RO fees due on filing. Sources: Annex C(CN) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=EN&doc-type=ANNEX&level2=C part 'Fees payable to the RO' (page valid as from October 1, 2026): transmittal fee 'None'; international filing fee 11,220 CNY; fee per sheet over 30 130 CNY; reductions item 4: request in character coded format 1,690 CNY, request, description, claims and abstract in character coded format 2,530 CNY. Arithmetic: 30 sheets -> no sheet fee. International filing fee 11,220 - 2,530 = 8,690 CNY. No transmittal fee. Total 8,690 CNY.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

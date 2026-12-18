@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "Competence names a receiving Office that offices.json does not have.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "1.competence.ro",
+   "value": [
+    "XA",
+    "ZZ"
+   ]
+  }
+ ],
+ "expect": "unknown receiving Office 'ZZ'"
+}

@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "quantity block 0: quantity would be infinite.",
+ "expect": "quantity: block must be above 0",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.1.quantity.block",
+   "value": 0
+  }
+ ]
+}

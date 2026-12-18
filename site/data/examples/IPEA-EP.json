@@ -1,0 +1,80 @@
+[
+  {
+    "id": "IPEA-EP-1",
+    "title": "RO/EP, ISA EP, IPEA EP (Chapter II), German company",
+    "scenario": {
+      "id": "ipea-ep-1",
+      "label": "RO/EP, ISA EP, IPEA EP (Chapter II), German company",
+      "route": "pct",
+      "ro": "EP",
+      "isa": "EP",
+      "ipea": "EP",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 3,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-10",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "prelim_exam_fee_EUR",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "handling_fee_EUR",
+          "amount": 215,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 5376
+      }
+    },
+    "worked": "Priority 2026-06-01, no international filing date: filed 2027-06-01 (RO fees due then); search fee due 2027-07-01; IPEA fees due priority + 22 months = 2028-04-01; SIS fees due priority + 19 months = 2028-01-01. RO/EP: Annex C(EP) https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=EN&doc-type=ANNEX&level2=C (valid as from December 1, 2026) part 'Fees payable to the RO': transmittal fee 160 EUR; international filing fee 1,428 EUR; fee per sheet over 30 16 EUR; e-filing reduction with request, description, claims and abstract in character coded format 322 EUR. PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table I(a) row EP agrees (160, 1,428, 16, 107/215/322). 30 sheets: no sheet fee. International filing fee 1,428 - 322 = 1,106 EUR. ISA/EP: Annex D(EP) search fee 1,885 EUR. IPEA/EP: Annex E(EP) (same page) part 'Fees payable to the IPEA': preliminary examination fee 2,010 EUR, handling fee 215 EUR; PCT Fee Tables https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf (amounts on 1 November 2026) Table II row EP: EUR 2,010, EUR 215. No 75% reduction (German company). Total 160 + 1,106 + 1,885 + 2,010 + 215 = 5,376 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-10"
+  }
+]

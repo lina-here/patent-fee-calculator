@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Second version starts before the first ends.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.versions.1.valid_from",
+   "value": "2025-06-01"
+  }
+ ],
+ "expect": "starts on or before"
+}

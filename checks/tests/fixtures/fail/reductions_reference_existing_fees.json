@@ -1,0 +1,15 @@
+{
+ "_fixture": "hand-made",
+ "about": "Reduction applies to a fee id the file lacks.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "reductions.0.applies_to",
+   "value": [
+    "XA-missing"
+   ]
+  }
+ ],
+ "expect": "unknown fee"
+}

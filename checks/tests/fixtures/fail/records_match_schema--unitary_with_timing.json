@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "Unitary Patent office whose fee file sets its own timing: its dates are EP's.",
+ "expect": "unitary file sets its own timing",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.kind",
+   "value": "unitary"
+  }
+ ]
+}
