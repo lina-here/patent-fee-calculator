@@ -1,0 +1,1573 @@
+{
+  "office": "VN",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 38,
+    "examination_request_months": 42,
+    "examination_request_base": "priority",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (VN), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-05-28"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/vn.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 37.1. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "VND": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I: amounts in VND; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-05-28"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 150000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: No. 120/2021/TT-BTC dated 24 December 2021. 150,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 150000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 150000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: No. 120/2021/TT-BTC dated 24 December 2021. 150,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 150000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_formality_fee",
+      "stage": "entry",
+      "name": "Fee for formality examination",
+      "versions": [
+        {
+          "amount": 180000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for formality examination 180.000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 180000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "formality_fee",
+      "stage": "filing",
+      "name": "Fee for formality examination",
+      "versions": [
+        {
+          "amount": 180000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for formality examination 180.000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 180000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_formality_sheets",
+      "stage": "entry",
+      "name": "Fee for formality examination: additional fee for each sheet in excess of six",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 6
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: — additional fee for each sheet in excess of six 8,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "formality_sheets",
+      "stage": "filing",
+      "name": "Fee for formality examination: additional fee for each sheet in excess of six",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 6
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: — additional fee for each sheet in excess of six 8,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee",
+      "stage": "entry",
+      "name": "Fee for priority claims per priority",
+      "versions": [
+        {
+          "amount": 600000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for priority claims per priority 600,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee",
+      "stage": "filing",
+      "name": "Fee for priority claims per priority",
+      "versions": [
+        {
+          "amount": 600000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for priority claims per priority 600,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Fee for publication",
+      "versions": [
+        {
+          "amount": 120000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for publication 120,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 120000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_pages",
+      "stage": "grant",
+      "name": "additional fee for publication of each page in excess of six",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 6
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: — additional fee for publication of each page in excess of six 10,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee",
+      "stage": "search",
+      "name": "Search fee",
+      "versions": [
+        {
+          "amount": 600000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Search fee 600,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for requesting substantive examination",
+      "versions": [
+        {
+          "amount": 720000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for requesting substantive examination 720,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 720000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_sheets",
+      "stage": "examination",
+      "name": "additional fee for substantive examination for each sheet in excess of six",
+      "versions": [
+        {
+          "amount": 32000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 6
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: — additional fee for substantive examination for each sheet in excess of six 32,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 32000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant",
+      "versions": [
+        {
+          "amount": 660000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for grant 660,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 660000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 1st year",
+      "versions": [
+        {
+          "amount": 800000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 1st year or 2nd year, applicable to inventions or utility solutions 300 (thousand VND). Computed: (300 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 800000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_1",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 1st year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 1st year or 2nd year, applicable to inventions or utility solutions 300 (thousand VND). Computed: (300 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 2nd year",
+      "versions": [
+        {
+          "amount": 800000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 1st year or 2nd year, applicable to inventions or utility solutions 300 (thousand VND). Computed: (300 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 800000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_2",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 2nd year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 1st year or 2nd year, applicable to inventions or utility solutions 300 (thousand VND). Computed: (300 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 3rd year",
+      "versions": [
+        {
+          "amount": 1000000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 3rd year or 4th year, applicable to inventions or utility solutions 500 (thousand VND). Computed: (500 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 1000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_3",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 3rd year",
+      "versions": [
+        {
+          "amount": 600000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 3rd year or 4th year, applicable to inventions or utility solutions 500 (thousand VND). Computed: (500 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 4th year",
+      "versions": [
+        {
+          "amount": 1000000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 3rd year or 4th year, applicable to inventions or utility solutions 500 (thousand VND). Computed: (500 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 1000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_4",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 4th year",
+      "versions": [
+        {
+          "amount": 600000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 3rd year or 4th year, applicable to inventions or utility solutions 500 (thousand VND). Computed: (500 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 5th year",
+      "versions": [
+        {
+          "amount": 1300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 5th year or 6th year, applicable to inventions or utility solutions 800 (thousand VND). Computed: (800 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 1300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_5",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 5th year",
+      "versions": [
+        {
+          "amount": 900000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 5th year or 6th year, applicable to inventions or utility solutions 800 (thousand VND). Computed: (800 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 900000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 6th year",
+      "versions": [
+        {
+          "amount": 1300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 5th year or 6th year, applicable to inventions or utility solutions 800 (thousand VND). Computed: (800 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 1300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_6",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 6th year",
+      "versions": [
+        {
+          "amount": 900000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 5th year or 6th year, applicable to inventions or utility solutions 800 (thousand VND). Computed: (800 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 900000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 7th year",
+      "versions": [
+        {
+          "amount": 1700000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 7th year or 8th year, applicable to inventions or utility solutions 1200 (thousand VND). Computed: (1200 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 1700000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_7",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 7th year",
+      "versions": [
+        {
+          "amount": 1300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 7th year or 8th year, applicable to inventions or utility solutions 1200 (thousand VND). Computed: (1200 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 1300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 8th year",
+      "versions": [
+        {
+          "amount": 1700000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 7th year or 8th year, applicable to inventions or utility solutions 1200 (thousand VND). Computed: (1200 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 1700000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_8",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 8th year",
+      "versions": [
+        {
+          "amount": 1300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 7th year or 8th year, applicable to inventions or utility solutions 1200 (thousand VND). Computed: (1200 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 1300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 9th year",
+      "versions": [
+        {
+          "amount": 2300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 9th year or 10th year, applicable to inventions or utility solutions 1800 (thousand VND). Computed: (1800 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 2300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_9",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 9th year",
+      "versions": [
+        {
+          "amount": 1900000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 9th year or 10th year, applicable to inventions or utility solutions 1800 (thousand VND). Computed: (1800 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 1900000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 10th year",
+      "versions": [
+        {
+          "amount": 2300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 9th year or 10th year, applicable to inventions or utility solutions 1800 (thousand VND). Computed: (1800 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 2300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_10",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 10th year",
+      "versions": [
+        {
+          "amount": 1900000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 9th year or 10th year, applicable to inventions or utility solutions 1800 (thousand VND). Computed: (1800 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 1900000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 11th year",
+      "versions": [
+        {
+          "amount": 3000000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 11th year to 13th year, applicable to inventions or utility solutions 2500 (thousand VND). Computed: (2500 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 3000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_11",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 11th year",
+      "versions": [
+        {
+          "amount": 2600000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 11th year to 13th year, applicable to inventions or utility solutions 2500 (thousand VND). Computed: (2500 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 2600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 12th year",
+      "versions": [
+        {
+          "amount": 3000000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 11th year to 13th year, applicable to inventions or utility solutions 2500 (thousand VND). Computed: (2500 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 3000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_12",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 12th year",
+      "versions": [
+        {
+          "amount": 2600000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 11th year to 13th year, applicable to inventions or utility solutions 2500 (thousand VND). Computed: (2500 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 2600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 13th year",
+      "versions": [
+        {
+          "amount": 3000000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 11th year to 13th year, applicable to inventions or utility solutions 2500 (thousand VND). Computed: (2500 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 3000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_13",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 13th year",
+      "versions": [
+        {
+          "amount": 2600000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 11th year to 13th year, applicable to inventions or utility solutions 2500 (thousand VND). Computed: (2500 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 2600000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 14th year",
+      "versions": [
+        {
+          "amount": 3800000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 14th year to 16th year, applicable to inventions or 3300 (thousand VND). Computed: (3300 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 3800000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_14",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 14th year",
+      "versions": [
+        {
+          "amount": 3400000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 14th year to 16th year, applicable to inventions or 3300 (thousand VND). Computed: (3300 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 3400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 15th year",
+      "versions": [
+        {
+          "amount": 3800000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 14th year to 16th year, applicable to inventions or 3300 (thousand VND). Computed: (3300 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 3800000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_15",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 15th year",
+      "versions": [
+        {
+          "amount": 3400000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 14th year to 16th year, applicable to inventions or 3300 (thousand VND). Computed: (3300 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 3400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 16th year",
+      "versions": [
+        {
+          "amount": 3800000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 14th year to 16th year, applicable to inventions or 3300 (thousand VND). Computed: (3300 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 3800000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_16",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 16th year",
+      "versions": [
+        {
+          "amount": 3400000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 14th year to 16th year, applicable to inventions or 3300 (thousand VND). Computed: (3300 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 3400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 17th year",
+      "versions": [
+        {
+          "amount": 4700000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 4700000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_17",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 17th year",
+      "versions": [
+        {
+          "amount": 4300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 4300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 18th year",
+      "versions": [
+        {
+          "amount": 4700000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 4700000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_18",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 18th year",
+      "versions": [
+        {
+          "amount": 4300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 4300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 19th year",
+      "versions": [
+        {
+          "amount": 4700000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 4700000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_19",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 19th year",
+      "versions": [
+        {
+          "amount": 4300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 4300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, for the 1st independent claim, 20th year",
+      "versions": [
+        {
+          "amount": 4700000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100 + 160 + 120 + 120) x 1,000 VND: use of the protection certificate, maintenance of validity (A.3.1), assessment (B.1.6), declaration (B.4.1) and registration (B.4.2) of information",
+          "page_updated": "2017-01-01",
+          "amount": 4700000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_20",
+      "stage": "renewal",
+      "name": "Annual fee, for each independent claim from the 2nd one, 20th year",
+      "versions": [
+        {
+          "amount": 4300000,
+          "currency": "VND",
+          "valid_from": "2017-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/text/446473",
+          "part": "Circular No. 263/2016/TT-BTC of 14 November 2016 (in force from 1 January 2017), Schedule, 5.1: - 17th year to 20th year, applicable to inventions or utility solutions 4200 (thousand VND). Computed: (4200 + 100) x 1,000 VND: use of the protection certificate and maintenance of validity (A.3.1), each per independent claim",
+          "page_updated": "2017-01-01",
+          "amount": 4300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex VN.I, in the version valid from 28 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: fees per drawing (60,000 VND each over one, for publication and for grant) and per additional object, as the calculator counts drawing sheets, not drawings or objects.",
+    "Annual fees are the full rates of Circular No. 263/2016/TT-BTC. The Guide prints the same amounts less 50,000 VND per independent claim, a temporary reduction for 2021; temporary reductions of this kind have been renewed since and are not applied.",
+    "Grant assumed 38 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 37.1 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

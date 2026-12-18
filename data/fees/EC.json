@@ -1,0 +1,710 @@
+{
+  "office": "EC",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EC), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-05-28"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-05-28"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 495.33,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Filing fee: 495.33 USD",
+          "page_updated": "2026-05-28",
+          "amount": 495.33
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 495.33,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Filing fee: 495.33 USD",
+          "page_updated": "2026-05-28",
+          "amount": 495.33
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Additional fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 55.07,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Additional fee for each claim in excess of 10 55.07 USD",
+          "page_updated": "2026-05-28",
+          "amount": 55.07
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Additional fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 55.07,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Additional fee for each claim in excess of 10 55.07 USD",
+          "page_updated": "2026-05-28",
+          "amount": 55.07
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 596.49,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Examination fee (additional 10% for each page in excess of 20) 596.49 USD",
+          "page_updated": "2026-05-28",
+          "amount": 596.49
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Maintenance fee, 1st year",
+      "versions": [
+        {
+          "amount": 125,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 1st year 125 USD",
+          "page_updated": "2026-05-28",
+          "amount": 125
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Maintenance fee, 2nd year",
+      "versions": [
+        {
+          "amount": 145,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 2nd year 145 USD",
+          "page_updated": "2026-05-28",
+          "amount": 145
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Maintenance fee, 3rd year",
+      "versions": [
+        {
+          "amount": 158.2,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 3rd year 158.20 USD",
+          "page_updated": "2026-05-28",
+          "amount": 158.2
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Maintenance fee, 4th year",
+      "versions": [
+        {
+          "amount": 195.11,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 4th year 195.11 USD",
+          "page_updated": "2026-05-28",
+          "amount": 195.11
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Maintenance fee, 5th year",
+      "versions": [
+        {
+          "amount": 226.33,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 5th year 226.33 USD",
+          "page_updated": "2026-05-28",
+          "amount": 226.33
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Maintenance fee, 6th year",
+      "versions": [
+        {
+          "amount": 262.54,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 6th year 262.54 USD",
+          "page_updated": "2026-05-28",
+          "amount": 262.54
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Maintenance fee, 7th year",
+      "versions": [
+        {
+          "amount": 304.55,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 7th year 304.55 USD",
+          "page_updated": "2026-05-28",
+          "amount": 304.55
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Maintenance fee, 8th year",
+      "versions": [
+        {
+          "amount": 353.28,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 8th year 353.28 USD",
+          "page_updated": "2026-05-28",
+          "amount": 353.28
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Maintenance fee, 9th year",
+      "versions": [
+        {
+          "amount": 409.8,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 9th year 409.80 USD",
+          "page_updated": "2026-05-28",
+          "amount": 409.8
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Maintenance fee, 10th year",
+      "versions": [
+        {
+          "amount": 475.37,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 10th year 475.37 USD",
+          "page_updated": "2026-05-28",
+          "amount": 475.37
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Maintenance fee, 11th year",
+      "versions": [
+        {
+          "amount": 551.43,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 11th year 551.43 USD",
+          "page_updated": "2026-05-28",
+          "amount": 551.43
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Maintenance fee, 12th year",
+      "versions": [
+        {
+          "amount": 639.66,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 12th year 639.66 USD",
+          "page_updated": "2026-05-28",
+          "amount": 639.66
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Maintenance fee, 13th year",
+      "versions": [
+        {
+          "amount": 742,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 13th year 742 USD",
+          "page_updated": "2026-05-28",
+          "amount": 742
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Maintenance fee, 14th year",
+      "versions": [
+        {
+          "amount": 860.72,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 14th year 860.72 USD",
+          "page_updated": "2026-05-28",
+          "amount": 860.72
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Maintenance fee, 15th year",
+      "versions": [
+        {
+          "amount": 998.44,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 15th year 998.44 USD",
+          "page_updated": "2026-05-28",
+          "amount": 998.44
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Maintenance fee, 16th year",
+      "versions": [
+        {
+          "amount": 1158.19,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 16th year 1,158.19 USD",
+          "page_updated": "2026-05-28",
+          "amount": 1158.19
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Maintenance fee, 17th year",
+      "versions": [
+        {
+          "amount": 1343.5,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 17th year 1,343.50 USD",
+          "page_updated": "2026-05-28",
+          "amount": 1343.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Maintenance fee, 18th year",
+      "versions": [
+        {
+          "amount": 1558.46,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 18th year 1,558.46 USD",
+          "page_updated": "2026-05-28",
+          "amount": 1558.46
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Maintenance fee, 19th year",
+      "versions": [
+        {
+          "amount": 1807.81,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 19th year 1,807.81 USD",
+          "page_updated": "2026-05-28",
+          "amount": 1807.81
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Maintenance fee, 20th year",
+      "versions": [
+        {
+          "amount": 2097.06,
+          "currency": "USD",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees: Maintenance fees: for the 20th year 2,097.06 USD",
+          "page_updated": "2026-05-28",
+          "amount": 2097.06
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex EC.I, in the version valid from 28 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: a separate amount for long applications: the examination fee rises by 10% for each page over 20, which is not added here.",
+    "The Guide does not say when maintenance fees fall due; each is taken as due at the start of its year, counted from the filing date, and the years before entry at entry.",
+    "Not applied: up to 90% off for small enterprises, universities and some other applicants.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

@@ -1,0 +1,659 @@
+{
+  "office": "CZ",
+  "rounding": {
+    "CZK": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Czechia: amounts in CZK; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Fee for publication of the translation",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Czechia, item 5: CZK 2 000 (Art. 35c(2) PA",
+          "page_updated": "2026-01-31",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 2nd year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 2nd year 1 000",
+          "page_updated": "2026-01-31",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 3rd year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 3rd year 1 000",
+          "page_updated": "2026-01-31",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 4th year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 4th year 1 000",
+          "page_updated": "2026-01-31",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 5th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 5th year 2 000",
+          "page_updated": "2026-01-31",
+          "amount": 2000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 6th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 6th year 2 000",
+          "page_updated": "2026-01-31",
+          "amount": 2000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 7th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 7th year 2 000",
+          "page_updated": "2026-01-31",
+          "amount": 2000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 8th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 8th year 2 000",
+          "page_updated": "2026-01-31",
+          "amount": 2000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 9th year",
+      "versions": [
+        {
+          "amount": 3000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 9th year 3 000",
+          "page_updated": "2026-01-31",
+          "amount": 3000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 10th year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 10th year 4 000",
+          "page_updated": "2026-01-31",
+          "amount": 4000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 11th year",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 11th year 6 000",
+          "page_updated": "2026-01-31",
+          "amount": 6000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 12th year",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 12th year 8 000",
+          "page_updated": "2026-01-31",
+          "amount": 8000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 13th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 13th year 10 000",
+          "page_updated": "2026-01-31",
+          "amount": 10000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 14th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 14th year 12 000",
+          "page_updated": "2026-01-31",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 15th year",
+      "versions": [
+        {
+          "amount": 14000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 15th year 14 000",
+          "page_updated": "2026-01-31",
+          "amount": 14000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 16th year",
+      "versions": [
+        {
+          "amount": 16000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 16th year 16 000",
+          "page_updated": "2026-01-31",
+          "amount": 16000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 17th year",
+      "versions": [
+        {
+          "amount": 18000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 17th year 18 000",
+          "page_updated": "2026-01-31",
+          "amount": 18000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 18th year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 18th year 20 000",
+          "page_updated": "2026-01-31",
+          "amount": 20000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 19th year",
+      "versions": [
+        {
+          "amount": 22000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 19th year 22 000",
+          "page_updated": "2026-01-31",
+          "amount": 22000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Czechia, 20th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "CZK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 20th year 24 000",
+          "page_updated": "2026-01-31",
+          "amount": 24000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Czechia; dates follow the European patent.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (2 years compared).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

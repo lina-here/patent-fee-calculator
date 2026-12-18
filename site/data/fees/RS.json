@@ -1,0 +1,603 @@
+{
+  "office": "RS",
+  "rounding": {
+    "RSD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Serbia: amounts in RSD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 3rd year",
+      "versions": [
+        {
+          "amount": 14470,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 3rd year 14 470",
+          "page_updated": "2026-01-31",
+          "amount": 14470
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 4th year",
+      "versions": [
+        {
+          "amount": 17570,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 4th year 17 570",
+          "page_updated": "2026-01-31",
+          "amount": 17570
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 5th year",
+      "versions": [
+        {
+          "amount": 20710,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 5th year 20 710",
+          "page_updated": "2026-01-31",
+          "amount": 20710
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 6th year",
+      "versions": [
+        {
+          "amount": 24800,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 6th year 24 800",
+          "page_updated": "2026-01-31",
+          "amount": 24800
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 7th year",
+      "versions": [
+        {
+          "amount": 28910,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 7th year 28 910",
+          "page_updated": "2026-01-31",
+          "amount": 28910
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 8th year",
+      "versions": [
+        {
+          "amount": 33070,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 8th year 33 070",
+          "page_updated": "2026-01-31",
+          "amount": 33070
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 9th year",
+      "versions": [
+        {
+          "amount": 37220,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 9th year 37 220",
+          "page_updated": "2026-01-31",
+          "amount": 37220
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 10th year",
+      "versions": [
+        {
+          "amount": 41370,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 10th year 41 370",
+          "page_updated": "2026-01-31",
+          "amount": 41370
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 11th year",
+      "versions": [
+        {
+          "amount": 49680,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 11th year 49 680",
+          "page_updated": "2026-01-31",
+          "amount": 49680
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 12th year",
+      "versions": [
+        {
+          "amount": 57950,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 12th year 57 950",
+          "page_updated": "2026-01-31",
+          "amount": 57950
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 13th year",
+      "versions": [
+        {
+          "amount": 66240,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 13th year 66 240",
+          "page_updated": "2026-01-31",
+          "amount": 66240
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 14th year",
+      "versions": [
+        {
+          "amount": 74480,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 14th year 74 480",
+          "page_updated": "2026-01-31",
+          "amount": 74480
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 15th year",
+      "versions": [
+        {
+          "amount": 82750,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 15th year 82 750",
+          "page_updated": "2026-01-31",
+          "amount": 82750
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 16th year",
+      "versions": [
+        {
+          "amount": 91050,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 16th year 91 050",
+          "page_updated": "2026-01-31",
+          "amount": 91050
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 17th year",
+      "versions": [
+        {
+          "amount": 99320,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 17th year 99 320",
+          "page_updated": "2026-01-31",
+          "amount": 99320
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 18th year",
+      "versions": [
+        {
+          "amount": 107600,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 18th year 107 600",
+          "page_updated": "2026-01-31",
+          "amount": 107600
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 19th year",
+      "versions": [
+        {
+          "amount": 115860,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 19th year 115 860",
+          "page_updated": "2026-01-31",
+          "amount": 115860
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Serbia, 20th year",
+      "versions": [
+        {
+          "amount": 124120,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 20th year 124 120",
+          "page_updated": "2026-01-31",
+          "amount": 124120
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Serbia; dates follow the European patent.",
+    "Not listed on the EPO page, so not in the total: the fee for publishing the translation (the EPO page says one is payable but gives no amount).",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

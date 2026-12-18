@@ -1,0 +1,822 @@
+{
+  "office": "BG",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Bulgaria: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_mention",
+      "stage": "validation",
+      "name": "Publication of the mention of the translation",
+      "versions": [
+        {
+          "amount": 23.01,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 23,01 effective from 01.01.2026",
+          "page_updated": "2026-01-31",
+          "amount": 23.01
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Fee for publishing the translation",
+      "versions": [
+        {
+          "amount": 40.9,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 40,90 effective from 01.01.2026",
+          "page_updated": "2026-01-31",
+          "amount": 40.9
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "validation_pages",
+      "stage": "validation",
+      "name": "Fee for publishing the translation, for each page in excess of 10",
+      "versions": [
+        {
+          "amount": 5.11,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 5,11 effective from 01.01.2026",
+          "page_updated": "2026-01-31",
+          "amount": 5.11
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 2nd year",
+      "versions": [
+        {
+          "amount": 20.45,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 2nd year 20,45",
+          "page_updated": "2026-01-31",
+          "amount": 20.45
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 3rd year",
+      "versions": [
+        {
+          "amount": 20.45,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 3rd year 20,45",
+          "page_updated": "2026-01-31",
+          "amount": 20.45
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 4th year",
+      "versions": [
+        {
+          "amount": 20.45,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 20,45",
+          "page_updated": "2026-01-31",
+          "amount": 20.45
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 5th year",
+      "versions": [
+        {
+          "amount": 71.58,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 5th year 71,58",
+          "page_updated": "2026-01-31",
+          "amount": 71.58
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 6th year",
+      "versions": [
+        {
+          "amount": 92.03,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03",
+          "page_updated": "2026-01-31",
+          "amount": 92.03
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 7th year",
+      "versions": [
+        {
+          "amount": 112.48,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48",
+          "page_updated": "2026-01-31",
+          "amount": 112.48
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 8th year",
+      "versions": [
+        {
+          "amount": 138.05,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05",
+          "page_updated": "2026-01-31",
+          "amount": 138.05
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 9th year",
+      "versions": [
+        {
+          "amount": 194.29,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29",
+          "page_updated": "2026-01-31",
+          "amount": 194.29
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 10th year",
+      "versions": [
+        {
+          "amount": 255.65,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65",
+          "page_updated": "2026-01-31",
+          "amount": 255.65
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 11th year",
+      "versions": [
+        {
+          "amount": 306.78,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 11th year 306,78",
+          "page_updated": "2026-01-31",
+          "amount": 306.78
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 12th year",
+      "versions": [
+        {
+          "amount": 357.9,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 12th year 357,90",
+          "page_updated": "2026-01-31",
+          "amount": 357.9
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 13th year",
+      "versions": [
+        {
+          "amount": 409.03,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 13th year 409,03",
+          "page_updated": "2026-01-31",
+          "amount": 409.03
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 14th year",
+      "versions": [
+        {
+          "amount": 460.16,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 14th year 460,16",
+          "page_updated": "2026-01-31",
+          "amount": 460.16
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 15th year",
+      "versions": [
+        {
+          "amount": 511.29,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 15th year 511,29",
+          "page_updated": "2026-01-31",
+          "amount": 511.29
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 16th year",
+      "versions": [
+        {
+          "amount": 562.42,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 16th year 562,42",
+          "page_updated": "2026-01-31",
+          "amount": 562.42
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 17th year",
+      "versions": [
+        {
+          "amount": 613.55,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 17th year 613,55",
+          "page_updated": "2026-01-31",
+          "amount": 613.55
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 18th year",
+      "versions": [
+        {
+          "amount": 664.68,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 18th year 664,68",
+          "page_updated": "2026-01-31",
+          "amount": 664.68
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 19th year",
+      "versions": [
+        {
+          "amount": 766.94,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 19th year 766,94",
+          "page_updated": "2026-01-31",
+          "amount": 766.94
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Bulgaria, 20th year",
+      "versions": [
+        {
+          "amount": 869.2,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 20th year 869,20",
+          "page_updated": "2026-01-31",
+          "amount": 869.2
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Bulgaria; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
+    "The renewal table's column is still headed BGN, but its amounts are the euro amounts in force from 1 January 2026.",
+    "Pages of the translation are taken as the pages of the application.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (17 years compared).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

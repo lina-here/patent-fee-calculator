@@ -1,0 +1,1570 @@
+{
+  "office": "DZ",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 12,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (DZ), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-01-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/dz.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 12.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "DZD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I: amounts in DZD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee and 1st annual fee",
+      "versions": [
+        {
+          "amount": 15000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Filing fee and 1st annual fee: — Company 15,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,500 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 15000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee and 1st annual fee",
+      "versions": [
+        {
+          "amount": 15000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Filing fee and 1st annual fee: — Company 15,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,500 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 15000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee",
+      "stage": "entry",
+      "name": "Fee for priority claims",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Fee for priority claims: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 2,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee",
+      "stage": "filing",
+      "name": "Fee for priority claims",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Fee for priority claims: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 2,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_pages",
+      "stage": "grant",
+      "name": "Publication fee for each 5 pages in addition to the 10 first pages",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 10,
+        "block": 5
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee for each 5 pages in addition to the 10 first pages: — Company 5,000 DZD — University, research centers 2,000 DZD — Start-ups and natural persons 1,200 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "nat_filing_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6500,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Filing fee and 1st annual fee: — Company 15,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,500 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 6500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6500,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Filing fee and 1st annual fee: — Company 15,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,500 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 6500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_priority_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 2000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Fee for priority claims: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 2,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "priority_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 2000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Fee for priority claims: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 2,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "publication_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 3000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_pages_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "publication_pages"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1200,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee for each 5 pages in addition to the 10 first pages: — Company 5,000 DZD — University, research centers 2,000 DZD — Start-ups and natural persons 1,200 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_2"
+      ],
+      "amount_versions": [
+        {
+          "amount": 3000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_3"
+      ],
+      "amount_versions": [
+        {
+          "amount": 3000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_4"
+      ],
+      "amount_versions": [
+        {
+          "amount": 3000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_5"
+      ],
+      "amount_versions": [
+        {
+          "amount": 3000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000",
+          "page_updated": "2026-01-01",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_6"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_7"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_8"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_9"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_10"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_11"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_12"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_13"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_14"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_15"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000",
+          "page_updated": "2026-01-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_16"
+      ],
+      "amount_versions": [
+        {
+          "amount": 16000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 16000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_17"
+      ],
+      "amount_versions": [
+        {
+          "amount": 16000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 16000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_18"
+      ],
+      "amount_versions": [
+        {
+          "amount": 16000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 16000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_19"
+      ],
+      "amount_versions": [
+        {
+          "amount": 16000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 16000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_20"
+      ],
+      "amount_versions": [
+        {
+          "amount": 16000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000",
+          "page_updated": "2026-01-01",
+          "amount": 16000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex DZ.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: a total for drawings: 5,000 DZD for each small-format drawing over three is listed, but the calculator counts drawing sheets, not drawings.",
+    "Amounts without the 19% VAT that the Guide says must be added.",
+    "Not applied: the lower amounts for universities, research centres and start-ups.",
+    "Grant assumed 12 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 12.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

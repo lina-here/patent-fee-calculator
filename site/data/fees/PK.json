@@ -1,0 +1,563 @@
+{
+  "office": "PK",
+  "timing": {
+    "grant_after_months": 36,
+    "sources": [
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/pk.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 36.0. Start event not stated; taken from filing, rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "PKR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: amounts in PKR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-12-18"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Convention application for patent",
+      "versions": [
+        {
+          "amount": 6750,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-2, Convention application for patent 6750",
+          "page_updated": "2026-12-18",
+          "amount": 6750
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "pages_fee",
+      "stage": "filing",
+      "name": "For each additional page of specification beyond 40 pages",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 40
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-2, For each additional page of specification beyond 40 pages 90",
+          "page_updated": "2026-12-18",
+          "amount": 90
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "For each additional claim beyond 20 claims",
+      "versions": [
+        {
+          "amount": 225,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-2, For each additional claim beyond 20 claim 225",
+          "page_updated": "2026-12-18",
+          "amount": 225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sealing_fee",
+      "stage": "grant",
+      "name": "Request for sealing",
+      "versions": [
+        {
+          "amount": 6750,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-10, Request for sealing 6750",
+          "page_updated": "2026-12-18",
+          "amount": 6750
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 5th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 5th year 12000",
+          "page_updated": "2026-12-18",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 6th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 6th year 12000",
+          "page_updated": "2026-12-18",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 7th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 7th year 12000",
+          "page_updated": "2026-12-18",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 8th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 8th year 12000",
+          "page_updated": "2026-12-18",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 9th year",
+      "versions": [
+        {
+          "amount": 18000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 9th year 18000",
+          "page_updated": "2026-12-18",
+          "amount": 18000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 10th year",
+      "versions": [
+        {
+          "amount": 18000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 10th year 18000",
+          "page_updated": "2026-12-18",
+          "amount": 18000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 11th year",
+      "versions": [
+        {
+          "amount": 18000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 11th year 18000",
+          "page_updated": "2026-12-18",
+          "amount": 18000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 12th year",
+      "versions": [
+        {
+          "amount": 18000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 12th year 18000",
+          "page_updated": "2026-12-18",
+          "amount": 18000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 13th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 13th year 24000",
+          "page_updated": "2026-12-18",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 14th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 14th year 24000",
+          "page_updated": "2026-12-18",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 15th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 15th year 24000",
+          "page_updated": "2026-12-18",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 16th year",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 16th year 24000",
+          "page_updated": "2026-12-18",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 17th year",
+      "versions": [
+        {
+          "amount": 32000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 17th year 32000",
+          "page_updated": "2026-12-18",
+          "amount": 32000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 18th year",
+      "versions": [
+        {
+          "amount": 32000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 18th year 32000",
+          "page_updated": "2026-12-18",
+          "amount": 32000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 19th year",
+      "versions": [
+        {
+          "amount": 32000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 19th year 32000",
+          "page_updated": "2026-12-18",
+          "amount": 32000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Application for renewal of a patent, 20th year",
+      "versions": [
+        {
+          "amount": 32000,
+          "currency": "PKR",
+          "valid_from": "2019-03-09"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://ipo.gov.pk/patent",
+          "part": "Patents, Fee & Forms: P-12, Application for renewal of a patent, before expiration of every current year in respect of next year: 20th year 32000",
+          "page_updated": "2026-12-18",
+          "amount": 32000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Direct filing only: Pakistan is not a member of the PCT (WIPO list, seen on 18 December 2026).",
+    "Amounts: the First Schedule to the Patent Rules as revised from 9 March 2019, shown on the Office's page on 18 December 2026. The same filing fee applies with or without a priority claim.",
+    "Grant assumed 36 months after filing: the Office's average grant delay of 36.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "The schedule lists no separate examination fee.",
+    "Renewal years are counted from filing.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "office": "CL",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (CL), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-08-19"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "CLP": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I: amounts in CLP; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-08-19"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee for the first 80 sheets",
+      "versions": [
+        {
+          "amount": 72802,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Filing fee for the first 80 sheets Equivalent in CLP of 1 UTM",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 1 x 72,802",
+          "page_updated": "2026-12-01",
+          "amount": 72802
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_fee",
+      "stage": "entry",
+      "name": "Supplemental fee for each additional 20 sheets that exceeds the first 80 sheets",
+      "versions": [
+        {
+          "amount": 72802,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 80,
+        "block": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Supplemental fee for each additional 20 sheets that exceeds the first 80 sheets Equivalent in CLP of 1 UTM",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 1 x 72,802",
+          "page_updated": "2026-12-01",
+          "amount": 72802
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee for the first 80 sheets",
+      "versions": [
+        {
+          "amount": 72802,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Filing fee for the first 80 sheets Equivalent in CLP of 1 UTM",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 1 x 72,802",
+          "page_updated": "2026-12-01",
+          "amount": 72802
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_fee",
+      "stage": "filing",
+      "name": "Supplemental fee for each additional 20 sheets that exceeds the first 80 sheets",
+      "versions": [
+        {
+          "amount": 72802,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 80,
+        "block": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Supplemental fee for each additional 20 sheets that exceeds the first 80 sheets Equivalent in CLP of 1 UTM",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 1 x 72,802",
+          "page_updated": "2026-12-01",
+          "amount": 72802
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee (estimated cost)",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "CLP",
+          "valid_from": "2026-08-19"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Diario Oficial ” 12,000 CLP",
+          "page_updated": "2026-08-19",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 873624,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Examination fee Equivalent in CLP of 1 UTA",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 1 UTA = 873,624",
+          "page_updated": "2026-12-01",
+          "amount": 873624
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_1_10",
+      "stage": "renewal",
+      "name": "Maintenance fee for the 1st to the 10th years",
+      "versions": [
+        {
+          "amount": 218406,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: — for the 1st to the 10th years Equivalent in CLP of 3 UTM",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 3 x 72,802",
+          "page_updated": "2026-12-01",
+          "amount": 218406
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_11_20",
+      "stage": "renewal",
+      "name": "Maintenance fee for the 11th to the 20th years",
+      "versions": [
+        {
+          "amount": 291208,
+          "currency": "CLP",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 120
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: — for the 11th to the 20th years Equivalent in CLP of 4 UTM",
+          "page_updated": "2026-08-19"
+        },
+        {
+          "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+          "part": "Servicio de Impuestos Internos, UTM and UTA 2026: Diciembre, UTM 72.802, UTA 873.624. Computed: 4 x 72,802",
+          "page_updated": "2026-12-01",
+          "amount": 291208
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex CL.I, in the version valid from 19 August 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Chilean fees are set in monthly (UTM) or yearly (UTA) tax units, whose value in pesos changes every month. Amounts use December 2026: 1 UTM = 72,802 CLP, 1 UTA = 873,624 CLP.",
+    "Maintenance is budgeted as the two ten-year payments; yearly payments of 0.4 UTM are possible instead.",
+    "Not applied: half the examination fee where the Chilean Office was the international authority and all claims meet Article 118.",
+    "Examination is taken as requested at entry or filing; the request is due within 60 days after the opposition period ends.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

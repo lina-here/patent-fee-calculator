@@ -1,0 +1,691 @@
+{
+  "office": "PL",
+  "rounding": {
+    "PLN": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Poland: amounts in PLN; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Fee for publication of the translation",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Poland, item 5: PLN 90",
+          "page_updated": "2026-01-31",
+          "amount": 90
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "validation_pages",
+      "stage": "validation",
+      "name": "Fee for each page of the translation in excess of 10",
+      "versions": [
+        {
+          "amount": 10,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 10
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Poland, item 5: more than 10 pages long, the fee for each subsequent page of the translation is PLN 10",
+          "page_updated": "2026-01-31",
+          "amount": 10
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 2nd year",
+      "versions": [
+        {
+          "amount": 160,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 2nd year 160",
+          "page_updated": "2026-01-31",
+          "amount": 160
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 3rd year",
+      "versions": [
+        {
+          "amount": 160,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 3rd year 160",
+          "page_updated": "2026-01-31",
+          "amount": 160
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 4th year",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 4th year 250",
+          "page_updated": "2026-01-31",
+          "amount": 250
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 5th year",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 5th year 300",
+          "page_updated": "2026-01-31",
+          "amount": 300
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 6th year",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 6th year 350",
+          "page_updated": "2026-01-31",
+          "amount": 350
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 7th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 7th year 400",
+          "page_updated": "2026-01-31",
+          "amount": 400
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 8th year",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 8th year 450",
+          "page_updated": "2026-01-31",
+          "amount": 450
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 9th year",
+      "versions": [
+        {
+          "amount": 550,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 9th year 550",
+          "page_updated": "2026-01-31",
+          "amount": 550
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 10th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 10th year 650",
+          "page_updated": "2026-01-31",
+          "amount": 650
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 11th year",
+      "versions": [
+        {
+          "amount": 750,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 11th year 750",
+          "page_updated": "2026-01-31",
+          "amount": 750
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 12th year",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 12th year 800",
+          "page_updated": "2026-01-31",
+          "amount": 800
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 13th year",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 13th year 900",
+          "page_updated": "2026-01-31",
+          "amount": 900
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 14th year",
+      "versions": [
+        {
+          "amount": 950,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 14th year 950",
+          "page_updated": "2026-01-31",
+          "amount": 950
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 15th year",
+      "versions": [
+        {
+          "amount": 1050,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 15th year 1 050",
+          "page_updated": "2026-01-31",
+          "amount": 1050
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 16th year",
+      "versions": [
+        {
+          "amount": 1150,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 16th year 1 150",
+          "page_updated": "2026-01-31",
+          "amount": 1150
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 17th year",
+      "versions": [
+        {
+          "amount": 1250,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 17th year 1 250",
+          "page_updated": "2026-01-31",
+          "amount": 1250
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 18th year",
+      "versions": [
+        {
+          "amount": 1350,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 18th year 1 350",
+          "page_updated": "2026-01-31",
+          "amount": 1350
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 19th year",
+      "versions": [
+        {
+          "amount": 1450,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 19th year 1 450",
+          "page_updated": "2026-01-31",
+          "amount": 1450
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Poland, 20th year",
+      "versions": [
+        {
+          "amount": 1550,
+          "currency": "PLN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Poland: 20th year 1 550",
+          "page_updated": "2026-01-31",
+          "amount": 1550
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Poland; dates follow the European patent.",
+    "The first renewal fee after grant may be charged in proportion where it covers part of a protection year (EPAL Art. 8(3)); the full fee is budgeted.",
+    "The publication fee is due three months after the Office's invitation; it is taken as due with the translation.",
+    "Pages of the translation are taken as the pages of the application.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (17 years compared).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

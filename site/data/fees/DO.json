@@ -1,0 +1,827 @@
+{
+  "office": "DO",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (DO), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-02-05"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "DOP": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I: amounts in DOP; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-02-05"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee, up to 30 sheets",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: — up to 30 sheets 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee, up to 30 sheets",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: — up to 30 sheets 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_fee",
+      "stage": "entry",
+      "name": "Filing fee, for each additional sheet",
+      "versions": [
+        {
+          "amount": 75,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: — for each additional sheet 75 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 75
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_fee",
+      "stage": "filing",
+      "name": "Filing fee, for each additional sheet",
+      "versions": [
+        {
+          "amount": 75,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: — for each additional sheet 75 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 75
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee",
+      "stage": "entry",
+      "name": "Fee for priority claims per priority",
+      "versions": [
+        {
+          "amount": 2645,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Fee for priority claims per priority 2,645 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 2645
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee",
+      "stage": "filing",
+      "name": "Fee for priority claims per priority",
+      "versions": [
+        {
+          "amount": 2645,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Fee for priority claims per priority 2,645 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 2645
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 3965,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Publication fee 3,965 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 3965
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 15870,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Examination fee 15,870 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 15870
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for publication of grant of patent",
+      "versions": [
+        {
+          "amount": 5290,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Fee for publication of grant of patent 5,290 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 5290
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "registration_pages",
+      "stage": "grant",
+      "name": "Registration fee for a patent application exceeding 30 pages, for each additional page",
+      "versions": [
+        {
+          "amount": 75,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 30
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: — for each additional page 75 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 75
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 6610,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 2nd to the 4th years per year 6,610 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 6610
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 6610,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 2nd to the 4th years per year 6,610 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 6610
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 6610,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 2nd to the 4th years per year 6,610 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 6610
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 10580,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 5th to the 9th years per year 10,580 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 10580
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 10580,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 5th to the 9th years per year 10,580 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 10580
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 10580,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 5th to the 9th years per year 10,580 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 10580
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 10580,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 5th to the 9th years per year 10,580 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 10580
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 10580,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 5th to the 9th years per year 10,580 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 10580
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 10th to the 15th years per year 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 10th to the 15th years per year 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 10th to the 15th years per year 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 10th to the 15th years per year 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 10th to the 15th years per year 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 13225,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: for the 10th to the 15th years per year 13,225 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 13225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 15870,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: — for the 16th or more years per year 15,870 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 15870
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 15870,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: — for the 16th or more years per year 15,870 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 15870
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 15870,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: — for the 16th or more years per year 15,870 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 15870
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 15870,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: — for the 16th or more years per year 15,870 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 15870
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 15870,
+          "currency": "DOP",
+          "valid_from": "2026-02-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DO), Annex DO.I, Fees: Annual fees: — for the 16th or more years per year 15,870 DOP",
+          "page_updated": "2026-02-05",
+          "amount": 15870
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex DO.I, in the version valid from 5 February 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not applied: up to 90% off where the applicant is the inventor and declares a lack of means.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

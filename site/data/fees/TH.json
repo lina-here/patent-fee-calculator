@@ -1,0 +1,594 @@
+{
+  "office": "TH",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 39,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (TH), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2024-08-15"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/th.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 38.1. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "THB": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I: amounts in THB; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2024-08-15"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Filing fee 500 THB",
+          "page_updated": "2024-08-15",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Filing fee 500 THB",
+          "page_updated": "2024-08-15",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Publication fee 250 THB",
+          "page_updated": "2024-08-15",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Request for examination fee",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Request for examination fee 250 THB",
+          "page_updated": "2024-08-15",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "registration_fee",
+      "stage": "grant",
+      "name": "Registration fee",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Registration fee 500 THB",
+          "page_updated": "2024-08-15",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 5th year 1,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 6th year 1,200 THB",
+          "page_updated": "2024-08-15",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 7th year 1,600 THB",
+          "page_updated": "2024-08-15",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 2200,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 8th year 2,200 THB",
+          "page_updated": "2024-08-15",
+          "amount": 2200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 3000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 9th year 3,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 10th year 4,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 4000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 5200,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 11th year 5,200 THB",
+          "page_updated": "2024-08-15",
+          "amount": 5200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 6600,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 12th year 6,600 THB",
+          "page_updated": "2024-08-15",
+          "amount": 6600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 8200,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 13th year 8,200 THB",
+          "page_updated": "2024-08-15",
+          "amount": 8200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 14th year 10,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 15th year 12,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 14200,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 16th year 14,200 THB",
+          "page_updated": "2024-08-15",
+          "amount": 14200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 16600,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 17th year 16,600 THB",
+          "page_updated": "2024-08-15",
+          "amount": 16600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 19200,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 18th year 19,200 THB",
+          "page_updated": "2024-08-15",
+          "amount": 19200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 22000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 19th year 22,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 22000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Annual fees: for the 20th year 25,000 THB",
+          "page_updated": "2024-08-15",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex TH.I, in the version valid from 15 August 2024. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Annual fees: the Guide says they run from the fifth year 'following the date of grant', but its table ends at the 20th year, the end of a term counted from filing. The years are therefore counted from the filing date, and years begun before grant fall due at grant.",
+    "Examination may be requested up to five years after publication; the request is budgeted at entry.",
+    "Grant assumed 39 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 38.1 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

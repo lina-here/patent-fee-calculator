@@ -1,0 +1,1005 @@
+{
+  "office": "PE",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 39,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (PE), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/pe.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 38.8. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "PEN": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I: amounts in PEN; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Filing fee 720 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 720
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Filing fee 720 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 720
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Additional fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 23.43,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Additional fee for each claim in excess of 10 23.43 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 23.43
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Additional fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 23.43,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Additional fee for each claim in excess of 10 23.43 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 23.43
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee",
+      "stage": "entry",
+      "name": "Priority claim fee per priority",
+      "versions": [
+        {
+          "amount": 134.49,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Priority claim fee per priority 134.49 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 134.49
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee",
+      "stage": "filing",
+      "name": "Priority claim fee per priority",
+      "versions": [
+        {
+          "amount": 134.49,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Priority claim fee per priority 134.49 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 134.49
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for requesting examination",
+      "versions": [
+        {
+          "amount": 549.13,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Fee for requesting examination 549.13 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 549.13
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_2",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 2",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_2",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 2",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_3",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 3",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_3",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 3",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_4",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 4",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_4",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 4",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_5",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 5",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_5",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 5",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_6",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 6",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_6",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 6",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_7",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 7",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_7",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 7",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_8",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 8",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_8",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 8",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_9",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 9",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_9",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 9",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_pending_10",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year to grant, year 10",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "before_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 1st year to grant 140 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_10",
+      "stage": "renewal",
+      "name": "Annual fee, after grant up to 10th year, year 10",
+      "versions": [
+        {
+          "amount": 274.93,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — after grant up to 10th year per year 274.93 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 274.93
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 11",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_12",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 12",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_13",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 13",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_14",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 14",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_15",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 15",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_16",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 16",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_17",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 17",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_18",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 18",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_19",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 19",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annual_20",
+      "stage": "renewal",
+      "name": "Annual fee, 11th to 20th years, year 20",
+      "versions": [
+        {
+          "amount": 405.95,
+          "currency": "PEN",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PE), Annex PE.I, Fees: Annual fees: — for the 11th to 20th years per year 405.95 PEN",
+          "page_updated": "2026-01-01",
+          "amount": 405.95
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex PE.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "The annual fee for the first year is not charged separately here: annual fees are due on each anniversary of the international filing date (Guide, PE.05), so the first falls on the first anniversary.",
+    "Grant assumed 39 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 38.8 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

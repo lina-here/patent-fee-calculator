@@ -1,0 +1,589 @@
+{
+  "office": "BZ",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (BZ), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "BZD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I: amounts in BZD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee (including 1st annual fee)",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Filing fee (including 1st annual fee) 450 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee (including 1st annual fee)",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Filing fee (including 1st annual fee) 450 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant",
+      "versions": [
+        {
+          "amount": 550,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Fee for grant 550 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 550
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd anniversary of filing",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 2nd anniversary of filing 200 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd anniversary of filing",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 3rd anniversary of filing 300 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th anniversary of filing",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 4th anniversary of filing 400 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th anniversary of filing",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 5th anniversary of filing 500 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th anniversary of filing",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 6th anniversary of filing 600 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th anniversary of filing",
+      "versions": [
+        {
+          "amount": 700,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 7th anniversary of filing 700 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 700
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th anniversary of filing",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 8th anniversary of filing 800 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th anniversary of filing",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 9th anniversary of filing 900 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 900
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 10th anniversary of filing 1,000 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1100,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 11th anniversary of filing 1,100 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 12th anniversary of filing 1,200 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1300,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 13th anniversary of filing 1,300 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1400,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 14th anniversary of filing 1,400 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1500,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 15th anniversary of filing 1,500 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 16th anniversary of filing 1,600 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1700,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 17th anniversary of filing 1,700 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1700
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1800,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 18th anniversary of filing 1,800 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th anniversary of filing",
+      "versions": [
+        {
+          "amount": 1900,
+          "currency": "BZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BZ), Annex BZ.I, Fees: Annual fees: before the 19th anniversary of filing 1,900 BZD",
+          "page_updated": "2026-01-01",
+          "amount": 1900
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex BZ.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

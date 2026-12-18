@@ -1,0 +1,693 @@
+{
+  "office": "LU",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Luxembourg: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 3rd year",
+      "versions": [
+        {
+          "amount": 33,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 3rd year 33",
+          "page_updated": "2026-01-31",
+          "amount": 33
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 4th year",
+      "versions": [
+        {
+          "amount": 41,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 4th year 41",
+          "page_updated": "2026-01-31",
+          "amount": 41
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 5th year",
+      "versions": [
+        {
+          "amount": 52,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 5th year 52",
+          "page_updated": "2026-01-31",
+          "amount": 52
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 6th year",
+      "versions": [
+        {
+          "amount": 66,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 6th year 66",
+          "page_updated": "2026-01-31",
+          "amount": 66
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 7th year",
+      "versions": [
+        {
+          "amount": 82,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 7th year 82",
+          "page_updated": "2026-01-31",
+          "amount": 82
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 8th year",
+      "versions": [
+        {
+          "amount": 99,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 8th year 99",
+          "page_updated": "2026-01-31",
+          "amount": 99
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 9th year",
+      "versions": [
+        {
+          "amount": 115,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 9th year 115",
+          "page_updated": "2026-01-31",
+          "amount": 115
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 10th year",
+      "versions": [
+        {
+          "amount": 131,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 10th year 131",
+          "page_updated": "2026-01-31",
+          "amount": 131
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 11th year",
+      "versions": [
+        {
+          "amount": 148,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 11th year 148",
+          "page_updated": "2026-01-31",
+          "amount": 148
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 12th year",
+      "versions": [
+        {
+          "amount": 165,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 12th year 165",
+          "page_updated": "2026-01-31",
+          "amount": 165
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 13th year",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 13th year 180",
+          "page_updated": "2026-01-31",
+          "amount": 180
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 14th year",
+      "versions": [
+        {
+          "amount": 198,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 14th year 198",
+          "page_updated": "2026-01-31",
+          "amount": 198
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 15th year",
+      "versions": [
+        {
+          "amount": 213,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 15th year 213",
+          "page_updated": "2026-01-31",
+          "amount": 213
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 16th year",
+      "versions": [
+        {
+          "amount": 230,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 16th year 230",
+          "page_updated": "2026-01-31",
+          "amount": 230
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 17th year",
+      "versions": [
+        {
+          "amount": 246,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 17th year 246",
+          "page_updated": "2026-01-31",
+          "amount": 246
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 18th year",
+      "versions": [
+        {
+          "amount": 262,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 18th year 262",
+          "page_updated": "2026-01-31",
+          "amount": 262
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 19th year",
+      "versions": [
+        {
+          "amount": 281,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 19th year 281",
+          "page_updated": "2026-01-31",
+          "amount": 281
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Luxembourg, 20th year",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Luxembourg: 20th year 300",
+          "page_updated": "2026-01-31",
+          "amount": 300
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Luxembourg; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
+    "No translation and no validation fee.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (18 years compared).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

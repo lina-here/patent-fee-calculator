@@ -1,0 +1,837 @@
+{
+  "office": "AM",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 9,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (AM), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-01-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/am.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 8.5. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "AMD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I: amounts in AMD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Filing fee 20,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Filing fee 20,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Additional fee for each claim in excess of five",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 5
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Additional fee for each claim in excess of five 5,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Additional fee for each claim in excess of five",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 5
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Additional fee for each claim in excess of five 5,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee",
+      "stage": "entry",
+      "name": "Fee for priority claims per priority",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Fee for priority claims per priority 10,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee",
+      "stage": "filing",
+      "name": "Fee for priority claims per priority",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Fee for priority claims per priority 10,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant",
+      "versions": [
+        {
+          "amount": 15000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Fee for grant 15,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 15000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee for each sheet of description of an invention in excess of 25",
+      "versions": [
+        {
+          "amount": 2500,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_description",
+        "over": 25
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Publication fee for each sheet of description of an invention in excess of 25 2,500 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 2500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 2nd and the 3rd years per year 20,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 2nd and the 3rd years per year 20,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 4th and the 5th years per year 25,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 4th and the 5th years per year 25,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 30000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 6th and the 7th years per year 30,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 30000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 30000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 6th and the 7th years per year 30,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 30000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 8th and the 9th years per year 40,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 8th and the 9th years per year 40,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 10th and the 11th years per year 50,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 10th and the 11th years per year 50,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 60000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 12th and the 13th years per year 60,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 60000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 60000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 12th and the 13th years per year 60,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 60000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 70000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 14th and the 15th years per year 70,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 70000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 70000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 14th and the 15th years per year 70,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 70000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 80000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 16th and the 17th years per year 80,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 80000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 80000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 16th and the 17th years per year 80,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 80000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 18th to the 20th years per year 100,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 18th to the 20th years per year 100,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "AMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: Annual fees: for the 18th to the 20th years per year 100,000 AMD",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "small_75",
+      "name": "75% reduction for physical persons",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "nat_claims_fee",
+        "claims_fee",
+        "nat_priority_fee",
+        "priority_fee",
+        "grant_fee",
+        "publication_fee",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 75,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a physical person.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (AM), Annex AM.I, Fees: National fees relating to obtaining and maintaining of patents and short-term patents are reduced by 75% if the applicant is a physical person or a legal entity with less than 25 employees, and by 50% for legal entities with 25 to 100 employees.",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex AM.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: any fee for substantive examination (requested by the applicant under AM.03; the fee annex names none).",
+    "Not applied: 75% off for legal entities with fewer than 25 employees and 50% off for those with 25 to 100; the calculator does not ask for those staff numbers.",
+    "Grant assumed 9 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 8.5 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

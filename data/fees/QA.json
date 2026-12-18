@@ -1,0 +1,669 @@
+{
+  "office": "QA",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 48,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (QA), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-06-26"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/qa.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 48.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "QAR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I: amounts in QAR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-06-26"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee and substantive examination fee",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Filing fee and substantive examination fee — in case of filing by companies, institutions and research entities 5,000 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee and substantive examination fee",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Filing fee and substantive examination fee — in case of filing by companies, institutions and research entities 5,000 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant and publication",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Fee for grant and publication — in case of filing by companies, institutions and research entities 1,600 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 2nd year — in case of filing by companies, institutions and research entities 400 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 3rd year — in case of filing by companies, institutions and research entities 500 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 4th year — in case of filing by companies, institutions and research entities 600 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 700,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 5th year — in case of filing by companies, institutions and research entities 700 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 700
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 6th year — in case of filing by companies, institutions and research entities 800 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 7th year — in case of filing by companies, institutions and research entities 900 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 900
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 8th year — in case of filing by companies, institutions and research entities 1,000 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 1100,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 9th year — in case of filing by companies, institutions and research entities 1,100 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 10th year — in case of filing by companies, institutions and research entities 1,200 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 1300,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 11th year — in case of filing by companies, institutions and research entities 1,300 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 1400,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 12th year — in case of filing by companies, institutions and research entities 1,400 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 1500,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 13th year — in case of filing by companies, institutions and research entities 1,500 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 14th year — in case of filing by companies, institutions and research entities 1,600 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 1700,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 15th year — in case of filing by companies, institutions and research entities 1,700 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1700
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 1800,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 16th year — in case of filing by companies, institutions and research entities 1,800 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 1900,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 17th year — in case of filing by companies, institutions and research entities 1,900 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 1900
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 18th to the 20th years, per year — in case of filing by companies, institutions and research entities 2,000 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 18th to the 20th years, per year — in case of filing by companies, institutions and research entities 2,000 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "QAR",
+          "valid_from": "2026-06-26"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: Annual fees: for the 18th to the 20th years, per year — in case of filing by companies, institutions and research entities 2,000 QAR",
+          "page_updated": "2026-06-26",
+          "amount": 2000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "individuals_half",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "grant_fee",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (QA), Annex QA.I, Fees: — in case of filing by individuals 2,500 QAR",
+          "page_updated": "2026-06-26"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex QA.I, in the version valid from 26 June 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Grant assumed 48 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 48.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

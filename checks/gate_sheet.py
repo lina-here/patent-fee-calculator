@@ -426,7 +426,8 @@ def timing_section(office: dict, office_file: dict, settings: dict) -> list[str]
                    "with any change made for the European patent in the form. Its lines show only once the European "
                    "Patent Office (EP) is approved.")
     elif timing:
-        out.append(f"- Entry: {timing['entry_months']} months from priority")
+        out.append(f"- Entry: {timing['entry_months']} months from priority" if "entry_months" in timing
+                   else "- Entry: none (direct filing only, outside the PCT)")
         if "entry_months_extended" in timing:
             out.append(f"- Entry, extended: {timing['entry_months_extended']} months from priority")
         if timing.get("grant_base") == "examination_request":

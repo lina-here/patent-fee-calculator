@@ -1,0 +1,644 @@
+{
+  "office": "IR",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 5,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (IR), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/ir.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 5.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "IRR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I: amounts in IRR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 2500000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: Filing fee 2,500,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 2500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 2500000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: Filing fee 2,500,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 2500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant fee",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: Grant fee 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 5000000,
+          "currency": "IRR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR",
+          "page_updated": "2026-01-01",
+          "amount": 5000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "natural_persons",
+      "name": "Reduced fee for natural persons",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "grant_fee",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 80,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (IR), Annex IR.I, Fees: — from the 1st to the 20th year, per year 5,000,000 IRR — in case of filing by a natural person 1,000,000 IRR",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex IR.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: any examination fee.",
+    "The first annual fee is payable two years after filing (Guide, IR.05).",
+    "Grant assumed 5 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 5.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

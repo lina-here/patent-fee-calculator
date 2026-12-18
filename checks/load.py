@@ -66,8 +66,8 @@ REDUCTION_REQUIRED = {
 REDUCTION_AMOUNT_KEYS = {"pct", "amount_versions", "payable_fraction"}
 REDUCTION_OPTIONAL = {"name"}  # short readable label for result lines
 FILE_REQUIRED = {"office", "rounding", "fees", "reductions", "assumptions"}
-TIMING_REQUIRED = {"entry_months", "grant_after_months", "sources", "checked_on"}
-TIMING_OPTIONAL = {"entry_months_extended", "examination_request_months", "examination_request_base", "grant_base"}
+TIMING_REQUIRED = {"grant_after_months", "sources", "checked_on"}
+TIMING_OPTIONAL = {"entry_months", "entry_months_extended", "examination_request_months", "examination_request_base", "grant_base"}
 TIMING_TEXT_KEYS = {"sources", "checked_on", "examination_request_base", "grant_base"}
 GRANT_BASES = {"examination_request"}  # absent = entry (PCT) or filing (direct)
 EXAMINATION_REQUEST_BASES = {"priority", "filing", "entry"}
@@ -847,6 +847,18 @@ def up_participant_problems(where: str, office: dict) -> list[str]:
     return []
 
 
+def direct_only_problems(where: str, office: dict, office_file: dict) -> list[str]:
+    """direct_only: true on a national or regional office outside the PCT; exactly its file has no entry_months."""
+    problems = []
+    direct_only = office.get("direct_only")
+    if "direct_only" in office and (direct_only is not True or office.get("kind") not in {"national", "regional"}):
+        problems.append(f"{where}: direct_only only true, on national or regional entries")
+    timing = office_file.get("timing")
+    if isinstance(timing, dict) and ("entry_months" in timing) == (direct_only is True):
+        problems.append(f"{where}: timing needs entry_months, except on a direct_only office, which has none")
+    return problems
+
+
 def records_match_schema(dataset) -> list[str]:
     """Shape and vocabulary of every file (data/schema.md)."""
     problems = keys_problems("settings", dataset["settings"], SETTINGS_KEYS, SETTINGS_OPTIONAL)
@@ -885,10 +897,11 @@ def records_match_schema(dataset) -> list[str]:
     office_codes = set()
     for index, office in enumerate(as_list(dataset["offices"])):
         where = f"offices/{as_dict(office).get('code', index)}"
-        problems += keys_problems(where, office, OFFICE_KEYS, {"competence", "translation", "up_participant"})
+        problems += keys_problems(where, office, OFFICE_KEYS, {"competence", "translation", "up_participant", "direct_only"})
         office = as_dict(office)
         problems += translation_problems(where, office)
         problems += up_participant_problems(where, office)
+        problems += direct_only_problems(where, office, as_dict(dataset["files"].get(office.get("code"))))
         if office.get("code") in office_codes:
             problems.append(f"{where}: code repeated")
         office_codes.add(office.get("code"))

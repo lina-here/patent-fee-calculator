@@ -65,6 +65,10 @@ export const officesOfKind = (data: Dataset, kinds: Office["kind"][]): Office[] 
 export const selectableOffices = (data: Dataset): Office[] =>
   officesOfKind(data, SELECTABLE_KINDS).filter(covered);
 
+// Office outside the PCT: never reached by the PCT route.
+export const directOnly = (data: Dataset, code: string): boolean =>
+  data.offices.some((office) => office.code === code && office.direct_only === true);
+
 export const epStates = (data: Dataset): Office[] => officesOfKind(data, ["validation_state"]);
 
 export const extensionStates = (data: Dataset): Office[] => officesOfKind(data, ["extension_state"]);
@@ -112,7 +116,7 @@ export function normalise(input: Scenario, data: Dataset): Scenario {
     }
   }
   const selectable = new Set(selectableOffices(data).filter((office) => !model || supportsModel(office.code)).map((office) => office.code));
-  s.offices = unique(s.offices).filter((code) => selectable.has(code));
+  s.offices = unique(s.offices).filter((code) => selectable.has(code) && !(s.route === "pct" && directOnly(data, code)));
   if (s.route === "pct") {
     const ros = authorities(data, "RO");
     if (!has(ros, s.ro)) setOptional(s, "ro", firstChoice(ros));

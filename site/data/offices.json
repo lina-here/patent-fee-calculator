@@ -839,6 +839,718 @@
     "up_participant": true
   },
   {
+    "code": "DK",
+    "name": "Denmark (Danish Patent and Trademark Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/dk.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Denmark, file a Danish translation of the claims within three months of the mention of grant; if the patent was granted in French or German, also a translation of the rest into English or Danish.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/dk.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Denmark, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "FI",
+    "name": "Finland (Finnish Patent and Registration Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/fi.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Finland, file a Finnish translation of the claims within three months of the mention of grant; if the patent was granted in French or German, also a translation into English or Finnish.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Finland, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "NO",
+    "name": "Norway (Norwegian Industrial Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/no.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/no.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Norway, file a Norwegian translation of the claims within three months of the mention of grant; if the patent was granted in French or German, also a translation of the description into English or Norwegian.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/no.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Norway, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PL",
+    "name": "Poland (Patent Office of the Republic of Poland)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/pl.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/pl.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Poland, file a Polish translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/pl.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Poland, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IE",
+    "name": "Ireland (Intellectual Property Office of Ireland)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/ie.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in Ireland.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Ireland, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "PT",
+    "name": "Portugal (INPI)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/pt.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/pt.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Portugal, file a Portuguese translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/pt.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Portugal, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "CZ",
+    "name": "Czechia (Industrial Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/cz.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Czechia, file a Czech translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/cz.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Czechia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "GR",
+    "name": "Greece (Hellenic Industrial Property Organisation)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/gr.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/gr.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Greece, file a certified Greek translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/gr.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Greece, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "HU",
+    "name": "Hungary (Hungarian Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/hu.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Hungary, file a Hungarian translation of the claims within three months of the mention of grant; if the patent was granted in French or German, also a full translation into English or Hungarian.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/hu.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Hungary, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "RO",
+    "name": "Romania (State Office for Inventions and Trademarks)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/ro.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/ro.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Romania, file a Romanian translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/ro.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Romania, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "BG",
+    "name": "Bulgaria (Patent Office of the Republic of Bulgaria)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/bg.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Bulgaria, file a Bulgarian translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/bg.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "HR",
+    "name": "Croatia (State Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/hr.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/hr.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Croatia, file a Croatian translation of the claims within three months of the mention of grant; if the patent was granted in French or German, also a translation into English.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/hr.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Croatia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "SK",
+    "name": "Slovakia (Industrial Property Office of the Slovak Republic)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/sk.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Slovakia, file a Slovak translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/sk.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Slovakia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "SI",
+    "name": "Slovenia (Slovenian Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/si.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Slovenia, file a Slovene translation of the claims within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/si.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Slovenia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "EE",
+    "name": "Estonia (Estonian Patent Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/ee.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/ee.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Estonia, file an Estonian translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/ee.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Estonia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "LV",
+    "name": "Latvia (Patent Office of the Republic of Latvia)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/lv.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Latvia, file a Latvian translation of the claims within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/lv.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Latvia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "LT",
+    "name": "Lithuania (State Patent Bureau)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/lt.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Lithuania, file a Lithuanian translation of the claims within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Lithuania, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg (Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/lu.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/lu.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in Luxembourg.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/lu.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Luxembourg, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
+    "code": "CY",
+    "name": "Cyprus (Department of Registrar of Companies and Intellectual Property)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/cy.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/cy.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Cyprus, file a Greek translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/cy.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Cyprus, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IS",
+    "name": "Iceland (Icelandic Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/is.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Iceland, file an Icelandic translation of the claims within four months of the mention of grant; the other parts must be supplied in Icelandic or English.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/is.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Iceland, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "RS",
+    "name": "Serbia (Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/rs.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Serbia, file a Serbian translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/rs.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Serbia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "AL",
+    "name": "Albania (General Directorate of Industrial Property)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/al.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/al.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Albania, file an Albanian translation of the claims, with the specification in English, within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/al.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Albania, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "MK",
+    "name": "North Macedonia (State Office of Industrial Property)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/mk.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in North Macedonia, file a Macedonian translation of the claims within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, North Macedonia, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "ME",
+    "name": "Montenegro (Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/me.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/me.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "claims",
+      "text": "To validate in Montenegro, file a Montenegrin translation of the claims within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/me.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Montenegro, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "MC",
+    "name": "Monaco (Intellectual Property Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/mc.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in Monaco.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/mc.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Monaco, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "SM",
+    "name": "San Marino (Patent and Trademark Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/sm.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/sm.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in San Marino, file an Italian translation of the description and claims within six months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/sm.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, San Marino, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "TR",
+    "name": "Türkiye (Turkish Patent and Trademark Office)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/tr.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    },
+    "translation": {
+      "requirement": "full",
+      "text": "To validate in Türkiye, file a Turkish translation of the patent specification within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Türkiye, items 1-4",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    }
+  },
+  {
     "code": "UP",
     "name": "Unitary Patent (European patent with unitary effect)",
     "kind": "unitary",
@@ -986,6 +1698,878 @@
       "approved_on": "2026-12-18",
       "approved_by": "Lina",
       "sheet": "gates/ZA.md"
+    }
+  },
+  {
+    "code": "OA",
+    "name": "African Intellectual Property Organization (OAPI)",
+    "kind": "regional",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "AP",
+    "name": "African Regional Intellectual Property Organization",
+    "kind": "regional",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AP&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AP&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "RU",
+    "name": "Russian Federation",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "TH",
+    "name": "Thailand",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MY",
+    "name": "Intellectual Property Corporation of Malaysia",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "SA",
+    "name": "Saudi Arabia",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "AE",
+    "name": "International Center for Patent Registration, Ministry of Economy (United Arab Emirates)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AE&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AE&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "QA",
+    "name": "Intellectual Property Department (Qatar)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "EG",
+    "name": "Egypt",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "JO",
+    "name": "Industrial Property Protection Directorate, Ministry of Industry, Trade and Supply (Jordan)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "CO",
+    "name": "Superintendence of Industry and Commerce (Colombia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "PE",
+    "name": "Peru",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "ID",
+    "name": "Directorate General of Intellectual Property (Indonesia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KE&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KE&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "UG",
+    "name": "Uganda",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "BY",
+    "name": "National Center of Intellectual Property (Belarus)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "KZ",
+    "name": "National Institute of Intellectual Property (NIIP) (Kazakhstan)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "AM",
+    "name": "Armenia",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "TM",
+    "name": "State Service for Intellectual Property of the Ministry of Finance and Economy of Turkmenistan",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MD",
+    "name": "Republic of Moldova",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MD&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MD&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "AG",
+    "name": "Antigua and Barbuda Intellectual Property and Commerce Office (ABIPCO)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AG&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AG&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "BB",
+    "name": "Barbados",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BB&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BB&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "BN",
+    "name": "Brunei Darussalam Intellectual Property Office (BruIPO)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BN&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BN&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "CR",
+    "name": "Registry of Intellectual Property (Costa Rica)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "CU",
+    "name": "Cuban Industrial Property Office",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CU&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CU&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "DO",
+    "name": "Dominican Republic",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "DZ",
+    "name": "Algerian National Institute of Industrial Property",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "EC",
+    "name": "Ecuador",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "GM",
+    "name": "Registrar General's Department, Ministry of Justice (Gambia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GM&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GM&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "IR",
+    "name": "Iran (Islamic Republic of)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "JM",
+    "name": "Jamaica",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "KN",
+    "name": "Intellectual Property Office of St. Kitts and Nevis",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "LR",
+    "name": "Liberia",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MG",
+    "name": "Malagasy Industrial Property Office (OMAPI)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MG&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MG&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MN",
+    "name": "Intellectual Property Office of Mongolia",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MN&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MN&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "PG",
+    "name": "Papua New Guinea",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "SD",
+    "name": "Registrar General of Intellectual Property Department (Sudan)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SD&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SD&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "TT",
+    "name": "Intellectual Property Office, Ministry of Land and Legal Affairs (Trinidad and Tobago)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MW&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MW&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "KG",
+    "name": "Ministry of Science, Higher Education and Innovation of the Kyrgyz Republic",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "EA",
+    "name": "Eurasian Patent Organization",
+    "kind": "regional",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "VN",
+    "name": "Intellectual Property Office of Viet Nam (IP Viet Nam)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "MZ",
+    "name": "Industrial Property Institute (IPI) (Mozambique)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MZ&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MZ&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "CL",
+    "name": "Chile",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "PK",
+    "name": "Intellectual Property Organization of Pakistan (Patent Office)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "guide_url": "https://ipo.gov.pk/patent",
+    "schedule_url": "https://ipo.gov.pk/patent",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
+    }
+  },
+  {
+    "code": "AR",
+    "name": "National Institute of Industrial Property (INPI, Argentina)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "guide_url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+    "schedule_url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+    "gate": {
+      "approved_on": null,
+      "approved_by": null,
+      "sheet": null
     }
   }
 ]

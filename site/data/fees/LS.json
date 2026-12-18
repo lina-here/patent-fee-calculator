@@ -1,0 +1,1033 @@
+{
+  "office": "LS",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (LS), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-05"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "LSL": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I: amounts in LSL; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-05"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Application fee 250 LSL (100 LSL)",
+          "page_updated": "2026-01-05",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Application fee 250 LSL (100 LSL)",
+          "page_updated": "2026-01-05",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant and publication fee",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Grant and publication fee 450 LSL (120 LSL)",
+          "page_updated": "2026-01-05",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 2nd year",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 2nd year 100 LSL (25 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 3rd year",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 3rd year 250 LSL (100 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 4th year",
+      "versions": [
+        {
+          "amount": 270,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 4th year 270 LSL (270 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 270
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 5th year",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 5th year 290 LSL (140 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 290
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 6th year",
+      "versions": [
+        {
+          "amount": 310,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 6th year 310 LSL (160 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 310
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 7th year",
+      "versions": [
+        {
+          "amount": 330,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 7th year 330 LSL (180 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 330
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 8th year",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 8th year 350 LSL (200 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 350
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 9th year",
+      "versions": [
+        {
+          "amount": 370,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 9th year 370 LSL (220 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 370
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 10th year",
+      "versions": [
+        {
+          "amount": 390,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 10th year 390 LSL (240 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 390
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 11th year",
+      "versions": [
+        {
+          "amount": 410,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 11th year 410 LSL (260 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 410
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 12th year",
+      "versions": [
+        {
+          "amount": 430,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 12th year 430 LSL (280 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 430
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 13th year",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 13th year 450 LSL (300 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 14th year",
+      "versions": [
+        {
+          "amount": 470,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 14th year 470 LSL (320 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 470
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual maintenance fee, 15th year",
+      "versions": [
+        {
+          "amount": 490,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 15th year 490 LSL (340 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 490
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "nat_filing_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 100,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Application fee 250 LSL (100 LSL)",
+          "page_updated": "2026-01-05",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 100,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Application fee 250 LSL (100 LSL)",
+          "page_updated": "2026-01-05",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "grant_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 120,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Grant and publication fee 450 LSL (120 LSL)",
+          "page_updated": "2026-01-05",
+          "amount": 120
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_2"
+      ],
+      "amount_versions": [
+        {
+          "amount": 25,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 2nd year 100 LSL (25 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_3"
+      ],
+      "amount_versions": [
+        {
+          "amount": 100,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 3rd year 250 LSL (100 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_5"
+      ],
+      "amount_versions": [
+        {
+          "amount": 140,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 5th year 290 LSL (140 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_6"
+      ],
+      "amount_versions": [
+        {
+          "amount": 160,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 6th year 310 LSL (160 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 160
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_7"
+      ],
+      "amount_versions": [
+        {
+          "amount": 180,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 7th year 330 LSL (180 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 180
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_8"
+      ],
+      "amount_versions": [
+        {
+          "amount": 200,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 8th year 350 LSL (200 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_9"
+      ],
+      "amount_versions": [
+        {
+          "amount": 220,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 9th year 370 LSL (220 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 220
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_10"
+      ],
+      "amount_versions": [
+        {
+          "amount": 240,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 10th year 390 LSL (240 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 240
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_11"
+      ],
+      "amount_versions": [
+        {
+          "amount": 260,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 11th year 410 LSL (260 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 260
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_12"
+      ],
+      "amount_versions": [
+        {
+          "amount": 280,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 12th year 430 LSL (280 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 280
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_13"
+      ],
+      "amount_versions": [
+        {
+          "amount": 300,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 13th year 450 LSL (300 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_14"
+      ],
+      "amount_versions": [
+        {
+          "amount": 320,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 14th year 470 LSL (320 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 320
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "renewal_15"
+      ],
+      "amount_versions": [
+        {
+          "amount": 340,
+          "currency": "LSL",
+          "valid_from": "2026-01-05"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees: Annual maintenance fees: for the 15th year 490 LSL (340 LSL",
+          "page_updated": "2026-01-05",
+          "amount": 340
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex LS.I, in the version valid from 5 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "No examination fee (Guide, LS.04).",
+    "The patent term is 15 years; a five-year extension on request is not budgeted.",
+    "The lower amounts also apply to small entities recognised by the Registrar; only individuals are modelled.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

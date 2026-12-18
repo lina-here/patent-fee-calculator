@@ -1,0 +1,759 @@
+{
+  "office": "FI",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Finland: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Fee for the translation, filed online",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Finland, item 5: EUR 450 if the translation is filed online",
+          "page_updated": "2026-01-31",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 2nd year",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 2nd year 80",
+          "page_updated": "2026-01-31",
+          "amount": 80
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 3rd year",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 3rd year 140",
+          "page_updated": "2026-01-31",
+          "amount": 140
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 4th year",
+      "versions": [
+        {
+          "amount": 170,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 4th year 170",
+          "page_updated": "2026-01-31",
+          "amount": 170
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 5th year",
+      "versions": [
+        {
+          "amount": 220,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 5th year 220",
+          "page_updated": "2026-01-31",
+          "amount": 220
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 6th year",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 6th year 250",
+          "page_updated": "2026-01-31",
+          "amount": 250
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 7th year",
+      "versions": [
+        {
+          "amount": 280,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 7th year 280",
+          "page_updated": "2026-01-31",
+          "amount": 280
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 8th year",
+      "versions": [
+        {
+          "amount": 340,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 8th year 340",
+          "page_updated": "2026-01-31",
+          "amount": 340
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 9th year",
+      "versions": [
+        {
+          "amount": 390,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 9th year 390",
+          "page_updated": "2026-01-31",
+          "amount": 390
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 10th year",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 10th year 450",
+          "page_updated": "2026-01-31",
+          "amount": 450
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 11th year",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 11th year 500",
+          "page_updated": "2026-01-31",
+          "amount": 500
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 12th year",
+      "versions": [
+        {
+          "amount": 560,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 12th year 560",
+          "page_updated": "2026-01-31",
+          "amount": 560
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 13th year",
+      "versions": [
+        {
+          "amount": 620,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 13th year 620",
+          "page_updated": "2026-01-31",
+          "amount": 620
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 14th year",
+      "versions": [
+        {
+          "amount": 670,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 14th year 670",
+          "page_updated": "2026-01-31",
+          "amount": 670
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 15th year",
+      "versions": [
+        {
+          "amount": 740,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 15th year 740",
+          "page_updated": "2026-01-31",
+          "amount": 740
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 16th year",
+      "versions": [
+        {
+          "amount": 790,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 16th year 790",
+          "page_updated": "2026-01-31",
+          "amount": 790
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 17th year",
+      "versions": [
+        {
+          "amount": 840,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 17th year 840",
+          "page_updated": "2026-01-31",
+          "amount": 840
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 18th year",
+      "versions": [
+        {
+          "amount": 900,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 18th year 900",
+          "page_updated": "2026-01-31",
+          "amount": 900
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 19th year",
+      "versions": [
+        {
+          "amount": 960,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 19th year 960",
+          "page_updated": "2026-01-31",
+          "amount": 960
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Finland, 20th year",
+      "versions": [
+        {
+          "amount": 1010,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/fi.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Finland: 20th year 1010",
+          "page_updated": "2026-01-31",
+          "amount": 1010
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Finland; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
+    "Online filing assumed; 580 EUR otherwise.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (17 years compared).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

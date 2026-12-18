@@ -1,0 +1,824 @@
+{
+  "office": "TM",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "examination_request_months": 60,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (TM), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-07-30"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-07-30"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing, publication and limited examination fee, for one independent claim",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Filing, publication and limited examination fee: — for one independent claim 100 USD",
+          "page_updated": "2026-07-30",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing, publication and limited examination fee, for one independent claim",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Filing, publication and limited examination fee: — for one independent claim 100 USD",
+          "page_updated": "2026-07-30",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Filing, publication and limited examination fee, for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 30,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: — for each independent claim in excess of one 30 USD",
+          "page_updated": "2026-07-30",
+          "amount": 30
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Filing, publication and limited examination fee, for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 30,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: — for each independent claim in excess of one 30 USD",
+          "page_updated": "2026-07-30",
+          "amount": 30
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "suspension_fee",
+      "stage": "examination",
+      "name": "Fee for suspension of the grant of a limited patent",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Fee for suspension of the grant of a limited patent 50 USD",
+          "page_updated": "2026-07-30",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for request for patent examination",
+      "versions": [
+        {
+          "amount": 120,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Fee for request for patent examination 120 USD",
+          "page_updated": "2026-07-30",
+          "amount": 120
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant, registration and patent (or limited patent) publication",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Fee for grant, registration and patent (or limited patent) publication 400 USD",
+          "page_updated": "2026-07-30",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 1st year 50 USD",
+          "page_updated": "2026-07-30",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 75,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 2nd year 75 USD",
+          "page_updated": "2026-07-30",
+          "amount": 75
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 3rd year 100 USD",
+          "page_updated": "2026-07-30",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 125,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 4th year 125 USD",
+          "page_updated": "2026-07-30",
+          "amount": 125
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 5th year 150 USD",
+          "page_updated": "2026-07-30",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 175,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 6th year 175 USD",
+          "page_updated": "2026-07-30",
+          "amount": 175
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 7th year 200 USD",
+          "page_updated": "2026-07-30",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 225,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 8th year 225 USD",
+          "page_updated": "2026-07-30",
+          "amount": 225
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 9th year 250 USD",
+          "page_updated": "2026-07-30",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 275,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 10th year 275 USD",
+          "page_updated": "2026-07-30",
+          "amount": 275
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 11th year 300 USD",
+          "page_updated": "2026-07-30",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 325,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 12th year 325 USD",
+          "page_updated": "2026-07-30",
+          "amount": 325
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 13th year 350 USD",
+          "page_updated": "2026-07-30",
+          "amount": 350
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 375,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 14th year 375 USD",
+          "page_updated": "2026-07-30",
+          "amount": 375
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 15th year 400 USD",
+          "page_updated": "2026-07-30",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 450,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 16th year 450 USD",
+          "page_updated": "2026-07-30",
+          "amount": 450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 17th year 500 USD",
+          "page_updated": "2026-07-30",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 550,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 18th year 550 USD",
+          "page_updated": "2026-07-30",
+          "amount": 550
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 19th year 600 USD",
+          "page_updated": "2026-07-30",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 650,
+          "currency": "USD",
+          "valid_from": "2026-07-30"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Annual fees: for the 20th year 650 USD",
+          "page_updated": "2026-07-30",
+          "amount": 650
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "residents",
+      "name": "90% reduction for individuals residing in Turkmenistan",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "nat_claims_fee",
+        "claims_fee",
+        "suspension_fee",
+        "exam_fee",
+        "grant_fee",
+        "renewal_1",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "fact": "applicant.residence",
+            "eq": "TM"
+          }
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.residence"
+      ],
+      "explain": "Every applicant is an individual residing in Turkmenistan.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TM), Annex TM.I, Fees: Fees are reduced by 90% for applicants who are individuals permanently residing in Turkmenistan",
+          "page_updated": "2026-07-30"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex TM.I, in the version valid from 30 July 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Budgeted for a 20-year patent: the applicant suspends the grant of the 10-year limited patent and requests substantive examination (Guide, TM.07).",
+    "Annual fees counted from the filing date; those of the years before grant fall due at grant.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

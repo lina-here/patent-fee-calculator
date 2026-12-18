@@ -1,0 +1,621 @@
+{
+  "office": "IE",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Ireland: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 3rd year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 3rd year 60",
+          "page_updated": "2026-01-31",
+          "amount": 60
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 4th year",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 4th year 90",
+          "page_updated": "2026-01-31",
+          "amount": 90
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 5th year",
+      "versions": [
+        {
+          "amount": 114,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 5th year 114",
+          "page_updated": "2026-01-31",
+          "amount": 114
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 6th year",
+      "versions": [
+        {
+          "amount": 134,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 6th year 134",
+          "page_updated": "2026-01-31",
+          "amount": 134
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 7th year",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 7th year 150",
+          "page_updated": "2026-01-31",
+          "amount": 150
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 8th year",
+      "versions": [
+        {
+          "amount": 176,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 8th year 176",
+          "page_updated": "2026-01-31",
+          "amount": 176
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 9th year",
+      "versions": [
+        {
+          "amount": 194,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 9th year 194",
+          "page_updated": "2026-01-31",
+          "amount": 194
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 10th year",
+      "versions": [
+        {
+          "amount": 220,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 10th year 220",
+          "page_updated": "2026-01-31",
+          "amount": 220
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 11th year",
+      "versions": [
+        {
+          "amount": 242,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 11th year 242",
+          "page_updated": "2026-01-31",
+          "amount": 242
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 12th year",
+      "versions": [
+        {
+          "amount": 265,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 12th year 265",
+          "page_updated": "2026-01-31",
+          "amount": 265
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 13th year",
+      "versions": [
+        {
+          "amount": 285,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 13th year 285",
+          "page_updated": "2026-01-31",
+          "amount": 285
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 14th year",
+      "versions": [
+        {
+          "amount": 311,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 14th year 311",
+          "page_updated": "2026-01-31",
+          "amount": 311
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 15th year",
+      "versions": [
+        {
+          "amount": 335,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 15th year 335",
+          "page_updated": "2026-01-31",
+          "amount": 335
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 16th year",
+      "versions": [
+        {
+          "amount": 356,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 16th year 356",
+          "page_updated": "2026-01-31",
+          "amount": 356
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 17th year",
+      "versions": [
+        {
+          "amount": 382,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 17th year 382",
+          "page_updated": "2026-01-31",
+          "amount": 382
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 18th year",
+      "versions": [
+        {
+          "amount": 408,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 18th year 408",
+          "page_updated": "2026-01-31",
+          "amount": 408
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 19th year",
+      "versions": [
+        {
+          "amount": 438,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 19th year 438",
+          "page_updated": "2026-01-31",
+          "amount": 438
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Ireland, 20th year",
+      "versions": [
+        {
+          "amount": 468,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/ie.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Ireland: 20th year 468",
+          "page_updated": "2026-01-31",
+          "amount": 468
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Ireland; dates follow the European patent.",
+    "No translation and no validation fee.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

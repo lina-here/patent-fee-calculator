@@ -1,0 +1,703 @@
+{
+  "office": "SI",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Slovenia: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/si.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Slovenia, item 5: EUR 100 (Publication fee)",
+          "page_updated": "2026-01-31",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 3rd year",
+      "versions": [
+        {
+          "amount": 30,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 3rd year 30",
+          "page_updated": "2026-01-31",
+          "amount": 30
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 4th year",
+      "versions": [
+        {
+          "amount": 34,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 4th year 34",
+          "page_updated": "2026-01-31",
+          "amount": 34
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 5th year",
+      "versions": [
+        {
+          "amount": 42,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 5th year 42",
+          "page_updated": "2026-01-31",
+          "amount": 42
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 6th year",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 6th year 50",
+          "page_updated": "2026-01-31",
+          "amount": 50
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 7th year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 7th year 60",
+          "page_updated": "2026-01-31",
+          "amount": 60
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 8th year",
+      "versions": [
+        {
+          "amount": 70,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 8th year 70",
+          "page_updated": "2026-01-31",
+          "amount": 70
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 9th year",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 9th year 80",
+          "page_updated": "2026-01-31",
+          "amount": 80
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 10th year",
+      "versions": [
+        {
+          "amount": 110,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 10th year 110",
+          "page_updated": "2026-01-31",
+          "amount": 110
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 11th year",
+      "versions": [
+        {
+          "amount": 154,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 11th year 154",
+          "page_updated": "2026-01-31",
+          "amount": 154
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 12th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 12th year 200",
+          "page_updated": "2026-01-31",
+          "amount": 200
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 13th year",
+      "versions": [
+        {
+          "amount": 234,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 13th year 234",
+          "page_updated": "2026-01-31",
+          "amount": 234
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 14th year",
+      "versions": [
+        {
+          "amount": 274,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 14th year 274",
+          "page_updated": "2026-01-31",
+          "amount": 274
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 15th year",
+      "versions": [
+        {
+          "amount": 310,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 15th year 310",
+          "page_updated": "2026-01-31",
+          "amount": 310
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 16th year",
+      "versions": [
+        {
+          "amount": 390,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 16th year 390",
+          "page_updated": "2026-01-31",
+          "amount": 390
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 17th year",
+      "versions": [
+        {
+          "amount": 510,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 17th year 510",
+          "page_updated": "2026-01-31",
+          "amount": 510
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 18th year",
+      "versions": [
+        {
+          "amount": 654,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 18th year 654",
+          "page_updated": "2026-01-31",
+          "amount": 654
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 19th year",
+      "versions": [
+        {
+          "amount": 870,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 19th year 870",
+          "page_updated": "2026-01-31",
+          "amount": 870
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Slovenia, 20th year",
+      "versions": [
+        {
+          "amount": 1100,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/si.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 20th year 1 100",
+          "page_updated": "2026-01-31",
+          "amount": 1100
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Slovenia; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

@@ -1,0 +1,641 @@
+{
+  "office": "LR",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (LR), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Fee for national processing",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Fee for national processing 400 USD",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Fee for national processing",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Fee for national processing 400 USD",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Publication fee 150 USD",
+          "page_updated": "2026-01-01",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant fee for patent",
+      "versions": [
+        {
+          "amount": 10,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Grant fee for patent 10 USD",
+          "page_updated": "2026-01-01",
+          "amount": 10
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year",
+      "versions": [
+        {
+          "amount": 40,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 1st year 40 USD",
+          "page_updated": "2026-01-01",
+          "amount": 40
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 2nd year 60 USD",
+          "page_updated": "2026-01-01",
+          "amount": 60
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 3rd year 80 USD",
+          "page_updated": "2026-01-01",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 4th year 100 USD",
+          "page_updated": "2026-01-01",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 120,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 5th year 120 USD",
+          "page_updated": "2026-01-01",
+          "amount": 120
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 6th year 140 USD",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 160,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 7th year 160 USD",
+          "page_updated": "2026-01-01",
+          "amount": 160
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 8th year 180 USD",
+          "page_updated": "2026-01-01",
+          "amount": 180
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 9th year 200 USD",
+          "page_updated": "2026-01-01",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 180,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 10th year 180 USD",
+          "page_updated": "2026-01-01",
+          "amount": 180
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 160,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 11th year 160 USD",
+          "page_updated": "2026-01-01",
+          "amount": 160
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 140,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 12th year 140 USD",
+          "page_updated": "2026-01-01",
+          "amount": 140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 120,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 13th year 120 USD",
+          "page_updated": "2026-01-01",
+          "amount": 120
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 14th year 100 USD",
+          "page_updated": "2026-01-01",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 15th year 80 USD",
+          "page_updated": "2026-01-01",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 16th year 60 USD",
+          "page_updated": "2026-01-01",
+          "amount": 60
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 40,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 17th year 40 USD",
+          "page_updated": "2026-01-01",
+          "amount": 40
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 18th year 60 USD",
+          "page_updated": "2026-01-01",
+          "amount": 60
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LR), Annex LR.I, Fees: Annual fees: for the 19th year 80 USD",
+          "page_updated": "2026-01-01",
+          "amount": 80
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex LR.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: the examination fee (Guide, LR.04, requires one; the fee annex gives no amount).",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

@@ -1,0 +1,1067 @@
+{
+  "office": "OA",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (OA), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-07-03"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "XAF": {
+      "step": 1,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I: amounts in XAF; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-07-03"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 225000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Filing fee 225,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 225000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 225000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Filing fee 225,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 225000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_priority_fee",
+      "stage": "entry",
+      "name": "Fee for claiming the priority of one or several earlier applications, per priority claim",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Fee for claiming the priority of one or several earlier applications, per priority claim 75,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "priority_fee",
+      "stage": "filing",
+      "name": "Fee for claiming the priority of one or several earlier applications, per priority claim",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Fee for claiming the priority of one or several earlier applications, per priority claim 75,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Claim fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 65000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Claim fee for each claim in excess of 10 65,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 65000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Claim fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 65000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Claim fee for each claim in excess of 10 65,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 65000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_11_20",
+      "stage": "entry",
+      "name": "Fee for acceptance of description and drawings, from 11 to 20 pages",
+      "versions": [
+        {
+          "amount": 120000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 10,
+        "upto": 11
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — from 11 to 20 pages 120,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 120000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_11_20",
+      "stage": "filing",
+      "name": "Fee for acceptance of description and drawings, from 11 to 20 pages",
+      "versions": [
+        {
+          "amount": 120000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 10,
+        "upto": 11
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — from 11 to 20 pages 120,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 120000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_21_30",
+      "stage": "entry",
+      "name": "Fee for acceptance of description and drawings, from 21 to 30 pages (increase over the previous band)",
+      "versions": [
+        {
+          "amount": 180000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 20,
+        "upto": 21
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — from 21 to 30 pages 300,000 XAF",
+          "page_updated": "2026-07-03"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_21_30",
+      "stage": "filing",
+      "name": "Fee for acceptance of description and drawings, from 21 to 30 pages (increase over the previous band)",
+      "versions": [
+        {
+          "amount": 180000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 20,
+        "upto": 21
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — from 21 to 30 pages 300,000 XAF",
+          "page_updated": "2026-07-03"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_31_40",
+      "stage": "entry",
+      "name": "Fee for acceptance of description and drawings, from 31 to 40 pages (increase over the previous band)",
+      "versions": [
+        {
+          "amount": 300000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 30,
+        "upto": 31
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — from 31 to 40 pages 600,000 XAF",
+          "page_updated": "2026-07-03"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_31_40",
+      "stage": "filing",
+      "name": "Fee for acceptance of description and drawings, from 31 to 40 pages (increase over the previous band)",
+      "versions": [
+        {
+          "amount": 300000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 30,
+        "upto": 31
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — from 31 to 40 pages 600,000 XAF",
+          "page_updated": "2026-07-03"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_over_40",
+      "stage": "entry",
+      "name": "Fee for acceptance of description and drawings, for each additional set of 10 sheets",
+      "versions": [
+        {
+          "amount": 80000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 40,
+        "block": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — and for each additional set of 10 sheets 80,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 80000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_over_40",
+      "stage": "filing",
+      "name": "Fee for acceptance of description and drawings, for each additional set of 10 sheets",
+      "versions": [
+        {
+          "amount": 80000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "quantity": {
+        "measure": [
+          "pages_description",
+          "drawings_sheets"
+        ],
+        "over": 40,
+        "block": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: — and for each additional set of 10 sheets 80,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 80000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 365000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Publication fee 365,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 365000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 250000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Examination fee 250,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 270000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 2nd to the 5th year, per year 270,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 270000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 270000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 2nd to the 5th year, per year 270,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 270000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 270000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 2nd to the 5th year, per year 270,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 270000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 270000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 2nd to the 5th year, per year 270,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 270000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 6th to the 10th year, per year 400,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 6th to the 10th year, per year 400,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 6th to the 10th year, per year 400,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 6th to the 10th year, per year 400,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 6th to the 10th year, per year 400,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 525000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 11th to the 15th year, per year 525,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 525000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 525000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 11th to the 15th year, per year 525,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 525000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 525000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 11th to the 15th year, per year 525,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 525000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 525000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 11th to the 15th year, per year 525,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 525000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 525000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 11th to the 15th year, per year 525,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 525000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 675000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 16th to the 20th year, per year 675,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 675000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 675000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 16th to the 20th year, per year 675,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 675000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 675000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 16th to the 20th year, per year 675,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 675000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 675000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 16th to the 20th year, per year 675,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 675000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 675000,
+          "currency": "XAF",
+          "valid_from": "2026-07-03"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (OA), Annex OA.I, Fees: Annual fees: for the 16th to the 20th year, per year 675,000 XAF",
+          "page_updated": "2026-07-03",
+          "amount": 675000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex OA.I, in the version valid from 3 July 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "One OAPI patent covers all 17 member states; no fee per state.",
+    "Description and drawings: one amount per band of pages (120,000, 300,000 or 600,000 XAF), shown as the first band plus the increase; over 40 pages, 80,000 XAF for each further set of 10 sheets, a part set counted as a set.",
+    "Annual fees for the years already begun at entry are taken as due at entry.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

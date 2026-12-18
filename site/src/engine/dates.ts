@@ -51,7 +51,8 @@ export function scenarioDates(s: Scenario, office: string, timing: Timing | unde
     }
     if (timing) {
       const extended = s.entry_extended[office] === true;
-      entry = addMonths(priority, (extended ? timing.entry_months_extended : undefined) ?? timing.entry_months);
+      const months = (extended ? timing.entry_months_extended : undefined) ?? timing.entry_months;
+      if (months !== undefined) entry = addMonths(priority, months);
     }
   } else {
     const firstOffice = s.ro ?? s.offices[0];

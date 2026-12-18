@@ -1,0 +1,768 @@
+{
+  "office": "KG",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 12,
+    "examination_request_months": 30,
+    "examination_request_base": "entry",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (KG), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-05-28"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/kg.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 12.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "KGS": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I: amounts in KGS; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-05-28"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing and provisional examination fee",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "held": {
+        "reason": "The Guide gives two amounts: 4,000 KGS for filing (Summary) and 8,000 KGS for filing and provisional examination (Annex KG.I). Left out until it is clear which applies."
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Filing and provisional examination fee 8,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing and provisional examination fee",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "held": {
+        "reason": "The Guide gives two amounts: 4,000 KGS for filing (Summary) and 8,000 KGS for filing and provisional examination (Annex KG.I). Left out until it is clear which applies."
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Filing and provisional examination fee 8,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 15000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Examination fee: 15,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 15000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_claims_fee",
+      "stage": "examination",
+      "name": "Claim examination fee for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 7500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: by 50% where an international preliminary examination report has been established. 7,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 7500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant and publication of description up to 35 pages",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Fee for grant and publication of description up to 35 pages 5,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_pages",
+      "stage": "grant",
+      "name": "Fee for grant and publication of description, for each page in excess of 35",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_description",
+        "over": 35
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: — for each page in excess of 35 500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee, 3rd year",
+      "versions": [
+        {
+          "amount": 8500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 3rd year 8,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 8500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee, 4th year",
+      "versions": [
+        {
+          "amount": 10500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 4th year 10,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 10500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee, 5th year",
+      "versions": [
+        {
+          "amount": 12500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 5th year 12,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 12500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee, 6th year",
+      "versions": [
+        {
+          "amount": 14000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 6th year 14,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 14000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee, 7th year",
+      "versions": [
+        {
+          "amount": 17000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 7th year 17,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 17000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee, 8th year",
+      "versions": [
+        {
+          "amount": 21000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 8th year 21,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 21000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee, 9th year",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 9th and 10th years, per year 25,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee, 10th year",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 9th and 10th years, per year 25,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee, 11th year",
+      "versions": [
+        {
+          "amount": 33500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 11th and 12th years, per year 33,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 33500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee, 12th year",
+      "versions": [
+        {
+          "amount": 33500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 11th and 12th years, per year 33,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 33500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee, 13th year",
+      "versions": [
+        {
+          "amount": 50500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 13th, 14th and 15th years, per year 50,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 50500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee, 14th year",
+      "versions": [
+        {
+          "amount": 50500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 13th, 14th and 15th years, per year 50,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 50500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee, 15th year",
+      "versions": [
+        {
+          "amount": 50500,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 13th, 14th and 15th years, per year 50,500 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 50500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee, 16th year",
+      "versions": [
+        {
+          "amount": 59000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 16th, 17th and 18th years, per year 59,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 59000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee, 17th year",
+      "versions": [
+        {
+          "amount": 59000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 16th, 17th and 18th years, per year 59,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 59000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee, 18th year",
+      "versions": [
+        {
+          "amount": 59000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 16th, 17th and 18th years, per year 59,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 59000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee, 19th year",
+      "versions": [
+        {
+          "amount": 67000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 19th and 20th years, per year 67,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 67000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee, 20th year",
+      "versions": [
+        {
+          "amount": 67000,
+          "currency": "KGS",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Renewal fees for patents: for the 19th and 20th years, per year 67,000 KGS",
+          "page_updated": "2026-05-28",
+          "amount": 67000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "natural_nonprofit",
+      "name": "90% reduction for natural persons and non-commercial organizations",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "exam_fee",
+        "exam_claims_fee",
+        "grant_fee",
+        "grant_pages",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "natural_person",
+          "nonprofit"
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person or a non-commercial organization.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: Fees are reduced by 90% where the applicant is a natural person or a non-commercial organization.",
+          "page_updated": "2026-05-28"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_report_established",
+      "name": "Reduction for an established international search report",
+      "applies_to": [
+        "exam_fee",
+        "exam_claims_fee"
+      ],
+      "pct": 25,
+      "eligibility": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "route"
+      ],
+      "explain": "PCT national phase: an international search report has been established.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KG), Annex KG.I, Fees: The examination fee is reduced by 25% where an international search report has been established",
+          "page_updated": "2026-05-28"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex KG.I, in the version valid from 28 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: the filing fee, held because the Guide gives two different amounts.",
+    "Grant assumed 12 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 12.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

@@ -1,0 +1,694 @@
+{
+  "office": "CO",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 36,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (CO), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-09-10"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/co.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 35.9. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "COP": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I: amounts in COP; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-09-10"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee, online",
+      "versions": [
+        {
+          "amount": 118000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Filing fee Online 118,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 118000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee, online",
+      "versions": [
+        {
+          "amount": 118000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Filing fee Online 118,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 118000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for requesting examination, where an international search report has been established, online",
+      "versions": [
+        {
+          "amount": 1599500,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Fee for requesting examination, where an international search report has been established Online 1,599,500 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1599500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, online, 1st year",
+      "versions": [
+        {
+          "amount": 388000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 388000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, online, 2nd year",
+      "versions": [
+        {
+          "amount": 388000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 388000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, online, 3rd year",
+      "versions": [
+        {
+          "amount": 388000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 388000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, online, 4th year",
+      "versions": [
+        {
+          "amount": 388000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 388000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, online, 5th year",
+      "versions": [
+        {
+          "amount": 603500,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
+          "page_updated": "2026-09-10",
+          "amount": 603500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, online, 6th year",
+      "versions": [
+        {
+          "amount": 603500,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
+          "page_updated": "2026-09-10",
+          "amount": 603500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, online, 7th year",
+      "versions": [
+        {
+          "amount": 603500,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
+          "page_updated": "2026-09-10",
+          "amount": 603500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, online, 8th year",
+      "versions": [
+        {
+          "amount": 603500,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
+          "page_updated": "2026-09-10",
+          "amount": 603500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, online, 9th year",
+      "versions": [
+        {
+          "amount": 904000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 904000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, online, 10th year",
+      "versions": [
+        {
+          "amount": 904000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 904000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, online, 11th year",
+      "versions": [
+        {
+          "amount": 904000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 904000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, online, 12th year",
+      "versions": [
+        {
+          "amount": 904000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 904000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, online, 13th year",
+      "versions": [
+        {
+          "amount": 1404000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1404000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, online, 14th year",
+      "versions": [
+        {
+          "amount": 1404000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1404000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, online, 15th year",
+      "versions": [
+        {
+          "amount": 1404000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1404000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, online, 16th year",
+      "versions": [
+        {
+          "amount": 1404000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1404000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, online, 17th year",
+      "versions": [
+        {
+          "amount": 1866000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1866000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, online, 18th year",
+      "versions": [
+        {
+          "amount": 1866000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1866000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, online, 19th year",
+      "versions": [
+        {
+          "amount": 1866000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1866000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, online, 20th year",
+      "versions": [
+        {
+          "amount": 1866000,
+          "currency": "COP",
+          "valid_from": "2026-09-10"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "none",
+        "day": "month_end"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
+          "page_updated": "2026-09-10",
+          "amount": 1866000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex CO.I, in the version valid from 10 September 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: the examination fee for a direct filing (only the fee with an international search report is given).",
+    "Online amounts (paper filing costs more).",
+    "Annual fees are payable only once the patent is granted (Guide, CO.09): years begun before grant are left out.",
+    "The Office re-calculates its fees every year for inflation.",
+    "Grant assumed 36 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 35.9 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

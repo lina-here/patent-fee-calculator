@@ -489,6 +489,7 @@ export function entryNote(code: string | null, data: Pick<Dataset, "offices" | "
   const office = data.offices.find((entry) => entry.code === code);
   if (!timing || !office || (office.kind !== "national" && office.kind !== "regional")) return null;
   const months = scenario.entry_extended[code] && timing.entry_months_extended ? timing.entry_months_extended : timing.entry_months;
+  if (months === undefined) return null;
   return `${office.kind === "regional" ? "Regional" : "National"} phase entry: ${months} months from the priority date`;
 }
 

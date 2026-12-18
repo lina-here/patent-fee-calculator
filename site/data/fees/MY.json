@@ -1,0 +1,888 @@
+{
+  "office": "MY",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "examination_request_months": 48,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (MY), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2025-03-14"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "MYR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I: amounts in MYR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2025-03-14"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Filing fee 290 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 290
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Filing fee 290 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 290
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_11_20",
+      "stage": "entry",
+      "name": "Claims fee from the 11th to the 20th claim, per claim",
+      "versions": [
+        {
+          "amount": 20,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10,
+        "upto": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: from the 11th to the 20th claim, per claim 20 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 20
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_11_20",
+      "stage": "filing",
+      "name": "Claims fee from the 11th to the 20th claim, per claim",
+      "versions": [
+        {
+          "amount": 20,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10,
+        "upto": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: from the 11th to the 20th claim, per claim 20 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 20
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_21_30",
+      "stage": "entry",
+      "name": "Claims fee from the 21st to the 30th claim, per claim",
+      "versions": [
+        {
+          "amount": 30,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20,
+        "upto": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: from the 21st to the 30th claim, per claim 30 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 30
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_21_30",
+      "stage": "filing",
+      "name": "Claims fee from the 21st to the 30th claim, per claim",
+      "versions": [
+        {
+          "amount": 30,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20,
+        "upto": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: from the 21st to the 30th claim, per claim 30 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 30
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_31_40",
+      "stage": "entry",
+      "name": "Claims fee from the 31st to the 40th claim, per claim",
+      "versions": [
+        {
+          "amount": 40,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 30,
+        "upto": 40
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: from the 31st to the 40th claim, per claim 40 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 40
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_31_40",
+      "stage": "filing",
+      "name": "Claims fee from the 31st to the 40th claim, per claim",
+      "versions": [
+        {
+          "amount": 40,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 30,
+        "upto": 40
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: from the 31st to the 40th claim, per claim 40 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 40
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_over_40",
+      "stage": "entry",
+      "name": "Claims fee for each claim in excess of 40",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 40
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: for each claim in excess of 40 50 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_over_40",
+      "stage": "filing",
+      "name": "Claims fee for each claim in excess of 40",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 40
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: for each claim in excess of 40 50 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Request for examination",
+      "versions": [
+        {
+          "amount": 1100,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Request for examination 1,100 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 2nd year 290 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 290
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 360,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 3rd year 360 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 360
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 440,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 4th year 440 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 440
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 530,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 5th year 530 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 530
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 630,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 6th year 630 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 630
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 730,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 7th year 730 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 730
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 830,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 8th year 830 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 830
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 910,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 9th year 910 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 910
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 990,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 10th year 990 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 990
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 1020,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 11th year 1,020 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1020
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 1140,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 12th year 1,140 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1140
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 1280,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 13th year 1,280 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1280
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 1450,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 14th year 1,450 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1450
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 1550,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 15th year 1,550 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1550
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 1900,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 16th year 1,900 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 1900
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 2100,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 17th year 2,100 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 2100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 2400,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 18th year 2,400 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 2400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 2700,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 19th year 2,700 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 2700
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 2900,
+          "currency": "MYR",
+          "valid_from": "2025-03-14"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "grant",
+        "catch_up": "none"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MY), Annex MY.I, Fees: Annual fees: for the 20th year 2,900 MYR",
+          "page_updated": "2025-03-14",
+          "amount": 2900
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex MY.I, in the version valid from 14 March 2025. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Annual fees are counted from the date of grant (Guide, MY.06) and are due twelve months before the end of the year they cover.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

@@ -1,0 +1,736 @@
+{
+  "office": "LT",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Lithuania: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Publication of claims",
+      "versions": [
+        {
+          "amount": 46,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Lithuania, item 5: Publication of claims: EUR 46",
+          "page_updated": "2026-01-31",
+          "amount": 46
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "validation_claims",
+      "stage": "validation",
+      "name": "Publication of claims, for the 16th and each subsequent claim",
+      "versions": [
+        {
+          "amount": 14,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 15
+      },
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Lithuania, item 5: EUR 14 for the 16th and each subsequent claim",
+          "page_updated": "2026-01-31",
+          "amount": 14
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 3rd year",
+      "versions": [
+        {
+          "amount": 81,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 3rd year 81",
+          "page_updated": "2026-01-31",
+          "amount": 81
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 4th year",
+      "versions": [
+        {
+          "amount": 92,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 4th year 92",
+          "page_updated": "2026-01-31",
+          "amount": 92
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 5th year",
+      "versions": [
+        {
+          "amount": 115,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 5th year 115",
+          "page_updated": "2026-01-31",
+          "amount": 115
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 6th year",
+      "versions": [
+        {
+          "amount": 139,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 6th year 139",
+          "page_updated": "2026-01-31",
+          "amount": 139
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 7th year",
+      "versions": [
+        {
+          "amount": 162,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 7th year 162",
+          "page_updated": "2026-01-31",
+          "amount": 162
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 8th year",
+      "versions": [
+        {
+          "amount": 185,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 8th year 185",
+          "page_updated": "2026-01-31",
+          "amount": 185
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 9th year",
+      "versions": [
+        {
+          "amount": 208,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 9th year 208",
+          "page_updated": "2026-01-31",
+          "amount": 208
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 10th year",
+      "versions": [
+        {
+          "amount": 231,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 10th year 231",
+          "page_updated": "2026-01-31",
+          "amount": 231
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 11th year",
+      "versions": [
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 11th year 289",
+          "page_updated": "2026-01-31",
+          "amount": 289
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 12th year",
+      "versions": [
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 12th year 289",
+          "page_updated": "2026-01-31",
+          "amount": 289
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 13th year",
+      "versions": [
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 13th year 289",
+          "page_updated": "2026-01-31",
+          "amount": 289
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 14th year",
+      "versions": [
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 14th year 289",
+          "page_updated": "2026-01-31",
+          "amount": 289
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 15th year",
+      "versions": [
+        {
+          "amount": 289,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 15th year 289",
+          "page_updated": "2026-01-31",
+          "amount": 289
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 16th year",
+      "versions": [
+        {
+          "amount": 347,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 16th year 347",
+          "page_updated": "2026-01-31",
+          "amount": 347
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 17th year",
+      "versions": [
+        {
+          "amount": 347,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 17th year 347",
+          "page_updated": "2026-01-31",
+          "amount": 347
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 18th year",
+      "versions": [
+        {
+          "amount": 347,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 18th year 347",
+          "page_updated": "2026-01-31",
+          "amount": 347
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 19th year",
+      "versions": [
+        {
+          "amount": 347,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 19th year 347",
+          "page_updated": "2026-01-31",
+          "amount": 347
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Lithuania, 20th year",
+      "versions": [
+        {
+          "amount": 347,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "up_requested",
+        "eq": false
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/lt.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Lithuania: 20th year 347",
+          "page_updated": "2026-01-31",
+          "amount": 347
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Lithuania; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "office": "WS",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (WS), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "WST": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I: amounts in WST; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "WST",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I, Fees: Application fee 500 SAT",
+          "page_updated": "2026-01-01",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "WST",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I, Fees: Application fee 500 SAT",
+          "page_updated": "2026-01-01",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee",
+      "stage": "search",
+      "name": "Search fee",
+      "versions": [
+        {
+          "amount": 30,
+          "currency": "WST",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I, Fees: Search fee 30 SAT",
+          "page_updated": "2026-01-01",
+          "amount": 30
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_5",
+      "stage": "renewal",
+      "name": "Maintenance fee, 5th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "WST",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I, Fees: Maintenance fee 400 SAT",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_10",
+      "stage": "renewal",
+      "name": "Maintenance fee, 10th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "WST",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I, Fees: Maintenance fee 400 SAT",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "maintenance_15",
+      "stage": "renewal",
+      "name": "Maintenance fee, 15th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "WST",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (WS), Annex WS.I, Fees: Maintenance fee 400 SAT",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex WS.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: examination and grant fees (the fee annex names none).",
+    "The Guide writes the Samoan tala as SAT; the ISO code WST is used.",
+    "Maintenance fees are paid every five years, starting with the fifth year (Guide, WS.05).",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

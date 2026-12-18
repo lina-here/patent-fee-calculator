@@ -1,0 +1,843 @@
+{
+  "office": "EA",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EA), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "RUB": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I: amounts in RUB; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_procedural_fee",
+      "stage": "entry",
+      "name": "Unitary procedural fee (for filing, search, publication and other processing)",
+      "versions": [
+        {
+          "amount": 70000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: (i) unitary procedural fee (for filing, search, publication and other processing) for one invention 70,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 70000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "procedural_fee",
+      "stage": "filing",
+      "name": "Unitary procedural fee (for filing, search, publication and other processing)",
+      "versions": [
+        {
+          "amount": 70000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: (i) unitary procedural fee (for filing, search, publication and other processing) for one invention 70,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 70000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_6_20",
+      "stage": "entry",
+      "name": "Claim fee for each claim in excess of five",
+      "versions": [
+        {
+          "amount": 7000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 5,
+        "upto": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: (ii) claim fee for each claim: — in excess of five 7,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 7000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_6_20",
+      "stage": "filing",
+      "name": "Claim fee for each claim in excess of five",
+      "versions": [
+        {
+          "amount": 7000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 5,
+        "upto": 20
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: (ii) claim fee for each claim: — in excess of five 7,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 7000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_21_50",
+      "stage": "entry",
+      "name": "Claim fee for each claim in excess of 20",
+      "versions": [
+        {
+          "amount": 7500,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20,
+        "upto": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: — in excess of 20 7,500 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 7500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_21_50",
+      "stage": "filing",
+      "name": "Claim fee for each claim in excess of 20",
+      "versions": [
+        {
+          "amount": 7500,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 20,
+        "upto": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: — in excess of 20 7,500 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 7500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_51",
+      "stage": "entry",
+      "name": "Claim fee for each claim in excess of 50",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: — in excess of 50 8,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_51",
+      "stage": "filing",
+      "name": "Claim fee for each claim in excess of 50",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: — in excess of 50 8,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 8000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee, for one invention",
+      "versions": [
+        {
+          "amount": 70000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: Examination fee: — for one invention 70,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 70000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_second_claim",
+      "stage": "examination",
+      "name": "Examination fee: additional fee for the second independent claim",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1,
+        "upto": 2
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: — additional fee for the second independent claim 40,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_more_claims",
+      "stage": "examination",
+      "name": "Examination fee: additional fee for each independent claim in excess of two claims",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 2
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: — additional fee for each independent claim in excess of two claims 25,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant of a Eurasian patent",
+      "versions": [
+        {
+          "amount": 45000,
+          "currency": "RUB",
+          "valid_from": "2026-11-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: Fee for grant of a Eurasian patent 45,000 RUB",
+          "page_updated": "2026-11-01",
+          "amount": 45000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 6th year",
+      "versions": [
+        {
+          "amount": 3750,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 6: 3750 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 3750
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 7th year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 7: 5000 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 8th year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 8: 5000 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 9th year",
+      "versions": [
+        {
+          "amount": 7500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 9: 7500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 7500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 10th year",
+      "versions": [
+        {
+          "amount": 7500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 10: 7500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 7500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 11th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 11: 10000 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 12th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 12: 10000 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 13th year",
+      "versions": [
+        {
+          "amount": 13750,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 13: 13750 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 13750
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 14th year",
+      "versions": [
+        {
+          "amount": 13750,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 14: 13750 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 13750
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 15th year",
+      "versions": [
+        {
+          "amount": 17500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 15: 17500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 17500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 16th year",
+      "versions": [
+        {
+          "amount": 17500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 16: 17500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 17500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 17th year",
+      "versions": [
+        {
+          "amount": 17500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 17: 17500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 17500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 18th year",
+      "versions": [
+        {
+          "amount": 17500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 18: 17500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 17500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 19th year",
+      "versions": [
+        {
+          "amount": 22500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 19: 22500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 22500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Maintenance fee for the Russian Federation, 20th year",
+      "versions": [
+        {
+          "amount": 22500,
+          "currency": "RUB",
+          "valid_from": "2026-12-18"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://services.eapo.org/feestable",
+          "part": "Eurasian Patent Office, table of fees for the maintenance of Eurasian patents (data behind the page: /pubservices/feestable-back/nationalFee), Russian Federation, year 20: 22500 RUB",
+          "page_updated": "2026-12-18",
+          "amount": 22500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "search_report_established",
+      "name": "Reduction for an established international search report",
+      "applies_to": [
+        "nat_procedural_fee"
+      ],
+      "pct": 25,
+      "eligibility": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "route"
+      ],
+      "explain": "PCT national phase: an international search report has been established.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: —25% where an international search report has been established by an Office acting as an International Searching Authority under the РСТ",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex EA.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Maintenance is budgeted for ONE member state, the Russian Federation (no fee for years 1 to 5). Each member state in which the patent is kept in force adds its own yearly fee, set by that state and paid to the Eurasian Office: Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.",
+    "Maintenance fees are paid yearly after grant, on the anniversary of filing. Their amounts are those shown by the Office on 18 December 2026.",
+    "Not applied: 90%, 70%, 50% and 10% reductions for applicants from member states and some other states, and 40% off the procedural fee where the Eurasian Office itself made the international search.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

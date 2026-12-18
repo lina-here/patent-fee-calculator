@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "direct_only on an office whose file has a PCT entry time limit.",
+ "expect": "timing needs entry_months, except on a direct_only office",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.direct_only",
+   "value": true
+  }
+ ]
+}

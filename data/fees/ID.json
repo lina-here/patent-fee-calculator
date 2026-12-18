@@ -1,0 +1,1382 @@
+{
+  "office": "ID",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 8,
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (ID), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2024-11-12"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/id.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 8.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "IDR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I: amounts in IDR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2024-11-12"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee, electronic",
+      "versions": [
+        {
+          "amount": 1250000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: electronic 1,250,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee, electronic",
+      "versions": [
+        {
+          "amount": 1250000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: electronic 1,250,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_pages_fee",
+      "stage": "entry",
+      "name": "Additional filing fee for each page of the description in excess of 30",
+      "versions": [
+        {
+          "amount": 15000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_description",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: for each page of the description in excess of 30 15,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 15000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "pages_fee",
+      "stage": "filing",
+      "name": "Additional filing fee for each page of the description in excess of 30",
+      "versions": [
+        {
+          "amount": 15000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_description",
+        "over": 30
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: for each page of the description in excess of 30 15,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 15000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Additional fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Additional fee for each claim in excess of 10 75,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Additional fee for each claim in excess of 10",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Additional fee for each claim in excess of 10 75,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Substantive examination fee",
+      "versions": [
+        {
+          "amount": 3000000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Substantive examination fee 3,000,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 3000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 1st year",
+      "versions": [
+        {
+          "amount": 1000000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 1st to the 3rd year, per year Basic fee 1,000,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 2nd year",
+      "versions": [
+        {
+          "amount": 1000000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 1st to the 3rd year, per year Basic fee 1,000,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 3rd year",
+      "versions": [
+        {
+          "amount": 1000000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 1st to the 3rd year, per year Basic fee 1,000,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 4th year",
+      "versions": [
+        {
+          "amount": 1250000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 4th year to the 5th year, per year Basic fee 1,250,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 5th year",
+      "versions": [
+        {
+          "amount": 1250000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 4th year to the 5th year, per year Basic fee 1,250,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 6th year",
+      "versions": [
+        {
+          "amount": 1750000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: for the 6th year, per year Basic fee 1,750,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 1750000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 7th year",
+      "versions": [
+        {
+          "amount": 2250000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 7th year to the 8th year, per year Basic fee 2,250,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 2250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 8th year",
+      "versions": [
+        {
+          "amount": 2250000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 7th year to the 8th year, per year Basic fee 2,250,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 2250000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 9th year",
+      "versions": [
+        {
+          "amount": 3000000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: for the 9th year, per year Basic fee 3,000,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 3000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 10th year",
+      "versions": [
+        {
+          "amount": 4000000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: for the 10th year, per year Basic fee 4,000,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 4000000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 11th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 12th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 13th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 14th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 15th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 16th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 17th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 18th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 19th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, basic fee, 20th year",
+      "versions": [
+        {
+          "amount": 6500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 6500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_1",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 1st year",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 1st to the 3rd year, per year Basic fee 1,000,000 IDR Additional fee for each claim 75,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_2",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 2nd year",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 1st to the 3rd year, per year Basic fee 1,000,000 IDR Additional fee for each claim 75,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_3",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 3rd year",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 1st to the 3rd year, per year Basic fee 1,000,000 IDR Additional fee for each claim 75,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_4",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 4th year",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 4th year to the 5th year, per year Basic fee 1,250,000 IDR Additional fee for each claim 100,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_5",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 5th year",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 4th year to the 5th year, per year Basic fee 1,250,000 IDR Additional fee for each claim 100,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_6",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 6th year",
+      "versions": [
+        {
+          "amount": 175000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: for the 6th year, per year Basic fee 1,750,000 IDR Additional fee for each claim 175,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 175000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_7",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 7th year",
+      "versions": [
+        {
+          "amount": 225000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 7th year to the 8th year, per year Basic fee 2,250,000 IDR Additional fee for each claim 225,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 225000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_8",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 8th year",
+      "versions": [
+        {
+          "amount": 225000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 7th year to the 8th year, per year Basic fee 2,250,000 IDR Additional fee for each claim 225,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 225000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_9",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 9th year",
+      "versions": [
+        {
+          "amount": 300000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: for the 9th year, per year Basic fee 3,000,000 IDR Additional fee for each claim 300,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_10",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 10th year",
+      "versions": [
+        {
+          "amount": 300000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: for the 10th year, per year Basic fee 4,000,000 IDR Additional fee for each claim 300,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 300000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_11",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 11th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_12",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 12th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_13",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 13th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_14",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 14th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_15",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 15th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_16",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 16th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_17",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 17th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_18",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 18th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_19",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 19th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_claims_20",
+      "stage": "renewal",
+      "name": "Annual fee, additional fee for each claim, 20th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "IDR",
+          "valid_from": "2024-11-12"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 0
+      },
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (ID), Annex ID.I, Fees: Annual fees: from the 11th year to the 20th year, per year Basic fee 6,500,000 IDR Additional fee for each claim 500,000 IDR",
+          "page_updated": "2024-11-12",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex ID.I, in the version valid from 12 November 2024. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Electronic filing assumed.",
+    "The first payment after grant covers every year from the international filing date (Guide, ID.09), so those years fall due at grant.",
+    "Grant assumed 8 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 8.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

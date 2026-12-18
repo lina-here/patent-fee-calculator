@@ -47,7 +47,7 @@ Conditions may use only these facts. Operators by type: enum, string `eq|in`; bo
 ## offices.json
 
 `[{code, name, kind, roles, guide_url, schedule_url, gate: {approved_on, approved_by, sheet}, competence?,
-translation?, up_participant?}]`
+translation?, up_participant?, direct_only?}]`
 
 - `code`: WIPO code (`US`, `EP`, `JP`...), `IB`, `UP`; international-phase authority = `<ROLE>-<CODE>` (`ISA-EP`).
 - `kind`: `national|regional|international_authority|unitary|validation_state|extension_state`.
@@ -68,6 +68,8 @@ translation?, up_participant?}]`
 - `translation` (required on `validation_state`, absent elsewhere): `{requirement: "none"|"claims"|"full"|"other",
   text, sources}`; `text` = non-empty plain English shown in results ("Translation: <text>", with "Translation costs
   are not included."); `sources` non-empty, source rules as fees, urls on allowed hosts. Gate sheet prints both.
+- `direct_only` (only `true`, only on `national|regional`): office outside the PCT. Its file's `timing` has no
+  `entry_months` (required everywhere else); on the PCT route the form shows it disabled and `normalise` drops it.
 - `roles`: non-empty subset of `RO|ISA|IPEA|SISA|DO`.
 - `gate`: all three keys present, `null` until set; `approved_on` null or a date; set -> `approved_by` = `"Lina"` and
   `sheet` non-empty (audit trail). Office on only when `approved_on` set (Lina's review of `sheet`).

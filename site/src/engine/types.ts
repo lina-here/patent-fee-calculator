@@ -119,7 +119,7 @@ export interface Reduction {
 // Months: entry from priority; grant from entry (PCT) or filing (direct), or from the examination request when
 // grant_base says so; examination request from its base.
 export interface Timing {
-  entry_months: number;
+  entry_months?: number; // absent: office outside the PCT (direct_only)
   entry_months_extended?: number;
   grant_after_months: number;
   grant_base?: "examination_request"; // absent = entry (PCT) or filing (direct)
@@ -149,6 +149,7 @@ export interface Office {
   gate: { approved_on: IsoDate | null; approved_by: string | null; sheet: string | null };
   competence?: Competence; // ISA, IPEA, SISA entries: which filings may use it; absent = not restricted
   translation?: Translation; // validation_state entries only (required there)
+  direct_only?: boolean; // national or regional office outside the PCT: no national phase, direct filing only
   up_participant?: boolean; // validation_state entries only: state takes part in the Unitary Patent
 }
 

@@ -24,7 +24,8 @@ test("map, Basic and Advanced are one row of tabs; countries and currency carry 
   await page.getByRole("link", { name: "World map" }).click();
   await expect(page.locator("#cost-map")).toHaveAttribute("data-ready", "true");
   await expect(page.locator("#version-map")).toHaveAttribute("aria-current", "page");
-  await expect(page.locator(".cost-map .chosen")).toHaveCount(2);
+  const chosen = () => page.locator(".cost-map .chosen").evaluateAll((marks) => new Set(marks.map((mark) => mark.getAttribute("data-office"))).size);
+  await expect.poll(chosen).toBe(2); // countries: one may have several shapes
   await page.locator("#version-simple").click();
   expect(await estimate(page)).toBe(before);
   await page.locator("#version-map").click();

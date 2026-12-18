@@ -1,0 +1,617 @@
+{
+  "office": "JM",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 18,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (JM), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/jm.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 18.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "JMD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I: amounts in JMD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 30000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Filing fee 30,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 30000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 30000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Filing fee 30,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 30000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 2500,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 1st anniversary 2,500 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 2500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 4500,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 2nd anniversary 4,500 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 4500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 3rd anniversary 5,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 5000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 6500,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 4th anniversary 6,500 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 6500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 9500,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 5th anniversary 9,500 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 9500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 11000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 6th anniversary 11,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 11000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 13000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 7th anniversary 13,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 13000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 16000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 8th anniversary 16,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 16000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 19000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 9th anniversary 19,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 19000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 24000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 10th anniversary 24,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 24000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 25000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 11th anniversary 25,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 25000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 26000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 12th anniversary 26,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 26000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 27000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 13th anniversary 27,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 27000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 31000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 14th anniversary 31,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 31000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 37000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 15th anniversary 37,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 37000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 42000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 16th anniversary 42,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 42000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 65800,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 17th anniversary 65,800 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 65800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 75000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 18th anniversary 75,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 75000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th anniversary of the international filing date",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "JMD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "none"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (JM), Annex JM.I, Fees: Annual fees: on the 19th anniversary 100,000 JMD",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex JM.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: examination and grant fees (the fee annex names none).",
+    "Annual fees are payable from grant (Guide, JM.06): anniversaries before grant are left out.",
+    "Not included: publication of a translation, 3,500 JMD up to 4 pages and 500 JMD for each further page.",
+    "Grant assumed 18 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 18.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

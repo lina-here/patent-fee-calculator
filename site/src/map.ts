@@ -1,3 +1,4 @@
+import { countryOf } from "./regions";
 import { geoEqualEarth, geoPath } from "d3-geo";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature } from "topojson-client";
@@ -47,8 +48,7 @@ async function json<T>(path: string): Promise<T> {
   if (!response.ok) throw new Error(`could not load ${path}: status ${response.status}`);
   return (await response.json()) as T;
 }
-const regions = new Intl.DisplayNames(["en"], { type: "region" });
-const countryName = (code: string): string => regions.of(code) ?? code;
+const countryName = (code: string): string => countryOf(code) ?? code;
 
 async function startMap(root: HTMLElement): Promise<void> {
   const [loaded, facts, map, topology] = await Promise.all([
@@ -148,7 +148,7 @@ async function startMap(root: HTMLElement): Promise<void> {
     const code = officeOfArea.get(String(shape.id));
     const known = code !== undefined && codes.includes(code) ? code : undefined;
     const mark = svg("path", { d: path(shape) ?? "", class: known ? "area" : "area area-none", ...(known ? { "data-office": known } : {}) });
-    listen(mark, shape.properties.name, known);
+    listen(mark, code ? countryName(code) : shape.properties.name, known);
     if (known) marks.push([known, mark]);
     drawing.append(mark);
   }

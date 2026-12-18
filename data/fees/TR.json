@@ -1,0 +1,629 @@
+{
+  "office": "TR",
+  "rounding": {
+    "TRY": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, Türkiye: amounts in TRY; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Publication fee for the Turkish translation of the specification of a European patent",
+      "versions": [
+        {
+          "amount": 25930,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TR), Annex TR.I, Fees: Publication fee for the Turkish translation of the specification of a European patent 25,930 TRY",
+          "page_updated": "2026-04-10",
+          "amount": 25930
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 3rd year",
+      "versions": [
+        {
+          "amount": 3800,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 3rd year 3 800",
+          "page_updated": "2026-01-31",
+          "amount": 3800
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 4th year",
+      "versions": [
+        {
+          "amount": 4280,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 4th year 4 280",
+          "page_updated": "2026-01-31",
+          "amount": 4280
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 5th year",
+      "versions": [
+        {
+          "amount": 5720,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 5th year 5 720",
+          "page_updated": "2026-01-31",
+          "amount": 5720
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 6th year",
+      "versions": [
+        {
+          "amount": 7040,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 6th year 7 040",
+          "page_updated": "2026-01-31",
+          "amount": 7040
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 7th year",
+      "versions": [
+        {
+          "amount": 7730,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 7th year 7 730",
+          "page_updated": "2026-01-31",
+          "amount": 7730
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 8th year",
+      "versions": [
+        {
+          "amount": 8530,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 8th year 8 530",
+          "page_updated": "2026-01-31",
+          "amount": 8530
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 9th year",
+      "versions": [
+        {
+          "amount": 9220,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 9th year 9 220",
+          "page_updated": "2026-01-31",
+          "amount": 9220
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 10th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 10th year 10 000",
+          "page_updated": "2026-01-31",
+          "amount": 10000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 11th year",
+      "versions": [
+        {
+          "amount": 11230,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 11th year 11 230",
+          "page_updated": "2026-01-31",
+          "amount": 11230
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 12th year",
+      "versions": [
+        {
+          "amount": 12910,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 12th year 12 910",
+          "page_updated": "2026-01-31",
+          "amount": 12910
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 13th year",
+      "versions": [
+        {
+          "amount": 14750,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 13th year 14 750",
+          "page_updated": "2026-01-31",
+          "amount": 14750
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 14th year",
+      "versions": [
+        {
+          "amount": 16580,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 14th year 16 580",
+          "page_updated": "2026-01-31",
+          "amount": 16580
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 15th year",
+      "versions": [
+        {
+          "amount": 18940,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 15th year 18 940",
+          "page_updated": "2026-01-31",
+          "amount": 18940
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 16th year",
+      "versions": [
+        {
+          "amount": 20620,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 16th year 20 620",
+          "page_updated": "2026-01-31",
+          "amount": 20620
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 17th year",
+      "versions": [
+        {
+          "amount": 22800,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 17th year 22 800",
+          "page_updated": "2026-01-31",
+          "amount": 22800
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 18th year",
+      "versions": [
+        {
+          "amount": 24320,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 18th year 24 320",
+          "page_updated": "2026-01-31",
+          "amount": 24320
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 19th year",
+      "versions": [
+        {
+          "amount": 25600,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 19th year 25 600",
+          "page_updated": "2026-01-31",
+          "amount": 25600
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in Türkiye, 20th year",
+      "versions": [
+        {
+          "amount": 26650,
+          "currency": "TRY",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 20th year 26 650",
+          "page_updated": "2026-01-31",
+          "amount": 26650
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in Türkiye; dates follow the European patent.",
+    "Turkish fees are revised every year on 1 January.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
+    "The WIPO Guide lists the same renewal fees for patents.",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

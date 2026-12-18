@@ -1,0 +1,627 @@
+{
+  "office": "MK",
+  "rounding": {
+    "MKD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A, North Macedonia: amounts in MKD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-31"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 3000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, North Macedonia, item 5: Publication fee MKD 3 000",
+          "page_updated": "2026-01-31",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 3rd year",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 3rd year 800",
+          "page_updated": "2026-01-31",
+          "amount": 800
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 4th year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 4th year 1 000",
+          "page_updated": "2026-01-31",
+          "amount": 1000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 5th year",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 5th year 1 200",
+          "page_updated": "2026-01-31",
+          "amount": 1200
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 6th year",
+      "versions": [
+        {
+          "amount": 1400,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 6th year 1 400",
+          "page_updated": "2026-01-31",
+          "amount": 1400
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 7th year",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 7th year 1 600",
+          "page_updated": "2026-01-31",
+          "amount": 1600
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 8th year",
+      "versions": [
+        {
+          "amount": 1800,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 8th year 1 800",
+          "page_updated": "2026-01-31",
+          "amount": 1800
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 9th year",
+      "versions": [
+        {
+          "amount": 2000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 9th year 2 000",
+          "page_updated": "2026-01-31",
+          "amount": 2000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 10th year",
+      "versions": [
+        {
+          "amount": 3000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 10th year 3 000",
+          "page_updated": "2026-01-31",
+          "amount": 3000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 11th year",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 11th year 4 000",
+          "page_updated": "2026-01-31",
+          "amount": 4000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 12th year",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 12th year 5 000",
+          "page_updated": "2026-01-31",
+          "amount": 5000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 13th year",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 13th year 6 000",
+          "page_updated": "2026-01-31",
+          "amount": 6000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 14th year",
+      "versions": [
+        {
+          "amount": 7000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 14th year 7 000",
+          "page_updated": "2026-01-31",
+          "amount": 7000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 15th year",
+      "versions": [
+        {
+          "amount": 8000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 15th year 8 000",
+          "page_updated": "2026-01-31",
+          "amount": 8000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 16th year",
+      "versions": [
+        {
+          "amount": 9000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 16th year 9 000",
+          "page_updated": "2026-01-31",
+          "amount": 9000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 17th year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 17th year 10 000",
+          "page_updated": "2026-01-31",
+          "amount": 10000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 18th year",
+      "versions": [
+        {
+          "amount": 11000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 18th year 11 000",
+          "page_updated": "2026-01-31",
+          "amount": 11000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 19th year",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 19th year 12 000",
+          "page_updated": "2026-01-31",
+          "amount": 12000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee for the European patent in North Macedonia, 20th year",
+      "versions": [
+        {
+          "amount": 13000,
+          "currency": "MKD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "payable": "after_grant",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/via/mk.html",
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, North Macedonia: 20th year 13 000",
+          "page_updated": "2026-01-31",
+          "amount": 13000
+        },
+        {
+          "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
+          "part": "EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "European patents validated in North Macedonia; dates follow the European patent.",
+    "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (18 years compared).",
+    "Not included: translation costs, late payment, restoration, representatives, bank charges."
+  ]
+}

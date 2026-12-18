@@ -1,0 +1,640 @@
+{
+  "office": "HN",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (HN), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-06-11"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "HNL": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I: amounts in HNL; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-06-11"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 1500,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Filing fee 1,500 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 1500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 1500,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Filing fee 1,500 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 1500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee",
+      "stage": "search",
+      "name": "Search fee",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Search fee 1,000 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Substantive examination fee",
+      "versions": [
+        {
+          "amount": 1500,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Substantive examination fee 1,500 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 1500
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant and registration fee",
+      "versions": [
+        {
+          "amount": 700,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Grant and registration fee 700 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 700
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 200,
+          "currency": "HNL",
+          "valid_from": "2026-06-11"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, Fees: Annual fees, due from the international filing date per year, 200 HNL",
+          "page_updated": "2026-06-11",
+          "amount": 200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex HN.I, in the version valid from 11 June 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not applied: 90% off where the applicant is the inventor and declares a lack of means.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

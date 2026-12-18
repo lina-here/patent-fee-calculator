@@ -1,3 +1,4 @@
+import { countryOf } from "../regions";
 import { isRose } from "./preview";
 import { KIND_TEXT } from "./summary";
 export { KIND_TEXT };
@@ -16,6 +17,7 @@ import {
   covered,
   coveredByUnitaryPatent,
   coveredIn,
+  directOnly,
   EP_CODE,
   epStates,
   extensionStates,
@@ -288,15 +290,7 @@ function textField(id: string, label: string, value: string, update: Update, set
   return field(id, label, input);
 }
 
-const regionNames = new Intl.DisplayNames(["en"], { type: "region" });
-
-function regionName(code: string): string {
-  try {
-    return regionNames.of(code) ?? code;
-  } catch {
-    return code; // not a well-formed code: shown as typed
-  }
-}
+const regionName = (code: string): string => countryOf(code) ?? code; // not a known code: shown as typed
 
 // "Not answered", then countries by name; stored values stay two-letter codes. The current value is always listed.
 export function countryOptions(codes: string[], current: string): Option[] {
@@ -337,11 +331,12 @@ const guideLink = (office: Office, text = office.name) => element("a", { href: o
 
 function notCoveredList(id: string, offices: Office[]): HTMLElement[] {
   if (offices.length === 0) return [];
+  const list = element("ul", {}, offices.map((office) => element("li", {}, [guideLink(office), " (see its Guide entry)"])));
+  const long = offices.length > LISTED_FIRST.size; // a long list starts folded
   return [
-    element("div", { id, className: "not-covered" }, [
-      element("h3", { textContent: "Not covered yet" }),
-      element("ul", {}, offices.map((office) => element("li", {}, [guideLink(office), " (see its Guide entry)"]))),
-    ]),
+    element("div", { id, className: "not-covered" }, long
+      ? [element("details", {}, [element("summary", { textContent: `Not covered yet (${offices.length})` }), list])]
+      : [element("h3", { textContent: "Not covered yet" }), list]),
   ];
 }
 
@@ -698,8 +693,12 @@ function officesFieldset(s: Scenario, context: FormContext, update: Update): HTM
         toggle(target.offices, office.code, on);
         // on by default when the EPO is chosen; normalise drops it where the Unitary Patent is not covered
         if (office.code === EP_CODE) target.up_requested = on;
-      }, !available);
+      }, !available || (s.route === "pct" && directOnly(data, office.code)));
     row.classList.add("office-choice");
+    if (available && s.route === "pct" && directOnly(data, office.code)) {
+      row.append(element("span", { className: "hint", id: id + "-status" }, ["Direct filing only: not in the PCT"]));
+      describedBy(row, id + "-status");
+    }
     if (!available) {
       const guide = guideLink(office, "Guide");
       guide.setAttribute("aria-label", `Guide for ${office.name}`);
@@ -985,11 +984,10 @@ function officeFilter(section: HTMLElement, previous: string): void {
   if (isRose()) {
     const grid = element("div", { className: "office-grid" });
     rows[0].before(grid);
-    const regions = new Intl.DisplayNames(["en"], { type: "region", fallback: "none" });
     for (const row of rows) {
       const code = row.querySelector("input")!.id.slice("office-".length);
       const label = row.querySelector("label")!;
-      const region = code === EP_CODE ? "Europe (EPO)" : /^[A-Z][A-Z]$/.test(code) ? regions.of(code) : undefined;
+      const region = code === EP_CODE ? "Europe (EPO)" : /^[A-Z][A-Z]$/.test(code) ? countryOf(code) : undefined;
       if (region) {
         label.title = label.textContent ?? "";
         label.textContent = region;

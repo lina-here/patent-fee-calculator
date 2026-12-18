@@ -1,0 +1,1017 @@
+{
+  "office": "UA",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 26,
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (UA), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-01-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/ua.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 25.8. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "UAH": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I: amounts in UAH; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee, online",
+      "versions": [
+        {
+          "amount": 1280,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: online 1,280 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1280
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee, online",
+      "versions": [
+        {
+          "amount": 1280,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: online 1,280 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1280
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_sheets_fee",
+      "stage": "entry",
+      "name": "Additional fee for each 50 sheets in excess of 150, online",
+      "versions": [
+        {
+          "amount": 640,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 150,
+        "block": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: — additional fee for each 50 sheets in excess of 150 online 640 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 640
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "sheets_fee",
+      "stage": "filing",
+      "name": "Additional fee for each 50 sheets in excess of 150, online",
+      "versions": [
+        {
+          "amount": 640,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 150,
+        "block": 50
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: — additional fee for each 50 sheets in excess of 150 online 640 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 640
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Additional fee for each claim, dependent or independent, in excess of three",
+      "versions": [
+        {
+          "amount": 160,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 3
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Additional fee for each claim, dependent or independent, in excess of three 160 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 160
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Additional fee for each claim, dependent or independent, in excess of three",
+      "versions": [
+        {
+          "amount": 160,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 3
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Additional fee for each claim, dependent or independent, in excess of three 160 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 160
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee for one independent claim",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: where all applicants are also inventors and by 80% where all applicants are also non-profit institutions and/or organizations. When the fees are payable with relation to an application made by both types of applicant, and all applicants are either also inventors, or non-profit institutions and/or organizations, the fees are reduced by 80%. 6,000 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_claims_fee",
+      "stage": "examination",
+      "name": "Examination fee: additional fee for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 6000,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: additional fee for each independent claim in excess of one 6,000 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 6000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: where all applicants are also inventors and by 80% where all applicants are also non-profit institutions and/or organizations. When the fees are payable with relation to an application made by both types of applicant, and all applicants are either also inventors, or non-profit institutions and/or organizations, the fees are reduced by 80%. 400 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_pages",
+      "stage": "grant",
+      "name": "Publication fee: additional fee for each page in excess of 15",
+      "versions": [
+        {
+          "amount": 20,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 15
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: additional fee for each page in excess of 15 20 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 20
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Renewal fee, 1st year",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 1st and 2nd years per year 600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Renewal fee, 2nd year",
+      "versions": [
+        {
+          "amount": 600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 1st and 2nd years per year 600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Renewal fee, 3rd year",
+      "versions": [
+        {
+          "amount": 800,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 3rd year 800 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Renewal fee, 4th year",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 4th year 1,000 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Renewal fee, 5th year",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 5th year 1,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Renewal fee, 6th year",
+      "versions": [
+        {
+          "amount": 1400,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 6th year 1,400 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Renewal fee, 7th year",
+      "versions": [
+        {
+          "amount": 1600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 7th year 1,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Renewal fee, 8th year",
+      "versions": [
+        {
+          "amount": 1800,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 8th year 1,800 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 1800
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Renewal fee, 9th year",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 9th to the 14th year per year 4,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 4200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Renewal fee, 10th year",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 9th to the 14th year per year 4,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 4200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Renewal fee, 11th year",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 9th to the 14th year per year 4,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 4200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Renewal fee, 12th year",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 9th to the 14th year per year 4,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 4200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Renewal fee, 13th year",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 9th to the 14th year per year 4,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 4200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Renewal fee, 14th year",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 9th to the 14th year per year 4,200 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 4200
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Renewal fee, 15th year",
+      "versions": [
+        {
+          "amount": 7600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 15th to the 20th year per year 7,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 7600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Renewal fee, 16th year",
+      "versions": [
+        {
+          "amount": 7600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 15th to the 20th year per year 7,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 7600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Renewal fee, 17th year",
+      "versions": [
+        {
+          "amount": 7600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 15th to the 20th year per year 7,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 7600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Renewal fee, 18th year",
+      "versions": [
+        {
+          "amount": 7600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 15th to the 20th year per year 7,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 7600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Renewal fee, 19th year",
+      "versions": [
+        {
+          "amount": 7600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 15th to the 20th year per year 7,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 7600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Renewal fee, 20th year",
+      "versions": [
+        {
+          "amount": 7600,
+          "currency": "UAH",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: Renewal fees: for the 15th to the 20th year per year 7,600 UAH",
+          "page_updated": "2026-01-01",
+          "amount": 7600
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant fee",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: 100 USD",
+          "page_updated": "2026-01-01",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "inventors",
+      "name": "90% reduction where all applicants are inventors",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "nat_sheets_fee",
+        "sheets_fee",
+        "nat_claims_fee",
+        "claims_fee",
+        "exam_fee",
+        "exam_claims_fee",
+        "publication_fee",
+        "publication_pages",
+        "renewal_1",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "fact": "applicant.is_inventor",
+        "eq": true
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.is_inventor"
+      ],
+      "explain": "All applicants are also inventors.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: These fees are reduced by 90% where all applicants are also inventors and by 80% where all applicants are also non-profit institutions and/or organizations. When the fees are payable with relation to an application made by both types of applicant, and all applicants are either also inventors, or non-profit institutions and/or organizations, the fees are reduced by 80%.",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nonprofits",
+      "name": "80% reduction for non-profit applicants",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "nat_sheets_fee",
+        "sheets_fee",
+        "nat_claims_fee",
+        "claims_fee",
+        "exam_fee",
+        "exam_claims_fee",
+        "publication_fee",
+        "publication_pages",
+        "renewal_1",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19",
+        "renewal_20"
+      ],
+      "pct": 80,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "nonprofit"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "All applicants are non-profit institutions or organizations.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: These fees are reduced by 90% where all applicants are also inventors and by 80% where all applicants are also non-profit institutions and/or organizations. When the fees are payable with relation to an application made by both types of applicant, and all applicants are either also inventors, or non-profit institutions and/or organizations, the fees are reduced by 80%.",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex UA.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Online filing assumed.",
+    "The grant fee is set in US dollars. Renewal fees run from the first year after the international filing date, and the first is paid after grant (Guide, UA.08), so the years before grant fall due at grant.",
+    "Grant assumed 26 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 25.8 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

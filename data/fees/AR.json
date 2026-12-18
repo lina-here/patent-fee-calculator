@@ -1,0 +1,1216 @@
+{
+  "office": "AR",
+  "timing": {
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+        "part": "Aranceles Vigentes: no time to grant stated; 24 months is the calculator's own assumption",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "ARS": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: amounts in ARS; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Patent application with up to ten claims",
+      "versions": [
+        {
+          "amount": 114294.88,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 116010.58,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 311000 PATENTES - PRESENTACIÓN DE SOLICITUD HASTA DIEZ (10) REIVINDICACIONES 266 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 266 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 114294.88,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 266 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 116010.58,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Patent application, for each claim over ten",
+      "versions": [
+        {
+          "amount": 7734.24,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 7850.34,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 312000 PATENTES - PRESENTACIÓN DE SOLICITUD POR CADA REIVINDICACIÓN EXCEDENTE DE DIEZ (10) REIVINDICACIONES 18 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 18 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 7734.24,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 18 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 7850.34,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Request for substantive examination with up to ten claims",
+      "versions": [
+        {
+          "amount": 190777.92,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 193641.72,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 331000 PATENTES - PEDIDO DE EXAMEN DE FONDO HASTA DIEZ (10) REIVINDICACIONES 444 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 444 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 190777.92,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 444 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 193641.72,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_claims",
+      "stage": "examination",
+      "name": "Request for substantive examination, for each claim over ten",
+      "versions": [
+        {
+          "amount": 7734.24,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 7850.34,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 332000 PATENTES - PEDIDO DE EXAMEN DE FONDO POR CADA REIVINDICACIÓN EXCEDENTE DE DIEZ (10) REIVINDICACIONES 18 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 18 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 7734.24,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 18 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 7850.34,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "annuity_1",
+      "stage": "renewal",
+      "name": "Annuity, 1st year",
+      "versions": [
+        {
+          "amount": 57147.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 58005.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 361000 PATENTES - ANUALIDADES PARA PATENTES - 1° A 3° AÑO, POR AÑO 133 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 133 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 57147.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 133 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 58005.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_2",
+      "stage": "renewal",
+      "name": "Annuity, 2nd year",
+      "versions": [
+        {
+          "amount": 57147.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 58005.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 361000 PATENTES - ANUALIDADES PARA PATENTES - 1° A 3° AÑO, POR AÑO 133 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 133 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 57147.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 133 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 58005.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_3",
+      "stage": "renewal",
+      "name": "Annuity, 3rd year",
+      "versions": [
+        {
+          "amount": 57147.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 58005.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 361000 PATENTES - ANUALIDADES PARA PATENTES - 1° A 3° AÑO, POR AÑO 133 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 133 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 57147.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 133 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 58005.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_4",
+      "stage": "renewal",
+      "name": "Annuity, 4th year",
+      "versions": [
+        {
+          "amount": 95388.96,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 96820.86,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 362000 PATENTES - ANUALIDADES PARA PATENTES - 4° A 6 AÑO, POR AÑO 222 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 222 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 95388.96,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 222 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 96820.86,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_5",
+      "stage": "renewal",
+      "name": "Annuity, 5th year",
+      "versions": [
+        {
+          "amount": 95388.96,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 96820.86,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 362000 PATENTES - ANUALIDADES PARA PATENTES - 4° A 6 AÑO, POR AÑO 222 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 222 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 95388.96,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 222 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 96820.86,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_6",
+      "stage": "renewal",
+      "name": "Annuity, 6th year",
+      "versions": [
+        {
+          "amount": 95388.96,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 96820.86,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 362000 PATENTES - ANUALIDADES PARA PATENTES - 4° A 6 AÑO, POR AÑO 222 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 222 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 95388.96,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 222 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 96820.86,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_7",
+      "stage": "renewal",
+      "name": "Annuity, 7th year",
+      "versions": [
+        {
+          "amount": 229019.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 232457.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 363000 PATENTES - ANUALIDADES PARA PATENTES - 7° A 10° AÑO. POR AÑO 533 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 229019.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 533 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 232457.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_8",
+      "stage": "renewal",
+      "name": "Annuity, 8th year",
+      "versions": [
+        {
+          "amount": 229019.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 232457.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 363000 PATENTES - ANUALIDADES PARA PATENTES - 7° A 10° AÑO. POR AÑO 533 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 229019.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 533 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 232457.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_9",
+      "stage": "renewal",
+      "name": "Annuity, 9th year",
+      "versions": [
+        {
+          "amount": 229019.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 232457.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 363000 PATENTES - ANUALIDADES PARA PATENTES - 7° A 10° AÑO. POR AÑO 533 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 229019.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 533 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 232457.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_10",
+      "stage": "renewal",
+      "name": "Annuity, 10th year",
+      "versions": [
+        {
+          "amount": 229019.44,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 232457.29,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 363000 PATENTES - ANUALIDADES PARA PATENTES - 7° A 10° AÑO. POR AÑO 533 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 229019.44,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 533 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 232457.29,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_11",
+      "stage": "renewal",
+      "name": "Annuity, 11th year",
+      "versions": [
+        {
+          "amount": 343744.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 348904.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 364000 PATENTES - ANUALIDADES PARA PATENTES - 11° A 15° AÑO. POR AÑO 800 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 343744.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 800 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 348904.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_12",
+      "stage": "renewal",
+      "name": "Annuity, 12th year",
+      "versions": [
+        {
+          "amount": 343744.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 348904.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 364000 PATENTES - ANUALIDADES PARA PATENTES - 11° A 15° AÑO. POR AÑO 800 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 343744.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 800 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 348904.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_13",
+      "stage": "renewal",
+      "name": "Annuity, 13th year",
+      "versions": [
+        {
+          "amount": 343744.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 348904.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 364000 PATENTES - ANUALIDADES PARA PATENTES - 11° A 15° AÑO. POR AÑO 800 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 343744.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 800 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 348904.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_14",
+      "stage": "renewal",
+      "name": "Annuity, 14th year",
+      "versions": [
+        {
+          "amount": 343744.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 348904.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 364000 PATENTES - ANUALIDADES PARA PATENTES - 11° A 15° AÑO. POR AÑO 800 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 343744.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 800 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 348904.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_15",
+      "stage": "renewal",
+      "name": "Annuity, 15th year",
+      "versions": [
+        {
+          "amount": 343744.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 348904.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 364000 PATENTES - ANUALIDADES PARA PATENTES - 11° A 15° AÑO. POR AÑO 800 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 343744.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 800 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 348904.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_16",
+      "stage": "renewal",
+      "name": "Annuity, 16th year",
+      "versions": [
+        {
+          "amount": 515616.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 523356.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 365000 PATENTES - ANUALIDADES PARA PATENTES - 16° A 20° AÑO. POR AÑO 1200 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 515616.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 1200 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 523356.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_17",
+      "stage": "renewal",
+      "name": "Annuity, 17th year",
+      "versions": [
+        {
+          "amount": 515616.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 523356.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 365000 PATENTES - ANUALIDADES PARA PATENTES - 16° A 20° AÑO. POR AÑO 1200 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 515616.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 1200 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 523356.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_18",
+      "stage": "renewal",
+      "name": "Annuity, 18th year",
+      "versions": [
+        {
+          "amount": 515616.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 523356.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 365000 PATENTES - ANUALIDADES PARA PATENTES - 16° A 20° AÑO. POR AÑO 1200 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 515616.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 1200 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 523356.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_19",
+      "stage": "renewal",
+      "name": "Annuity, 19th year",
+      "versions": [
+        {
+          "amount": 515616.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 523356.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 365000 PATENTES - ANUALIDADES PARA PATENTES - 16° A 20° AÑO. POR AÑO 1200 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 515616.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 1200 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 523356.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    },
+    {
+      "id": "annuity_20",
+      "stage": "renewal",
+      "name": "Annuity, 20th year",
+      "versions": [
+        {
+          "amount": 515616.0,
+          "currency": "ARS",
+          "valid_from": "2026-12-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 523356.0,
+          "currency": "ARS",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 365000 PATENTES - ANUALIDADES PARA PATENTES - 16° A 20° AÑO. POR AÑO 1200 UMAPI",
+          "page_updated": "2026-03-20"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
+          "page_updated": "2026-12-01",
+          "amount": 515616.0,
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 1200 x 436.13",
+          "page_updated": "2026-12-01",
+          "amount": 523356.0,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
+      }
+    }
+  ],
+  "reductions": [
+    {
+      "id": "individuals_half",
+      "name": "50% discount for individuals",
+      "applies_to": [
+        "filing_fee",
+        "claims_fee",
+        "exam_fee",
+        "exam_claims"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person.",
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 309001 PATENTES Y MODELOS DE UTILIDAD - DESCUENTO 50% POR PYME, PARTICULAR, UNIVERSIDAD PÚBLICA O INSTITUCION NO ECONÓMICA; items 311000, 312000, 331000, 332000",
+          "page_updated": "2026-03-20"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Direct filing only for now. Argentina's Senate approved joining the PCT on 19 November 2026; the treaty binds a country three months after it deposits its instrument with WIPO (PCT Article 63(2)), and no deposit was found on 18 December 2026.",
+    "Argentine fees are set in UMAPI units, whose value in pesos the Office raises every month. Amounts use 429.68 ARS for December 2026 and 436.13 ARS from January 2027; later months will be higher.",
+    "Fee names are translated from the Spanish schedule.",
+    "Grant assumed 24 months after filing: no average time to grant was found for this Office, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+    "Not listed clearly, so not in the total: the annuities, held because it is not clear from when the years count.",
+    "Not applied: the same 50% discount for small and medium-sized companies, public universities and non-profit institutions, which the calculator cannot decide from its questions.",
+    "Examination is taken as requested with the filing; the fee can be paid up to 18 months after filing.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

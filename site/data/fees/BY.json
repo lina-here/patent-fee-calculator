@@ -1,0 +1,740 @@
+{
+  "office": "BY",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (BY), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-05-15"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "BYN": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I: amounts in BYN; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-05-15"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 110.25,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Filing fee 110.25 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 110.25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee",
+      "versions": [
+        {
+          "amount": 110.25,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Filing fee 110.25 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 110.25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_claims_fee",
+      "stage": "entry",
+      "name": "Claim fee for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 47.25,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Claim fee for each independent claim in excess of one 47.25 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 47.25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "claims_fee",
+      "stage": "filing",
+      "name": "Claim fee for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 47.25,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Claim fee for each independent claim in excess of one 47.25 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 47.25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Examination fee",
+      "versions": [
+        {
+          "amount": 535.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Examination fee (reduced by 50% where an international search report or an international preliminary examination report has been established) 535.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 535.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_claims_fee",
+      "stage": "examination",
+      "name": "Claim examination fee for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 315,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Claim examination fee for each independent claim in excess of one 315 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 315
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for grant",
+      "versions": [
+        {
+          "amount": 220.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Fee for grant 220.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 220.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Maintenance fee, 3rd year",
+      "versions": [
+        {
+          "amount": 110.25,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 3rd and the 4th years, per year 110.25 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 110.25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Maintenance fee, 4th year",
+      "versions": [
+        {
+          "amount": 110.25,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 3rd and the 4th years, per year 110.25 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 110.25
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Maintenance fee, 5th year",
+      "versions": [
+        {
+          "amount": 157.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 5th and the 6th years, per year 157.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 157.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Maintenance fee, 6th year",
+      "versions": [
+        {
+          "amount": 157.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 5th and the 6th years, per year 157.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 157.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Maintenance fee, 7th year",
+      "versions": [
+        {
+          "amount": 220.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 7th and the 8th years, per year 220.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 220.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Maintenance fee, 8th year",
+      "versions": [
+        {
+          "amount": 220.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 7th and the 8th years, per year 220.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 220.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Maintenance fee, 9th year",
+      "versions": [
+        {
+          "amount": 294.75,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 9th and the 10th years, per year 294.75 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 294.75
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Maintenance fee, 10th year",
+      "versions": [
+        {
+          "amount": 294.75,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 9th and the 10th years, per year 294.75 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 294.75
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Maintenance fee, 11th year",
+      "versions": [
+        {
+          "amount": 378,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 11th and the 12th years, per year 378 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 378
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Maintenance fee, 12th year",
+      "versions": [
+        {
+          "amount": 378,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 11th and the 12th years, per year 378 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 378
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Maintenance fee, 13th year",
+      "versions": [
+        {
+          "amount": 454,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 13th and the 14th years, per year 454 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 454
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Maintenance fee, 14th year",
+      "versions": [
+        {
+          "amount": 454,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 13th and the 14th years, per year 454 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 454
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Maintenance fee, 15th year",
+      "versions": [
+        {
+          "amount": 508.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 15th and the 16th years, per year 508.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 508.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Maintenance fee, 16th year",
+      "versions": [
+        {
+          "amount": 508.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 15th and the 16th years, per year 508.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 508.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Maintenance fee, 17th year",
+      "versions": [
+        {
+          "amount": 585.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 17th and the 18th years, per year 585.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 585.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Maintenance fee, 18th year",
+      "versions": [
+        {
+          "amount": 585.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 17th and the 18th years, per year 585.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 585.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Maintenance fee, 19th year",
+      "versions": [
+        {
+          "amount": 643.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 19th and the 20th years, per year 643.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 643.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Maintenance fee, 20th year",
+      "versions": [
+        {
+          "amount": 643.5,
+          "currency": "BYN",
+          "valid_from": "2026-05-15"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: Maintenance fees: for the 19th and the 20th years, per year 643.50 BYN",
+          "page_updated": "2026-05-15",
+          "amount": 643.5
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "search_report_established",
+      "name": "Reduction for an established international search report",
+      "applies_to": [
+        "exam_fee"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "route"
+      ],
+      "explain": "PCT national phase: an international search report has been established.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BY), Annex BY.I, Fees: reduced by 50% where an international search report or an international preliminary examination report has been established",
+          "page_updated": "2026-05-15"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex BY.I, in the version valid from 15 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Non-residents pay the equivalent in US dollars, euros, Swiss francs or Russian roubles at the National Bank's rate on the day of payment.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

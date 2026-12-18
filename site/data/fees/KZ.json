@@ -1,0 +1,701 @@
+{
+  "office": "KZ",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 15,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (KZ), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-10-01"
+      },
+      {
+        "url": "https://www.wipo.int/edocs/statistics-country-profile/en/kz.pdf",
+        "part": "WIPO Intellectual property statistical country profile 2025: National IP office - grant delay in months 15.0. Start event not stated; taken from national phase entry (PCT) or filing (direct), rounded up; an average, not a guarantee.",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "KZT": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I: amounts in KZT; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-10-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Filing fee and fee for formal examination",
+      "versions": [
+        {
+          "amount": 21045.88,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: 23 December 2020 21,045.88 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 21045.88
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Filing fee and fee for formal examination",
+      "versions": [
+        {
+          "amount": 21045.88,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: 23 December 2020 21,045.88 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 21045.88
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for substantive examination, for one invention",
+      "versions": [
+        {
+          "amount": 69350.6,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: — for one invention 69,350.60 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 69350.6
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Fee for the preparation of the documents for grant of the title of protection, the inventor’s certificate and the publication of patent data",
+      "versions": [
+        {
+          "amount": 34441.56,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Fee for the preparation of the documents for grant of the title of protection, the inventor’s certificate and the publication of patent data 34,441.56 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 34441.56
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year",
+      "versions": [
+        {
+          "amount": 21045.88,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 1,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 1st to the 3rd years per year 21,045.88 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 21045.88
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 21045.88,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 1st to the 3rd years per year 21,045.88 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 21045.88
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 21045.88,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 1st to the 3rd years per year 21,045.88 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 21045.88
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 31227.2,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 4th and 5th years per year 31,227.20 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 31227.2
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 31227.2,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 4th and 5th years per year 31,227.20 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 31227.2
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 40682.36,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 6th and 7th years per year 40,682.36 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 40682.36
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 40682.36,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 6th and 7th years per year 40,682.36 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 40682.36
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 62448.6,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 8th to the 10th years per year 62,448.60 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 62448.6
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 62448.6,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 8th to the 10th years per year 62,448.60 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 62448.6
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 62448.6,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 8th to the 10th years per year 62,448.60 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 62448.6
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 82805.44,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 11th and 12th years per year 82,805.44 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 82805.44
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 82805.44,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 11th and 12th years per year 82,805.44 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 82805.44
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 124880.96,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 13th and 15th years per year 124,880.96 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 124880.96
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 124880.96,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 13th and 15th years per year 124,880.96 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 124880.96
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 124880.96,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 13th and 15th years per year 124,880.96 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 124880.96
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 145237.8,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 16th to the 18th years per year 145,237.80 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 145237.8
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 145237.8,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 16th to the 18th years per year 145,237.80 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 145237.8
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 145237.8,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 16th to the 18th years per year 145,237.80 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 145237.8
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 165585.36,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 19th and 20th years per year 165,585.36 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 165585.36
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 165585.36,
+          "currency": "KZT",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "grant"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Annual fees: for the 19th and 20th years per year 165,585.36 KZT",
+          "page_updated": "2026-10-01",
+          "amount": 165585.36
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "search_report_established",
+      "name": "Reduction for an established international search report",
+      "applies_to": [
+        "exam_fee"
+      ],
+      "pct": 20,
+      "eligibility": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "route"
+      ],
+      "explain": "PCT national phase: an international search report has been established.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Reduced by 20% where an international search report or an international preliminary examination report has been established.",
+          "page_updated": "2026-10-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex KZ.I, in the version valid from 1 October 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "The Guide prints '13th and 15th years' for one step of the annual fees; read as the 13th to the 15th years.",
+    "Annual fees counted from the filing date; those of the years before grant fall due at grant.",
+    "Grant assumed 15 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 15.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

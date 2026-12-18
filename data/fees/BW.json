@@ -1,0 +1,667 @@
+{
+  "office": "BW",
+  "timing": {
+    "entry_months": 31,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (BW), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(3): 31 months from the priority date",
+        "page_updated": "2026-08-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "BWP": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I: amounts in BWP; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-08-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Application fee 300 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "Application fee",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Application fee 300 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant and publication fee",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Grant and publication fee 300 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year",
+      "versions": [
+        {
+          "amount": 60,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 1st year 60 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 60
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 240,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 2nd year 240 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 240
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 300,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 3rd year 300 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 300
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 340,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 4th year 340 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 340
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 400,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 5th year 400 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 400
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 440,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 6th year 440 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 440
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 480,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 7th year 480 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 480
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 540,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 8th year 540 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 540
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 580,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 9th year 580 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 580
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 640,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 10th year 640 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 640
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 680,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 11th year 680 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 680
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 720,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 12th year 720 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 720
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 780,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 13th year 780 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 780
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 820,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 14th year 820 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 820
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 880,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 15th year 880 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 880
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 920,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 16th year 920 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 920
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 960,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 17th year 960 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 960
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 1020,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 18th year 1,020 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 1020
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 1060,
+          "currency": "BWP",
+          "valid_from": "2026-08-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Annual fees: for the 19th year 1,060 BWP",
+          "page_updated": "2026-08-01",
+          "amount": 1060
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "individuals_half",
+      "name": "50% reduction for individuals",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "grant_fee",
+        "renewal_1",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees: Fees are reduced by 50% if the applicant is an individual or a small entity whose number of employees does not exceed 100 persons.",
+          "page_updated": "2026-08-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex BW.I, in the version valid from 1 August 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Not listed in the Guide, so not in the total: any examination fee (substantive examination is done by ARIPO).",
+    "Annual fees are due on the eve of each anniversary (Guide, BW.06); the 20th falls at the end of the term and is left out.",
+    "Not applied: the same reduction for entities with at most 100 employees; the calculator does not ask for that staff number.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

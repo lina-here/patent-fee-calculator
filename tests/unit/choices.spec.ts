@@ -272,3 +272,16 @@ test("Basic version calculates a patent: a utility model choice applies in Advan
   expect(normalise(scenario({ protection: "utility_model" }), data()).protection).toBeUndefined();
   expect(normalise(scenario({ version: "advanced", protection: "utility_model" }), data()).protection).toBe("utility_model");
 });
+
+test.describe("an office outside the PCT", () => {
+  const withDirectOnly = (): Dataset => {
+    const base = data();
+    return { ...base, offices: [...base.offices, office("PK", "national", { direct_only: true })] };
+  };
+
+  test("is dropped on the PCT route and kept on the direct route", () => {
+    const offices = ["EP", "PK"];
+    expect(normalise(scenario({ route: "pct", offices }), withDirectOnly()).offices).toEqual(["EP"]);
+    expect(normalise(scenario({ route: "direct", offices }), withDirectOnly()).offices).toEqual(offices);
+  });
+});

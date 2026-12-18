@@ -1,0 +1,705 @@
+{
+  "office": "GH",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (GH), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "GHS": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I: amounts in GHS; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "National processing fee",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: National processing fee 100,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "National processing fee",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: National processing fee 100,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 1st year 10,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 20000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 2nd year 20,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 20000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 30000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 3rd year 30,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 30000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 40000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 4th year 40,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 40000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 50000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 5th year 50,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 50000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 60000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 6th year 60,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 60000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 70000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 7th year 70,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 70000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 80000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 8th year 80,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 80000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 90000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 9th year 90,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 90000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 100000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 10th year 100,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 100000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 150000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 11th year 150,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 150000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 250000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 12th year 250,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 250000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 300000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 13th year 300,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 300000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 350000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 14th year 350,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 350000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 400000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 15th year 400,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 400000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 450000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 16th year 450,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 450000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 500000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 17th year 500,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 500000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 550000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 18th year 550,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 550000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 600000,
+          "currency": "GHS",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: Annual fees: for the 19th year 600,000 GHS",
+          "page_updated": "2026-01-01",
+          "amount": 600000
+        }
+      ],
+      "checked_on": "2026-12-18",
+      "held": {
+        "reason": "The Guide prints these amounts in GHS, but they look like old cedis (10,000 old cedis became 1 GHS in 2007): the yearly fees alone would pass 4 million GHS. Left out until checked with the Office."
+      }
+    }
+  ],
+  "reductions": [
+    {
+      "id": "individuals_half",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_filing_fee",
+        "filing_fee",
+        "renewal_1",
+        "renewal_2",
+        "renewal_3",
+        "renewal_4",
+        "renewal_5",
+        "renewal_6",
+        "renewal_7",
+        "renewal_8",
+        "renewal_9",
+        "renewal_10",
+        "renewal_11",
+        "renewal_12",
+        "renewal_13",
+        "renewal_14",
+        "renewal_15",
+        "renewal_16",
+        "renewal_17",
+        "renewal_18",
+        "renewal_19"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (GH), Annex GH.I, Fees: The amount in parentheses is applicable in case of filing by an individual or by an entity employing less than 25 persons.",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex GH.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "No Ghanaian fee is in the total: the Guide's amounts look like old cedis printed as GHS and are held until checked with the Office.",
+    "Not listed in the Guide, so not in the total: examination and grant fees (the fee annex names none).",
+    "The table has 19 annual fees and payment starts with the second year (Guide, GH.09), so the first is taken as due on the first anniversary of filing.",
+    "Not applied: the same reduction for entities with fewer than 25 employees; the calculator does not ask for that staff number.",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}

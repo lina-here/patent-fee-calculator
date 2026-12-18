@@ -1,0 +1,669 @@
+{
+  "office": "UG",
+  "timing": {
+    "entry_months": 30,
+    "grant_after_months": 24,
+    "examination_request_months": 36,
+    "examination_request_base": "filing",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (UG), Summary, Time limits applicable for entry into the national phase: Under PCT Article 22(1): 30 months from the priority date",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "rounding": {
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "nat_filing_fee",
+      "stage": "entry",
+      "name": "National processing fee",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: National processing fee 60,000 UGX 150 USD",
+          "page_updated": "2026-01-01",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "filing_fee",
+      "stage": "filing",
+      "name": "National processing fee",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: National processing fee 60,000 UGX 150 USD",
+          "page_updated": "2026-01-01",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Request for examination",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Request for examination 150,000 UGX 250 USD",
+          "page_updated": "2026-01-01",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Publication fee 50,000 UGX 50 USD",
+          "page_updated": "2026-01-01",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Grant fee",
+      "versions": [
+        {
+          "amount": 100,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Grant fee 90,000 UGX 100 USD",
+          "page_updated": "2026-01-01",
+          "amount": 100
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 50,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 2,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 2nd year 50,000 UGX 50 USD",
+          "page_updated": "2026-01-01",
+          "amount": 50
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_3",
+      "stage": "renewal",
+      "name": "Annual fee, 3rd year",
+      "versions": [
+        {
+          "amount": 70,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 3,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 3rd year 70,000 UGX 70 USD",
+          "page_updated": "2026-01-01",
+          "amount": 70
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_4",
+      "stage": "renewal",
+      "name": "Annual fee, 4th year",
+      "versions": [
+        {
+          "amount": 90,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 4,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 4th year 90,000 UGX 90 USD",
+          "page_updated": "2026-01-01",
+          "amount": 90
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_5",
+      "stage": "renewal",
+      "name": "Annual fee, 5th year",
+      "versions": [
+        {
+          "amount": 110,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 5,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 5th year 110,000 UGX 110 USD",
+          "page_updated": "2026-01-01",
+          "amount": 110
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_6",
+      "stage": "renewal",
+      "name": "Annual fee, 6th year",
+      "versions": [
+        {
+          "amount": 130,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 6,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 6th year 130,000 UGX 130 USD",
+          "page_updated": "2026-01-01",
+          "amount": 130
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_7",
+      "stage": "renewal",
+      "name": "Annual fee, 7th year",
+      "versions": [
+        {
+          "amount": 150,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 7,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 7th year 150,000 UGX 150 USD",
+          "page_updated": "2026-01-01",
+          "amount": 150
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_8",
+      "stage": "renewal",
+      "name": "Annual fee, 8th year",
+      "versions": [
+        {
+          "amount": 170,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 8,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 8th year 170,000 UGX 170 USD",
+          "page_updated": "2026-01-01",
+          "amount": 170
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_9",
+      "stage": "renewal",
+      "name": "Annual fee, 9th year",
+      "versions": [
+        {
+          "amount": 190,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 9,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 9th year 190,000 UGX 190 USD",
+          "page_updated": "2026-01-01",
+          "amount": 190
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_10",
+      "stage": "renewal",
+      "name": "Annual fee, 10th year",
+      "versions": [
+        {
+          "amount": 210,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 10,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 10th year 210,000 UGX 210 USD",
+          "page_updated": "2026-01-01",
+          "amount": 210
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_11",
+      "stage": "renewal",
+      "name": "Annual fee, 11th year",
+      "versions": [
+        {
+          "amount": 230,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 11,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 11th year 230,000 UGX 230 USD",
+          "page_updated": "2026-01-01",
+          "amount": 230
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_12",
+      "stage": "renewal",
+      "name": "Annual fee, 12th year",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 12,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 12th year 250,000 UGX 250 USD",
+          "page_updated": "2026-01-01",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_13",
+      "stage": "renewal",
+      "name": "Annual fee, 13th year",
+      "versions": [
+        {
+          "amount": 270,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 13,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 13th year 270,000 UGX 270 USD",
+          "page_updated": "2026-01-01",
+          "amount": 270
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_14",
+      "stage": "renewal",
+      "name": "Annual fee, 14th year",
+      "versions": [
+        {
+          "amount": 290,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 14,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 14th year 290,000 UGX 290 USD",
+          "page_updated": "2026-01-01",
+          "amount": 290
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_15",
+      "stage": "renewal",
+      "name": "Annual fee, 15th year",
+      "versions": [
+        {
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 15,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 15th year 310,000 UGX 310 USD",
+          "page_updated": "2026-01-01",
+          "amount": 310
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_16",
+      "stage": "renewal",
+      "name": "Annual fee, 16th year",
+      "versions": [
+        {
+          "amount": 330,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 16,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 16th year 330,000 UGX 330 USD",
+          "page_updated": "2026-01-01",
+          "amount": 330
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_17",
+      "stage": "renewal",
+      "name": "Annual fee, 17th year",
+      "versions": [
+        {
+          "amount": 350,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 17,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 17th year 350,000 UGX 350 USD",
+          "page_updated": "2026-01-01",
+          "amount": 350
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_18",
+      "stage": "renewal",
+      "name": "Annual fee, 18th year",
+      "versions": [
+        {
+          "amount": 370,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 18,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 18th year 370,000 UGX 370 USD",
+          "page_updated": "2026-01-01",
+          "amount": 370
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_19",
+      "stage": "renewal",
+      "name": "Annual fee, 19th year",
+      "versions": [
+        {
+          "amount": 390,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 19,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 19th year 390,000 UGX 390 USD",
+          "page_updated": "2026-01-01",
+          "amount": 390
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "renewal_20",
+      "stage": "renewal",
+      "name": "Annual fee, 20th year",
+      "versions": [
+        {
+          "amount": 410,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "renewal_year": 20,
+        "base": "filing",
+        "catch_up": "entry"
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (UG), Annex UG.I, Fees: Annual fees: for the 20th year 410,000 UGX 410 USD",
+          "page_updated": "2026-01-01",
+          "amount": 410
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
+    "Amounts: PCT Applicant's Guide, Annex UG.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts in US dollars, as charged to applicants with no residence or principal place of business in the country; residents pay lower amounts in local currency.",
+    "Entry at 30 months (PCT Article 22); 31 months where a demand for international preliminary examination was filed (Article 39).",
+    "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+  ]
+}
