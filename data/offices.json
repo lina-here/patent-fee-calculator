@@ -4908,6 +4908,33 @@
     }
   },
   {
+    "code": "MT",
+    "name": "Malta (Industrial Property Registrations Directorate)",
+    "kind": "validation_state",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://www.epo.org/en/legal/national-law/2026/iv/ma.html",
+    "schedule_url": "https://www.epo.org/en/legal/national-law/2026/via/ma.html",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/MT.md"
+    },
+    "translation": {
+      "requirement": "none",
+      "text": "No translation is needed to validate a European patent in Malta if it was granted in English; if it was granted in French or German, file an English translation within three months of the mention of grant.",
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/national-law/2026/iv/ma.html",
+          "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Malta, items 1-5",
+          "page_updated": "2026-01-31"
+        }
+      ]
+    },
+    "up_participant": true
+  },
+  {
     "code": "IS",
     "name": "Iceland (Icelandic Intellectual Property Office)",
     "kind": "validation_state",
