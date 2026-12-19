@@ -156,6 +156,9 @@ test("all countries in a bar chart: folded at first, follows the layer and the a
   await expect(bars.locator(".bar-list > li")).toHaveCount(await page.locator(".cost-table tbody tr").count());
   const figure = async (code: string) => number(await bars.locator(`li[data-office="${code}"] strong`).textContent());
   expect(await figure("IN")).toBe(number(await row(page, "India").locator("td").nth(officialCell).textContent()));
+  await expect(bars.locator('li[data-office="UP"]')).toContainText("Unitary Patent");
+  await expect(page.locator('.cost-map [data-office="UP"]')).toHaveCount(0);
+  expect(await figure("UP")).toBe(number(await row(page, "Unitary Patent (European Patent Office)").locator("td").nth(officialCell).textContent()));
   const before = await figure("IN");
   await page.locator("#map-agents").check();
   expect(await figure("IN")).toBeGreaterThan(before);

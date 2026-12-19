@@ -5,6 +5,7 @@ import { loadDataset } from "../../site/src/engine/load";
 import { bandOf, countryCost, sumParts } from "../../site/src/engine/mapCosts";
 import type { Dataset, Scenario } from "../../site/src/engine/types";
 import { normalise } from "../../site/src/ui/choices";
+import { chosenCountries, withCountry } from "../../site/src/ui/mapChoice";
 import { defaultScenario } from "../../site/src/ui/state";
 import { simpleFees } from "../../site/src/ui/version";
 
@@ -71,4 +72,16 @@ test("India: an agent price for each year from 3 to 20, the years paid together 
   const data = await load();
   const renewal = countryCost("IN", standard(data, "IN"), data, TODAY)!.agentDetail!.services.find((item) => item.service === "renewal")!;
   expect(renewal.times).toBe(18);
+});
+
+test("the Unitary Patent: EPO fees to grant, then its own renewals to year 20, as the calculator", async () => {
+  const data = await load();
+  const scenario = withCountry({ ...defaultScenario(data, read("facts.json"), TODAY), offices: [], ep_states: [], display_currency: "EUR" }, "UP", data);
+  expect(scenario).toMatchObject({ route: "direct", ro: "EP", offices: ["EP"], ep_states: [], up_requested: true, years_budgeted: data.settings.patent_term_years });
+  expect(chosenCountries(scenario, data).has("UP")).toBe(true);
+  const cost = countryCost("UP", scenario, data, TODAY)!;
+  const { lines, totals } = calculate(scenario, data, TODAY);
+  expect(Math.abs(cost.official - Number(totals.display!.within) - Number(totals.display!.projected))).toBeLessThan(0.05);
+  expect(lines.some((line) => line.fee_id === "up_renewal_20")).toBe(true);
+  expect(cost.parts.filing + cost.parts.examination + cost.parts.grant).toBe(5595); // EUR, worked by hand: 135 + 1,595 + 720 + 2,010 + 1,135
 });

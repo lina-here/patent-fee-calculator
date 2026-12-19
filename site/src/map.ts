@@ -8,7 +8,7 @@ import { loadDataset } from "./engine/load";
 import { bandOf, COST_PARTS, type CostPart, countryCost, type CountryCost, sumParts } from "./engine/mapCosts";
 import { standardFees } from "./engine/protection";
 import type { Dataset } from "./engine/types";
-import { covered } from "./ui/choices";
+import { covered, unitaryOffice } from "./ui/choices";
 import { barList, type BarPart, PART_TEXT } from "./ui/countryBars";
 import { chosenCountries, withCountry } from "./ui/mapChoice";
 import { modeRow } from "./ui/modes";
@@ -30,6 +30,7 @@ const LAYER_TITLE: Record<Layer, string> = {
   all: "The cost of a patent", filing: "Filing fees", examination: "Search and examination fees",
   grant: "Grant, publication and validation fees", renewal: "Renewal fees",
 };
+const UNITARY_TEXT = "The Unitary Patent is one patent filed at the European Patent Office, granted with unitary effect and renewed for the full term. It covers all the participating EU countries together.";
 const NO_FEE = "No separate fee counted";
 const WIDTH = 960; // format: drawing units, scaled to the page by the viewBox
 const DOT_RADIUS = 5; // format
@@ -59,6 +60,11 @@ async function startMap(root: HTMLElement): Promise<void> {
   const today = todayIso();
   const codes = data.offices.filter((office) => map.areas[office.code] && covered(office)).map((office) => office.code);
 
+  const unitary = unitaryOffice(data);
+  const unitaryCode = unitary && covered(unitary) ? unitary.code : undefined; // bars and table only: the map shows countries
+  const listed = unitaryCode ? [...codes, unitaryCode] : codes;
+  const nameOf = (code: string) => (code === unitaryCode ? "Unitary Patent (European Patent Office)" : countryName(code));
+
   // The address holds the calculator's scenarios (hash), so choices and currency survive a look at the map, and the layer (query).
   const read = decodeComparison(location.hash, facts, loaded.settings);
   const blank = defaultScenario(loaded, facts, today);
@@ -79,7 +85,7 @@ async function startMap(root: HTMLElement): Promise<void> {
 
   let costs = new Map<string, CountryCost>();
   const price = () => {
-    costs = new Map(codes.flatMap((code) => {
+    costs = new Map(listed.flatMap((code) => {
       const cost = countryCost(code, withCountry({ ...blank, display_currency: currency }, code, data), data, today);
       return cost ? [[code, cost] as const] : [];
     }));
@@ -207,19 +213,19 @@ async function startMap(root: HTMLElement): Promise<void> {
     );
   }
 
-  const ordered = () => codes.flatMap((code) => costs.get(code) ?? []).sort((a, b) => shownOf(b) - shownOf(a) || b.official - a.official);
+  const ordered = () => listed.flatMap((code) => costs.get(code) ?? []).sort((a, b) => shownOf(b) - shownOf(a) || b.official - a.official);
 
   // All countries on one scale, for the layer shown.
   function drawBars(): void {
     const parts: BarPart[] = layer !== "all" ? [layer] : agentsShown() ? [...COST_PARTS, "agent"] : COST_PARTS;
     const rows = ordered().map((cost) => ({
-      code: cost.office, heading: countryName(cost.office), figure: shownOf(cost),
+      code: cost.office, heading: nameOf(cost.office), figure: shownOf(cost),
       parts: { ...cost.parts, ...(agentsShown() && cost.agent !== null ? { agent: cost.agent } : {}) },
       ...(officialOf(cost) === 0 ? { note: `${NO_FEE} at this stage.` } : agentsShown() && cost.agent === null ? { note: "Official fees only." } : {}),
     }));
     bars.replaceChildren(
       element("summary", { textContent: "Compare all countries in a bar chart" }),
-      element("p", { className: "hint", textContent: "Each European country includes the European Patent Office's fees." }),
+      element("p", { className: "hint", textContent: "Each European country includes the European Patent Office's fees." + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }),
       ...barList(rows, parts, amount),
     );
   }
@@ -232,7 +238,7 @@ async function startMap(root: HTMLElement): Promise<void> {
       element("caption", { className: "visually-hidden", textContent: "Fees by country" }),
       element("thead", {}, [element("tr", {}, header.map((textContent) => element("th", { scope: "col", textContent })))]),
       element("tbody", {}, list.map((cost) => {
-        const link = element("a", { href: calculateHref(cost.office), textContent: countryName(cost.office), title: calculateText(cost.office) });
+        const link = element("a", { href: calculateHref(cost.office), textContent: nameOf(cost.office), title: calculateText(cost.office) });
         const row = element("tr", {}, [
           element("th", { scope: "row" }, [link]),
           ...[...COST_PARTS.map((part) => amount(cost.parts[part])), amount(cost.official), ...(agentsShown() ? [agentText(cost), cost.agent === null ? "Official fees only" : amount(shownOf(cost))] : [])].map((textContent) => element("td", { textContent })),
@@ -246,7 +252,7 @@ async function startMap(root: HTMLElement): Promise<void> {
     scroll.setAttribute("aria-label", "Fees by country");
     figures.replaceChildren(
       element("summary", { textContent: "All figures as a table" }),
-      element("p", { className: "hint", textContent: "Follow a country to calculate its fees." }), scroll,
+      element("p", { className: "hint", textContent: "Follow a country to calculate its fees." + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }), scroll,
     );
   }
 
@@ -284,7 +290,7 @@ async function startMap(root: HTMLElement): Promise<void> {
   });
   const notes = [
     `One patent filed directly at each office (for Europe, at the European Patent Office), with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
-    "European countries are reached with one European patent, then validated and renewed in each country. Each is coloured with the European Patent Office's fees included; the calculator counts those fees once when you choose several. The Unitary Patent is in the calculator too.",
+    "European countries are reached with one European patent, then validated and renewed in each country. Each is coloured with the European Patent Office's fees included; the calculator counts those fees once when you choose several. The Unitary Patent is in the bar chart and the table, as it covers several countries at once.",
     "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
     "Some offices charge one fee for several stages, or nothing at a stage. Those countries are pale yellow when you show that stage alone.",
