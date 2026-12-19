@@ -1,0 +1,320 @@
+[
+  {
+    "id": "TR-1",
+    "title": "Direct European filing validated in Türkiye, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "tr-1",
+      "label": "Direct EP 20 years + TR",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "TR"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_fee",
+          "amount": 25930,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 7040,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 7730,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 8530,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 9220,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 10000,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 11230,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 12910,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 14750,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 16580,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 18940,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 20620,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 22800,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 24320,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 25600,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 26650,
+          "currency": "TRY"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 8255,
+        "TRY": 262850
+      }
+    },
+    "worked": "Dates as in NL-1: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 and the EPO lines are those of NL-1 unchanged: 8255 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official tables, not from the calculator. [A] EPO, National Law relating to the EPC (2026), VI.A Payment of renewal fees, https://www.epo.org/en/legal/national-law/2026/via/tr.html. [B] PCT Applicant's Guide, National Chapter (TR), Annex TR.I, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#national_chapter: TRY 25,930. Here 30 pages and 15 claims: validation_fee 25930 = 25930 TRY. Renewals years 6-20 (TRY): 7040 + 7730 + 8530 + 9220 + 10000 + 11230 + 12910 + 14750 + 16580 + 18940 + 20620 + 22800 + 24320 + 25600 + 26650 = 236920. Totals: 8255 EUR and 25930 + 236920 = 262850 TRY. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "TR-2",
+    "title": "Direct European filing validated in Türkiye, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "tr-2",
+      "label": "Direct EP 20 claims 40 pages + TR",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "TR"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_fee",
+          "amount": 25930,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 7040,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 7730,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 8530,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 9220,
+          "currency": "TRY"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 10000,
+          "currency": "TRY"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9790,
+        "TRY": 68450
+      }
+    },
+    "worked": "Dates as in NL-2: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 and the EPO lines are those of NL-2 unchanged: 9790 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official tables, not from the calculator. [A] EPO, National Law relating to the EPC (2026), VI.A Payment of renewal fees, https://www.epo.org/en/legal/national-law/2026/via/tr.html. [B] PCT Applicant's Guide, National Chapter (TR), Annex TR.I, https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#national_chapter: TRY 25,930. Here 40 pages and 20 claims: validation_fee 25930 = 25930 TRY. Renewals years 6-10 (TRY): 7040 + 7730 + 8530 + 9220 + 10000 = 42520. Totals: 9790 EUR and 25930 + 42520 = 68450 TRY. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

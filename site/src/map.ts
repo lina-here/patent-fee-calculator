@@ -21,7 +21,7 @@ import { ADVANCED, simpleFees, type Version, versionOf } from "./ui/version";
 
 interface MapData {
   areas: Record<string, string[]>;
-  dots: Record<string, [number, number]>;
+  dots: Record<string, [number, number, number?]>;
   bands_eur: Record<Layer, number[]>; // thresholds per layer: the stages differ too much for one scale
 }
 type Layer = CostPart | "all";
@@ -152,10 +152,10 @@ async function startMap(root: HTMLElement): Promise<void> {
     if (known) marks.push([known, mark]);
     drawing.append(mark);
   }
-  for (const [code, position] of Object.entries(map.dots)) {
-    const at = projection(position);
+  for (const [code, [longitude, latitude, radius = DOT_RADIUS]] of Object.entries(map.dots)) {
+    const at = projection([longitude, latitude]);
     if (!at || !codes.includes(code)) continue;
-    const mark = svg("circle", { cx: at[0].toFixed(PATH_DIGITS), cy: at[1].toFixed(PATH_DIGITS), r: DOT_RADIUS, class: "area area-dot", "data-office": code });
+    const mark = svg("circle", { cx: at[0].toFixed(PATH_DIGITS), cy: at[1].toFixed(PATH_DIGITS), r: radius, class: "area area-dot", "data-office": code });
     listen(mark, "", code);
     marks.push([code, mark]);
     drawing.append(mark);

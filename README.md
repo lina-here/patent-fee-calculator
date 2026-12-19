@@ -8,7 +8,7 @@ office: https://lina-here.github.io/patent-fee-calculator/
 - **Advanced:** adds the applicants, the size of the application, fee reductions, filing details and an optional estimate
   of attorney and agent fees.
 
-It covers the United States, the European Patent Office (with the Unitary Patent and ten countries where a European
+It covers the United States, the European Patent Office (with the Unitary Patent and 31 countries where a European
 patent can be validated), Japan, South Korea, China, Australia, Canada, India, Brazil, Mexico, Singapore, Israel,
 New Zealand and South Africa, plus the PCT international fees. Japan, South Korea and China also have utility models.
 

@@ -1,0 +1,318 @@
+[
+  {
+    "id": "LV-1",
+    "title": "Direct European filing validated in Latvia, German company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "lv-1",
+      "label": "Direct EP 20 years + LV",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "LV"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_fee",
+          "amount": 40,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 220,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 320,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 320,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 320,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 320,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 320,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 320,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 420,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 420,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 420,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 420,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 420,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 13145
+      }
+    },
+    "worked": "Dates as in NL-1: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 and the EPO lines are those of NL-1 unchanged: 8255 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official tables, not from the calculator. [A] EPO, National Law relating to the EPC (2026), VI.A Payment of renewal fees, https://www.epo.org/en/legal/national-law/2026/via/lv.html. [B] same publication, IV Translation requirements after grant, item 5, https://www.epo.org/en/legal/national-law/2026/iv/lv.html: EUR 40. Here 30 pages and 15 claims: validation_fee 40 = 40 EUR. Renewals years 6-20 (EUR): 160 + 180 + 220 + 270 + 320 + 320 + 320 + 320 + 320 + 320 + 420 + 420 + 420 + 420 + 420 = 4850. Total: 8255 + 40 + 4850 = 13145 EUR. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "LV-2",
+    "title": "Direct European filing validated in Latvia, German company, 20 claims, 40 pages, 10 years",
+    "scenario": {
+      "id": "lv-2",
+      "label": "Direct EP 20 claims 40 pages + LV",
+      "route": "direct",
+      "ro": "EP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DE company",
+          "kind": "company",
+          "nationality": "DE",
+          "residence": "DE",
+          "employees": 1000,
+          "turnover_eur": 500000000,
+          "balance_sheet_eur": 800000000,
+          "prior_filings_ep_5y": 20
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 40,
+        "pages_description": 29,
+        "sheets": 40,
+        "drawings_sheets": 5
+      },
+      "offices": [
+        "EP"
+      ],
+      "ep_states": [
+        "LV"
+      ],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1595,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 720,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 2010,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee_16_50",
+          "amount": 1450,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 725,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 885,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1135,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1050,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "validation_fee",
+          "amount": 40,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 160,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 180,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 220,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 320,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 10980
+      }
+    },
+    "worked": "Dates as in NL-2: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 and the EPO lines are those of NL-2 unchanged: 9790 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official tables, not from the calculator. [A] EPO, National Law relating to the EPC (2026), VI.A Payment of renewal fees, https://www.epo.org/en/legal/national-law/2026/via/lv.html. [B] same publication, IV Translation requirements after grant, item 5, https://www.epo.org/en/legal/national-law/2026/iv/lv.html: EUR 40. Here 40 pages and 20 claims: validation_fee 40 = 40 EUR. Renewals years 6-10 (EUR): 160 + 180 + 220 + 270 + 320 = 1150. Total: 9790 + 40 + 1150 = 10980 EUR. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

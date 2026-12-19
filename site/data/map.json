@@ -1,5 +1,5 @@
 {
- "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office or validation state (reached through the EPO).",
+ "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office or validation state (reached through the EPO). dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius.",
  "areas": {
   "US": [
    "840"
@@ -70,12 +70,85 @@
   ],
   "NL": [
    "528"
+  ],
+  "DK": [
+   "208"
+  ],
+  "FI": [
+   "246"
+  ],
+  "NO": [
+   "578"
+  ],
+  "PL": [
+   "616"
+  ],
+  "IE": [
+   "372"
+  ],
+  "PT": [
+   "620"
+  ],
+  "CZ": [
+   "203"
+  ],
+  "GR": [
+   "300"
+  ],
+  "HU": [
+   "348"
+  ],
+  "RO": [
+   "642"
+  ],
+  "BG": [
+   "100"
+  ],
+  "SK": [
+   "703"
+  ],
+  "SI": [
+   "705"
+  ],
+  "EE": [
+   "233"
+  ],
+  "LV": [
+   "428"
+  ],
+  "LT": [
+   "440"
+  ],
+  "LU": [
+   "442"
+  ],
+  "CY": [
+   "196"
+  ],
+  "TR": [
+   "792"
+  ],
+  "MC": [
+   "492"
+  ],
+  "SM": [
+   "674"
   ]
  },
  "dots": {
   "SG": [
    103.81696,
    1.35904
+  ],
+  "MC": [
+   7.42,
+   43.74,
+   2.5
+  ],
+  "SM": [
+   12.46,
+   43.94,
+   2.5
   ]
  },
  "bands_eur": {
