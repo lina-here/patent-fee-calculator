@@ -6720,6 +6720,23 @@
     }
   },
   {
+    "code": "NAT-MT",
+    "name": "Industrial Property Registrations Directorate, Commerce Department (Malta)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://commerce.gov.mt/wp-content/uploads/2025/12/SCHEDULE-OF-FEES-Patents-10_05_2021.pdf",
+    "schedule_url": "https://commerce.gov.mt/wp-content/uploads/2025/12/SCHEDULE-OF-FEES-Patents-10_05_2021.pdf",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-MT.md"
+    }
+  },
+  {
     "code": "NAT-TR",
     "name": "Turkish Patent and Trademark Office (Türkiye)",
     "kind": "national",

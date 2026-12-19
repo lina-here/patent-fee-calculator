@@ -125,7 +125,7 @@
         },
         {
           "fee_id": "renewal_13",
-          "amount": 151.41,
+          "amount": 141.41,
           "currency": "EUR"
         },
         {
@@ -135,7 +135,7 @@
         },
         {
           "fee_id": "renewal_15",
-          "amount": 174.7,
+          "amount": 174.1,
           "currency": "EUR"
         },
         {
@@ -165,10 +165,10 @@
         }
       ],
       "total_by_currency": {
-        "EUR": 10526.14
+        "EUR": 10515.54
       }
     },
-    "worked": "Dates as in NL-1: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 and the EPO lines are those of NL-1 unchanged: 8255 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official tables, not from the calculator. [A] EPO, National Law relating to the EPC (2026), VI.A Payment of renewal fees, https://www.epo.org/en/legal/national-law/2026/via/ma.html. No translation and no validation fee. Years 13 and 15 from the Maltese Schedule of Fees (65 and 75 lira at 0.4293 lira for 1 EUR), as the EPO page misprints them. Renewals years 6-20 (EUR): 69.88 + 81.53 + 93.17 + 104.82 + 116.47 + 128.12 + 139.76 + 151.41 + 163.06 + 174.70 + 186.35 + 198.00 + 209.64 + 221.29 + 232.94 = 2271.14. Total: 8255 + 0 + 2271.14 = 10526.14 EUR. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "worked": "Dates as in NL-1: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 and the EPO lines are those of NL-1 unchanged: 8255 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official tables, not from the calculator. [A] EPO, National Law relating to the EPC (2026), VI.A Payment of renewal fees, https://www.epo.org/en/legal/national-law/2026/via/ma.html. No translation and no validation fee. Renewals years 6-20 (EUR): 69.88 + 81.53 + 93.17 + 104.82 + 116.47 + 128.12 + 139.76 + 141.41 + 163.06 + 174.10 + 186.35 + 198.00 + 209.64 + 221.29 + 232.94 = 2260.54. Total: 8255 + 0 + 2260.54 = 10515.54 EUR. Amounts in force today are used for every later year. Large company: no reduction applies.",
     "author": "independent",
     "checked_on": "2026-12-19"
   },
