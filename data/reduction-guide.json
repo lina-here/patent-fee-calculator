@@ -1,0 +1,205 @@
+{
+  "US": [
+    {
+      "saving": "60% off most fees",
+      "who": "Small entity: an individual, a non-profit, a university, or a company with up to 500 employees. The invention must not be licensed to a larger company.",
+      "counts": [
+        "small_entity_filing_fee",
+        "small_entity"
+      ]
+    },
+    {
+      "saving": "80% off most fees",
+      "who": "Micro entity: qualifies as a small entity, gross income up to USD 262,380, and no more than 4 earlier US applications.",
+      "counts": [
+        "micro_entity"
+      ]
+    }
+  ],
+  "EP": [
+    {
+      "saving": "30% off most fees before and at grant",
+      "who": "Micro entity: an individual, a non-profit, a university, a public research body, or a company with fewer than 10 employees and turnover or balance sheet up to EUR 2 million. Fewer than 5 European applications in the last five years.",
+      "counts": [
+        "micro_entity"
+      ]
+    },
+    {
+      "saving": "30% off the examination fee, and the filing fee if you file directly",
+      "who": "Language: an individual, a small or medium-sized company, a non-profit, a university or a public research body from a European Patent Convention country whose official language is not English, French or German, filing in that language.",
+      "counts": [
+        "language_reduction"
+      ]
+    }
+  ],
+  "JP": [
+    {
+      "saving": "Lower examination and annual fees",
+      "who": "Individuals, small and medium-sized companies, micro companies, academic institutions and some others. The office decides who qualifies.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (JP), Summary, Exemptions, reductions or refunds of fees; Annex JP.I, Annual fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "KR": [
+    {
+      "saving": "70% off examination and years 1 to 3, 50% off later annual fees, at least 30% off filing",
+      "who": "An individual who is also the inventor.",
+      "counts": [
+        "individual_inventor_filing",
+        "individual_inventor_exam_registration",
+        "individual_inventor_annuities"
+      ]
+    },
+    {
+      "saving": "30% to 85% off",
+      "who": "Small and medium-sized companies (70%), public research bodies (50%), mid-sized companies (30%), and people aged 19 to 29 or 65 and over (85%). Later annual fees have their own rates.",
+      "source": {
+        "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+        "part": "수수료 감면제도, 세부감면대상자 및 수수료 표",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "CN": [
+    {
+      "saving": "85% off filing, examination and the first ten annual fees after grant (70% for joint applicants)",
+      "who": "Individuals and companies with income under the Chinese limits, and non-profit research bodies, with Chinese proof of income or status. For PCT applications, only annual and re-examination fees can be reduced.",
+      "source": {
+        "url": "https://www.cnipa.gov.cn/module/download/down.jsp?i_ID=207917&colID=2468",
+        "part": "专利和集成电路布图设计缴费服务指南, 附件2 发明专利费用标准: reduction columns 85% and 70%; Patent Fee Reduction Measures (Caishui [2016] No. 78)",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "AU": [],
+  "CA": [
+    {
+      "saving": "About half off or more on most fees",
+      "who": "Small entity: a university or a company with fewer than 10 employees. The invention must not be licensed to a larger company.",
+      "counts": [
+        "small_entity_nat_basic_fee",
+        "small_entity_application_fee",
+        "small_entity_exam_fee_ca_isa",
+        "small_entity_exam_fee",
+        "small_entity_exam_excess_claims",
+        "small_entity_final_fee",
+        "small_entity_application_maintenance_2",
+        "small_entity_application_maintenance_3",
+        "small_entity_application_maintenance_4",
+        "small_entity_application_maintenance_5",
+        "small_entity_application_maintenance_6",
+        "small_entity_application_maintenance_7",
+        "small_entity_application_maintenance_8",
+        "small_entity_application_maintenance_9",
+        "small_entity_application_maintenance_10",
+        "small_entity_application_maintenance_11",
+        "small_entity_application_maintenance_12",
+        "small_entity_application_maintenance_13",
+        "small_entity_application_maintenance_14",
+        "small_entity_application_maintenance_15",
+        "small_entity_application_maintenance_16",
+        "small_entity_application_maintenance_17",
+        "small_entity_application_maintenance_18",
+        "small_entity_application_maintenance_19",
+        "small_entity_patent_maintenance_2",
+        "small_entity_patent_maintenance_3",
+        "small_entity_patent_maintenance_4",
+        "small_entity_patent_maintenance_5",
+        "small_entity_patent_maintenance_6",
+        "small_entity_patent_maintenance_7",
+        "small_entity_patent_maintenance_8",
+        "small_entity_patent_maintenance_9",
+        "small_entity_patent_maintenance_10",
+        "small_entity_patent_maintenance_11",
+        "small_entity_patent_maintenance_12",
+        "small_entity_patent_maintenance_13",
+        "small_entity_patent_maintenance_14",
+        "small_entity_patent_maintenance_15",
+        "small_entity_patent_maintenance_16",
+        "small_entity_patent_maintenance_17",
+        "small_entity_patent_maintenance_18",
+        "small_entity_patent_maintenance_19"
+      ]
+    },
+    {
+      "saving": "The same reduction",
+      "who": "Other organisations with fewer than 100 employees, not controlled by a larger one.",
+      "source": {
+        "url": "https://gazette.gc.ca/rp-pr/p2/2023/2023-06-21/html/sor-dors113-eng.html",
+        "part": "SOR/2023-113, s. 1 replacing Patent Rules s. 44: small entity = fewer than 100 employees or a university",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "IN": [
+    {
+      "saving": "80% off",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "natural_person"
+      ]
+    },
+    {
+      "saving": "80% off",
+      "who": "Start-ups, small entities and educational institutions, with proof (Form 28).",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (IN), Annex IN.I, Fees: natural person(s) or startup(s) or small entity(ies) or educational institution(s)",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "BR": [
+    {
+      "saving": "50% off most fees",
+      "who": "Non-profit and public research bodies resident in Brazil.",
+      "counts": [
+        "desconto_50"
+      ]
+    },
+    {
+      "saving": "50% off most fees",
+      "who": "Individuals with no stake in a company in the same field, and micro and small companies under Brazilian law.",
+      "source": {
+        "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
+        "part": "Portaria INPI/PR nº 10/2025, art. 2º",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "MX": [
+    {
+      "saving": "50% off most fees",
+      "who": "Individuals who are the inventors, universities and public research bodies.",
+      "counts": [
+        "cuarta_50"
+      ]
+    },
+    {
+      "saving": "50% off most fees",
+      "who": "Micro and small companies under Mexican rules.",
+      "source": {
+        "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+        "part": "Tarifa, Disposición General CUARTA",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "SG": [],
+  "IL": [
+    {
+      "saving": "40% off the filing fee",
+      "who": "The application is first filed in Israel by an individual, or by a company with turnover under ILS 10 million in the last calendar year.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (IL), Summary, National fees, footnote to the filing fee",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NZ": [],
+  "ZA": []
+}

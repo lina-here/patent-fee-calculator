@@ -209,6 +209,12 @@ law_firm), `url`, `published` (null = undated), `checked_on`, `quote` (exact wor
 for a service: no figure. Never converted, summed, averaged or copied from another country. Sources are outside
 hosts.json, which authorises official fees only.
 
+## reduction-guide.json
+
+Per approved national or regional office, who gets lower fees, in plain words for visitors (`[]` = the office has no such
+reduction): `saving`, `who`, and either `counts` (ids of that office's applicant reductions: the calculator applies them)
+or `source` {`url`, `part`, `checked_on`} for a rule the calculator cannot check, so shows at the full fee.
+
 ## recheck.json
 
 `{reminders: [{month?, text}], watch: [{url, why}]}`; read by `scripts/recheck.py` (monthly,

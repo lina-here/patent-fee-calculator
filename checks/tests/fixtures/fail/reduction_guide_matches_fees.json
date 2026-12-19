@@ -1,0 +1,22 @@
+{
+ "_fixture": "hand-made",
+ "about": "The guide quotes another percentage than the fee file and leaves a reduction out.",
+ "expect": "50% not in the saving text",
+ "patch": [
+  {
+   "op": "set",
+   "file": "reduction-guide.json",
+   "value": {
+    "XA": [
+     {
+      "saving": "40% off",
+      "who": "Small applicants.",
+      "counts": [
+       "XA-small"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

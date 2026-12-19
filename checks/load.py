@@ -138,6 +138,7 @@ def load_dataset(data_dir: Path = DATA_DIR) -> dict:
         "recheck": read_json(data_dir / "recheck.json") if (data_dir / "recheck.json").exists() else None,
         "files": files,
         "attorney": {path.stem: read_json(path) for path in sorted((data_dir / "attorney").glob("*.json"))},
+        "reduction_guide": read_json(data_dir / "reduction-guide.json") if (data_dir / "reduction-guide.json").exists() else None,
         "examples": {path.stem: read_json(path) for path in sorted((data_dir / "examples").glob("*.json"))},
     }
 
@@ -1061,10 +1062,53 @@ def attorney_prices_valid(dataset) -> list[str]:
     return problems
 
 
+def reduction_guide_matches_fees(dataset) -> list[str]:
+    """reduction-guide.json: one list per approved national or regional office; a counted rule names reductions of the
+    fee file and quotes their percentage and limits, and together they cover every applicant reduction there."""
+    guide = dataset.get("reduction_guide")
+    if guide is None:
+        return []
+    problems = []
+    approved = {
+        office["code"] for office in dataset["offices"]
+        if office.get("kind") in ("national", "regional") and as_dict(office.get("gate")).get("approved_on")
+    }
+    if set(guide) != approved:
+        problems.append(f"reduction-guide: offices differ from the approved ones: {sorted(set(guide) ^ approved)}")
+    for code in sorted(set(guide) & set(dataset["files"])):
+        reductions = {r["id"]: r for r in dataset["files"][code]["reductions"] if "applicant." in json.dumps(r["eligibility"])}
+        counted = set()
+        for index, rule in enumerate(guide[code]):
+            where = f"reduction-guide/{code}/{index}"
+            found = keys_problems(where, rule, {"saving", "who"}, {"counts", "source"})
+            if found or ("counts" in rule) == ("source" in rule):
+                problems += found or [f"{where}: needs either counts or source"]
+                continue
+            if "source" in rule:
+                problems += keys_problems(f"{where}/source", rule["source"], {"url", "part", "checked_on"})
+                continue
+            unknown = set(rule["counts"]) - set(reductions)
+            if unknown:
+                problems.append(f"{where}: not an applicant reduction of the office: {sorted(unknown)}")
+            counted |= set(rule["counts"])
+            rules = [reductions[name] for name in rule["counts"] if name in reductions]
+            for percent in {r["pct"] for r in rules if r.get("pct") is not None}:
+                if f"{percent:g}%" not in rule["saving"]:
+                    problems.append(f"{where}: {percent:g}% not in the saving text")
+            facts = json.dumps([r["eligibility"] for r in rules])
+            for number in re.findall(r"\d{1,3}(?:,\d{3})+", rule["who"]):
+                if number.replace(",", "") not in facts:
+                    problems.append(f"{where}: limit {number} not in the fee file")
+        if set(reductions) - counted:
+            problems.append(f"reduction-guide/{code}: not explained: {sorted(set(reductions) - counted)}")
+    return problems
+
+
 DATA_CHECKS = {
     check.__name__: check
     for check in (
         attorney_prices_valid,
+        reduction_guide_matches_fees,
         every_amount_has_source_and_checked_on,
         sources_on_allowed_hosts,
         conditions_use_known_facts,

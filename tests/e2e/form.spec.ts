@@ -78,24 +78,24 @@ test.describe("scenario form", () => {
     await expect(page.locator("#version-simple")).toHaveAttribute("aria-pressed", "true");
     await expect(page.getByRole("group", { name: "Version" }).locator("#version-advanced")).toHaveCount(1);
     await expect(page.locator("#version-hint")).toHaveText("Standard official fees for the offices you choose, the same for every applicant.");
-    for (const id of ["#applicant-0-kind", "#count-claims_total", "#advanced-settings", "#chapter2"]) await expect(page.locator(id)).toHaveCount(0);
+    for (const id of ["#applicant-0-kind", "#count-claims_total", "#advanced-settings", "#sis"]) await expect(page.locator(id)).toHaveCount(0);
     await page.locator("#office-XA").check();
     await useAdvanced(page);
     await expect(page.locator("#version-hint")).toHaveText("Tailored to your situation, including fee reductions and extra fees.");
     await expect(page.locator("#scenario-form > fieldset > legend")).toHaveText([
       "Applicants",
       "Route",
-      "Filing details",
       "National fees",
       "Application size",
-      "Application size by office",
       "Calculation",
       "Attorney and agent fees",
     ]);
     const top = (legend: string) => page.locator("#scenario-form > fieldset", { has: page.locator("> legend", { hasText: legend }) });
     await expect(top("Applicants").locator("#applicant-0-kind")).toBeVisible();
     await expect(top("Application size").locator("#count-claims_total")).toBeVisible();
-    await expect(top("Filing details").locator("#chapter2")).toBeVisible();
+    await expect(top("Route").locator("#chapter2")).toBeVisible();
+    await expect(top("Route").locator("#priority-date")).toBeVisible();
+    await expect(top("Application size").locator(".office-assumptions")).toHaveCount(1);
     await expect(page.locator("#advanced-settings")).toHaveCount(0);
     await expect.poll(async () => (await scenarioOf(page)).version).toBe("advanced");
   });
@@ -182,7 +182,7 @@ test.describe("scenario form", () => {
     await open(page, "", undefined, false);
     await expect(page.locator("#scenario-form > fieldset > legend")).toHaveText(["Route", "National fees", "Calculation"]);
     await useAdvanced(page);
-    await expect(page.locator("#scenario-form > fieldset > legend")).toHaveText(["Route", "Filing details", "National fees", "Application size", "Calculation", "Attorney and agent fees"]);
+    await expect(page.locator("#scenario-form > fieldset > legend")).toHaveText(["Route", "National fees", "Application size", "Calculation", "Attorney and agent fees"]);
     await expect(page.locator("#applicant-0-kind")).toHaveCount(0);
     await expect(page.locator("#applicant-0-size")).toHaveCount(0);
   });
@@ -258,14 +258,13 @@ test.describe("scenario form", () => {
     await expect.poll(async () => (await scenarioOf(page)).ext_states).toEqual(["BA"]);
   });
 
-  test("unitary effect: participating states marked covered by the Unitary Patent, disabled and cleared", async ({ page }) => {
+  test("unitary effect: participating states named as covered by the Unitary Patent, not offered, and cleared", async ({ page }) => {
     // State I takes part in the Unitary Patent; State D does not
     await open(page, encode({ ...FULL_SCENARIO, ep_states: ["DE", "IT"], up_requested: true }));
     expect((await scenarioOf(page)).ep_states).toEqual(["DE"]);
     const italy = page.locator("#ep-state-IT");
-    await expect(italy).toBeDisabled();
-    await expect(italy).not.toBeChecked();
-    await expect(page.getByText("State I (covered by the Unitary Patent)", { exact: true })).toBeVisible();
+    await expect(italy).toHaveCount(0);
+    await expect(page.locator("#ep-state-unitary")).toHaveText("Covered by the Unitary Patent: Italy.");
     await expect(page.locator("#ep-state-DE")).toBeEnabled();
 
     await page.locator("#up-requested").uncheck();
@@ -276,10 +275,26 @@ test.describe("scenario form", () => {
 
     await page.locator("#up-requested").check();
     await expect.poll(async () => (await scenarioOf(page)).ep_states).toEqual(["DE"]);
-    await expect(page.locator("#ep-state-IT")).toBeDisabled();
+    await expect(italy).toHaveCount(0);
     await expect(page.locator("#live-status")).toHaveText(
       "State I is covered by the Unitary Patent and was removed from the states to validate in.",
     );
+  });
+
+  test("Advanced: who pays less at the chosen offices, in plain words; not in Basic", async ({ page }) => {
+    await open(page);
+    await page.locator("#office-XA").check();
+    await expect(page.locator(".reduction-guide")).toHaveCount(0);
+    await useAdvanced(page);
+    const box = page.locator(".reduction-guide");
+    await expect(box.locator("li")).toHaveText([/^30% offAn individual\.$/, /^Half offStart-ups\.Not calculated here: the full fee is shown\. Official source$/]);
+    await page.locator("#office-XB").check();
+    await expect(box).toContainText("No reductions based on the applicant: Pseudo-Bidi.");
+    await box.getByRole("button", { name: "Answer the applicant questions" }).click();
+    await expect(page.locator("#applicant-0-kind")).toBeFocused();
+    await page.locator("#office-XA").uncheck();
+    await page.locator("#office-XB").uncheck();
+    await expect(box).toHaveCount(0);
   });
 
   test("not covered offices are listed with a Guide link, never selectable", async ({ page }) => {
@@ -468,10 +483,27 @@ test.describe("scenario form: answers, errors, accessibility", () => {
     });
   });
 
+  test("Basic: preliminary examination is an optional choice on the PCT route, part of the calculation; gone on the direct route", async ({ page }) => {
+    await open(page);
+    const route = page.locator("#scenario-form > fieldset", { has: page.locator("> legend", { hasText: "Route" }) });
+    await expect(route.locator("#chapter2")).not.toBeChecked();
+    await expect(page.locator("#ipea")).toHaveCount(0);
+    const summary = page.locator("#results").getByText("preliminary examination by");
+    await expect(summary).toHaveCount(0);
+    await route.locator("#chapter2").check();
+    await expect(route.locator("#ipea")).toBeVisible();
+    await expect(summary).toHaveCount(1); // the calculated scenario has it (the fixture's authority has no fee)
+    await expect.poll(async () => (await scenarioOf(page)).chapter2).toBe(true);
+    await route.locator("#chapter2").uncheck();
+    await expect(summary).toHaveCount(0);
+    await page.locator("#route").selectOption("direct");
+    await expect(page.locator("#chapter2")).toHaveCount(0);
+  });
+
   test("US favourable report: not asked without the US, even with Chapter II", async ({ page }) => {
     await open(page);
     await useAdvanced(page);
-    await page.getByLabel("Demand international preliminary examination (Chapter II)").check();
+    await page.getByLabel("Add international preliminary examination (optional, PCT Chapter II)").check();
     await expect(page.locator("#chapter2")).toBeChecked();
     await expect(page.getByLabel(US_FAVOURABLE)).toHaveCount(0);
     await expect(page.locator("#iper-favourable")).toHaveCount(0);
@@ -626,7 +658,7 @@ test.describe("scenario form: answers, errors, accessibility", () => {
   test("hints are tied to their controls", async ({ page }) => {
     await open(page);
     await useAdvanced(page);
-    await page.getByLabel("Demand international preliminary examination (Chapter II)").check();
+    await page.getByLabel("Add international preliminary examination (optional, PCT Chapter II)").check();
     for (const id of ["applicant-0-nationality", "applicant-0-residence"]) {
       const hint = await page.locator(`#${id}`).getAttribute("aria-describedby");
       await expect(page.locator(`#${hint}`)).toContainText("Questions appear as the chosen offices need them.")

@@ -24,8 +24,6 @@ const ADVANCED_FIELDS = [
   "counts",
   "language",
   "filing_format",
-  "chapter2",
-  "ipea",
   "iper_favourable",
   "sis",
   "intl_filing_date",

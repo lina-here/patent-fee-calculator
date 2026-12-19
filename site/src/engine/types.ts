@@ -305,6 +305,15 @@ interface Example {
   checked_on: IsoDate;
 }
 
+// data/reduction-guide.json: who gets lower fees at an office, in plain words. counts: reduction ids of the office's fee
+// file (the calculator applies them); without it the rule is information only and has its own source.
+export interface ReductionRule {
+  saving: string;
+  who: string;
+  counts?: string[];
+  source?: { url: string; part: string; checked_on: IsoDate };
+}
+
 export interface Dataset {
   settings: Settings;
   offices: Office[];
@@ -312,4 +321,5 @@ export interface Dataset {
   rates: { source: string; date: IsoDate; per_eur: Record<string, number> } | null; // shape settled by the rates task
   examples: Record<string, Example[]>; // by office code
   attorney?: Record<string, AttorneyFile>; // by office code
+  reduction_guide?: Record<string, ReductionRule[]>; // by office code; empty list = the office has none
 }

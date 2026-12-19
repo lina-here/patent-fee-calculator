@@ -27,8 +27,8 @@ interface MapData {
 type Layer = CostPart | "all";
 const LAYERS: Layer[] = ["all", ...COST_PARTS];
 const LAYER_TITLE: Record<Layer, string> = {
-  all: "Official fees over the life of a patent", filing: "Filing fees", examination: "Search and examination fees",
-  grant: "Grant, publication and validation fees", renewal: "Renewal fees over the life of a patent",
+  all: "The cost of a patent", filing: "Filing fees", examination: "Search and examination fees",
+  grant: "Grant, publication and validation fees", renewal: "Renewal fees",
 };
 const NO_FEE = "No separate fee counted";
 const WIDTH = 960; // format: drawing units, scaled to the page by the viewBox
@@ -251,7 +251,7 @@ async function startMap(root: HTMLElement): Promise<void> {
   }
 
   function draw(): void {
-    mapTitle.textContent = agentsShown() ? "Official and agent fees over the life of a patent" : LAYER_TITLE[layer];
+    mapTitle.textContent = agentsShown() ? "The cost of a patent, agent fees included" : LAYER_TITLE[layer];
     agentsField.hidden = layer !== "all";
     const priced = codes.filter((code) => costs.get(code)?.agent != null).map(countryName);
     agentsNote.textContent = agentsShown()
@@ -285,7 +285,7 @@ async function startMap(root: HTMLElement): Promise<void> {
   const notes = [
     `One patent filed directly at each office (for Europe, at the European Patent Office), with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
     "European countries are reached with one European patent, then validated and renewed in each country. Each is coloured with the European Patent Office's fees included; the calculator counts those fees once when you choose several. The Unitary Patent is in the calculator too.",
-    "Agent fees are left out unless you add them. They are the middle of published prices and cover only the work listed under each country, with one office action. Writing the application is left out, because you pay for it once.",
+    "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
     "Some offices charge one fee for several stages, or nothing at a stage. Those countries are pale yellow when you show that stage alone.",
     ...(data.rates ? [`Converted at ${data.settings.rates_source} rates of ${data.rates.date}.`] : []),

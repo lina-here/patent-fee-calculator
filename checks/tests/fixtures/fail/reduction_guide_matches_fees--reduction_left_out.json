@@ -1,0 +1,22 @@
+{
+ "_fixture": "hand-made",
+ "about": "The guide leaves an applicant reduction out.",
+ "expect": "not explained: ['XA-renewal-micro', 'XA-thirds']",
+ "patch": [
+  {
+   "op": "set",
+   "file": "reduction-guide.json",
+   "value": {
+    "XA": [
+     {
+      "saving": "40% off",
+      "who": "Small applicants.",
+      "counts": [
+       "XA-small"
+      ]
+     }
+    ]
+   }
+  }
+ ]
+}

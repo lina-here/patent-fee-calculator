@@ -132,7 +132,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 2nd year 20,45",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 20.45
         },
         {
@@ -141,7 +141,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_3",
@@ -169,7 +169,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 3rd year 20,45",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 20.45
         },
         {
@@ -178,7 +178,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_4",
@@ -186,9 +186,9 @@
       "name": "Renewal fee for the European patent in Bulgaria, 4th year",
       "versions": [
         {
-          "amount": 20.45,
+          "amount": 22.0,
           "currency": "EUR",
-          "valid_from": "2026-01-01"
+          "valid_from": "2026-12-07"
         }
       ],
       "when": {
@@ -205,9 +205,9 @@
       "sources": [
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
-          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 20,45",
-          "page_updated": "2026-01-31",
-          "amount": 20.45
+          "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 22,00",
+          "page_updated": "2026-12-07",
+          "amount": 22.0
         },
         {
           "url": "https://www.epo.org/en/legal/epc/2020/a141.html",
@@ -215,7 +215,10 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19",
+      "held": {
+        "reason": "Two official pages differ: the EPO's table (updated 7 December 2026) says 22.00 EUR, the WIPO Guide (1 February 2026) says 20.45 EUR. Left out until clear."
+      }
     },
     {
       "id": "renewal_5",
@@ -243,7 +246,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 5th year 71,58",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 71.58
         },
         {
@@ -252,7 +255,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_6",
@@ -280,7 +283,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 92.03
         },
         {
@@ -289,7 +292,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_7",
@@ -317,7 +320,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 112.48
         },
         {
@@ -326,7 +329,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_8",
@@ -354,7 +357,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 138.05
         },
         {
@@ -363,7 +366,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_9",
@@ -391,7 +394,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 194.29
         },
         {
@@ -400,7 +403,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_10",
@@ -428,7 +431,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 255.65
         },
         {
@@ -437,7 +440,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_11",
@@ -465,7 +468,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 11th year 306,78",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 306.78
         },
         {
@@ -474,7 +477,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_12",
@@ -502,7 +505,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 12th year 357,90",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 357.9
         },
         {
@@ -511,7 +514,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_13",
@@ -539,7 +542,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 13th year 409,03",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 409.03
         },
         {
@@ -548,7 +551,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_14",
@@ -576,7 +579,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 14th year 460,16",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 460.16
         },
         {
@@ -585,7 +588,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_15",
@@ -613,7 +616,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 15th year 511,29",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 511.29
         },
         {
@@ -622,7 +625,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_16",
@@ -650,7 +653,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 16th year 562,42",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 562.42
         },
         {
@@ -659,7 +662,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_17",
@@ -687,7 +690,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 17th year 613,55",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 613.55
         },
         {
@@ -696,7 +699,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_18",
@@ -724,7 +727,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 18th year 664,68",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 664.68
         },
         {
@@ -733,7 +736,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_19",
@@ -761,7 +764,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 19th year 766,94",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 766.94
         },
         {
@@ -770,7 +773,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_20",
@@ -798,7 +801,7 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 20th year 869,20",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 869.2
         },
         {
@@ -807,16 +810,16 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     }
   ],
   "reductions": [],
   "assumptions": [
     "European patents validated in Bulgaria; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
-    "The renewal table's column is still headed BGN, but its amounts are the euro amounts in force from 1 January 2026.",
+    "Renewal fees are the euro amounts in force from 1 January 2026.",
     "Pages of the translation are taken as the pages of the application.",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
-    "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (17 years compared).",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition; renewal fees as updated on 7 December 2026. The WIPO Guide lists the same renewal fees, except for the 4th year, which is left out.",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."
   ]
 }

@@ -148,25 +148,47 @@ test("Basic opens the groups in the results, Advanced keeps them folded; one clo
   for (const group of [details, figures, fees]) await expect(group).toHaveAttribute("open", "");
 });
 
-test("Advanced asks in order: applicants, route, filing details, offices, renewals, agent fees", async ({ page }) => {
+test("Advanced asks in order: applicants, route with filing details, offices, renewals, agent fees", async ({ page }) => {
   await page.goto("/");
   await page.locator("#office-US").check();
   await page.locator("#version-advanced").click();
   await expect(page.locator("#toggle-applicants")).toBeVisible();
   const ids = await page.locator(".section-toggle").evaluateAll((buttons) => buttons.map((button) => button.id.slice("toggle-".length)));
-  const asked = ["applicants", "route", "filing-details", "national-fees", "calculation", "attorney-and-agent-fees"];
+  const asked = ["applicants", "route", "national-fees", "calculation", "attorney-and-agent-fees"];
   expect(ids.filter((id) => asked.includes(id))).toEqual(asked);
   await expect(page.locator("#toggle-national-fees")).toContainText("1 selected");
   await expect(page.locator("#toggle-national-fees")).toHaveAttribute("aria-expanded", "true");
   await expect(page.locator("#toggle-route")).toContainText("Filing route");
+  await page.locator("#toggle-route").click();
+  const details = page.locator('.option-fold[data-fold="filing-details"]');
+  await expect(details).not.toHaveAttribute("open", "");
+  await details.locator("> summary").click();
+  await expect(page.locator("#priority-date")).toBeVisible();
 });
 
-test("application size by office: each office folds on its own, stays as left, and says when it was changed", async ({ page }) => {
+test("who pays less: shown at once for one office, one line per office for several", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#version-advanced").click();
+  await page.locator("#office-US").check();
+  const fold = (code: string) => page.locator(`.option-fold[data-fold="reduction-${code}"]`);
+  await expect(fold("US")).toContainText("Small entity:");
+  await expect(fold("US")).toHaveAttribute("open", "");
+  await expect(fold("US").locator("> summary")).toContainText("up to 80% off");
+  await page.locator("#office-JP").check();
+  await expect(fold("US")).toHaveAttribute("open", "");
+  await expect(fold("JP")).not.toHaveAttribute("open", "");
+  await page.locator("#reduction-answer").click();
+  await expect(page.locator("#toggle-applicants")).toHaveAttribute("aria-expanded", "true");
+  await expect(page.locator("#applicant-0-kind")).toBeFocused();
+});
+
+test("size at one office: each office folds on its own, stays as left, and says when it was changed", async ({ page }) => {
   await page.goto("/");
   await page.locator("#office-US").check();
   await page.locator("#office-CN").check();
   await page.locator("#version-advanced").click();
-  await page.locator("#toggle-application-size-by-office").click();
+  await page.locator("#toggle-application-size").click();
+  await page.locator('.option-fold[data-fold="size-by-office"] > summary').click();
   const fold = (code: string) => page.locator(`.office-fold[data-office="${code}"]`);
   await expect(page.locator(".office-fold")).toHaveCount(2);
   await expect(page.locator(".office-fold[open]")).toHaveCount(0);

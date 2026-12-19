@@ -70,7 +70,7 @@ const COUNT_MEANING: Record<keyof Counts, string> = {
 };
 
 // Office's short name in a hint: the country (CN -> China), else the office's own name (EP, IB, RO-xx).
-function hintOfficeName(code: string, data: Dataset): string {
+function hintOfficeName(code: string, data: Pick<Dataset, "offices">): string {
   if (/^[A-Z][A-Z]$/.test(code) && code !== "EP" && code !== "UP") return regionName(code); // format
   return data.offices.find((office) => office.code === code)?.name ?? code;
 }
@@ -473,14 +473,14 @@ function applicantsFieldset(s: Scenario, context: FormContext, update: Update): 
     textContent: "Questions appear as the chosen offices need them.",
   });
   const questions = element("p", { className: "applicant-questions", hidden: true });
-  const section = fieldset("Applicants", [questions, ...(needsCountries ? [hint] : []), ...groups, add]);
+  const section = fieldset(APPLICANTS_SECTION, [questions, ...(needsCountries ? [hint] : []), ...groups, add]);
   section.id = "applicants";
   return section;
 }
 
 // --- Application size
 
-function sizeFieldset(s: Scenario, data: Dataset, update: Update) {
+function sizeFieldset(s: Scenario, data: Dataset, update: Update, byOffice: HTMLElement[]) {
   const asked = measuresAsked(s, data);
   const fields = COUNT_FIELDS.filter((key) => asked.has(key)).map((key) =>
   {
@@ -490,7 +490,8 @@ function sizeFieldset(s: Scenario, data: Dataset, update: Update) {
     const hint = countHint(key, s, data);
     return focusHint(wrapper, `count-${key}`, hint);
   });
-  return fields.length ? [fieldset("Application size", [element("div", { className: "field-grid" }, fields)])] : [];
+  const children = [...(fields.length ? [element("div", { className: "field-grid" }, fields)] : []), ...byOffice];
+  return children.length ? [fieldset("Application size", children)] : [];
 }
 
 // --- Route
@@ -499,9 +500,13 @@ const US_FAVOURABLE_LABEL =
   "The USPTO's international preliminary report, or its written opinion as search authority, finds every claim new, inventive and industrially applicable";
 const INTL_BEFORE_PRIORITY = "Must be on or after the priority date.";
 
-// Route: the simple choices (route, receiving Office, search authority, first office). The filing details (priority
-// date, Chapter II, supplementary search, format, international filing date, language): advanced version only.
-function routeFieldsets(s: Scenario, context: FormContext, update: Update): { route: HTMLFieldSetElement; details: HTMLFieldSetElement[] } {
+const CHAPTER2_LABEL = "Add international preliminary examination (optional, PCT Chapter II)";
+const CHAPTER2_HINT = "A further opinion on patentability before the national phase. It adds fees, and can lower the examination fee at some offices.";
+
+// Route: the simple choices (route, receiving Office, search authority, preliminary examination, first office). The
+// filing details (priority date, supplementary search, format, international filing date, language): advanced version
+// only, folded at the end of the section.
+function routeFieldset(s: Scenario, context: FormContext, update: Update): HTMLFieldSetElement {
   const { data, facts } = context;
   const routeFields = routeFieldsAsked(s, data);
   const routes = (facts.route?.values ?? Object.keys(ROUTE_TEXT)).map((v) => ({ value: v, text: ROUTE_TEXT[v] ?? v }));
@@ -531,12 +536,13 @@ function routeFieldsets(s: Scenario, context: FormContext, update: Update): { ro
       const note = element("p", { className: "hint", id: AUTHORITY_NOTE_ID }, [AUTHORITY_NOTE]);
       if (ro) note.append(" ", guideLink(ro, `Guide: ${ro.name}`));
       children.push(note);
-      details.push(
-        checkbox("chapter2", "Demand international preliminary examination (Chapter II)", s.chapter2, update, (target, on) => (target.chapter2 = on)),
+      children.push(
+        describedBy(checkbox("chapter2", CHAPTER2_LABEL, s.chapter2, update, (target, on) => (target.chapter2 = on)), "chapter2-hint"),
+        element("p", { className: "hint", id: "chapter2-hint", textContent: CHAPTER2_HINT }),
       );
       if (s.chapter2) {
         const ipeas = ipeaChoices(data, s.ro, s.isa);
-        details.push(
+        children.push(
           ...(ipeas.length > 0
             ? authoritySelect("ipea", "International Preliminary Examining Authority", ipeas, s.ipea, ro, AUTHORITY_NOTE_ID, update, (target, v) => (target.ipea = v))
             : [element("p", { textContent: "No International Preliminary Examining Authority is listed for this choice." })]),
@@ -604,7 +610,11 @@ function routeFieldsets(s: Scenario, context: FormContext, update: Update): { ro
   if (routeFields.has("language")) details.push(
     select("language", "Filing language", languageOptions(context.data, s.language, codesFor(s, context.data)), s.language, update, (target, v) => (target.language = v)),
   );
-  return { route: fieldset(ROUTE_SECTION, children), details: details.length ? [fieldset("Filing details", details)] : [] };
+  if (versionOf(s) === ADVANCED) {
+    const answered = s.sis !== undefined || s.intl_filing_date !== undefined || s.iper_favourable !== undefined;
+    children.push(optionFold("filing-details", "Dates, language and format", answered, details));
+  }
+  return fieldset(ROUTE_SECTION, children);
 }
 
 // Filing language as full names: the languages some fee condition names, the default and the current answer, plus
@@ -644,7 +654,56 @@ export function languageOptions(data: Dataset, current: string, files: string[] 
 
 // --- Offices
 
-const COVERED_BY_UNITARY_PATENT = " (covered by the Unitary Patent)";
+// A part most visitors can skip: folded in the default layout, open when it already holds an answer (open) or when
+// the visitor opened it (keepFolds).
+function optionFold(id: string, title: string, open: boolean, children: Child[]): HTMLDetailsElement {
+  const fold = element("details", { className: "option-fold", open: open || !isRose() }, [element("summary", { textContent: title }), ...children]);
+  fold.dataset.fold = id;
+  return fold;
+}
+function keepFolds(form: HTMLFormElement, sections: HTMLElement[]): void {
+  for (const fold of sections.flatMap((section) => [...section.querySelectorAll<HTMLDetailsElement>(".option-fold")])) {
+    const previous = form.querySelector<HTMLDetailsElement>(`.option-fold[data-fold="${fold.dataset.fold}"]`);
+    if (previous) fold.open = previous.open;
+  }
+}
+
+// Who gets lower fees at the chosen offices (data/reduction-guide.json), in plain words.
+function reductionsBox(s: Scenario, data: Dataset): HTMLElement[] {
+  const guide = data.reduction_guide;
+  const codes = s.offices.filter((code) => guide?.[code]);
+  if (!guide || codes.length === 0) return [];
+  const name = (code: string) => hintOfficeName(code, data);
+  const box = element("section", { className: "reduction-guide" }, [element("h3", { id: "reduction-guide-title", textContent: "Who pays less at your offices" })]);
+  box.setAttribute("aria-labelledby", "reduction-guide-title");
+  for (const code of codes.filter((c) => guide[c].length > 0)) {
+    const fold = optionFold(`reduction-${code}`, name(code), codes.length === 1, [element("ul", {}, guide[code].map((rule) => {
+      const item = element("li", {}, [element("strong", { textContent: rule.saving }), element("span", { textContent: rule.who })]);
+      if (rule.source) {
+        const link = element("a", { href: rule.source.url, target: "_blank", rel: "noopener", textContent: "Official source" });
+        link.setAttribute("aria-label", `Official source for ${name(code)}`);
+        item.append(element("span", { className: "hint" }, ["Not calculated here: the full fee is shown. ", link]));
+      }
+      return item;
+    }))]);
+    const percents = guide[code].flatMap((rule) => [...rule.saving.matchAll(/(\d+)%/g)].map((match) => Number(match[1])));
+    fold.querySelector("summary")?.append(element("span", { className: "reduction-most", textContent: percents.length ? `up to ${Math.max(...percents)}% off` : "lower fees" }));
+    box.append(fold);
+  }
+  const none = codes.filter((code) => guide[code].length === 0);
+  if (none.length) box.append(element("p", { className: "hint", textContent: `No reductions based on the applicant: ${none.map(name).join(", ")}.` }));
+  if (codes.some((code) => guide[code].some((rule) => rule.counts))) {
+    const answer = element("button", { type: "button", id: "reduction-answer", textContent: "Answer the applicant questions" });
+    answer.addEventListener("click", () => {
+      const section = document.getElementById("applicants");
+      if (section?.classList.contains("folded")) section.querySelector<HTMLButtonElement>(".section-toggle")?.click();
+      section?.scrollIntoView({ block: "start" });
+      document.getElementById("applicant-0-kind")?.focus({ preventScroll: true });
+    });
+    box.append(element("p", { className: "hint", textContent: "With several applicants, each one must qualify. Your answers decide which of these reductions are taken off." }), answer);
+  }
+  return [box];
+}
 
 function toggle(list: string[], code: string, on: boolean): void {
   const at = list.indexOf(code);
@@ -662,17 +721,14 @@ function stateGroup(
   isCovered: (office: Office) => boolean,
   inUnitaryPatent: (office: Office) => boolean = () => false,
 ) {
-  const available = offices.filter(isCovered);
-  const children: Child[] =
-    available.length > 0
-      ? available.map((office) => {
-          // shown, never chosen: the Unitary Patent covers it (normalise keeps it out of the list)
-          const unitary = inUnitaryPatent(office);
-          const label = unitary ? `${office.name}${COVERED_BY_UNITARY_PATENT}` : office.name;
-          const set = (target: Scenario, on: boolean) => toggle(list(target), office.code, on);
-          return checkbox(`${idPrefix}-${office.code}`, label, !unitary && chosen.includes(office.code), update, set, unitary);
-        })
-      : [element("p", { textContent: "No states covered yet." })];
+  const covering = offices.filter(isCovered);
+  const available = covering.filter((office) => !inUnitaryPatent(office));
+  const unitary = covering.filter(inUnitaryPatent); // named, never chosen (normalise keeps them out of the list)
+  const children: Child[] = available.map((office) =>
+    checkbox(`${idPrefix}-${office.code}`, office.name, chosen.includes(office.code), update, (target, on) => toggle(list(target), office.code, on)));
+  if (covering.length === 0) children.push(element("p", { textContent: "No states covered yet." }));
+  if (unitary.length) children.push(element("p", { className: "hint", id: `${idPrefix}-unitary`,
+    textContent: `Covered by the Unitary Patent: ${unitary.map((office) => hintOfficeName(office.code, { offices: unitary })).join(", ")}.` }));
   children.push(...notCoveredList(`${idPrefix}-not-covered`, offices.filter((office) => !isCovered(office))));
   return fieldset(legend, children);
 }
@@ -708,6 +764,7 @@ function officesFieldset(s: Scenario, context: FormContext, update: Update): HTM
     children.push(row);
   }
   if (!children.length) children.push(element("p", { textContent: "No offices listed." }));
+  if (versionOf(s) === ADVANCED && data.settings.applicant_discounts && !model) children.push(...reductionsBox(s, data));
   if (s.offices.includes(EP_CODE)) {
     const unitary = unitaryOffice(data);
     const unitaryChildren: Child[] = [];
@@ -733,7 +790,9 @@ function officesFieldset(s: Scenario, context: FormContext, update: Update): HTM
         stateGroup("States to validate in", "ep-state", epStates(data), s.ep_states, update, (target) => target.ep_states, covered, (office) =>
           coveredByUnitaryPatent(s, office),
         ),
-        stateGroup("Extension states", "ext-state", extensionStates(data), s.ext_states, update, (target) => target.ext_states, coveredIn(data)),
+        optionFold("extension-states", "Countries outside the European Patent Convention", s.ext_states.length > 0, [
+          stateGroup("Extension states", "ext-state", extensionStates(data), s.ext_states, update, (target) => target.ext_states, coveredIn(data)),
+        ]),
       ]),
     );
   }
@@ -832,9 +891,10 @@ function officeAssumptions(s: Scenario, office: Office, context: FormContext, up
 }
 
 // Application size by office (advanced version; overrides of the application size above and of the usual timing): one fieldset per chosen office, under one heading.
-function officeAssumptionsFieldset(s: Scenario, context: FormContext, update: Update): HTMLFieldSetElement[] {
+function officeAssumptionsFold(s: Scenario, context: FormContext, update: Update): HTMLElement[] {
   const offices = s.offices.map((code) => context.data.offices.find((office) => office.code === code)).filter((o): o is Office => !!o);
-  return offices.length ? [fieldset("Application size by office", offices.map((office) => officeAssumptions(s, office, context, update)))] : [];
+  const changed = Object.keys(s.overrides).length > 0 || Object.keys(s.entry_extended).length > 0;
+  return offices.length ? [optionFold("size-by-office", "Different size or timing at one office", changed, offices.map((office) => officeAssumptions(s, office, context, update)))] : [];
 }
 
 function protectionChoice(s: Scenario, data: Dataset, update: Update): HTMLElement {
@@ -1030,6 +1090,7 @@ function officeFilter(section: HTMLElement, previous: string): void {
   filter();
 }
 
+const APPLICANTS_SECTION = "Applicants";
 const ROUTE_SECTION = "Route";
 const OFFICES_SECTION = "National fees";
 const CALCULATION_SECTION = "Calculation";
@@ -1054,9 +1115,11 @@ function sectionControls(form: HTMLFormElement, sections: HTMLElement[], s: Scen
         const route = s.route === "direct" ? "Direct" : s.ro && s.ro === s.isa
           ? `PCT · ${s.ro} filing and search`
           : ["PCT", s.ro && `${s.ro} filing`, s.isa && `${s.isa} search`].filter(Boolean).join(" · ");
+        const examined = s.route === "pct" && s.chapter2 && s.ipea ? " · Chapter II" : "";
         const values: Record<string, string> = {
-          [ROUTE_SECTION]: route, [OFFICES_SECTION]: `${s.offices.length} selected`,
+          [ROUTE_SECTION]: route + examined, [OFFICES_SECTION]: `${s.offices.length} selected`,
           [CALCULATION_SECTION]: `${years ? years + " yr" : "No renewals"} · ${s.display_currency}`,
+          [APPLICANTS_SECTION]: "For fee reductions",
           [ATTORNEY_SECTION]: s.attorney ? "Added" : "Not added",
         };
         info.textContent = values[title] ?? "";
@@ -1085,18 +1148,18 @@ function sectionControls(form: HTMLFormElement, sections: HTMLElement[], s: Scen
 }
 
 // Basic: route, offices, renewals and currency. Advanced (Lina 2026-12-18): who applies, how and in what form, where,
-// then size (its fields depend on the offices), and per office what differs from it, renewals, agent fees.
+// then size (its fields depend on the offices), renewals, agent fees. What few visitors need is folded inside these
+// (2026-12-19): filing details in the route, size by office in the size.
 export function renderForm(form: HTMLFormElement, s: Scenario, context: FormContext, update: Update): void {
   const active = { ...context, data: forProtection(s, context.data) };
-  const { route, details } = routeFieldsets(s, active, update);
+  const route = routeFieldset(s, active, update);
   const offices = officesFieldset(s, active, update);
   const calculation = calculationFieldset(s, active, update);
   const patent = s.protection !== "utility_model";
   const sections: HTMLElement[] = versionOf(s) === ADVANCED ? [
     ...(context.data.settings.applicant_discounts && patent ? [applicantsFieldset(s, active, update)] : []),
-    route, ...details, offices,
-    ...sizeFieldset(s, active.data, update),
-    ...officeAssumptionsFieldset(s, active, update),
+    route, offices,
+    ...sizeFieldset(s, active.data, update, officeAssumptionsFold(s, active, update)),
     calculation,
     ...(patent ? [attorneyFieldset(s, active.data, update)] : []),
   ] : [route, offices, calculation];
@@ -1105,6 +1168,7 @@ export function renderForm(form: HTMLFormElement, s: Scenario, context: FormCont
   const controls = versionOf(s) === ADVANCED || isRose() ? [sectionControls(form, sections, s)] : [];
   form.dataset.version = versionOf(s);
   if (isRose()) foldOffices(form, sections, s);
+  keepFolds(form, sections);
   if (isRose()) form.replaceChildren(...sections, ...controls);
   else form.replaceChildren(...controls, ...sections);
 }

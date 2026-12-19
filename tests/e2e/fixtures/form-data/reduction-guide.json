@@ -1,0 +1,21 @@
+{
+  "XA": [
+    {
+      "saving": "30% off",
+      "who": "An individual.",
+      "counts": [
+        "x"
+      ]
+    },
+    {
+      "saving": "Half off",
+      "who": "Start-ups.",
+      "source": {
+        "url": "https://guide.example.org/xa",
+        "part": "fixture",
+        "checked_on": "2026-12-01"
+      }
+    }
+  ],
+  "XB": []
+}

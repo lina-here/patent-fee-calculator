@@ -38,11 +38,11 @@
         {
           "url": "https://www.epo.org/en/legal/national-law/2026/iv/lv.html",
           "part": "National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Latvia, item 5: EUR 40",
-          "page_updated": "2026-01-31",
+          "page_updated": "2026-12-07",
           "amount": 40
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_3",
@@ -715,6 +715,7 @@
   "assumptions": [
     "European patents validated in Latvia; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
+    "The translation fee is payable within one month from filing the translation; the calculator places it at the end of the three months allowed for the translation.",
     "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."
   ]

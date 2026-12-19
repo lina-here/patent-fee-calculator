@@ -1,3 +1,4 @@
+import { calculate } from "../../site/src/engine/calculate";
 import { readdirSync, readFileSync } from "node:fs";
 import { join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -54,7 +55,15 @@ function edited(data: Dataset): Scenario {
 }
 
 test.describe("effectiveScenario", () => {
-  test("simple: advanced fields take the defaults; route, offices, states, protection, renewals, years, currency untouched", async () => {
+  test("simple with preliminary examination: the examining authority's fees are in the calculation", async () => {
+    const data = await loadDataset("data", dataFetch);
+    const s = { ...defaultScenario(data, facts, TODAY), ro: "US", isa: "US", ipea: "US" };
+    const fees = (chapter2: boolean) => calculate(effectiveScenario({ ...s, chapter2 }, data, TODAY, facts), data, TODAY).lines.filter((line) => line.office === "IPEA-US").length;
+    expect(fees(false)).toBe(0);
+    expect(fees(true)).toBeGreaterThan(1);
+  });
+
+  test("simple: advanced fields take the defaults; route, preliminary examination, offices, states, protection, renewals, years, currency untouched", async () => {
     const data = await loadDataset("data", dataFetch);
     const defaults = defaultScenario(data, facts, TODAY);
     const s = edited(data);
@@ -64,12 +73,11 @@ test.describe("effectiveScenario", () => {
     expect(effective.counts).toEqual(defaults.counts);
     expect(effective.language).toBe(defaults.language);
     expect(effective.filing_format).toBe(defaults.filing_format);
-    expect(effective.chapter2).toBe(defaults.chapter2);
     expect(effective.priority_date).toBe(TODAY);
     expect(effective.entry_extended).toEqual({});
     expect(effective.overrides).toEqual(defaults.overrides);
-    for (const key of ["ipea", "iper_favourable", "sis", "intl_filing_date"] as const) expect(key in effective).toBe(false);
-    for (const key of ["label", "route", "offices", "ep_states", "up_requested", "protection", "include_renewals", "years_budgeted", "display_currency"] as const) {
+    for (const key of ["iper_favourable", "sis", "intl_filing_date"] as const) expect(key in effective).toBe(false);
+    for (const key of ["label", "route", "chapter2", "ipea", "offices", "ep_states", "up_requested", "protection", "include_renewals", "years_budgeted", "display_currency"] as const) {
       expect(effective[key]).toEqual(s[key]);
     }
     expect(s).toEqual(before); // the stored scenario keeps the advanced values

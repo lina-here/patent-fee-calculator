@@ -155,12 +155,13 @@ test.describe("compare scenarios", () => {
     await expect(total(0)).toHaveAttribute("data-amount", String(simple));
   });
 
-  test("not-in-the-totals notes follow the version: Chapter II without a covered IPEA is listed in Advanced only", async ({ page }) => {
+  test("not-in-the-totals notes: Chapter II without a covered IPEA is listed in Advanced and Basic", async ({ page }) => {
     const chapter2 = { ...BASE, label: "Chapter II", route: "pct", ro: "US", isa: "EP", chapter2: true, offices: ["XA"] };
     delete (chapter2 as Record<string, unknown>).ipea;
     await show(page, encodeComparison(0, [chapter2, { ...chapter2, label: "Simple", version: undefined }]));
     await expect(page.locator("#compare .compare-missing")).toHaveText([
       "Chapter II, not in the totals: International preliminary examination: no covered authority for this choice.",
+      "Simple, not in the totals: International preliminary examination: no covered authority for this choice.",
     ]);
   });
 
