@@ -120,6 +120,7 @@ no other keys. `id` unique in its file.
   a date before entry/grant moves to it (`none`: no move); `payable` splits renewal years by year start (grant year
   = before_grant office, EPC Art. 86(2)). `day`: `same` (default) or `month_end` = last day of the
   computed date's month (EP renewal: end of the anniversary month). `months` whole, >= 0; `renewal_year` whole, >= 1.
+- Fee due from `entry` -> `when` names the route (`entry_fees_name_their_route`): a direct filing has no entry, so split into a `pct` and a `direct` fee.
 - `payable`: `before_grant|after_grant|grant_year_and_after|grant_calendar_year_and_after|always`; months dues: before_grant = due < grant,
   after_grant = due >= grant; renewal years: by year start (start <= grant = before_grant).
   `grant_year_and_after`: renewal_year dues only; the year whose period contains grant (start <= grant < next start)

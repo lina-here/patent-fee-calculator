@@ -157,7 +157,7 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "publication_fee",
+      "id": "nat_publication_fee",
       "stage": "grant",
       "name": "Publication fee",
       "versions": [
@@ -167,6 +167,10 @@
           "valid_from": "2026-01-01"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
       "due": {
         "base": "entry",
         "months": 0
@@ -177,6 +181,69 @@
           "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD",
           "page_updated": "2026-01-01",
           "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 10000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_publication_pages",
+      "stage": "grant",
+      "name": "Publication fee for each 5 pages in addition to the 10 first pages",
+      "versions": [
+        {
+          "amount": 5000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 10,
+        "block": 5
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee for each 5 pages in addition to the 10 first pages: — Company 5,000 DZD — University, research centers 2,000 DZD — Start-ups and natural persons 1,200 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 5000
         }
       ],
       "checked_on": "2026-12-18"
@@ -197,8 +264,12 @@
         "over": 10,
         "block": 5
       },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
       "due": {
-        "base": "entry",
+        "base": "filing",
         "months": 0
       },
       "sources": [
@@ -844,6 +915,40 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "nat_publication_fee_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_publication_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 3000,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "publication_fee_individual",
       "name": "Reduced fee for individuals",
       "applies_to": [
@@ -873,6 +978,40 @@
           "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD",
           "page_updated": "2026-01-01",
           "amount": 3000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_publication_pages_individual",
+      "name": "Reduced fee for individuals",
+      "applies_to": [
+        "nat_publication_pages"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1200,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee for each 5 pages in addition to the 10 first pages: — Company 5,000 DZD — University, research centers 2,000 DZD — Start-ups and natural persons 1,200 DZD",
+          "page_updated": "2026-01-01",
+          "amount": 1200
         }
       ],
       "checked_on": "2026-12-18"

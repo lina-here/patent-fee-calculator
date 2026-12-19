@@ -201,5 +201,50 @@
     }
   ],
   "NZ": [],
-  "ZA": []
+  "ZA": [],
+  "TH": [],
+  "MY": [],
+  "ID": [],
+  "PH": [
+    {
+      "saving": "About half off",
+      "who": "Small entity: assets of 100 million pesos or less, and government bodies, state universities and government schools.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (PH), Summary, National fees, small entity",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "CR": [
+    {
+      "saving": "70% off every fee except examination",
+      "who": "Every applicant is an individual, with proof.",
+      "counts": [
+        "natural_persons"
+      ]
+    },
+    {
+      "saving": "70% off every fee except examination",
+      "who": "Micro and small companies under Costa Rican law, and public universities and research institutes, with proof.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (CR), Annex CR.I, Fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "EC": [
+    {
+      "saving": "Up to 90% off",
+      "who": "Small and medium-sized companies, recognised national universities, independent researchers, public institutions and small farmers.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EC), Annex EC.I, Fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "KE": [],
+  "UG": []
 }

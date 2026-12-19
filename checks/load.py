@@ -1062,6 +1062,17 @@ def attorney_prices_valid(dataset) -> list[str]:
     return problems
 
 
+def entry_fees_name_their_route(dataset) -> list[str]:
+    """A fee due from national-phase entry says when it applies by route: without that, a direct filing (which has no
+    entry date) would lose it silently. Renewal years may catch up at entry."""
+    return [
+        f"{code}/{fee.get('id')}: due from entry but no route in when: split it into a pct and a direct fee"
+        for code, office_file in dataset["files"].items()
+        for fee in map(as_dict, as_list(as_dict(office_file).get("fees")))
+        if as_dict(fee.get("due")).get("base") == "entry" and '"route"' not in json.dumps(fee.get("when"))
+    ]
+
+
 def reduction_guide_matches_fees(dataset) -> list[str]:
     """reduction-guide.json: one list per approved national or regional office; a counted rule names reductions of the
     fee file and quotes their percentage and limits, and together they cover every applicant reduction there."""
@@ -1108,6 +1119,7 @@ DATA_CHECKS = {
     check.__name__: check
     for check in (
         attorney_prices_valid,
+        entry_fees_name_their_route,
         reduction_guide_matches_fees,
         every_amount_has_source_and_checked_on,
         sources_on_allowed_hosts,

@@ -1,0 +1,659 @@
+[
+  {
+    "id": "PH-1",
+    "title": "PCT national phase Philippines, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ph-1",
+      "label": "PCT national phase Philippines, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "PH"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "PHP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 4320,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 5400,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 2160,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 960,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_exam_fee",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "certificate_fee",
+          "amount": 1200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "second_publication_fee",
+          "amount": 960,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 3240,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 4320,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 5400,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 6480,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 6300,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 6300,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 6300,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 6300,
+          "currency": "PHP"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "PHP": 63840
+      }
+    },
+    "worked": "International phase lines as in ZA-1: 4,101 USD. Amounts read from the Office's Schedule of Fees on Patents, big entity (https://www.ipophil.gov.ph/services/schedule-of-fees/patents/), not from the calculator. 20 claims, 30 pages. nat_filing_fee 4320 + nat_claims_fee 5400 + nat_priority_fee 2160 + nat_publication_fee 960 + nat_exam_fee 4200 + certificate_fee 1200 + second_publication_fee 960 + renewal_5 3240 + renewal_6 4320 + renewal_7 5400 + renewal_8 6480 + renewal_claims_5 6300 + renewal_claims_6 6300 + renewal_claims_7 6300 + renewal_claims_8 6300 = 63840 PHP. Annual fees start four years after the international publication (PCT Applicant's Guide, PH.09), taken as priority date + 18 months: 5th year due 2031-12-01, then yearly; kept when due before 2035-06-01: years 5-8. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PH-2",
+    "title": "PCT national phase Philippines, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ph-2",
+      "label": "PCT national phase Philippines, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "PH"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PHP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 4320,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 3600,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 2160,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 960,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "nat_exam_fee",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "certificate_fee",
+          "amount": 1200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "second_publication_fee",
+          "amount": 960,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 3240,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 4320,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 5400,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 6480,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 8640,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 10800,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 13920,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 17280,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 20400,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 24840,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 29160,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 33360,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 37680,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 45240,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 54360,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 65160,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_11",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_12",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_13",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_14",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_15",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_16",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_17",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_18",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_19",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_20",
+          "amount": 4200,
+          "currency": "PHP"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "PHP": 464880
+      }
+    },
+    "worked": "International phase lines as in ZA-1: 4,101 USD. Amounts read from the Office's Schedule of Fees on Patents, big entity (https://www.ipophil.gov.ph/services/schedule-of-fees/patents/), not from the calculator. 15 claims, 30 pages. nat_filing_fee 4320 + nat_claims_fee 3600 + nat_priority_fee 2160 + nat_publication_fee 960 + nat_exam_fee 4200 + certificate_fee 1200 + second_publication_fee 960 + renewal_5 3240 + renewal_6 4320 + renewal_7 5400 + renewal_8 6480 + renewal_9 8640 + renewal_10 10800 + renewal_11 13920 + renewal_12 17280 + renewal_13 20400 + renewal_14 24840 + renewal_15 29160 + renewal_16 33360 + renewal_17 37680 + renewal_18 45240 + renewal_19 54360 + renewal_20 65160 + renewal_claims_5 4200 + renewal_claims_6 4200 + renewal_claims_7 4200 + renewal_claims_8 4200 + renewal_claims_9 4200 + renewal_claims_10 4200 + renewal_claims_11 4200 + renewal_claims_12 4200 + renewal_claims_13 4200 + renewal_claims_14 4200 + renewal_claims_15 4200 + renewal_claims_16 4200 + renewal_claims_17 4200 + renewal_claims_18 4200 + renewal_claims_19 4200 + renewal_claims_20 4200 = 464880 PHP. Annual fees start four years after the international publication (PCT Applicant's Guide, PH.09), taken as priority date + 18 months: 5th year due 2031-12-01, then yearly; kept when due before 2047-06-01: years 5-20. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PH-3",
+    "title": "Direct filing in the Philippines, no priority, US company, 20 years",
+    "scenario": {
+      "id": "ph-3",
+      "label": "Direct filing in the Philippines, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "PH",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PH"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PHP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 4320,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 3600,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 960,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "certificate_fee",
+          "amount": 1200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "second_publication_fee",
+          "amount": 960,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 3240,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 4320,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 5400,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 6480,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 8640,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 10800,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 13920,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 17280,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 20400,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 24840,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 29160,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 33360,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 37680,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 45240,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 54360,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_11",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_12",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_13",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_14",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_15",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_16",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_17",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_18",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "renewal_claims_19",
+          "amount": 4200,
+          "currency": "PHP"
+        }
+      ],
+      "total_by_currency": {
+        "PHP": 393360
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's Schedule of Fees on Patents, big entity (https://www.ipophil.gov.ph/services/schedule-of-fees/patents/), not from the calculator. 15 claims, 30 pages. filing_fee 4320 + claims_fee 3600 + publication_fee 960 + exam_fee 4200 + certificate_fee 1200 + second_publication_fee 960 + renewal_5 3240 + renewal_6 4320 + renewal_7 5400 + renewal_8 6480 + renewal_9 8640 + renewal_10 10800 + renewal_11 13920 + renewal_12 17280 + renewal_13 20400 + renewal_14 24840 + renewal_15 29160 + renewal_16 33360 + renewal_17 37680 + renewal_18 45240 + renewal_19 54360 + renewal_claims_5 4200 + renewal_claims_6 4200 + renewal_claims_7 4200 + renewal_claims_8 4200 + renewal_claims_9 4200 + renewal_claims_10 4200 + renewal_claims_11 4200 + renewal_claims_12 4200 + renewal_claims_13 4200 + renewal_claims_14 4200 + renewal_claims_15 4200 + renewal_claims_16 4200 + renewal_claims_17 4200 + renewal_claims_18 4200 + renewal_claims_19 4200 = 393360 PHP. Annual fees start four years after the international publication (PCT Applicant's Guide, PH.09), taken as priority date + 18 months: 5th year due 2031-12-01, then yearly; kept when due before 2046-06-01: years 5-19. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

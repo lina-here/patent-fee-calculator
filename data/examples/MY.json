@@ -1,0 +1,544 @@
+[
+  {
+    "id": "MY-1",
+    "title": "PCT national phase Malaysia, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "my-1",
+      "label": "PCT national phase Malaysia, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MY"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "MYR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "nat_claims_11_20",
+          "amount": 200,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 360,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 440,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 530,
+          "currency": "MYR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "MYR": 3210
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (MY), Annex MY.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 290 + nat_claims_11_20 200 + exam_fee 1100 + renewal_2 290 + renewal_3 360 + renewal_4 440 + renewal_5 530 = 3210 MYR. Annual fees count from grant (Guide, MY.06): grant 2030-12-01, year N due N-1 years later; kept when due before 2035-06-01: years 2-5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "MY-2",
+    "title": "PCT national phase Malaysia, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "my-2",
+      "label": "PCT national phase Malaysia, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MY"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "MYR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "nat_claims_11_20",
+          "amount": 100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 360,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 440,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 530,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 630,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 730,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 830,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 910,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 990,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1020,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1140,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1280,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1450,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1550,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1900,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 2100,
+          "currency": "MYR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "MYR": 17640
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (MY), Annex MY.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 290 + nat_claims_11_20 100 + exam_fee 1100 + renewal_2 290 + renewal_3 360 + renewal_4 440 + renewal_5 530 + renewal_6 630 + renewal_7 730 + renewal_8 830 + renewal_9 910 + renewal_10 990 + renewal_11 1020 + renewal_12 1140 + renewal_13 1280 + renewal_14 1450 + renewal_15 1550 + renewal_16 1900 + renewal_17 2100 = 17640 MYR. Annual fees count from grant (Guide, MY.06): grant 2030-12-01, year N due N-1 years later; kept when due before 2047-06-01: years 2-17. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "MY-3",
+    "title": "Direct filing in Malaysia, no priority, US company, 20 years",
+    "scenario": {
+      "id": "my-3",
+      "label": "Direct filing in Malaysia, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "MY",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "MY"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "MYR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "claims_11_20",
+          "amount": 100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 360,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 440,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 530,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 630,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 730,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 830,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 910,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 990,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1020,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1140,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1280,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1450,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1550,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1900,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 2100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 2400,
+          "currency": "MYR"
+        }
+      ],
+      "total_by_currency": {
+        "MYR": 20040
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (MY), Annex MY.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 290 + claims_11_20 100 + exam_fee 1100 + renewal_2 290 + renewal_3 360 + renewal_4 440 + renewal_5 530 + renewal_6 630 + renewal_7 730 + renewal_8 830 + renewal_9 910 + renewal_10 990 + renewal_11 1020 + renewal_12 1140 + renewal_13 1280 + renewal_14 1450 + renewal_15 1550 + renewal_16 1900 + renewal_17 2100 + renewal_18 2400 = 20040 MYR. Annual fees count from grant (Guide, MY.06): grant 2028-06-01, year N due N-1 years later; kept when due before 2046-06-01: years 2-18. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "MY-4",
+    "title": "Direct filing in Malaysia, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "my-4",
+      "label": "Direct filing in Malaysia, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "MY",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "MY"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "MYR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "claims_11_20",
+          "amount": 100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1100,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 290,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 360,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 440,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 530,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 630,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 730,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 830,
+          "currency": "MYR"
+        }
+      ],
+      "total_by_currency": {
+        "MYR": 5300
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (MY), Annex MY.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 290 + claims_11_20 100 + exam_fee 1100 + renewal_2 290 + renewal_3 360 + renewal_4 440 + renewal_5 530 + renewal_6 630 + renewal_7 730 + renewal_8 830 = 5300 MYR. Annual fees count from grant (Guide, MY.06): grant 2028-06-01, year N due N-1 years later; kept when due before 2036-06-01: years 2-8. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

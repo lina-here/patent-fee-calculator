@@ -91,6 +91,35 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "nat_publication_fee",
+      "stage": "grant",
+      "name": "Publication fee",
+      "versions": [
+        {
+          "amount": 250,
+          "currency": "THB",
+          "valid_from": "2024-08-15"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (TH), Annex TH.I, Fees: Publication fee 250 THB",
+          "page_updated": "2024-08-15",
+          "amount": 250
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "publication_fee",
       "stage": "grant",
       "name": "Publication fee",
@@ -101,8 +130,12 @@
           "valid_from": "2024-08-15"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
       "due": {
-        "base": "entry",
+        "base": "filing",
         "months": 0
       },
       "sources": [

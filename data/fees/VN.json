@@ -283,7 +283,7 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "publication_fee",
+      "id": "nat_publication_fee",
       "stage": "grant",
       "name": "Fee for publication",
       "versions": [
@@ -293,6 +293,10 @@
           "valid_from": "2026-05-28"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
       "due": {
         "base": "entry",
         "months": 0
@@ -303,6 +307,68 @@
           "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for publication 120,000 VND",
           "page_updated": "2026-05-28",
           "amount": 120000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Fee for publication",
+      "versions": [
+        {
+          "amount": 120000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: Fee for publication 120,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 120000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_publication_pages",
+      "stage": "grant",
+      "name": "additional fee for publication of each page in excess of six",
+      "versions": [
+        {
+          "amount": 10000,
+          "currency": "VND",
+          "valid_from": "2026-05-28"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 6
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (VN), Annex VN.I, Fees: — additional fee for publication of each page in excess of six 10,000 VND",
+          "page_updated": "2026-05-28",
+          "amount": 10000
         }
       ],
       "checked_on": "2026-12-18"
@@ -322,8 +388,12 @@
         "measure": "pages_total",
         "over": 6
       },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
       "due": {
-        "base": "entry",
+        "base": "filing",
         "months": 0
       },
       "sources": [

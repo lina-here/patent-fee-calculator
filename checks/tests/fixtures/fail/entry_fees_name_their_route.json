@@ -1,0 +1,16 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fee due from entry for both routes: lost on a direct filing.",
+ "expect": "due from entry but no route",
+ "patch": [
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.due",
+   "value": {
+    "base": "entry",
+    "months": 0
+   }
+  }
+ ]
+}

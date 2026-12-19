@@ -1,0 +1,904 @@
+[
+  {
+    "id": "ID-1",
+    "title": "PCT national phase Indonesia, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "id-1",
+      "label": "PCT national phase Indonesia, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "ID"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "IDR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 750000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1750000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 2000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 2000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 3500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 4500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 4500000,
+          "currency": "IDR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "IDR": 37750000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (ID), Annex ID.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 1250000 + nat_claims_fee 750000 + exam_fee 3000000 + renewal_1 1000000 + renewal_2 1000000 + renewal_3 1000000 + renewal_4 1250000 + renewal_5 1250000 + renewal_6 1750000 + renewal_7 2250000 + renewal_8 2250000 + renewal_claims_1 1500000 + renewal_claims_2 1500000 + renewal_claims_3 1500000 + renewal_claims_4 2000000 + renewal_claims_5 2000000 + renewal_claims_6 3500000 + renewal_claims_7 4500000 + renewal_claims_8 4500000 = 37750000 IDR. Annual fees for years 1-8, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ID-2",
+    "title": "PCT national phase Indonesia, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "id-2",
+      "label": "PCT national phase Indonesia, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "ID"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "IDR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1750000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 2625000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 3375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 3375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 4500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 4500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_11",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_12",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_13",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_14",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_15",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_16",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_17",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_18",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_19",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_20",
+          "amount": 7500000,
+          "currency": "IDR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "IDR": 188125000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (ID), Annex ID.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 1250000 + nat_claims_fee 375000 + exam_fee 3000000 + renewal_1 1000000 + renewal_2 1000000 + renewal_3 1000000 + renewal_4 1250000 + renewal_5 1250000 + renewal_6 1750000 + renewal_7 2250000 + renewal_8 2250000 + renewal_9 3000000 + renewal_10 4000000 + renewal_11 6500000 + renewal_12 6500000 + renewal_13 6500000 + renewal_14 6500000 + renewal_15 6500000 + renewal_16 6500000 + renewal_17 6500000 + renewal_18 6500000 + renewal_19 6500000 + renewal_20 6500000 + renewal_claims_1 1125000 + renewal_claims_2 1125000 + renewal_claims_3 1125000 + renewal_claims_4 1500000 + renewal_claims_5 1500000 + renewal_claims_6 2625000 + renewal_claims_7 3375000 + renewal_claims_8 3375000 + renewal_claims_9 4500000 + renewal_claims_10 4500000 + renewal_claims_11 7500000 + renewal_claims_12 7500000 + renewal_claims_13 7500000 + renewal_claims_14 7500000 + renewal_claims_15 7500000 + renewal_claims_16 7500000 + renewal_claims_17 7500000 + renewal_claims_18 7500000 + renewal_claims_19 7500000 + renewal_claims_20 7500000 = 188125000 IDR. Annual fees for years 1-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ID-3",
+    "title": "Direct filing in Indonesia, no priority, US company, 20 years",
+    "scenario": {
+      "id": "id-3",
+      "label": "Direct filing in Indonesia, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "ID",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "ID"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "IDR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1750000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 6500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 2625000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 3375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 3375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 4500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 4500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_11",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_12",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_13",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_14",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_15",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_16",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_17",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_18",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_19",
+          "amount": 7500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_20",
+          "amount": 7500000,
+          "currency": "IDR"
+        }
+      ],
+      "total_by_currency": {
+        "IDR": 188125000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (ID), Annex ID.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 1250000 + claims_fee 375000 + exam_fee 3000000 + renewal_1 1000000 + renewal_2 1000000 + renewal_3 1000000 + renewal_4 1250000 + renewal_5 1250000 + renewal_6 1750000 + renewal_7 2250000 + renewal_8 2250000 + renewal_9 3000000 + renewal_10 4000000 + renewal_11 6500000 + renewal_12 6500000 + renewal_13 6500000 + renewal_14 6500000 + renewal_15 6500000 + renewal_16 6500000 + renewal_17 6500000 + renewal_18 6500000 + renewal_19 6500000 + renewal_20 6500000 + renewal_claims_1 1125000 + renewal_claims_2 1125000 + renewal_claims_3 1125000 + renewal_claims_4 1500000 + renewal_claims_5 1500000 + renewal_claims_6 2625000 + renewal_claims_7 3375000 + renewal_claims_8 3375000 + renewal_claims_9 4500000 + renewal_claims_10 4500000 + renewal_claims_11 7500000 + renewal_claims_12 7500000 + renewal_claims_13 7500000 + renewal_claims_14 7500000 + renewal_claims_15 7500000 + renewal_claims_16 7500000 + renewal_claims_17 7500000 + renewal_claims_18 7500000 + renewal_claims_19 7500000 + renewal_claims_20 7500000 = 188125000 IDR. Annual fees for years 1-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ID-4",
+    "title": "Direct filing in Indonesia, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "id-4",
+      "label": "Direct filing in Indonesia, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "ID",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "ID"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "IDR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1750000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2250000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 3000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4000000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 1125000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 1500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 2625000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 3375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 3375000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 4500000,
+          "currency": "IDR"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 4500000,
+          "currency": "IDR"
+        }
+      ],
+      "total_by_currency": {
+        "IDR": 48125000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (ID), Annex ID.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 1250000 + claims_fee 375000 + exam_fee 3000000 + renewal_1 1000000 + renewal_2 1000000 + renewal_3 1000000 + renewal_4 1250000 + renewal_5 1250000 + renewal_6 1750000 + renewal_7 2250000 + renewal_8 2250000 + renewal_9 3000000 + renewal_10 4000000 + renewal_claims_1 1125000 + renewal_claims_2 1125000 + renewal_claims_3 1125000 + renewal_claims_4 1500000 + renewal_claims_5 1500000 + renewal_claims_6 2625000 + renewal_claims_7 3375000 + renewal_claims_8 3375000 + renewal_claims_9 4500000 + renewal_claims_10 4500000 = 48125000 IDR. Annual fees for years 1-10, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

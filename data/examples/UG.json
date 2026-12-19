@@ -1,0 +1,612 @@
+[
+  {
+    "id": "UG-1",
+    "title": "PCT national phase Uganda, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ug-1",
+      "label": "PCT national phase Uganda, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "UG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 70,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 90,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 130,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 5421
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (UG), Annex UG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 150 + exam_fee 250 + publication_fee 50 + grant_fee 100 + renewal_2 50 + renewal_3 70 + renewal_4 90 + renewal_5 110 + renewal_6 130 + renewal_7 150 + renewal_8 170 = 1320 USD. Annual fees for years 2-8, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "UG-2",
+    "title": "PCT national phase Uganda, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ug-2",
+      "label": "PCT national phase Uganda, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "UG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 70,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 90,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 130,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 190,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 210,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 230,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 270,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 290,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 310,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 330,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 350,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 370,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 390,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 410,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 9021
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (UG), Annex UG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 150 + exam_fee 250 + publication_fee 50 + grant_fee 100 + renewal_2 50 + renewal_3 70 + renewal_4 90 + renewal_5 110 + renewal_6 130 + renewal_7 150 + renewal_8 170 + renewal_9 190 + renewal_10 210 + renewal_11 230 + renewal_12 250 + renewal_13 270 + renewal_14 290 + renewal_15 310 + renewal_16 330 + renewal_17 350 + renewal_18 370 + renewal_19 390 + renewal_20 410 = 4920 USD. Annual fees for years 2-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "UG-3",
+    "title": "Direct filing in Uganda, no priority, US company, 20 years",
+    "scenario": {
+      "id": "ug-3",
+      "label": "Direct filing in Uganda, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "UG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "UG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 70,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 90,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 130,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 190,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 210,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 230,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 270,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 290,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 310,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 330,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 350,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 370,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 390,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 410,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4920
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (UG), Annex UG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 150 + exam_fee 250 + publication_fee 50 + grant_fee 100 + renewal_2 50 + renewal_3 70 + renewal_4 90 + renewal_5 110 + renewal_6 130 + renewal_7 150 + renewal_8 170 + renewal_9 190 + renewal_10 210 + renewal_11 230 + renewal_12 250 + renewal_13 270 + renewal_14 290 + renewal_15 310 + renewal_16 330 + renewal_17 350 + renewal_18 370 + renewal_19 390 + renewal_20 410 = 4920 USD. Annual fees for years 2-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "UG-4",
+    "title": "Direct filing in Uganda, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "ug-4",
+      "label": "Direct filing in Uganda, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "UG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "UG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 70,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 90,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 130,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 170,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 190,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 210,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 1720
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (UG), Annex UG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 150 + exam_fee 250 + publication_fee 50 + grant_fee 100 + renewal_2 50 + renewal_3 70 + renewal_4 90 + renewal_5 110 + renewal_6 130 + renewal_7 150 + renewal_8 170 + renewal_9 190 + renewal_10 210 = 1720 USD. Annual fees for years 2-10, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -174,6 +174,35 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "nat_publication_fee",
+      "stage": "grant",
+      "name": "Publication fee (estimated cost)",
+      "versions": [
+        {
+          "amount": 12000,
+          "currency": "CLP",
+          "valid_from": "2026-08-19"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (CL), Annex CL.I, Fees: Diario Oficial ” 12,000 CLP",
+          "page_updated": "2026-08-19",
+          "amount": 12000
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "publication_fee",
       "stage": "grant",
       "name": "Publication fee (estimated cost)",
@@ -184,8 +213,12 @@
           "valid_from": "2026-08-19"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
       "due": {
-        "base": "entry",
+        "base": "filing",
         "months": 0
       },
       "sources": [

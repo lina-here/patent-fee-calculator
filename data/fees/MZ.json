@@ -91,7 +91,7 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "renewal_1",
+      "id": "nat_renewal_1",
       "stage": "renewal",
       "name": "Annual fee, 1st year",
       "versions": [
@@ -101,6 +101,10 @@
           "valid_from": "2024-10-29"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
       "due": {
         "base": "entry",
         "months": 0
@@ -116,6 +120,64 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "renewal_1",
+      "stage": "renewal",
+      "name": "Annual fee, 1st year",
+      "versions": [
+        {
+          "amount": 1275,
+          "currency": "MZN",
+          "valid_from": "2024-10-29"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MZ), Annex MZ.I, Fees: Annual fees: for the 1st year 1,275 MZM",
+          "page_updated": "2024-10-29",
+          "amount": 1275
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_renewal_2",
+      "stage": "renewal",
+      "name": "Annual fee, 2nd year",
+      "versions": [
+        {
+          "amount": 1725,
+          "currency": "MZN",
+          "valid_from": "2024-10-29"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (MZ), Annex MZ.I, Fees: Annual fees: for the 2nd year 1,725 MZM",
+          "page_updated": "2024-10-29",
+          "amount": 1725
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "renewal_2",
       "stage": "renewal",
       "name": "Annual fee, 2nd year",
@@ -126,8 +188,12 @@
           "valid_from": "2024-10-29"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
       "due": {
-        "base": "entry",
+        "base": "filing",
         "months": 0
       },
       "sources": [

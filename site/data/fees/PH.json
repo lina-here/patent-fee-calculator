@@ -235,8 +235,7 @@
       ],
       "quantity": {
         "measure": "priority_claims",
-        "over": 0,
-        "upto": 1
+        "over": 0
       },
       "when": {
         "fact": "route",
@@ -252,9 +251,15 @@
           "part": "PCT Applicant's Guide, National Chapter (PH), Annex PH.I, Fees: — Request for right of priority big entity 2,160 PHP",
           "page_updated": "2026-01-01",
           "amount": 2160
+        },
+        {
+          "url": "https://www.ipophil.gov.ph/services/schedule-of-fees/patents/",
+          "part": "IPOPHL, Schedule of Fees on Patents, big entity: Request for right of priority per priority claim 2,160.00. Page shows no date, date read used",
+          "page_updated": "2026-12-19",
+          "amount": 2160
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "priority_fee",
@@ -269,8 +274,7 @@
       ],
       "quantity": {
         "measure": "priority_claims",
-        "over": 0,
-        "upto": 1
+        "over": 0
       },
       "when": {
         "fact": "route",
@@ -286,6 +290,99 @@
           "part": "PCT Applicant's Guide, National Chapter (PH), Annex PH.I, Fees: — Request for right of priority big entity 2,160 PHP",
           "page_updated": "2026-01-01",
           "amount": 2160
+        },
+        {
+          "url": "https://www.ipophil.gov.ph/services/schedule-of-fees/patents/",
+          "part": "IPOPHL, Schedule of Fees on Patents, big entity: Request for right of priority per priority claim 2,160.00. Page shows no date, date read used",
+          "page_updated": "2026-12-19",
+          "amount": 2160
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "nat_publication_fee",
+      "stage": "grant",
+      "name": "Publication Fee",
+      "versions": [
+        {
+          "amount": 960,
+          "currency": "PHP",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipophil.gov.ph/services/schedule-of-fees/patents/",
+          "part": "IPOPHL, Schedule of Fees on Patents, big entity: Pre-Examination, Publication Fee 960.00. Page shows no date, date read used",
+          "page_updated": "2026-12-19",
+          "amount": 960
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "publication_fee",
+      "stage": "grant",
+      "name": "Publication Fee",
+      "versions": [
+        {
+          "amount": 960,
+          "currency": "PHP",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipophil.gov.ph/services/schedule-of-fees/patents/",
+          "part": "IPOPHL, Schedule of Fees on Patents, big entity: Pre-Examination, Publication Fee 960.00. Page shows no date, date read used",
+          "page_updated": "2026-12-19",
+          "amount": 960
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "nat_exam_fee",
+      "stage": "examination",
+      "name": "Substantive examination",
+      "versions": [
+        {
+          "amount": 4200,
+          "currency": "PHP",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 6
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (PH), Annex PH.I, Fees: — Substantive examination big entity 4,200 PHP",
+          "page_updated": "2026-01-01",
+          "amount": 4200
         }
       ],
       "checked_on": "2026-12-18"
@@ -301,8 +398,12 @@
           "valid_from": "2026-01-01"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
       "due": {
-        "base": "entry",
+        "base": "filing",
         "months": 6
       },
       "sources": [
@@ -314,6 +415,56 @@
         }
       ],
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "certificate_fee",
+      "stage": "grant",
+      "name": "Issuance of Letters Patent certificate (Invention)",
+      "versions": [
+        {
+          "amount": 1200,
+          "currency": "PHP",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipophil.gov.ph/services/schedule-of-fees/patents/",
+          "part": "IPOPHL, Schedule of Fees on Patents, big entity: Post-Examination, Issuance of Letters Patent certificate (Invention) 1,200.00. Page shows no date, date read used",
+          "page_updated": "2026-12-19",
+          "amount": 1200
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "second_publication_fee",
+      "stage": "grant",
+      "name": "2nd Publication Fee",
+      "versions": [
+        {
+          "amount": 960,
+          "currency": "PHP",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.ipophil.gov.ph/services/schedule-of-fees/patents/",
+          "part": "IPOPHL, Schedule of Fees on Patents, big entity: Post-Examination, 2nd Publication Fee 960.00. Page shows no date, date read used",
+          "page_updated": "2026-12-19",
+          "amount": 960
+        }
+      ],
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_5",
@@ -1184,7 +1335,8 @@
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
     "Amounts: PCT Applicant's Guide, Annex PH.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Not listed in the Guide, so not in the total: the fees for publication, grant and printing (Guide, PH.12, names a grant and printing fee; the fee annex gives no amount).",
+    "Publication, 2nd publication and certificate fees: the Office's own Schedule of Fees on Patents, read on 19 December 2026. The second publication and the certificate are taken as due at grant. The page gives no start date; they are taken as in force from 1 January 2026, like the Guide's amounts, which match the page.",
+    "Not added: the Office's 1% Legal Research Fund charge on its fees.",
     "Amounts for a big entity. Small entities (assets of 100 million PHP or less) pay about half; the calculator does not ask for assets in pesos.",
     "Annual fees start four years after the international publication (Guide, PH.09), taken as 18 months after the priority date, and follow on each anniversary.",
     "Grant assumed 48 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 47.7 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
