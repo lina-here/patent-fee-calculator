@@ -16,6 +16,56 @@
   },
   "fees": [
     {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Request for entry of the European patent in the patent register",
+      "versions": [
+        {
+          "amount": 9670,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.zis.gov.rs/en/rights/fees/",
+          "part": "Intellectual Property Office of Serbia, Fees, Patents: Request for entry of the European patent in the patent register: 9,670 RSD",
+          "page_updated": "2026-12-19",
+          "amount": 9670
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "document_fee",
+      "stage": "validation",
+      "name": "Creation of granted patent document in electronic form",
+      "versions": [
+        {
+          "amount": 8250,
+          "currency": "RSD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.zis.gov.rs/en/rights/fees/",
+          "part": "Intellectual Property Office of Serbia, Fees, Patents: For the creation of granted patent document in electronic form (paid only for extended European patents and European patents): 8,250 RSD",
+          "page_updated": "2026-12-19",
+          "amount": 8250
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
       "id": "renewal_3",
       "stage": "renewal",
       "name": "Renewal fee for the European patent in Serbia, 3rd year",
@@ -595,7 +645,7 @@
   "reductions": [],
   "assumptions": [
     "European patents validated in Serbia; dates follow the European patent.",
-    "Not listed on the EPO page, so not in the total: the fee for publishing the translation (the EPO page says one is payable but gives no amount).",
+    "The fees for entry in the register and for the electronic patent document come from the Serbian Office's fee page, read on 19 December 2026; the page lists the same renewal fees. Not included: 520 RSD for publishing information on a granted patent, as the page does not say whether it applies to European patents.",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
     "Amounts: EPO, National Law relating to the EPC, 2026 edition, Serbia as updated on 7 December 2026. The page gives no start date, so each amount is taken as in force from that date.",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."

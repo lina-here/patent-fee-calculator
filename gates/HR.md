@@ -1,0 +1,292 @@
+# Gate sheet: Croatia (State Intellectual Property Office) (HR)
+
+Generated on 2026-12-19.
+
+Read each part below. The office can go live only when you approve it at the end.
+Amounts in the examples are calculated as if every office with data were switched on.
+
+## The office
+
+- Name: Croatia (State Intellectual Property Office) (HR)
+- Kind: validation state; roles: DO
+- Guide: https://www.epo.org/en/legal/national-law/2026/iv/hr.html
+- Fee schedule: https://www.epo.org/en/legal/national-law/2026/via/hr.html
+- Gate status: approved on 2026-12-19 by Lina
+- Translation required: the claims. To validate in Croatia, file a Croatian translation of the claims within three months of the mention of grant; if the patent was granted in French or German, also a translation into English.
+- Translation source: [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Croatia, items 1-4](https://www.epo.org/en/legal/national-law/2026/iv/hr.html)
+- Translation costs are not included in the amounts.
+
+## Who gets which reduction
+
+This file has no reductions.
+
+## Fees in this file
+
+### Publication of translations of the claims pursuant to Article 65 EPC
+
+- Stage: validation; due: 3 months after grant
+- Amount: 132.72 EUR, from 2026-01-01 until changed
+- Source: [OJ EPO 2023, A20, New national fee rates in euros, Croatia, item 1: EUR 132.72, from 1 January 2023](https://www.epo.org/en/legal/official-journal/2023/02/a20.html); last checked 2026-12-19
+
+### Renewal fee for the European patent in Croatia, 3rd year
+
+- Stage: renewal; due: renewal year 3: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 34.51 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 3rd year 34,51](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 4th year
+
+- Stage: renewal; due: renewal year 4: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 42.47 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 4th year 42,47](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 5th year
+
+- Stage: renewal; due: renewal year 5: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 58.40 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 5th year 58,40](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 6th year
+
+- Stage: renewal; due: renewal year 6: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 74.32 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 6th year 74,32](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 7th year
+
+- Stage: renewal; due: renewal year 7: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 84.94 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 7th year 84,94](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 8th year
+
+- Stage: renewal; due: renewal year 8: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 108.83 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 8th year 108,83](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 9th year
+
+- Stage: renewal; due: renewal year 9: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 124.76 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 9th year 124,76](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 10th year
+
+- Stage: renewal; due: renewal year 10: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 159.27 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 10th year 159,27](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 11th year
+
+- Stage: renewal; due: renewal year 11: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 199.08 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 11th year 199,08](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 12th year
+
+- Stage: renewal; due: renewal year 12: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 238.90 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 12th year 238,90](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 13th year
+
+- Stage: renewal; due: renewal year 13: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 278.72 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 13th year 278,72](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 14th year
+
+- Stage: renewal; due: renewal year 14: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 305.26 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 14th year 305,26](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 15th year
+
+- Stage: renewal; due: renewal year 15: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 345.08 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 15th year 345,08](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 16th year
+
+- Stage: renewal; due: renewal year 16: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 398.17 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 16th year 398,17](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 17th year
+
+- Stage: renewal; due: renewal year 17: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 464.53 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 17th year 464,53](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 18th year
+
+- Stage: renewal; due: renewal year 18: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 610.52 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 18th year 610,52](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 19th year
+
+- Stage: renewal; due: renewal year 19: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 769.79 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 19th year 769,79](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+### Renewal fee for the European patent in Croatia, 20th year
+
+- Stage: renewal; due: renewal year 20: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Amount: 915.79 EUR, from 2026-01-01 until changed
+- Payable: after grant
+- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 20th year 915,79](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
+
+## Worked examples
+
+### HR-1: Direct European filing validated in Croatia, German company, 15 claims, 30 pages, 20 years
+
+Scenario:
+
+- Calculated as of: 2026-12-19
+- Priority date: 2026-06-01
+- filing route: direct
+- receiving Office: EP
+- demand for international preliminary examination (Chapter II): no
+- format the international application is filed in: xml
+- filing language: en
+- European states chosen for validation: HR
+- extension states chosen: none
+- unitary effect requested: no
+- number of years budgeted: 20
+- Offices to pay: EP
+- Applicant 1 (DE company): kind of applicant: company; nationality: DE; country of residence: DE; number of employees: 1000; annual turnover in euros: 500000000; balance sheet total in euros: 800000000; European filings in the last five years: 20
+- Counts: claims in total: 15; independent claims: 2; multiple dependent claims: 0; pages in total: 30; pages of description: 19; sheets: 30; sheets of drawings: 5
+- Display currency: EUR
+
+Lines the engine calculated:
+
+| Fee | Due | Amount | Reduction and why | Source |
+| --- | --- | --- | --- | --- |
+| Filing fee (filed online) | 2026-06-01 | 135 EUR | Not applied: conditions not met; Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1(i), filing fee, European patent application filed online; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee](https://www.epo.org/en/legal/epc/2020/r38.html) |
+| Search fee (European search) | 2026-06-01 | 1,595 EUR | Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2, search fee in respect of a European or supplementary European search; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee](https://www.epo.org/en/legal/epc/2020/r38.html) |
+| Designation fee | 2028-06-01 | 720 EUR | Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 3, designation fee for one or more contracting states, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 39(1): designation fee within six months of the date the European Patent Bulletin mentions publication of the European search report](https://www.epo.org/en/legal/epc/2020/r39.html); [EPC Art. 93(1)(a): publication 18 months from the filing or priority date](https://www.epo.org/en/legal/epc/2020/a93.html) |
+| Examination fee | 2028-06-01 | 2,010 EUR | Not applied: conditions not met; Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, European patent application or international application with a supplementary European search report; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 70(1): request for examination up to six months after the Bulletin mentions publication of the European search report](https://www.epo.org/en/legal/epc/2020/r70.html) |
+| Renewal fee for the European patent application, 3rd year | 2028-06-30 | 725 EUR | Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 3rd year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
+| Renewal fee for the European patent application, 4th year | 2029-06-30 (projected) | 885 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 4th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
+| Renewal fee for the European patent application, 5th year | 2030-06-30 (projected) | 1,050 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
+| Fee for grant including fee for publication of the European patent specification | 2030-07-01 (projected) | 1,135 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid](https://www.epo.org/en/legal/epc/2020/r71.html) |
+| Publication of translations of the claims pursuant to Article 65 EPC | 2030-10-01 (projected) | 132.72 EUR | amount held flat at the last published rate | [OJ EPO 2023, A20, New national fee rates in euros, Croatia, item 1: EUR 132.72, from 1 January 2023](https://www.epo.org/en/legal/official-journal/2023/02/a20.html) |
+| Renewal fee for the European patent in Croatia, 6th year | 2031-06-01 (projected) | 74.32 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 6th year 74,32](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 7th year | 2032-06-01 (projected) | 84.94 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 7th year 84,94](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 8th year | 2033-06-01 (projected) | 108.83 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 8th year 108,83](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 9th year | 2034-06-01 (projected) | 124.76 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 9th year 124,76](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 10th year | 2035-06-01 (projected) | 159.27 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 10th year 159,27](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 11th year | 2036-06-01 (projected) | 199.08 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 11th year 199,08](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 12th year | 2037-06-01 (projected) | 238.90 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 12th year 238,90](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 13th year | 2038-06-01 (projected) | 278.72 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 13th year 278,72](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 14th year | 2039-06-01 (projected) | 305.26 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 14th year 305,26](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 15th year | 2040-06-01 (projected) | 345.08 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 15th year 345,08](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 16th year | 2041-06-01 (projected) | 398.17 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 16th year 398,17](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 17th year | 2042-06-01 (projected) | 464.53 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 17th year 464,53](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 18th year | 2043-06-01 (projected) | 610.52 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 18th year 610,52](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 19th year | 2044-06-01 (projected) | 769.79 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 19th year 769,79](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 20th year | 2045-06-01 (projected) | 915.79 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 20th year 915,79](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+
+Total EUR: 13,465.68 (due within 24 months at published rates: 5,185; projected: 8,280.68)  
+
+Independent worked calculation: Dates as in NL-1: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5: 8255 EUR, as in NO-1. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official pages, not from the calculator: https://www.epo.org/en/legal/official-journal/2023/02/a20.html (claims translation and renewal fees). validation_fee 132.72 + renewal_6 74.32 + renewal_7 84.94 + renewal_8 108.83 + renewal_9 124.76 + renewal_10 159.27 + renewal_11 199.08 + renewal_12 238.9 + renewal_13 278.72 + renewal_14 305.26 + renewal_15 345.08 + renewal_16 398.17 + renewal_17 464.53 + renewal_18 610.52 + renewal_19 769.79 + renewal_20 915.79 = 5210.68 EUR. Amounts in force today are used for every later year. Large company: no reduction applies.
+
+Engine result matches the independent example: yes
+
+### HR-2: Direct European filing validated in Croatia, German company, 20 claims, 40 pages, 10 years
+
+Scenario:
+
+- Calculated as of: 2026-12-19
+- Priority date: 2026-06-01
+- filing route: direct
+- receiving Office: EP
+- demand for international preliminary examination (Chapter II): no
+- format the international application is filed in: xml
+- filing language: en
+- European states chosen for validation: HR
+- extension states chosen: none
+- unitary effect requested: no
+- number of years budgeted: 10
+- Offices to pay: EP
+- Applicant 1 (DE company): kind of applicant: company; nationality: DE; country of residence: DE; number of employees: 1000; annual turnover in euros: 500000000; balance sheet total in euros: 800000000; European filings in the last five years: 20
+- Counts: claims in total: 20; independent claims: 2; multiple dependent claims: 0; pages in total: 40; pages of description: 29; sheets: 40; sheets of drawings: 5
+- Display currency: EUR
+
+Lines the engine calculated:
+
+| Fee | Due | Amount | Reduction and why | Source |
+| --- | --- | --- | --- | --- |
+| Filing fee (filed online) | 2026-06-01 | 135 EUR | Not applied: conditions not met; Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1(i), filing fee, European patent application filed online; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee](https://www.epo.org/en/legal/epc/2020/r38.html) |
+| Additional fee for the 36th and each subsequent page | 2026-06-01 | 85 EUR | Not applied: conditions not met; Not applied: DE company does not qualify; quantity 5 | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 1a, additional fee for more than 35 pages (not counting sequence listing pages): EUR 17 for the 36th and each subsequent page; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee](https://www.epo.org/en/legal/epc/2020/r38.html); [Guidelines for Examination in the EPO (2026), A-III, 13.2: EP-direct: pages of description, claims, drawings and one page for the abstract, in the language of filing; request form and standard sequence listing not counted](https://www.epo.org/en/legal/guidelines-epc/2026/a_iii_13_2.html) |
+| Search fee (European search) | 2026-06-01 | 1,595 EUR | Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 2, search fee in respect of a European or supplementary European search; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 38(1)-(3): filing fee and search fee within one month of filing; additional fee for more than 35 pages part of the filing fee](https://www.epo.org/en/legal/epc/2020/r38.html) |
+| Claims fee for the 16th and each subsequent claim up to the limit of 50 | 2026-06-01 | 1,450 EUR | quantity 5 | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 15, claims fee, 16th and each subsequent claim up to 50; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 45(1)-(2): claims fees for the 16th and each subsequent claim, within one month of filing the first set of claims](https://www.epo.org/en/legal/epc/2020/r45.html) |
+| Designation fee | 2028-06-01 | 720 EUR | Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 3, designation fee for one or more contracting states, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 39(1): designation fee within six months of the date the European Patent Bulletin mentions publication of the European search report](https://www.epo.org/en/legal/epc/2020/r39.html); [EPC Art. 93(1)(a): publication 18 months from the filing or priority date](https://www.epo.org/en/legal/epc/2020/a93.html) |
+| Examination fee | 2028-06-01 | 2,010 EUR | Not applied: conditions not met; Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 6, examination fee, European patent application or international application with a supplementary European search report; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 70(1): request for examination up to six months after the Bulletin mentions publication of the European search report](https://www.epo.org/en/legal/epc/2020/r70.html) |
+| Renewal fee for the European patent application, 3rd year | 2028-06-30 | 725 EUR | Not applied: DE company does not qualify | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 3rd year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
+| Renewal fee for the European patent application, 4th year | 2029-06-30 (projected) | 885 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 4th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
+| Renewal fee for the European patent application, 5th year | 2030-06-30 (projected) | 1,050 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
+| Fee for grant including fee for publication of the European patent specification | 2030-07-01 (projected) | 1,135 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid](https://www.epo.org/en/legal/epc/2020/r71.html) |
+| Publication of translations of the claims pursuant to Article 65 EPC | 2030-10-01 (projected) | 132.72 EUR | amount held flat at the last published rate | [OJ EPO 2023, A20, New national fee rates in euros, Croatia, item 1: EUR 132.72, from 1 January 2023](https://www.epo.org/en/legal/official-journal/2023/02/a20.html) |
+| Renewal fee for the European patent in Croatia, 6th year | 2031-06-01 (projected) | 74.32 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 6th year 74,32](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 7th year | 2032-06-01 (projected) | 84.94 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 7th year 84,94](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 8th year | 2033-06-01 (projected) | 108.83 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 8th year 108,83](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 9th year | 2034-06-01 (projected) | 124.76 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 9th year 124,76](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Croatia, 10th year | 2035-06-01 (projected) | 159.27 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Croatia: 10th year 159,27](https://www.epo.org/en/legal/national-law/2026/via/hr.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+
+Total EUR: 10,474.84 (due within 24 months at published rates: 6,720; projected: 3,754.84)  
+
+Independent worked calculation: Dates as in NL-1: direct filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5: 9790 EUR, as in NO-2. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official pages, not from the calculator: https://www.epo.org/en/legal/official-journal/2023/02/a20.html (claims translation and renewal fees). validation_fee 132.72 + renewal_6 74.32 + renewal_7 84.94 + renewal_8 108.83 + renewal_9 124.76 + renewal_10 159.27 = 684.84 EUR. Amounts in force today are used for every later year. Large company: no reduction applies.
+
+Engine result matches the independent example: yes
+
+## Held records (not used in totals)
+
+No held records.
+
+## Stale records (checked more than 45 days before 2026-12-19)
+
+No stale records.
+
+## Timing defaults
+
+- Its dates come from the European patent: filing, priority, entry, examination request and grant, with any change made for the European patent in the form. Its lines show only once the European Patent Office (EP) is approved.
+
+Settings that apply to every office:
+
+- Priority period: 12 months. Source: [Paris Convention, Art. 4C(1): priority period twelve months for patents](https://www.wipo.int/wipolex/en/text/288514)
+- Priority restoration window: 2 months. Source: [PCT Rule 26bis.3(a): restoration of the right of priority, two months after the priority period expired](https://www.wipo.int/pct/en/texts/rules/r26bis.html)
+- Totals are split at 24 months: due within that window at published rates, or projected.
+- A record not checked for 45 days is flagged as possibly out of date.
+
+## Rounding rules
+
+- EUR: rounded half up to a step of 0.01. Source: [National Law relating to the EPC (2026 edition), VI.A, Croatia: amounts in EUR; no rounding rule stated (smallest currency unit used)](https://www.epo.org/en/legal/national-law/2026/via/hr.html); last checked 2026-12-18
+
+## Assumptions
+
+- European patents validated in Croatia; dates follow the European patent.
+- The fee for publishing the translation of the claims is the latest amount found in the EPO's Official Journal, in force from 1 January 2023. The renewal fees in the same notice equal those in the 2026 edition.
+- Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.
+- Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (18 years compared).
+- Not included: translation costs, late payment, restoration, representatives, bank charges.
+
+Approved by: ____ Date: ____

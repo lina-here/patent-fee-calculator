@@ -16,6 +16,31 @@
   },
   "fees": [
     {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Fee for a European patent (validation, reissue or publication of a corrected translation)",
+      "versions": [
+        {
+          "amount": 43000,
+          "currency": "ISK",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 4
+      },
+      "sources": [
+        {
+          "url": "https://island.is/reglugerdir/nr/1279-2024",
+          "part": "Regulation No. 1279/2024 on fees for patents, trade marks, designs etc., Article 5, European patents: ISK 43,000",
+          "page_updated": "2026-12-19",
+          "amount": 43000
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
       "id": "renewal_2",
       "stage": "renewal",
       "name": "Renewal fee for the European patent in Iceland, 2nd year",
@@ -646,7 +671,7 @@
   "reductions": [],
   "assumptions": [
     "European patents validated in Iceland; dates follow the European patent.",
-    "Not listed on the EPO page, so not in the total: the fee for the translation (the EPO page says one is payable but gives no amount).",
+    "The validation fee comes from Icelandic Regulation No. 1279/2024, Article 5, read on 19 December 2026. The regulation lists the same renewal fees. The name of the fee is translated from Icelandic.",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
     "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (17 years compared).",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."

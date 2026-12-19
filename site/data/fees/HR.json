@@ -16,6 +16,31 @@
   },
   "fees": [
     {
+      "id": "validation_fee",
+      "stage": "validation",
+      "name": "Publication of translations of the claims pursuant to Article 65 EPC",
+      "versions": [
+        {
+          "amount": 132.72,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 3
+      },
+      "sources": [
+        {
+          "url": "https://www.epo.org/en/legal/official-journal/2023/02/a20.html",
+          "part": "OJ EPO 2023, A20, New national fee rates in euros, Croatia, item 1: EUR 132.72, from 1 January 2023",
+          "page_updated": "2023-02-28",
+          "amount": 132.72
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
       "id": "renewal_3",
       "stage": "renewal",
       "name": "Renewal fee for the European patent in Croatia, 3rd year",
@@ -595,7 +620,7 @@
   "reductions": [],
   "assumptions": [
     "European patents validated in Croatia; dates follow the European patent.",
-    "Not listed on the EPO page, so not in the total: the fee for publishing the translation (the EPO page says one is payable but gives no amount).",
+    "The fee for publishing the translation of the claims is the latest amount found in the EPO's Official Journal, in force from 1 January 2023. The renewal fees in the same notice equal those in the 2026 edition.",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
     "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026). The WIPO Guide lists the same renewal fees (18 years compared).",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."
