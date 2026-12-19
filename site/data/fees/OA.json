@@ -35,7 +35,7 @@
         {
           "amount": 225000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -64,7 +64,7 @@
         {
           "amount": 225000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -93,7 +93,7 @@
         {
           "amount": 75000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -126,7 +126,7 @@
         {
           "amount": 75000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -159,7 +159,7 @@
         {
           "amount": 65000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -192,7 +192,7 @@
         {
           "amount": 65000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -225,7 +225,7 @@
         {
           "amount": 120000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -262,7 +262,7 @@
         {
           "amount": 120000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -299,7 +299,7 @@
         {
           "amount": 180000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -335,7 +335,7 @@
         {
           "amount": 180000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -371,7 +371,7 @@
         {
           "amount": 300000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -407,7 +407,7 @@
         {
           "amount": 300000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -443,7 +443,7 @@
         {
           "amount": 80000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -480,7 +480,7 @@
         {
           "amount": 80000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -517,7 +517,7 @@
         {
           "amount": 365000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -546,7 +546,7 @@
         {
           "amount": 365000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -575,7 +575,7 @@
         {
           "amount": 250000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -593,6 +593,56 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "patent_publication_fee",
+      "stage": "grant",
+      "name": "Publication of the patent",
+      "versions": [
+        {
+          "amount": 150000,
+          "currency": "XAF",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://oapi.int/en/the-applicable-taxes-on-patents-and-certificates-of-addition/",
+          "part": "OAPI, Taxes applicable to patents and certificates of addition, item 1 e) Publication of the patent or certificate of addition 150,000",
+          "page_updated": "2026-12-19",
+          "amount": 150000
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "grant_fee",
+      "stage": "grant",
+      "name": "Issuance of the patent",
+      "versions": [
+        {
+          "amount": 200000,
+          "currency": "XAF",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://oapi.int/en/the-applicable-taxes-on-patents-and-certificates-of-addition/",
+          "part": "OAPI, Taxes applicable to patents and certificates of addition, item 1 h) Issuance of the patent or certificate of addition 200,000",
+          "page_updated": "2026-12-19",
+          "amount": 200000
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
       "id": "renewal_2",
       "stage": "renewal",
       "name": "Annual fee, 2nd year",
@@ -600,7 +650,7 @@
         {
           "amount": 270000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -626,7 +676,7 @@
         {
           "amount": 270000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -652,7 +702,7 @@
         {
           "amount": 270000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -678,7 +728,7 @@
         {
           "amount": 270000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -704,7 +754,7 @@
         {
           "amount": 400000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -730,7 +780,7 @@
         {
           "amount": 400000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -756,7 +806,7 @@
         {
           "amount": 400000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -782,7 +832,7 @@
         {
           "amount": 400000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -808,7 +858,7 @@
         {
           "amount": 400000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -834,7 +884,7 @@
         {
           "amount": 525000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -860,7 +910,7 @@
         {
           "amount": 525000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -886,7 +936,7 @@
         {
           "amount": 525000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -912,7 +962,7 @@
         {
           "amount": 525000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -938,7 +988,7 @@
         {
           "amount": 525000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -964,7 +1014,7 @@
         {
           "amount": 675000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -990,7 +1040,7 @@
         {
           "amount": 675000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -1016,7 +1066,7 @@
         {
           "amount": 675000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -1042,7 +1092,7 @@
         {
           "amount": 675000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -1068,7 +1118,7 @@
         {
           "amount": 675000,
           "currency": "XAF",
-          "valid_from": "2026-07-03"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -1090,8 +1140,9 @@
   "reductions": [],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex OA.I, in the version valid from 3 July 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex OA.I, in the version valid from 3 July 2026; publication and issuance of the patent: the Office's own fee list, seen on 19 December 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "One OAPI patent covers all 17 member states; no fee per state.",
+    "The Office's own list has two more fees than the Guide: publication of the patent (150,000 XAF) and its issuance (200,000 XAF). Both are in the total.",
     "Description and drawings: one amount per band of pages (120,000, 300,000 or 600,000 XAF), shown as the first band plus the increase; over 40 pages, 80,000 XAF for each further set of 10 sheets, a part set counted as a set.",
     "Annual fees for the years already begun at entry are taken as due at entry.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",

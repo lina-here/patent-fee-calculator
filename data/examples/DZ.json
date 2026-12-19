@@ -1,0 +1,604 @@
+[
+  {
+    "id": "DZ-1",
+    "title": "PCT national phase in Algeria, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "dz-1",
+      "label": "PCT national phase in Algeria, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "DZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "DZD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 17850,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "nat_publication_pages",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 11900,
+          "currency": "DZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "DZD": 124950
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 17850 + nat_priority_fee 11900 + nat_publication_fee 11900 + nat_publication_pages 23800 + renewal_2 5950 + renewal_3 5950 + renewal_4 5950 + renewal_5 5950 + renewal_6 11900 + renewal_7 11900 + renewal_8 11900 = 124950 DZD. Each amount is the Guide's plus 19% VAT. The filing fee covers year 1. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "DZ-2",
+    "title": "PCT national phase in Algeria, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "dz-2",
+      "label": "PCT national phase in Algeria, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "DZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "DZD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 17850,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "nat_publication_pages",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 59500,
+          "currency": "DZD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "DZD": 565250
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 17850 + nat_priority_fee 11900 + nat_publication_fee 11900 + nat_publication_pages 23800 + renewal_2 5950 + renewal_3 5950 + renewal_4 5950 + renewal_5 5950 + renewal_6 11900 + renewal_7 11900 + renewal_8 11900 + renewal_9 11900 + renewal_10 11900 + renewal_11 23800 + renewal_12 23800 + renewal_13 23800 + renewal_14 23800 + renewal_15 23800 + renewal_16 59500 + renewal_17 59500 + renewal_18 59500 + renewal_19 59500 + renewal_20 59500 = 565250 DZD. Each amount is the Guide's plus 19% VAT. The filing fee covers year 1. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "DZ-3",
+    "title": "Direct filing in Algeria, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "dz-3",
+      "label": "Direct filing in Algeria, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "DZ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "DZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "DZD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 17850,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 5950,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 11900,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 23800,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 59500,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 59500,
+          "currency": "DZD"
+        }
+      ],
+      "total_by_currency": {
+        "DZD": 553350
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 17850 + publication_fee 11900 + publication_pages 23800 + renewal_2 5950 + renewal_3 5950 + renewal_4 5950 + renewal_5 5950 + renewal_6 11900 + renewal_7 11900 + renewal_8 11900 + renewal_9 11900 + renewal_10 11900 + renewal_11 23800 + renewal_12 23800 + renewal_13 23800 + renewal_14 23800 + renewal_15 23800 + renewal_16 59500 + renewal_17 59500 + renewal_18 59500 + renewal_19 59500 + renewal_20 59500 = 553350 DZD. Each amount is the Guide's plus 19% VAT. The filing fee covers year 1. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "DZ-4",
+    "title": "Direct filing in Algeria, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "dz-4",
+      "label": "Direct filing in Algeria, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "DZ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "DZ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "DZD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 7735,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 3570,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 5712,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 3570,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 3570,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 3570,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 3570,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 7140,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 7140,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 7140,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 7140,
+          "currency": "DZD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 7140,
+          "currency": "DZD"
+        }
+      ],
+      "total_by_currency": {
+        "DZD": 66997
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 7735 + publication_fee 3570 + publication_pages 5712 + renewal_2 3570 + renewal_3 3570 + renewal_4 3570 + renewal_5 3570 + renewal_6 7140 + renewal_7 7140 + renewal_8 7140 + renewal_9 7140 + renewal_10 7140 = 66997 DZD. Each amount is the Guide's plus 19% VAT. The filing fee covers year 1. Amounts for natural persons. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

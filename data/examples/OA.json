@@ -1,0 +1,704 @@
+[
+  {
+    "id": "OA-1",
+    "title": "PCT national phase in the OAPI region, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "oa-1",
+      "label": "PCT national phase in the OAPI region, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "OA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "XAF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 225000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 75000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 650000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_sheets_11_20",
+          "amount": 120000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_sheets_21_30",
+          "amount": 180000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 365000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "patent_publication_fee",
+          "amount": 150000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 400000,
+          "currency": "XAF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "XAF": 4495000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the Office's fee list (https://oapi.int/en/the-applicable-taxes-on-patents-and-certificates-of-addition/). 20 claims, 2 independent, 30 pages. nat_filing_fee 225000 + nat_priority_fee 75000 + nat_claims_fee 650000 + nat_sheets_11_20 120000 + nat_sheets_21_30 180000 + nat_publication_fee 365000 + exam_fee 250000 + patent_publication_fee 150000 + grant_fee 200000 + renewal_2 270000 + renewal_3 270000 + renewal_4 270000 + renewal_5 270000 + renewal_6 400000 + renewal_7 400000 + renewal_8 400000 = 4495000 XAF. 24 pages of description and drawings. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "OA-2",
+    "title": "PCT national phase in the OAPI region, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "oa-2",
+      "label": "PCT national phase in the OAPI region, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "OA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "XAF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 225000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 75000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 325000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_sheets_11_20",
+          "amount": 120000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_sheets_21_30",
+          "amount": 180000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 365000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "patent_publication_fee",
+          "amount": 150000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 675000,
+          "currency": "XAF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "XAF": 10970000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the Office's fee list (https://oapi.int/en/the-applicable-taxes-on-patents-and-certificates-of-addition/). 15 claims, 2 independent, 30 pages. nat_filing_fee 225000 + nat_priority_fee 75000 + nat_claims_fee 325000 + nat_sheets_11_20 120000 + nat_sheets_21_30 180000 + nat_publication_fee 365000 + exam_fee 250000 + patent_publication_fee 150000 + grant_fee 200000 + renewal_2 270000 + renewal_3 270000 + renewal_4 270000 + renewal_5 270000 + renewal_6 400000 + renewal_7 400000 + renewal_8 400000 + renewal_9 400000 + renewal_10 400000 + renewal_11 525000 + renewal_12 525000 + renewal_13 525000 + renewal_14 525000 + renewal_15 525000 + renewal_16 675000 + renewal_17 675000 + renewal_18 675000 + renewal_19 675000 + renewal_20 675000 = 10970000 XAF. 24 pages of description and drawings. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "OA-3",
+    "title": "Direct filing in the OAPI region, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "oa-3",
+      "label": "Direct filing in the OAPI region, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "OA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "OA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "XAF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 225000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 325000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "sheets_11_20",
+          "amount": 120000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "sheets_21_30",
+          "amount": 180000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 365000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "patent_publication_fee",
+          "amount": 150000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 525000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 675000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 675000,
+          "currency": "XAF"
+        }
+      ],
+      "total_by_currency": {
+        "XAF": 10895000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://oapi.int/en/the-applicable-taxes-on-patents-and-certificates-of-addition/). 15 claims, 2 independent, 30 pages. filing_fee 225000 + claims_fee 325000 + sheets_11_20 120000 + sheets_21_30 180000 + publication_fee 365000 + exam_fee 250000 + patent_publication_fee 150000 + grant_fee 200000 + renewal_2 270000 + renewal_3 270000 + renewal_4 270000 + renewal_5 270000 + renewal_6 400000 + renewal_7 400000 + renewal_8 400000 + renewal_9 400000 + renewal_10 400000 + renewal_11 525000 + renewal_12 525000 + renewal_13 525000 + renewal_14 525000 + renewal_15 525000 + renewal_16 675000 + renewal_17 675000 + renewal_18 675000 + renewal_19 675000 + renewal_20 675000 = 10895000 XAF. 24 pages of description and drawings. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "OA-4",
+    "title": "Direct filing in the OAPI region, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "oa-4",
+      "label": "Direct filing in the OAPI region, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "OA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "OA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "XAF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 225000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 325000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "sheets_11_20",
+          "amount": 120000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "sheets_21_30",
+          "amount": 180000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 365000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 250000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "patent_publication_fee",
+          "amount": 150000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 400000,
+          "currency": "XAF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 400000,
+          "currency": "XAF"
+        }
+      ],
+      "total_by_currency": {
+        "XAF": 4895000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://oapi.int/en/the-applicable-taxes-on-patents-and-certificates-of-addition/). 15 claims, 2 independent, 30 pages. filing_fee 225000 + claims_fee 325000 + sheets_11_20 120000 + sheets_21_30 180000 + publication_fee 365000 + exam_fee 250000 + patent_publication_fee 150000 + grant_fee 200000 + renewal_2 270000 + renewal_3 270000 + renewal_4 270000 + renewal_5 270000 + renewal_6 400000 + renewal_7 400000 + renewal_8 400000 + renewal_9 400000 + renewal_10 400000 = 4895000 XAF. 24 pages of description and drawings. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

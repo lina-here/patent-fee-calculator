@@ -4,6 +4,7 @@ import { countryOf } from "../../site/src/regions";
 
 test("China is called China whatever the browser's own wording; a malformed code has no name", () => {
   expect(countryOf("CN")).toBe("China");
+  expect(countryOf("OA")).toBe("OAPI (West and Central Africa)");
   expect(countryOf("FR")).toBe("France");
   expect(countryOf("e")).toBeUndefined();
 });

@@ -517,5 +517,84 @@
         "checked_on": "2026-12-19"
       }
     }
+  ],
+  "OA": [],
+  "BY": [],
+  "BN": [],
+  "DZ": [
+    {
+      "saving": "Lower fees, between 40% and 80% off",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "nat_filing_fee_individual",
+        "filing_fee_individual",
+        "nat_priority_fee_individual",
+        "priority_fee_individual",
+        "nat_publication_fee_individual",
+        "publication_fee_individual",
+        "nat_publication_pages_individual",
+        "publication_pages_individual",
+        "renewal_2_individual",
+        "renewal_3_individual",
+        "renewal_4_individual",
+        "renewal_5_individual",
+        "renewal_6_individual",
+        "renewal_7_individual",
+        "renewal_8_individual",
+        "renewal_9_individual",
+        "renewal_10_individual",
+        "renewal_11_individual",
+        "renewal_12_individual",
+        "renewal_13_individual",
+        "renewal_14_individual",
+        "renewal_15_individual",
+        "renewal_16_individual",
+        "renewal_17_individual",
+        "renewal_18_individual",
+        "renewal_19_individual",
+        "renewal_20_individual"
+      ]
+    },
+    {
+      "saving": "Lower fees, up to 80% off",
+      "who": "Start-ups, universities and research centers.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "JO": [
+    {
+      "saving": "Between 25% and 50% off every fee",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "nat_filing_fee_individual",
+        "filing_fee_individual",
+        "exam_fee_individual",
+        "grant_fee_individual",
+        "renewal_1_individual",
+        "renewal_2_individual",
+        "renewal_3_individual",
+        "renewal_4_individual",
+        "renewal_5_individual",
+        "renewal_6_individual",
+        "renewal_7_individual",
+        "renewal_8_individual",
+        "renewal_9_individual",
+        "renewal_10_individual",
+        "renewal_11_individual",
+        "renewal_12_individual",
+        "renewal_13_individual",
+        "renewal_14_individual",
+        "renewal_15_individual",
+        "renewal_16_individual",
+        "renewal_17_individual",
+        "renewal_18_individual",
+        "renewal_19_individual",
+        "renewal_20_individual"
+      ]
+    }
   ]
 }

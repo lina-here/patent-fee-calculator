@@ -290,6 +290,7 @@ async function startMap(root: HTMLElement): Promise<void> {
   });
   const notes = [
     `One patent filed directly at each office (for Europe, at the European Patent Office), with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
+    ...(codes.includes("OA") ? ["One OAPI patent covers all its member countries in Africa, so the total is for all of them together."] : []),
     "European countries are reached with one European patent, then validated and renewed in each country. Each is coloured with the European Patent Office's fees included; the calculator counts those fees once when you choose several. The Unitary Patent is in the bar chart and the table, as it covers several countries at once.",
     "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",

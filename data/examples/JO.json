@@ -1,0 +1,614 @@
+[
+  {
+    "id": "JO-1",
+    "title": "PCT national phase in Jordan, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "jo-1",
+      "label": "PCT national phase in Jordan, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "JO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "JOD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 250,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 350,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 450,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 550,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 650,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 750,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 850,
+          "currency": "JOD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "JOD": 4600
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (JO), Annex JO.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 200 + exam_fee 200 + grant_fee 200 + renewal_1 150 + renewal_2 250 + renewal_3 350 + renewal_4 450 + renewal_5 550 + renewal_6 650 + renewal_7 750 + renewal_8 850 = 4600 JOD. Amounts for a company. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "JO-2",
+    "title": "PCT national phase in Jordan, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "jo-2",
+      "label": "PCT national phase in Jordan, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "JO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "JOD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 250,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 350,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 450,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 550,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 650,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 750,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 850,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 950,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1050,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1250,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1350,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1450,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1550,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1650,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1750,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1850,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1950,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2050,
+          "currency": "JOD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "JOD": 22600
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (JO), Annex JO.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 200 + exam_fee 200 + grant_fee 200 + renewal_1 150 + renewal_2 250 + renewal_3 350 + renewal_4 450 + renewal_5 550 + renewal_6 650 + renewal_7 750 + renewal_8 850 + renewal_9 950 + renewal_10 1050 + renewal_11 1150 + renewal_12 1250 + renewal_13 1350 + renewal_14 1450 + renewal_15 1550 + renewal_16 1650 + renewal_17 1750 + renewal_18 1850 + renewal_19 1950 + renewal_20 2050 = 22600 JOD. Amounts for a company. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "JO-3",
+    "title": "Direct filing in Jordan, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "jo-3",
+      "label": "Direct filing in Jordan, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "JO",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "JO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "JOD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 250,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 350,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 450,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 550,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 650,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 750,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 850,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 950,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1050,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1250,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1350,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1450,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1550,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1650,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1750,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1850,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1950,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2050,
+          "currency": "JOD"
+        }
+      ],
+      "total_by_currency": {
+        "JOD": 22600
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (JO), Annex JO.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 200 + exam_fee 200 + grant_fee 200 + renewal_1 150 + renewal_2 250 + renewal_3 350 + renewal_4 450 + renewal_5 550 + renewal_6 650 + renewal_7 750 + renewal_8 850 + renewal_9 950 + renewal_10 1050 + renewal_11 1150 + renewal_12 1250 + renewal_13 1350 + renewal_14 1450 + renewal_15 1550 + renewal_16 1650 + renewal_17 1750 + renewal_18 1850 + renewal_19 1950 + renewal_20 2050 = 22600 JOD. Amounts for a company. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "JO-4",
+    "title": "Direct filing in Jordan, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "jo-4",
+      "label": "Direct filing in Jordan, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "JO",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "JO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "JOD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 100,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 100,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 150,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 250,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 300,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 350,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 450,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 500,
+          "currency": "JOD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 550,
+          "currency": "JOD"
+        }
+      ],
+      "total_by_currency": {
+        "JOD": 3600
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (JO), Annex JO.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 100 + exam_fee 100 + grant_fee 150 + renewal_1 100 + renewal_2 150 + renewal_3 200 + renewal_4 250 + renewal_5 300 + renewal_6 350 + renewal_7 400 + renewal_8 450 + renewal_9 500 + renewal_10 550 = 3600 JOD. Amounts for individuals. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]
