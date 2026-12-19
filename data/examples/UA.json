@@ -1,0 +1,696 @@
+[
+  {
+    "id": "UA-1",
+    "title": "PCT national phase in Ukraine, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ua-1",
+      "label": "PCT national phase in Ukraine, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "UA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "UAH",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 2720,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 6000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 6000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 400,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 300,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 800,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1400,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1800,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4201,
+        "UAH": 26020
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (UA), Annex UA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 1600 + nat_claims_fee 2720 + exam_fee 6000 + exam_claims_fee 6000 + publication_fee 400 + publication_pages 300 + renewal_1 600 + renewal_2 600 + renewal_3 800 + renewal_4 1000 + renewal_5 1200 + renewal_6 1400 + renewal_7 1600 + renewal_8 1800 = 26020 UAH. Paper rate. The grant fee is 100 USD. Annual fees run from filing, year 1 included. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "UA-2",
+    "title": "PCT national phase in Ukraine, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ua-2",
+      "label": "PCT national phase in Ukraine, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "UA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "UAH",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 1920,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 6000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 6000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 400,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 300,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 800,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1400,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1800,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4201,
+        "UAH": 96020
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (UA), Annex UA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 1600 + nat_claims_fee 1920 + exam_fee 6000 + exam_claims_fee 6000 + publication_fee 400 + publication_pages 300 + renewal_1 600 + renewal_2 600 + renewal_3 800 + renewal_4 1000 + renewal_5 1200 + renewal_6 1400 + renewal_7 1600 + renewal_8 1800 + renewal_9 4200 + renewal_10 4200 + renewal_11 4200 + renewal_12 4200 + renewal_13 4200 + renewal_14 4200 + renewal_15 7600 + renewal_16 7600 + renewal_17 7600 + renewal_18 7600 + renewal_19 7600 + renewal_20 7600 = 96020 UAH. Paper rate. The grant fee is 100 USD. Annual fees run from filing, year 1 included. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "UA-3",
+    "title": "Direct filing in Ukraine, no priority, US company, 20 years",
+    "scenario": {
+      "id": "ua-3",
+      "label": "Direct filing in Ukraine, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "UA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "UA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "UAH",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 1920,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 6000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 6000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 400,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 300,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 800,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1400,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1800,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4200,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 7600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 100,
+        "UAH": 96020
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (UA), Annex UA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 1600 + claims_fee 1920 + exam_fee 6000 + exam_claims_fee 6000 + publication_fee 400 + publication_pages 300 + renewal_1 600 + renewal_2 600 + renewal_3 800 + renewal_4 1000 + renewal_5 1200 + renewal_6 1400 + renewal_7 1600 + renewal_8 1800 + renewal_9 4200 + renewal_10 4200 + renewal_11 4200 + renewal_12 4200 + renewal_13 4200 + renewal_14 4200 + renewal_15 7600 + renewal_16 7600 + renewal_17 7600 + renewal_18 7600 + renewal_19 7600 + renewal_20 7600 = 96020 UAH. Paper rate. The grant fee is 100 USD. Annual fees run from filing, year 1 included. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "UA-4",
+    "title": "Direct filing in Ukraine, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "ua-4",
+      "label": "Direct filing in Ukraine, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "UA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "UA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "UAH",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 160,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 192,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 600,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 40,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 30,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 60,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 60,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 80,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 100,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 120,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 140,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 160,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 180,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 420,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 420,
+          "currency": "UAH"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 100,
+        "UAH": 3362
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (UA), Annex UA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 160 + claims_fee 192 + exam_fee 600 + exam_claims_fee 600 + publication_fee 40 + publication_pages 30 + renewal_1 60 + renewal_2 60 + renewal_3 80 + renewal_4 100 + renewal_5 120 + renewal_6 140 + renewal_7 160 + renewal_8 180 + renewal_9 420 + renewal_10 420 = 3362 UAH. Paper rate. The grant fee is 100 USD. Annual fees run from filing, year 1 included. The applicant is the inventor: 90% off everything except the grant fee. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

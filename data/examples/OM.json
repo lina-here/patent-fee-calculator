@@ -1,0 +1,614 @@
+[
+  {
+    "id": "OM-1",
+    "title": "PCT national phase in Oman, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "om-1",
+      "label": "PCT national phase in Oman, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "OM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "OMR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "OMR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "OMR": 5150
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (OM), Annex OM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 300 + exam_fee 300 + grant_fee 1000 + publication_fee 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 = 5150 OMR. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "OM-2",
+    "title": "PCT national phase in Oman, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "om-2",
+      "label": "PCT national phase in Oman, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "OM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "OMR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 900,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1000,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1100,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1400,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1500,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1600,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1700,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1800,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1900,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2000,
+          "currency": "OMR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "OMR": 22550
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (OM), Annex OM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 300 + exam_fee 300 + grant_fee 1000 + publication_fee 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 + renewal_9 900 + renewal_10 1000 + renewal_11 1100 + renewal_12 1200 + renewal_13 1300 + renewal_14 1400 + renewal_15 1500 + renewal_16 1600 + renewal_17 1700 + renewal_18 1800 + renewal_19 1900 + renewal_20 2000 = 22550 OMR. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "OM-3",
+    "title": "Direct filing in Oman, no priority, US company, 20 years",
+    "scenario": {
+      "id": "om-3",
+      "label": "Direct filing in Oman, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "OM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "OM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "OMR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 900,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1000,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1100,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1400,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1500,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1600,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1700,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1800,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1900,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2000,
+          "currency": "OMR"
+        }
+      ],
+      "total_by_currency": {
+        "OMR": 22550
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (OM), Annex OM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 300 + exam_fee 300 + grant_fee 1000 + publication_fee 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 + renewal_9 900 + renewal_10 1000 + renewal_11 1100 + renewal_12 1200 + renewal_13 1300 + renewal_14 1400 + renewal_15 1500 + renewal_16 1600 + renewal_17 1700 + renewal_18 1800 + renewal_19 1900 + renewal_20 2000 = 22550 OMR. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "OM-4",
+    "title": "Direct filing in Oman, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "om-4",
+      "label": "Direct filing in Oman, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "OM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "OM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "OMR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 150,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 200,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 250,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 350,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 400,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 450,
+          "currency": "OMR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 500,
+          "currency": "OMR"
+        }
+      ],
+      "total_by_currency": {
+        "OMR": 3750
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (OM), Annex OM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 200 + exam_fee 300 + grant_fee 500 + publication_fee 50 + renewal_2 100 + renewal_3 150 + renewal_4 200 + renewal_5 250 + renewal_6 300 + renewal_7 350 + renewal_8 400 + renewal_9 450 + renewal_10 500 = 3750 OMR. The individual's amounts are those in parentheses in the Annex; examination and publication have none. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

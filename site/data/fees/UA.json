@@ -49,10 +49,10 @@
     {
       "id": "nat_filing_fee",
       "stage": "entry",
-      "name": "Filing fee, online",
+      "name": "Filing fee, on paper",
       "versions": [
         {
-          "amount": 1280,
+          "amount": 1600,
           "currency": "UAH",
           "valid_from": "2026-01-01"
         }
@@ -68,20 +68,20 @@
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: online 1,280 UAH",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: on paper 1,600 UAH",
           "page_updated": "2026-01-01",
-          "amount": 1280
+          "amount": 1600
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "filing_fee",
       "stage": "filing",
-      "name": "Filing fee, online",
+      "name": "Filing fee, on paper",
       "versions": [
         {
-          "amount": 1280,
+          "amount": 1600,
           "currency": "UAH",
           "valid_from": "2026-01-01"
         }
@@ -97,20 +97,20 @@
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: online 1,280 UAH",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: on paper 1,600 UAH",
           "page_updated": "2026-01-01",
-          "amount": 1280
+          "amount": 1600
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "nat_sheets_fee",
       "stage": "entry",
-      "name": "Additional fee for each 50 sheets in excess of 150, online",
+      "name": "Additional fee for each 50 sheets in excess of 150, on paper",
       "versions": [
         {
-          "amount": 640,
+          "amount": 800,
           "currency": "UAH",
           "valid_from": "2026-01-01"
         }
@@ -131,20 +131,20 @@
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: — additional fee for each 50 sheets in excess of 150 online 640 UAH",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: — additional fee for each 50 sheets in excess of 150 on paper 800 UAH",
           "page_updated": "2026-01-01",
-          "amount": 640
+          "amount": 800
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "sheets_fee",
       "stage": "filing",
-      "name": "Additional fee for each 50 sheets in excess of 150, online",
+      "name": "Additional fee for each 50 sheets in excess of 150, on paper",
       "versions": [
         {
-          "amount": 640,
+          "amount": 800,
           "currency": "UAH",
           "valid_from": "2026-01-01"
         }
@@ -165,12 +165,12 @@
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: — additional fee for each 50 sheets in excess of 150 online 640 UAH",
+          "part": "PCT Applicant's Guide, National Chapter (UA), Annex UA.I, Fees: — additional fee for each 50 sheets in excess of 150 on paper 800 UAH",
           "page_updated": "2026-01-01",
-          "amount": 640
+          "amount": 800
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "nat_claims_fee",
@@ -1009,7 +1009,7 @@
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
     "Amounts: PCT Applicant's Guide, Annex UA.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Online filing assumed.",
+    "Filing on paper assumed. The Office charges less for an online filing: the Guide prints 80% of the paper rate, and a government resolution of 13 May 2026 is reported to have set 90%.",
     "The grant fee is set in US dollars. Renewal fees run from the first year after the international filing date, and the first is paid after grant (Guide, UA.08), so the years before grant fall due at grant.",
     "Grant assumed 26 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 25.8 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."

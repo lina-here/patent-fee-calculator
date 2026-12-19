@@ -276,5 +276,168 @@
         "checked_on": "2026-12-19"
       }
     }
+  ],
+  "EG": [
+    {
+      "saving": "100% off the filing fee and 90% off the annual fees",
+      "who": "Every applicant is a student.",
+      "counts": [
+        "students_annual",
+        "students_filing"
+      ]
+    },
+    {
+      "saving": "50% off the annual fees",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "small_annual"
+      ]
+    },
+    {
+      "saving": "50% off the annual fees",
+      "who": "Establishments with at most 10 staff.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EG), Annex EG.I, annual fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "QA": [
+    {
+      "saving": "50% off every fee in the total",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    }
+  ],
+  "OM": [
+    {
+      "saving": "About a third off filing, half off grant and annual fees",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "nat_filing_fee_individual",
+        "filing_fee_individual",
+        "grant_fee_individual",
+        "renewal_2_individual",
+        "renewal_3_individual",
+        "renewal_4_individual",
+        "renewal_5_individual",
+        "renewal_6_individual",
+        "renewal_7_individual",
+        "renewal_8_individual",
+        "renewal_9_individual",
+        "renewal_10_individual",
+        "renewal_11_individual",
+        "renewal_12_individual",
+        "renewal_13_individual",
+        "renewal_14_individual",
+        "renewal_15_individual",
+        "renewal_16_individual",
+        "renewal_17_individual",
+        "renewal_18_individual",
+        "renewal_19_individual",
+        "renewal_20_individual"
+      ]
+    },
+    {
+      "saving": "90% off for five years from filing",
+      "who": "Researchers in a research center and students.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (OM), Annex OM.I, introductory note",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "50% off for five years from filing",
+      "who": "Small enterprises.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (OM), Annex OM.I, introductory note",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "DO": [
+    {
+      "saving": "Up to 90% off",
+      "who": "The applicant is the inventor and declares a lack of means.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (DO), Summary, Exemptions, reductions or refunds of fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "UA": [
+    {
+      "saving": "90% off every fee except the grant fee",
+      "who": "Every applicant is also an inventor.",
+      "counts": [
+        "inventors"
+      ]
+    },
+    {
+      "saving": "80% off every fee except the grant fee",
+      "who": "Every applicant is a non-profit.",
+      "counts": [
+        "nonprofits"
+      ]
+    },
+    {
+      "saving": "75% off",
+      "who": "Veteran-owned businesses.",
+      "source": {
+        "url": "https://www.kmu.gov.ua/en/news/uriad-zaprovadyv-pilhovu-splatu-zboriv-dlia-veteranskoho-biznesu-u-sferi-intelektualnoi-vlasnosti",
+        "part": "Government of Ukraine, reduced intellectual property fees for veteran-owned businesses",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "KZ": [
+    {
+      "saving": "About 70% off every fee in the total",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "nat_filing_fee_individual",
+        "filing_fee_individual",
+        "nat_exam_fee_individual",
+        "nat_exam_claims_fee_individual",
+        "exam_fee_individual",
+        "exam_claims_fee_individual",
+        "grant_fee_individual",
+        "renewal_1_individual",
+        "renewal_2_individual",
+        "renewal_3_individual",
+        "renewal_4_individual",
+        "renewal_5_individual",
+        "renewal_6_individual",
+        "renewal_7_individual",
+        "renewal_8_individual",
+        "renewal_9_individual",
+        "renewal_10_individual",
+        "renewal_11_individual",
+        "renewal_12_individual",
+        "renewal_13_individual",
+        "renewal_14_individual",
+        "renewal_15_individual",
+        "renewal_16_individual",
+        "renewal_17_individual",
+        "renewal_18_individual",
+        "renewal_19_individual",
+        "renewal_20_individual"
+      ]
+    },
+    {
+      "saving": "20% off filing, examination and grant",
+      "who": "Small and medium-sized businesses.",
+      "source": {
+        "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+        "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1, items 1, 7, 9 and 15",
+        "checked_on": "2026-12-19"
+      }
+    }
   ]
 }

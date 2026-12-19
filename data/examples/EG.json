@@ -1,0 +1,574 @@
+[
+  {
+    "id": "EG-1",
+    "title": "PCT national phase in Egypt, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "eg-1",
+      "label": "PCT national phase in Egypt, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "EG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "EGP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 50000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 20,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 40,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 80,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 100,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 250,
+          "currency": "EGP"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "EGP": 50990
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (EG), Annex EG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 150 + exam_fee 50000 + renewal_2 20 + renewal_3 40 + renewal_4 80 + renewal_5 100 + renewal_6 150 + renewal_7 200 + renewal_8 250 = 50990 EGP. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "EG-2",
+    "title": "PCT national phase in Egypt, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "eg-2",
+      "label": "PCT national phase in Egypt, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "EG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EGP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 50000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 20,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 40,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 80,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 100,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 250,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 300,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 350,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 400,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 500,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 600,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 700,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 800,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 900,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1000,
+          "currency": "EGP"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "EGP": 59540
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (EG), Annex EG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 150 + exam_fee 50000 + renewal_2 20 + renewal_3 40 + renewal_4 80 + renewal_5 100 + renewal_6 150 + renewal_7 200 + renewal_8 250 + renewal_9 300 + renewal_10 350 + renewal_11 400 + renewal_12 500 + renewal_13 600 + renewal_14 700 + renewal_15 800 + renewal_16 900 + renewal_17 1000 + renewal_18 1000 + renewal_19 1000 + renewal_20 1000 = 59540 EGP. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "EG-3",
+    "title": "Direct filing in Egypt, no priority, US company, 20 years",
+    "scenario": {
+      "id": "eg-3",
+      "label": "Direct filing in Egypt, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "EG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "EG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EGP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 50000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 20,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 40,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 80,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 100,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 250,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 300,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 350,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 400,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 500,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 600,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 700,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 800,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 900,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1000,
+          "currency": "EGP"
+        }
+      ],
+      "total_by_currency": {
+        "EGP": 59540
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (EG), Annex EG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 150 + exam_fee 50000 + renewal_2 20 + renewal_3 40 + renewal_4 80 + renewal_5 100 + renewal_6 150 + renewal_7 200 + renewal_8 250 + renewal_9 300 + renewal_10 350 + renewal_11 400 + renewal_12 500 + renewal_13 600 + renewal_14 700 + renewal_15 800 + renewal_16 900 + renewal_17 1000 + renewal_18 1000 + renewal_19 1000 + renewal_20 1000 = 59540 EGP. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "EG-4",
+    "title": "Direct filing in Egypt, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "eg-4",
+      "label": "Direct filing in Egypt, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "EG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "EG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "EGP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 50000,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 10,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 20,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 40,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 50,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 75,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 100,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 125,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 150,
+          "currency": "EGP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 175,
+          "currency": "EGP"
+        }
+      ],
+      "total_by_currency": {
+        "EGP": 50895
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (EG), Annex EG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 150 + exam_fee 50000 + renewal_2 10 + renewal_3 20 + renewal_4 40 + renewal_5 50 + renewal_6 75 + renewal_7 100 + renewal_8 125 + renewal_9 150 + renewal_10 175 = 50895 EGP. An individual pays half of each annual fee. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

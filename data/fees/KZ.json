@@ -40,7 +40,7 @@
         {
           "amount": 21045.88,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -69,7 +69,7 @@
         {
           "amount": 21045.88,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -91,29 +91,128 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "exam_fee",
+      "id": "nat_exam_fee",
       "stage": "examination",
-      "name": "Fee for substantive examination, for one invention",
+      "name": "Fee for substantive examination, with an international search report",
       "versions": [
         {
-          "amount": 69350.6,
+          "amount": 58947.72,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
       "due": {
         "base": "examination_request",
         "months": 0
       },
       "sources": [
         {
-          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: — for one invention 69,350.60 KZT",
-          "page_updated": "2026-10-01",
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 9: legal entities 58,947.72 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 58947.72
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "nat_exam_claims_fee",
+      "stage": "examination",
+      "name": "Fee for substantive examination, with an international search report, for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 47158.18,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 9, 1): legal entities 47,158.18 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 47158.18
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "Fee for substantive examination",
+      "versions": [
+        {
+          "amount": 69350.6,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 7: legal entities 69,350.60 KZT",
+          "page_updated": "2026-01-01",
           "amount": 69350.6
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "exam_claims_fee",
+      "stage": "examination",
+      "name": "Fee for substantive examination, for each independent claim in excess of one",
+      "versions": [
+        {
+          "amount": 55430.6,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_independent",
+        "over": 1
+      },
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 7, 1): legal entities 55,430.60 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 55430.6
+        }
+      ],
+      "checked_on": "2026-12-19"
     },
     {
       "id": "grant_fee",
@@ -123,7 +222,7 @@
         {
           "amount": 34441.56,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -148,7 +247,7 @@
         {
           "amount": 21045.88,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -174,7 +273,7 @@
         {
           "amount": 21045.88,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -200,7 +299,7 @@
         {
           "amount": 21045.88,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -226,7 +325,7 @@
         {
           "amount": 31227.2,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -252,7 +351,7 @@
         {
           "amount": 31227.2,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -278,7 +377,7 @@
         {
           "amount": 40682.36,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -304,7 +403,7 @@
         {
           "amount": 40682.36,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -330,7 +429,7 @@
         {
           "amount": 62448.6,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -356,7 +455,7 @@
         {
           "amount": 62448.6,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -382,7 +481,7 @@
         {
           "amount": 62448.6,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -408,7 +507,7 @@
         {
           "amount": 82805.44,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -434,7 +533,7 @@
         {
           "amount": 82805.44,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -460,7 +559,7 @@
         {
           "amount": 124880.96,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -486,7 +585,7 @@
         {
           "amount": 124880.96,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -512,7 +611,7 @@
         {
           "amount": 124880.96,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -538,7 +637,7 @@
         {
           "amount": 145237.8,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -564,7 +663,7 @@
         {
           "amount": 145237.8,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -590,7 +689,7 @@
         {
           "amount": 145237.8,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -616,7 +715,7 @@
         {
           "amount": 165585.36,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -642,7 +741,7 @@
         {
           "amount": 165585.36,
           "currency": "KZT",
-          "valid_from": "2026-10-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -663,36 +762,929 @@
   ],
   "reductions": [
     {
-      "id": "search_report_established",
-      "name": "Reduction for an established international search report",
+      "id": "nat_filing_fee_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "nat_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6313.76,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 1: individuals 6,313.76 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 6313.76
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "filing_fee_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6313.76,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 1: individuals 6,313.76 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 6313.76
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "nat_exam_fee_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "nat_exam_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 17684.32,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 9: individuals 17,684.32 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 17684.32
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "nat_exam_claims_fee_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "nat_exam_claims_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 14147.45,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 9, 1): individuals 14,147.45 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 14147.45
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "exam_fee_individual",
+      "name": "Lower price for individuals",
       "applies_to": [
         "exam_fee"
       ],
-      "pct": 20,
-      "eligibility": {
-        "fact": "route",
-        "eq": "pct"
-      },
-      "join": "all",
-      "order": 2,
-      "stacks": false,
-      "facts_needed": [
-        "route"
-      ],
-      "explain": "PCT national phase: an international search report has been established.",
-      "sources": [
+      "amount_versions": [
         {
-          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (KZ), Annex KZ.I, Fees: Reduced by 20% where an international search report or an international preliminary examination report has been established.",
-          "page_updated": "2026-10-01"
+          "amount": 20805.18,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 7: individuals 20,805.18 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 20805.18
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "exam_claims_fee_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "exam_claims_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 16629.18,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 7, 1): individuals 16,629.18 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 16629.18
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "grant_fee_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "grant_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 10332.47,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 1 (inventions, utility models, industrial designs), item 15: individuals 10,332.47 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 10332.47
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_1_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_1"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6313.88,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 1: individuals 6,313.88 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 6313.88
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_2_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_2"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6313.88,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 2: individuals 6,313.88 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 6313.88
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_3_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_3"
+      ],
+      "amount_versions": [
+        {
+          "amount": 6313.88,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 3: individuals 6,313.88 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 6313.88
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_4_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_4"
+      ],
+      "amount_versions": [
+        {
+          "amount": 9368.16,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 4: individuals 9,368.16 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 9368.16
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_5_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_5"
+      ],
+      "amount_versions": [
+        {
+          "amount": 9368.16,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 5: individuals 9,368.16 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 9368.16
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_6_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_6"
+      ],
+      "amount_versions": [
+        {
+          "amount": 12297.58,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 6: individuals 12,297.58 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 12297.58
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_7_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_7"
+      ],
+      "amount_versions": [
+        {
+          "amount": 12297.58,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 7: individuals 12,297.58 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 12297.58
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_8_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_8"
+      ],
+      "amount_versions": [
+        {
+          "amount": 18734.58,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 8: individuals 18,734.58 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 18734.58
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_9_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_9"
+      ],
+      "amount_versions": [
+        {
+          "amount": 18734.58,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 9: individuals 18,734.58 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 18734.58
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_10_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_10"
+      ],
+      "amount_versions": [
+        {
+          "amount": 18734.58,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 10: individuals 18,734.58 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 18734.58
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_11_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_11"
+      ],
+      "amount_versions": [
+        {
+          "amount": 24841.4,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 11: individuals 24,841.40 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 24841.4
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_12_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_12"
+      ],
+      "amount_versions": [
+        {
+          "amount": 24841.4,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 12: individuals 24,841.40 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 24841.4
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_13_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_13"
+      ],
+      "amount_versions": [
+        {
+          "amount": 37464.52,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 13: individuals 37,464.52 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 37464.52
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_14_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_14"
+      ],
+      "amount_versions": [
+        {
+          "amount": 37464.52,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 14: individuals 37,464.52 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 37464.52
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_15_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_15"
+      ],
+      "amount_versions": [
+        {
+          "amount": 37464.52,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 15: individuals 37,464.52 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 37464.52
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_16_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_16"
+      ],
+      "amount_versions": [
+        {
+          "amount": 43572.5,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 16: individuals 43,572.50 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 43572.5
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_17_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_17"
+      ],
+      "amount_versions": [
+        {
+          "amount": 43572.5,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 17: individuals 43,572.50 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 43572.5
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_18_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_18"
+      ],
+      "amount_versions": [
+        {
+          "amount": 43572.5,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 18: individuals 43,572.50 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 43572.5
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_19_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_19"
+      ],
+      "amount_versions": [
+        {
+          "amount": 49675.84,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 19: individuals 49,675.84 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 49675.84
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "renewal_20_individual",
+      "name": "Lower price for individuals",
+      "applies_to": [
+        "renewal_20"
+      ],
+      "amount_versions": [
+        {
+          "amount": 49675.84,
+          "currency": "KZT",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "eq": "natural_person"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person filing as an individual.",
+      "sources": [
+        {
+          "url": "https://kazpatent.kz/ru/qazpatent-turaly/bagalar",
+          "part": "Kazpatent, price list from 1 January 2026 with 16% VAT, section 4, table 76.1 (patents for inventions), year 20: individuals 49,675.84 KZT",
+          "page_updated": "2026-01-01",
+          "amount": 49675.84
+        }
+      ],
+      "checked_on": "2026-12-19"
     }
   ],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex KZ.I, in the version valid from 1 October 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex KZ.I, in the version valid from 1 October 2026; examination fees and the lower amounts for individuals: the Office's price lists in force from 1 January 2026, 16% VAT included. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
+    "The Guide says 20% off examination with an international search report; the Office's own list has a separate price, 58,947.72 instead of 69,350.60 KZT, and the calculator uses the list.",
+    "Not applied: 20% off for small and medium-sized businesses (not for annual fees) and 95% off for the privileged groups named in the Office's order. Individuals also pay 1,004.64 KZT for each inventor's certificate, which is not in the total.",
     "The Guide prints '13th and 15th years' for one step of the annual fees; read as the 13th to the 15th years.",
     "Annual fees counted from the filing date; those of the years before grant fall due at grant.",
     "Grant assumed 15 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 15.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
