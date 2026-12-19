@@ -83,9 +83,9 @@ test.describe("scenario form", () => {
     await useAdvanced(page);
     await expect(page.locator("#version-hint")).toHaveText("Tailored to your situation, including fee reductions and extra fees.");
     await expect(page.locator("#scenario-form > fieldset > legend")).toHaveText([
-      "Applicants",
       "Route",
       "National fees",
+      "Applicants",
       "Application size",
       "Calculation",
       "Attorney and agent fees",

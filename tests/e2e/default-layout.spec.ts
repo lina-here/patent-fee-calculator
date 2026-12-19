@@ -148,13 +148,13 @@ test("Basic opens the groups in the results, Advanced keeps them folded; one clo
   for (const group of [details, figures, fees]) await expect(group).toHaveAttribute("open", "");
 });
 
-test("Advanced asks in order: applicants, route with filing details, offices, renewals, agent fees", async ({ page }) => {
+test("Advanced asks in order: route with filing details, offices, applicants, size, renewals, agent fees", async ({ page }) => {
   await page.goto("/");
   await page.locator("#office-US").check();
   await page.locator("#version-advanced").click();
   await expect(page.locator("#toggle-applicants")).toBeVisible();
   const ids = await page.locator(".section-toggle").evaluateAll((buttons) => buttons.map((button) => button.id.slice("toggle-".length)));
-  const asked = ["applicants", "route", "national-fees", "calculation", "attorney-and-agent-fees"];
+  const asked = ["route", "national-fees", "applicants", "application-size", "calculation", "attorney-and-agent-fees"];
   expect(ids.filter((id) => asked.includes(id))).toEqual(asked);
   await expect(page.locator("#toggle-national-fees")).toContainText("1 selected");
   await expect(page.locator("#toggle-national-fees")).toHaveAttribute("aria-expanded", "true");

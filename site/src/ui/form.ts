@@ -1220,8 +1220,8 @@ function sectionControls(form: HTMLFormElement, sections: HTMLElement[], s: Scen
   return element("div", { className: "section-controls" }, [action("Collapse all", false), action("Expand all", true)]);
 }
 
-// Basic: route, offices, renewals and currency. Advanced (Lina 2026-12-18): who applies, how and in what form, where,
-// then size (its fields depend on the offices), renewals, agent fees. What few visitors need is folded inside these
+// Basic: route, offices, renewals and currency. Advanced (Lina 2026-12-19): how and in what form, where,
+// who applies and size (their questions depend on the offices), renewals, agent fees. What few visitors need is folded inside these
 // (2026-12-19): filing details in the route, size by office in the size.
 export function renderForm(form: HTMLFormElement, s: Scenario, context: FormContext, update: Update): void {
   const active = { ...context, data: forProtection(s, context.data) };
@@ -1230,8 +1230,8 @@ export function renderForm(form: HTMLFormElement, s: Scenario, context: FormCont
   const calculation = calculationFieldset(s, active, update);
   const patent = s.protection !== "utility_model";
   const sections: HTMLElement[] = versionOf(s) === ADVANCED ? [
-    ...(context.data.settings.applicant_discounts && patent ? [applicantsFieldset(s, active, update)] : []),
     route, offices,
+    ...(context.data.settings.applicant_discounts && patent ? [applicantsFieldset(s, active, update)] : []),
     ...sizeFieldset(s, active.data, update, officeAssumptionsFold(s, active, update)),
     calculation,
     ...(patent ? [attorneyFieldset(s, active.data, update)] : []),
