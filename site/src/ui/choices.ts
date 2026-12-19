@@ -290,7 +290,10 @@ export function measuresAsked(s: Scenario, data: Dataset, office?: string, atGra
     if (office && office !== code) continue;
     for (const fee of fees) {
       if (!fee.quantity || (atGrant && fee.stage !== "grant")) continue;
-      for (const measure of [fee.quantity.measure].flat()) measures.add(measure);
+      for (const measure of [fee.quantity.measure].flat()) {
+        if (measure === "claims_dependent") measures.add("claims_total").add("claims_independent"); // derived: ask both
+        else measures.add(measure);
+      }
     }
   }
   return measures;

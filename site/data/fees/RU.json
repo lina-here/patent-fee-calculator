@@ -37,7 +37,7 @@
         {
           "amount": 4000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -66,7 +66,7 @@
         {
           "amount": 4000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -95,7 +95,7 @@
         {
           "amount": 1000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -128,7 +128,7 @@
         {
           "amount": 1000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -161,7 +161,7 @@
         {
           "amount": 14000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -186,7 +186,7 @@
         {
           "amount": 10000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -215,7 +215,7 @@
         {
           "amount": 10000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -240,7 +240,7 @@
         {
           "amount": 3000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -266,7 +266,7 @@
         {
           "amount": 4000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -292,7 +292,7 @@
         {
           "amount": 4000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -318,7 +318,7 @@
         {
           "amount": 6000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -344,7 +344,7 @@
         {
           "amount": 6000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -370,7 +370,7 @@
         {
           "amount": 8000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -396,7 +396,7 @@
         {
           "amount": 8000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -422,7 +422,7 @@
         {
           "amount": 11000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -448,7 +448,7 @@
         {
           "amount": 11000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -474,7 +474,7 @@
         {
           "amount": 14000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -500,7 +500,7 @@
         {
           "amount": 14000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -526,7 +526,7 @@
         {
           "amount": 14000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -552,7 +552,7 @@
         {
           "amount": 14000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -578,7 +578,7 @@
         {
           "amount": 18000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -604,7 +604,7 @@
         {
           "amount": 18000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -655,9 +655,9 @@
   ],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex RU.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Electronic patent assumed; the Guide lists 3,000 RUB for a patent on paper.",
-    "The annual fees of the first five years are paid with the grant fee; the Guide lists no amount for them.",
+    "Amounts: PCT Applicant's Guide, Annex RU.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
+    "Electronic patent assumed; a patent on paper costs 3,000 RUB more.",
+    "The grant fee of 10,000 RUB covers the annual fees of the first five years (government decree No. 941, item 1.17).",
     "Not applied: 50% off the examination fee where Rospatent made the international search.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."

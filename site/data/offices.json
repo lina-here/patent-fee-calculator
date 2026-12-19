@@ -1740,9 +1740,9 @@
     "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
     "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RU.md"
     }
   },
   {
@@ -2055,9 +2055,9 @@
     "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MD&doc-lang=en#national_chapter",
     "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MD&doc-lang=en#national_chapter",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/MD.md"
     }
   },
   {
@@ -2235,9 +2235,9 @@
     "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
     "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/HN.md"
     }
   },
   {
@@ -2415,9 +2415,9 @@
     "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter",
     "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/TT.md"
     }
   },
   {
@@ -2551,9 +2551,9 @@
     "guide_url": "https://ipo.gov.pk/patent",
     "schedule_url": "https://ipo.gov.pk/patent",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/PK.md"
     }
   },
   {
@@ -2567,9 +2567,10 @@
     "guide_url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
     "schedule_url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
-    }
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/AR.md"
+    },
+    "pct_note": "joining the PCT, expected in 2027, not in force yet"
   }
 ]

@@ -439,5 +439,83 @@
         "checked_on": "2026-12-19"
       }
     }
+  ],
+  "TT": [],
+  "PK": [],
+  "RU": [
+    {
+      "saving": "65% to 90% off filing, examination and grant",
+      "who": "Sole inventors, small businesses, schools and research bodies, and inventors who are students, pensioners, disabled or researchers.",
+      "source": {
+        "url": "https://www.consultant.ru/document/cons_doc_LAW_82755/e0d9e2387ee22fce27e52e285d1a26d611b7d9fe/",
+        "part": "Government decree No. 941 of 10 December 2008, Appendix 2, items 1.1, 1.8 and 1.17",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "MD": [
+    {
+      "saving": "85% off every fee except the priority fee",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals"
+      ]
+    },
+    {
+      "saving": "95% off",
+      "who": "An individual who is the only inventor, and science and innovation organisations (which also pay no annual fees for the first five years).",
+      "source": {
+        "url": "https://www.agepi.gov.md/en/inventions/fees",
+        "part": "State Agency on Intellectual Property, Inventions, Fees, Note 2",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "85% off",
+      "who": "Small and medium-sized businesses.",
+      "source": {
+        "url": "https://www.agepi.gov.md/en/inventions/fees",
+        "part": "State Agency on Intellectual Property, Inventions, Fees, Note 2",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "No filing or examination fee",
+      "who": "Students, people with disabilities, unemployed pensioners and some other groups.",
+      "source": {
+        "url": "https://www.agepi.gov.md/en/inventions/fees",
+        "part": "State Agency on Intellectual Property, Inventions, Fees, Note 5",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "HN": [
+    {
+      "saving": "90% off",
+      "who": "The applicant is the inventor and declares a lack of means.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (HN), Annex HN.I, introductory note",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "AR": [
+    {
+      "saving": "50% off filing and examination",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    },
+    {
+      "saving": "50% off filing and examination",
+      "who": "Small and medium-sized companies, public universities and non-profit institutions.",
+      "source": {
+        "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+        "part": "INPI, Aranceles (annex to Resolution 75/2026), item 309001",
+        "checked_on": "2026-12-19"
+      }
+    }
   ]
 }

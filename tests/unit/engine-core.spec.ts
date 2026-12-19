@@ -279,6 +279,15 @@ test.describe("factsFor", () => {
 });
 
 test.describe("countsFor", () => {
+  test("claims_dependent = total - independent, never below 0", () => {
+    const s = scenario();
+    s.counts.claims_total = 15;
+    s.counts.claims_independent = 2;
+    expect(countsFor(s, "MD", "examination").claims_dependent).toBe(13);
+    s.counts.claims_independent = 20;
+    expect(countsFor(s, "MD", "examination").claims_dependent).toBe(0);
+  });
+
   const s = scenario({
     overrides: {
       EP: { counts: { claims_total: 18, pages_total: 30 }, grant_counts: { claims_total: 12 } },

@@ -1,0 +1,594 @@
+[
+  {
+    "id": "HN-1",
+    "title": "PCT national phase in Honduras, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "hn-1",
+      "label": "PCT national phase in Honduras, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "HN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "HNL",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "nat_search_fee",
+          "amount": 1000,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 700,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 200,
+          "currency": "HNL"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "HNL": 5900
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (HN), Annex HN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 1500 + nat_search_fee 1000 + exam_fee 1500 + grant_fee 700 + renewal_3 200 + renewal_4 200 + renewal_5 200 + renewal_6 200 + renewal_7 200 + renewal_8 200 = 5900 HNL. Annual fees begin with year 3. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "HN-2",
+    "title": "PCT national phase in Honduras, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "hn-2",
+      "label": "PCT national phase in Honduras, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "HN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "HNL",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "nat_search_fee",
+          "amount": 1000,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 700,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 200,
+          "currency": "HNL"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "HNL": 8300
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (HN), Annex HN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 1500 + nat_search_fee 1000 + exam_fee 1500 + grant_fee 700 + renewal_3 200 + renewal_4 200 + renewal_5 200 + renewal_6 200 + renewal_7 200 + renewal_8 200 + renewal_9 200 + renewal_10 200 + renewal_11 200 + renewal_12 200 + renewal_13 200 + renewal_14 200 + renewal_15 200 + renewal_16 200 + renewal_17 200 + renewal_18 200 + renewal_19 200 + renewal_20 200 = 8300 HNL. Annual fees begin with year 3. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "HN-3",
+    "title": "Direct filing in Honduras, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "hn-3",
+      "label": "Direct filing in Honduras, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "HN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "HN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "HNL",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1000,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 700,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 200,
+          "currency": "HNL"
+        }
+      ],
+      "total_by_currency": {
+        "HNL": 8300
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (HN), Annex HN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 1500 + search_fee 1000 + exam_fee 1500 + grant_fee 700 + renewal_3 200 + renewal_4 200 + renewal_5 200 + renewal_6 200 + renewal_7 200 + renewal_8 200 + renewal_9 200 + renewal_10 200 + renewal_11 200 + renewal_12 200 + renewal_13 200 + renewal_14 200 + renewal_15 200 + renewal_16 200 + renewal_17 200 + renewal_18 200 + renewal_19 200 + renewal_20 200 = 8300 HNL. Annual fees begin with year 3. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "HN-4",
+    "title": "Direct filing in Honduras, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "hn-4",
+      "label": "Direct filing in Honduras, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "HN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "HN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "HNL",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 1000,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 700,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 200,
+          "currency": "HNL"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 200,
+          "currency": "HNL"
+        }
+      ],
+      "total_by_currency": {
+        "HNL": 6300
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (HN), Annex HN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 1500 + search_fee 1000 + exam_fee 1500 + grant_fee 700 + renewal_3 200 + renewal_4 200 + renewal_5 200 + renewal_6 200 + renewal_7 200 + renewal_8 200 + renewal_9 200 + renewal_10 200 = 6300 HNL. Annual fees begin with year 3. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

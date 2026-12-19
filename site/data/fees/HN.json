@@ -35,7 +35,7 @@
         {
           "amount": 1500,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -64,7 +64,7 @@
         {
           "amount": 1500,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -93,7 +93,7 @@
         {
           "amount": 1000,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -122,7 +122,7 @@
         {
           "amount": 1000,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -151,7 +151,7 @@
         {
           "amount": 1500,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -176,7 +176,7 @@
         {
           "amount": 700,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -201,7 +201,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -227,7 +227,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -253,7 +253,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -279,7 +279,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -305,7 +305,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -331,7 +331,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -357,7 +357,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -383,7 +383,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -409,7 +409,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -435,7 +435,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -461,7 +461,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -487,7 +487,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -513,7 +513,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -539,7 +539,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -565,7 +565,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -591,7 +591,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -617,7 +617,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -643,7 +643,7 @@
         {
           "amount": 200,
           "currency": "HNL",
-          "valid_from": "2026-06-11"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -665,7 +665,7 @@
   "reductions": [],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex HN.I, in the version valid from 11 June 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex HN.I, in the version valid from 11 June 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "Annual fees begin with the third year and are payable before the anniversary of the filing date (Guide, HN.04).",
     "Not applied: 90% off where the applicant is the inventor and declares a lack of means.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",

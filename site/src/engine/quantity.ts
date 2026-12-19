@@ -1,12 +1,12 @@
 import type { Counts, Quantity, Scenario } from "./types";
 
-type StateMeasure = "states_designated" | "states_extension";
-// Counts (priority_claims filled) plus the state-list sizes; countsFor fills them.
-export type MeasureCounts = Required<Counts> & Record<StateMeasure, number>;
+type DerivedMeasure = "claims_dependent" | "states_designated" | "states_extension";
+// Counts (priority_claims filled) plus dependent claims and the state-list sizes; countsFor fills them.
+export type MeasureCounts = Required<Counts> & Record<DerivedMeasure, number>;
 
 // n = count of measure, a measure list summed; billable = max(0, min(n, upto ?? n) - over); with block:
 // ceil(billable / block), or floor with whole_blocks (a part block not charged). No quantity -> 1.
-export function quantityFor(q: Quantity | undefined, counts: Counts & Partial<Record<StateMeasure, number>>): number {
+export function quantityFor(q: Quantity | undefined, counts: Counts & Partial<Record<DerivedMeasure, number>>): number {
   if (q === undefined) return 1;
   let n = 0;
   for (const measure of Array.isArray(q.measure) ? q.measure : [q.measure]) {
@@ -30,5 +30,6 @@ export function countsFor(s: Scenario, office: string, stage: string): MeasureCo
       if (value !== undefined) merged[key] = value;
     }
   }
-  return { ...merged, states_designated: s.ep_states.length, states_extension: s.ext_states.length };
+  const claims_dependent = Math.max(0, merged.claims_total - merged.claims_independent);
+  return { ...merged, claims_dependent, states_designated: s.ep_states.length, states_extension: s.ext_states.length };
 }

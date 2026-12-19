@@ -1,0 +1,407 @@
+[
+  {
+    "id": "AR-1",
+    "title": "Direct filing in Argentina, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ar-1",
+      "label": "Direct filing in Argentina, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "AR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "ARS",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 114294.88,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 38671.2,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 190777.92,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "exam_claims",
+          "amount": 38671.2,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_3",
+          "amount": 58005.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 348904,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 348904,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_13",
+          "amount": 348904,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_14",
+          "amount": 348904,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_15",
+          "amount": 348904,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_16",
+          "amount": 523356,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_17",
+          "amount": 523356,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_18",
+          "amount": 523356,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_19",
+          "amount": 523356,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_20",
+          "amount": 523356,
+          "currency": "ARS"
+        }
+      ],
+      "total_by_currency": {
+        "ARS": 6022012.23
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles). 15 claims, 2 independent, 30 pages. filing_fee 114294.88 + claims_fee 38671.2 + exam_fee 190777.92 + exam_claims 38671.2 + annuity_3 58005.29 + annuity_4 96820.86 + annuity_5 96820.86 + annuity_6 96820.86 + annuity_7 232457.29 + annuity_8 232457.29 + annuity_9 232457.29 + annuity_10 232457.29 + annuity_11 348904 + annuity_12 348904 + annuity_13 348904 + annuity_14 348904 + annuity_15 348904 + annuity_16 523356 + annuity_17 523356 + annuity_18 523356 + annuity_19 523356 + annuity_20 523356 = 6022012.23 ARS. Filing 266, claim over ten 18, examination 444 UMAPI at 429.68 ARS; annuities 133 (year 3), 222 (4-6), 533 (7-10), 800 (11-15) and 1,200 (16-20) UMAPI at 436.13 ARS. Years 1 and 2 are free. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AR-2",
+    "title": "Direct filing in Argentina, no priority, US company, 25 claims, 12 years",
+    "scenario": {
+      "id": "ar-2",
+      "label": "Direct filing in Argentina, no priority, US company, 25 claims, 12 years",
+      "route": "direct",
+      "ro": "AR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 45,
+        "pages_description": 34,
+        "sheets": 45,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "ARS",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 114294.88,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 116013.6,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 190777.92,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "exam_claims",
+          "amount": 116013.6,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_3",
+          "amount": 58005.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_11",
+          "amount": 348904,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_12",
+          "amount": 348904,
+          "currency": "ARS"
+        }
+      ],
+      "total_by_currency": {
+        "ARS": 2513205.03
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles). 25 claims, 3 independent, 45 pages. filing_fee 114294.88 + claims_fee 116013.6 + exam_fee 190777.92 + exam_claims 116013.6 + annuity_3 58005.29 + annuity_4 96820.86 + annuity_5 96820.86 + annuity_6 96820.86 + annuity_7 232457.29 + annuity_8 232457.29 + annuity_9 232457.29 + annuity_10 232457.29 + annuity_11 348904 + annuity_12 348904 = 2513205.03 ARS. Filing 266, claim over ten 18, examination 444 UMAPI at 429.68 ARS; annuities 133 (year 3), 222 (4-6), 533 (7-10), 800 (11-15) and 1,200 (16-20) UMAPI at 436.13 ARS. Years 1 and 2 are free. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AR-3",
+    "title": "Direct filing in Argentina, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "ar-3",
+      "label": "Direct filing in Argentina, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "AR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "ARS",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 57147.44,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 19335.6,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 95388.96,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "exam_claims",
+          "amount": 19335.6,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_3",
+          "amount": 58005.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_4",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_5",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_6",
+          "amount": 96820.86,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_7",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_8",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_9",
+          "amount": 232457.29,
+          "currency": "ARS"
+        },
+        {
+          "fee_id": "annuity_10",
+          "amount": 232457.29,
+          "currency": "ARS"
+        }
+      ],
+      "total_by_currency": {
+        "ARS": 1469504.63
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles). 15 claims, 2 independent, 30 pages. filing_fee 57147.44 + claims_fee 19335.6 + exam_fee 95388.96 + exam_claims 19335.6 + annuity_3 58005.29 + annuity_4 96820.86 + annuity_5 96820.86 + annuity_6 96820.86 + annuity_7 232457.29 + annuity_8 232457.29 + annuity_9 232457.29 + annuity_10 232457.29 = 1469504.63 ARS. Filing 266, claim over ten 18, examination 444 UMAPI at 429.68 ARS, half for an individual; annuities 133 (year 3), 222 (4-6), 533 (7-10), 800 (11-15) and 1,200 (16-20) UMAPI at 436.13 ARS. Years 1 and 2 are free. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -34,7 +34,7 @@
         {
           "amount": 114294.88,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -58,7 +58,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 266 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 114294.88,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -78,7 +78,7 @@
         {
           "amount": 7734.24,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -106,7 +106,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 18 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 7734.24,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -126,7 +126,7 @@
         {
           "amount": 190777.92,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -150,7 +150,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 444 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 190777.92,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -170,7 +170,7 @@
         {
           "amount": 7734.24,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -198,7 +198,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 18 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 7734.24,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -211,102 +211,6 @@
       "checked_on": "2026-12-18"
     },
     {
-      "id": "annuity_1",
-      "stage": "renewal",
-      "name": "Annuity, 1st year",
-      "versions": [
-        {
-          "amount": 57147.44,
-          "currency": "ARS",
-          "valid_from": "2026-12-01",
-          "valid_to": "2026-12-31"
-        },
-        {
-          "amount": 58005.29,
-          "currency": "ARS",
-          "valid_from": "2027-01-01"
-        }
-      ],
-      "due": {
-        "renewal_year": 1,
-        "base": "filing",
-        "catch_up": "grant"
-      },
-      "sources": [
-        {
-          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
-          "part": "INPI, Aranceles (annex to Resolution 75/2026): 361000 PATENTES - ANUALIDADES PARA PATENTES - 1° A 3° AÑO, POR AÑO 133 UMAPI",
-          "page_updated": "2026-03-20"
-        },
-        {
-          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
-          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 133 x 429.68",
-          "page_updated": "2026-12-01",
-          "amount": 57147.44,
-          "valid_from": "2026-12-01"
-        },
-        {
-          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
-          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 133 x 436.13",
-          "page_updated": "2026-12-01",
-          "amount": 58005.29,
-          "valid_from": "2027-01-01"
-        }
-      ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
-    },
-    {
-      "id": "annuity_2",
-      "stage": "renewal",
-      "name": "Annuity, 2nd year",
-      "versions": [
-        {
-          "amount": 57147.44,
-          "currency": "ARS",
-          "valid_from": "2026-12-01",
-          "valid_to": "2026-12-31"
-        },
-        {
-          "amount": 58005.29,
-          "currency": "ARS",
-          "valid_from": "2027-01-01"
-        }
-      ],
-      "due": {
-        "renewal_year": 2,
-        "base": "filing",
-        "catch_up": "grant"
-      },
-      "sources": [
-        {
-          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
-          "part": "INPI, Aranceles (annex to Resolution 75/2026): 361000 PATENTES - ANUALIDADES PARA PATENTES - 1° A 3° AÑO, POR AÑO 133 UMAPI",
-          "page_updated": "2026-03-20"
-        },
-        {
-          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
-          "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 133 x 429.68",
-          "page_updated": "2026-12-01",
-          "amount": 57147.44,
-          "valid_from": "2026-12-01"
-        },
-        {
-          "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
-          "part": "Aranceles Vigentes: from 1 January 2027, 1 UMAPI = $436,13. Computed: 133 x 436.13",
-          "page_updated": "2026-12-01",
-          "amount": 58005.29,
-          "valid_from": "2027-01-01"
-        }
-      ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
-    },
-    {
       "id": "annuity_3",
       "stage": "renewal",
       "name": "Annuity, 3rd year",
@@ -314,7 +218,7 @@
         {
           "amount": 57147.44,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -339,7 +243,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 133 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 57147.44,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -349,10 +253,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_4",
@@ -362,7 +263,7 @@
         {
           "amount": 95388.96,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -387,7 +288,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 222 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 95388.96,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -397,10 +298,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_5",
@@ -410,7 +308,7 @@
         {
           "amount": 95388.96,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -435,7 +333,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 222 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 95388.96,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -445,10 +343,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_6",
@@ -458,7 +353,7 @@
         {
           "amount": 95388.96,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -483,7 +378,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 222 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 95388.96,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -493,10 +388,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_7",
@@ -506,7 +398,7 @@
         {
           "amount": 229019.44,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -531,7 +423,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 229019.44,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -541,10 +433,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_8",
@@ -554,7 +443,7 @@
         {
           "amount": 229019.44,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -579,7 +468,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 229019.44,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -589,10 +478,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_9",
@@ -602,7 +488,7 @@
         {
           "amount": 229019.44,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -627,7 +513,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 229019.44,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -637,10 +523,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_10",
@@ -650,7 +533,7 @@
         {
           "amount": 229019.44,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -675,7 +558,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 533 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 229019.44,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -685,10 +568,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_11",
@@ -698,7 +578,7 @@
         {
           "amount": 343744.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -723,7 +603,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 343744.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -733,10 +613,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_12",
@@ -746,7 +623,7 @@
         {
           "amount": 343744.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -771,7 +648,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 343744.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -781,10 +658,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_13",
@@ -794,7 +668,7 @@
         {
           "amount": 343744.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -819,7 +693,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 343744.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -829,10 +703,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_14",
@@ -842,7 +713,7 @@
         {
           "amount": 343744.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -867,7 +738,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 343744.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -877,10 +748,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_15",
@@ -890,7 +758,7 @@
         {
           "amount": 343744.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -915,7 +783,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 800 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 343744.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -925,10 +793,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_16",
@@ -938,7 +803,7 @@
         {
           "amount": 515616.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -963,7 +828,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 515616.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -973,10 +838,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_17",
@@ -986,7 +848,7 @@
         {
           "amount": 515616.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -1011,7 +873,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 515616.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -1021,10 +883,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_18",
@@ -1034,7 +893,7 @@
         {
           "amount": 515616.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -1059,7 +918,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 515616.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -1069,10 +928,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_19",
@@ -1082,7 +938,7 @@
         {
           "amount": 515616.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -1107,7 +963,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 515616.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -1117,10 +973,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "annuity_20",
@@ -1130,7 +983,7 @@
         {
           "amount": 515616.0,
           "currency": "ARS",
-          "valid_from": "2026-12-01",
+          "valid_from": "2026-01-01",
           "valid_to": "2026-12-31"
         },
         {
@@ -1155,7 +1008,7 @@
           "part": "Aranceles Vigentes: 1 UMAPI = $ 429,68. Computed: 1200 x 429.68",
           "page_updated": "2026-12-01",
           "amount": 515616.0,
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         },
         {
           "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
@@ -1165,10 +1018,7 @@
           "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18",
-      "held": {
-        "reason": "The schedule gives an amount for each year, but no official page reached says whether the years count from filing or from grant, or whether the years before grant are owed. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     }
   ],
   "reductions": [
@@ -1204,11 +1054,11 @@
     }
   ],
   "assumptions": [
-    "Direct filing only for now. Argentina's Senate approved joining the PCT on 19 November 2026; the treaty binds a country three months after it deposits its instrument with WIPO (PCT Article 63(2)), and no deposit was found on 18 December 2026.",
-    "Argentine fees are set in UMAPI units, whose value in pesos the Office raises every month. Amounts use 429.68 ARS for December 2026 and 436.13 ARS from January 2027; later months will be higher.",
+    "Direct filing only for now. Argentina's Congress approved joining the PCT on 19 November 2026, without Chapter II (international preliminary examination). The treaty applies three months after Argentina deposits its instrument with WIPO (PCT Article 63(2)), so in 2027 at the earliest. WIPO did not list Argentina as a member on 19 December 2026. Until it does, do not count on a PCT application for Argentina.",
+    "Argentine fees are set in UMAPI units, whose value in pesos the Office raises every month. The calculator uses 429.68 ARS (December 2026) for all of 2026 and 436.13 ARS from January 2027; later months will be higher.",
     "Fee names are translated from the Spanish schedule.",
     "Grant assumed 24 months after filing: no average time to grant was found for this Office, so this is the calculator's own assumption. You can change it under the office's assumptions.",
-    "Not listed clearly, so not in the total: the annuities, held because it is not clear from when the years count.",
+    "Annuities count from the filing date and are paid only after grant. The first two years are free, and those from the third year to grant are paid together. The Office's fee list does not say this; it is the description several Argentine patent firms publish.",
     "Not applied: the same 50% discount for small and medium-sized companies, public universities and non-profit institutions, which the calculator cannot decide from its questions.",
     "Examination is taken as requested with the filing; the fee can be paid up to 18 months after filing.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."

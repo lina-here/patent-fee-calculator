@@ -1,0 +1,13 @@
+{
+ "_fixture": "hand-made",
+ "about": "pct_note on an office that is in the PCT.",
+ "expect": "pct_note only as text, on a direct_only entry",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.pct_note",
+   "value": "joining the PCT"
+  }
+ ]
+}

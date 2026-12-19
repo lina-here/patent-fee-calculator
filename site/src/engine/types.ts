@@ -6,6 +6,7 @@ type DateBase = "priority" | "filing" | "intl_filing" | "entry" | "grant" | "exa
 type Measure =
   | "claims_total"
   | "claims_independent"
+  | "claims_dependent" // claims_total - claims_independent
   | "claims_multiple_dependent"
   | "pages_total"
   | "pages_description"
@@ -150,6 +151,7 @@ export interface Office {
   competence?: Competence; // ISA, IPEA, SISA entries: which filings may use it; absent = not restricted
   translation?: Translation; // validation_state entries only (required there)
   direct_only?: boolean; // national or regional office outside the PCT: no national phase, direct filing only
+  pct_note?: string; // direct_only office joining the PCT: shown instead of "not in the PCT"
   up_participant?: boolean; // validation_state entries only: state takes part in the Unitary Patent
 }
 

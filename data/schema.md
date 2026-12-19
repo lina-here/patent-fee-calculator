@@ -48,7 +48,7 @@ Conditions may use only these facts. Operators by type: enum, string `eq|in`; bo
 ## offices.json
 
 `[{code, name, kind, roles, guide_url, schedule_url, gate: {approved_on, approved_by, sheet}, competence?,
-translation?, up_participant?, direct_only?}]`
+translation?, up_participant?, direct_only?, pct_note?}]`
 
 - `code`: WIPO code (`US`, `EP`, `JP`...), `IB`, `UP`; international-phase authority = `<ROLE>-<CODE>` (`ISA-EP`).
 - `kind`: `national|regional|international_authority|unitary|validation_state|extension_state`.
@@ -69,6 +69,8 @@ translation?, up_participant?, direct_only?}]`
 - `translation` (required on `validation_state`, absent elsewhere): `{requirement: "none"|"claims"|"full"|"other",
   text, sources}`; `text` = non-empty plain English shown in results ("Translation: <text>", with "Translation costs
   are not included."); `sources` non-empty, source rules as fees, urls on allowed hosts. Gate sheet prints both.
+- `pct_note` (text, `direct_only` only): shown instead of "not in the PCT" for a country joining the PCT; drop both keys once WIPO
+  lists it and the file has `entry_months`.
 - `direct_only` (only `true`, only on `national|regional`): office outside the PCT. Its file's `timing` has no
   `entry_months` (required everywhere else); on the PCT route the form shows it disabled and `normalise` drops it.
 - `roles`: non-empty subset of `RO|ISA|IPEA|SISA|DO`.
@@ -110,8 +112,8 @@ no other keys. `id` unique in its file.
 - `quantity`: `{measure, over, upto?, block?}`; `n = count(measure)`; `billable = max(0, min(n, upto ?? n) - over)`;
   with `block`: `ceil(billable / block)`; `whole_blocks: true` (with `block` only): `floor(billable / block)`, a part block not charged. `measure`: one name or a non-empty list of distinct names (n = their
   counts summed, e.g. description pages + drawing sheets): `claims_total|claims_independent|
-  claims_multiple_dependent|pages_total|pages_description|sheets|drawings_sheets|priority_claims|states_designated|
-  states_extension`. `over`, `upto` >= 0; `block` > 0. `priority_claims` = 0 where the office's application claims no priority (filing date = priority
+  claims_dependent|claims_multiple_dependent|pages_total|pages_description|sheets|drawings_sheets|priority_claims|states_designated|
+  states_extension`. `claims_dependent` = `claims_total` - `claims_independent`. `over`, `upto` >= 0; `block` > 0. `priority_claims` = 0 where the office's application claims no priority (filing date = priority
   date: PCT first filing, priority lost, direct first office) and when a scenario lacks it.
 - `when`: Condition; fee applies only when true. Scenario facts only: no `applicant.*` (an amount that depends on
   the applicant is a Reduction). `ep_states` / `ext_states` values (also in reduction eligibility) must be

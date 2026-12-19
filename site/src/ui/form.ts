@@ -752,7 +752,7 @@ function officesFieldset(s: Scenario, context: FormContext, update: Update): HTM
       }, !available || (s.route === "pct" && directOnly(data, office.code)));
     row.classList.add("office-choice");
     if (available && s.route === "pct" && directOnly(data, office.code)) {
-      row.append(element("span", { className: "hint", id: id + "-status" }, ["Direct filing only: not in the PCT"]));
+      row.append(element("span", { className: "hint", id: id + "-status" }, [`Direct filing only: ${office.pct_note ?? "not in the PCT"}`]));
       describedBy(row, id + "-status");
     }
     if (!available) {

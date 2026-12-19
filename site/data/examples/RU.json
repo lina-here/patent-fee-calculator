@@ -1,0 +1,554 @@
+[
+  {
+    "id": "RU-1",
+    "title": "PCT national phase in Russia, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ru-1",
+      "label": "PCT national phase in Russia, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "RU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "RUB",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 12600,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 9000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "RUB"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "RUB": 56600
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (RU), Annex RU.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 4000 + nat_claims_fee 10000 + exam_fee 12600 + exam_claims_fee 9000 + grant_fee 10000 + renewal_6 3000 + renewal_7 4000 + renewal_8 4000 = 56600 RUB. Examination 10% lower with the international search report of another Authority. The grant fee covers years 1-5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RU-2",
+    "title": "PCT national phase in Russia, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ru-2",
+      "label": "PCT national phase in Russia, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "RU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "RUB",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 12600,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 9000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 6000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 6000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 8000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 8000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 11000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 11000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 18000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 18000,
+          "currency": "RUB"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "RUB": 193600
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (RU), Annex RU.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 4000 + nat_claims_fee 5000 + exam_fee 12600 + exam_claims_fee 9000 + grant_fee 10000 + renewal_6 3000 + renewal_7 4000 + renewal_8 4000 + renewal_9 6000 + renewal_10 6000 + renewal_11 8000 + renewal_12 8000 + renewal_13 11000 + renewal_14 11000 + renewal_15 14000 + renewal_16 14000 + renewal_17 14000 + renewal_18 14000 + renewal_19 18000 + renewal_20 18000 = 193600 RUB. Examination 10% lower with the international search report of another Authority. The grant fee covers years 1-5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RU-3",
+    "title": "Direct filing in Russia, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ru-3",
+      "label": "Direct filing in Russia, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "RU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "RU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "RUB",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 6000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 6000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 8000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 8000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 11000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 11000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 18000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 18000,
+          "currency": "RUB"
+        }
+      ],
+      "total_by_currency": {
+        "RUB": 196000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (RU), Annex RU.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 4000 + claims_fee 5000 + exam_fee 14000 + exam_claims_fee 10000 + grant_fee 10000 + renewal_6 3000 + renewal_7 4000 + renewal_8 4000 + renewal_9 6000 + renewal_10 6000 + renewal_11 8000 + renewal_12 8000 + renewal_13 11000 + renewal_14 11000 + renewal_15 14000 + renewal_16 14000 + renewal_17 14000 + renewal_18 14000 + renewal_19 18000 + renewal_20 18000 = 196000 RUB. The grant fee covers years 1-5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RU-4",
+    "title": "Direct filing in Russia, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "ru-4",
+      "label": "Direct filing in Russia, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "RU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "RU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "RUB",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 14000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 6000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 6000,
+          "currency": "RUB"
+        }
+      ],
+      "total_by_currency": {
+        "RUB": 66000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (RU), Annex RU.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 4000 + claims_fee 5000 + exam_fee 14000 + exam_claims_fee 10000 + grant_fee 10000 + renewal_6 3000 + renewal_7 4000 + renewal_8 4000 + renewal_9 6000 + renewal_10 6000 = 66000 RUB. The grant fee covers years 1-5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

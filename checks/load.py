@@ -39,7 +39,7 @@ CATCH_UP = {"entry", "grant", "none"}
 DUE_DAYS = {"same", "month_end", "year_start"}
 PAYABLE = {"before_grant", "after_grant", "grant_year_and_after", "grant_calendar_year_and_after", "always"}
 MEASURES = {
-    "claims_total", "claims_independent", "claims_multiple_dependent", "pages_total", "pages_description", "sheets",
+    "claims_total", "claims_independent", "claims_dependent", "claims_multiple_dependent", "pages_total", "pages_description", "sheets",
     "drawings_sheets", "priority_claims", "states_designated", "states_extension",
 }
 ROUNDING_MODES = {"half_up", "down", "up"}
@@ -855,6 +855,9 @@ def direct_only_problems(where: str, office: dict, office_file: dict) -> list[st
     direct_only = office.get("direct_only")
     if "direct_only" in office and (direct_only is not True or office.get("kind") not in {"national", "regional"}):
         problems.append(f"{where}: direct_only only true, on national or regional entries")
+    note = office.get("pct_note")
+    if "pct_note" in office and (direct_only is not True or not isinstance(note, str) or not note.strip()):
+        problems.append(f"{where}: pct_note only as text, on a direct_only entry")
     timing = office_file.get("timing")
     if isinstance(timing, dict) and ("entry_months" in timing) == (direct_only is True):
         problems.append(f"{where}: timing needs entry_months, except on a direct_only office, which has none")
@@ -899,7 +902,7 @@ def records_match_schema(dataset) -> list[str]:
     office_codes = set()
     for index, office in enumerate(as_list(dataset["offices"])):
         where = f"offices/{as_dict(office).get('code', index)}"
-        problems += keys_problems(where, office, OFFICE_KEYS, {"competence", "translation", "up_participant", "direct_only"})
+        problems += keys_problems(where, office, OFFICE_KEYS, {"competence", "translation", "up_participant", "direct_only", "pct_note"})
         office = as_dict(office)
         problems += translation_problems(where, office)
         problems += up_participant_problems(where, office)

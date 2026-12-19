@@ -1,0 +1,357 @@
+[
+  {
+    "id": "PK-1",
+    "title": "Direct filing in Pakistan, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "pk-1",
+      "label": "Direct filing in Pakistan, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "PK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PKR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 6750,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "sealing_fee",
+          "amount": 6750,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 24000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 24000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 24000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 24000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 32000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 32000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 32000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 32000,
+          "currency": "PKR"
+        }
+      ],
+      "total_by_currency": {
+        "PKR": 357500
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee page (https://ipo.gov.pk/patent). 15 claims, 2 independent, 30 pages. filing_fee 6750 + sealing_fee 6750 + renewal_5 12000 + renewal_6 12000 + renewal_7 12000 + renewal_8 12000 + renewal_9 18000 + renewal_10 18000 + renewal_11 18000 + renewal_12 18000 + renewal_13 24000 + renewal_14 24000 + renewal_15 24000 + renewal_16 24000 + renewal_17 32000 + renewal_18 32000 + renewal_19 32000 + renewal_20 32000 = 357500 PKR. Renewals begin with year 5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PK-2",
+    "title": "Direct filing in Pakistan, no priority, US company, 25 claims, 12 years",
+    "scenario": {
+      "id": "pk-2",
+      "label": "Direct filing in Pakistan, no priority, US company, 25 claims, 12 years",
+      "route": "direct",
+      "ro": "PK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 45,
+        "pages_description": 34,
+        "sheets": 45,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 12,
+      "include_renewals": true,
+      "display_currency": "PKR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 6750,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 450,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 1125,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "sealing_fee",
+          "amount": 6750,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 18000,
+          "currency": "PKR"
+        }
+      ],
+      "total_by_currency": {
+        "PKR": 135075
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee page (https://ipo.gov.pk/patent). 25 claims, 3 independent, 45 pages. filing_fee 6750 + pages_fee 450 + claims_fee 1125 + sealing_fee 6750 + renewal_5 12000 + renewal_6 12000 + renewal_7 12000 + renewal_8 12000 + renewal_9 18000 + renewal_10 18000 + renewal_11 18000 + renewal_12 18000 = 135075 PKR. Renewals begin with year 5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PK-3",
+    "title": "Direct filing in Pakistan, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "pk-3",
+      "label": "Direct filing in Pakistan, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "PK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "PKR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 6750,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "sealing_fee",
+          "amount": 6750,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 12000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 18000,
+          "currency": "PKR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 18000,
+          "currency": "PKR"
+        }
+      ],
+      "total_by_currency": {
+        "PKR": 97500
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee page (https://ipo.gov.pk/patent). 15 claims, 2 independent, 30 pages. filing_fee 6750 + sealing_fee 6750 + renewal_5 12000 + renewal_6 12000 + renewal_7 12000 + renewal_8 12000 + renewal_9 18000 + renewal_10 18000 = 97500 PKR. Renewals begin with year 5. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

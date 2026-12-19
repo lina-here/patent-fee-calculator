@@ -54,7 +54,7 @@ SCENARIO_FACTS = [
     "up_requested", "years_budgeted",
 ]
 MEASURE_WORDS = {
-    **COUNT_WORDS, "states_designated": "states designated", "states_extension": "extension states",
+    **COUNT_WORDS, "claims_dependent": "dependent claims", "states_designated": "states designated", "states_extension": "extension states",
 }
 ROUNDING_MODE_WORDS = {"half_up": "half up", "down": "down", "up": "up"}
 TRANSLATION_WORDS = {"none": "none", "claims": "the claims", "full": "the full text", "other": "other"}

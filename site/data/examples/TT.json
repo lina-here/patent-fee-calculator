@@ -1,0 +1,594 @@
+[
+  {
+    "id": "TT-1",
+    "title": "PCT national phase in Trinidad and Tobago, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "tt-1",
+      "label": "PCT national phase in Trinidad and Tobago, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "TT"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "TTD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 900,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1600,
+          "currency": "TTD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "TTD": 9300
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (TT), Annex TT.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 2000 + exam_fee 1500 + grant_fee 500 + renewal_2 200 + renewal_3 400 + renewal_4 400 + renewal_5 600 + renewal_6 900 + renewal_7 1200 + renewal_8 1600 = 9300 TTD. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "TT-2",
+    "title": "PCT national phase in Trinidad and Tobago, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "tt-2",
+      "label": "PCT national phase in Trinidad and Tobago, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "TT"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "TTD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 900,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 3200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 4200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 5200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 6200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 7200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 8400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 9600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 10800,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 12000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 13200,
+          "currency": "TTD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "TTD": 93700
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (TT), Annex TT.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 2000 + exam_fee 1500 + grant_fee 500 + renewal_2 200 + renewal_3 400 + renewal_4 400 + renewal_5 600 + renewal_6 900 + renewal_7 1200 + renewal_8 1600 + renewal_9 2000 + renewal_10 2400 + renewal_11 3200 + renewal_12 4200 + renewal_13 5200 + renewal_14 6200 + renewal_15 7200 + renewal_16 8400 + renewal_17 9600 + renewal_18 10800 + renewal_19 12000 + renewal_20 13200 = 93700 TTD. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "TT-3",
+    "title": "Direct filing in Trinidad and Tobago, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "tt-3",
+      "label": "Direct filing in Trinidad and Tobago, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "TT",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "TT"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "TTD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 900,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 3200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 4200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 5200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 6200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 7200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 8400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 9600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 10800,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 12000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 13200,
+          "currency": "TTD"
+        }
+      ],
+      "total_by_currency": {
+        "TTD": 93700
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (TT), Annex TT.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 2000 + exam_fee 1500 + grant_fee 500 + renewal_2 200 + renewal_3 400 + renewal_4 400 + renewal_5 600 + renewal_6 900 + renewal_7 1200 + renewal_8 1600 + renewal_9 2000 + renewal_10 2400 + renewal_11 3200 + renewal_12 4200 + renewal_13 5200 + renewal_14 6200 + renewal_15 7200 + renewal_16 8400 + renewal_17 9600 + renewal_18 10800 + renewal_19 12000 + renewal_20 13200 = 93700 TTD. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "TT-4",
+    "title": "Direct filing in Trinidad and Tobago, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "tt-4",
+      "label": "Direct filing in Trinidad and Tobago, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "TT",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "TT"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "TTD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 900,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1200,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1600,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2000,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2400,
+          "currency": "TTD"
+        }
+      ],
+      "total_by_currency": {
+        "TTD": 13700
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (TT), Annex TT.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 2000 + exam_fee 1500 + grant_fee 500 + renewal_2 200 + renewal_3 400 + renewal_4 400 + renewal_5 600 + renewal_6 900 + renewal_7 1200 + renewal_8 1600 + renewal_9 2000 + renewal_10 2400 = 13700 TTD. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

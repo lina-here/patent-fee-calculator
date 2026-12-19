@@ -35,7 +35,7 @@
         {
           "amount": 2000,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -64,7 +64,7 @@
         {
           "amount": 2000,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -93,7 +93,7 @@
         {
           "amount": 1500,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -118,7 +118,7 @@
         {
           "amount": 500,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -143,7 +143,7 @@
         {
           "amount": 200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -169,7 +169,7 @@
         {
           "amount": 400,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -195,7 +195,7 @@
         {
           "amount": 400,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -221,7 +221,7 @@
         {
           "amount": 600,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -247,7 +247,7 @@
         {
           "amount": 900,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -273,7 +273,7 @@
         {
           "amount": 1200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -299,7 +299,7 @@
         {
           "amount": 1600,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -325,7 +325,7 @@
         {
           "amount": 2000,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -351,7 +351,7 @@
         {
           "amount": 2400,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -377,7 +377,7 @@
         {
           "amount": 3200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -403,7 +403,7 @@
         {
           "amount": 4200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -429,7 +429,7 @@
         {
           "amount": 5200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -455,7 +455,7 @@
         {
           "amount": 6200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -481,7 +481,7 @@
         {
           "amount": 7200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -507,7 +507,7 @@
         {
           "amount": 8400,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -533,7 +533,7 @@
         {
           "amount": 9600,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -559,7 +559,7 @@
         {
           "amount": 10800,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -585,7 +585,7 @@
         {
           "amount": 12000,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -611,7 +611,7 @@
         {
           "amount": 13200,
           "currency": "TTD",
-          "valid_from": "2026-05-21"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -633,7 +633,7 @@
   "reductions": [],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex TT.I, in the version valid from 21 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex TT.I, in the version valid from 21 May 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "Not listed in the Guide, so not in the total: the publication fee.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."

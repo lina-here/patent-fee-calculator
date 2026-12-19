@@ -1,0 +1,724 @@
+[
+  {
+    "id": "MD-1",
+    "title": "PCT national phase in Moldova, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "md-1",
+      "label": "PCT national phase in Moldova, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MD"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 400,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_independent",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_dependent",
+          "amount": 130,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_pages",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 300,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "EUR": 2930
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the Office's fee list (https://www.agepi.gov.md/en/inventions/fees) and the PCT Applicant's Guide, Annex MD.I. 20 claims, 2 independent, 30 pages. nat_filing_fee 100 + nat_claims_fee 300 + nat_priority_fee 100 + exam_fee 400 + exam_independent 100 + exam_dependent 130 + exam_pages 150 + grant_fee 100 + grant_pages 150 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 100 + renewal_5 100 + renewal_6 300 + renewal_7 300 + renewal_8 300 = 2930 EUR. 18 dependent claims. Annual fees run from filing, year 1 included. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "MD-2",
+    "title": "PCT national phase in Moldova, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "md-2",
+      "label": "PCT national phase in Moldova, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "MD"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 200,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 400,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_independent",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_dependent",
+          "amount": 80,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_pages",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 700,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "EUR": 9380
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the Office's fee list (https://www.agepi.gov.md/en/inventions/fees) and the PCT Applicant's Guide, Annex MD.I. 15 claims, 2 independent, 30 pages. nat_filing_fee 100 + nat_claims_fee 200 + nat_priority_fee 100 + exam_fee 400 + exam_independent 100 + exam_dependent 80 + exam_pages 150 + grant_fee 100 + grant_pages 150 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 100 + renewal_5 100 + renewal_6 300 + renewal_7 300 + renewal_8 300 + renewal_9 300 + renewal_10 300 + renewal_11 500 + renewal_12 500 + renewal_13 500 + renewal_14 500 + renewal_15 500 + renewal_16 700 + renewal_17 700 + renewal_18 700 + renewal_19 700 + renewal_20 700 = 9380 EUR. 13 dependent claims. Annual fees run from filing, year 1 included. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "MD-3",
+    "title": "Direct filing in Moldova, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "md-3",
+      "label": "Direct filing in Moldova, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "MD",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "MD"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 200,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 400,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_independent",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_dependent",
+          "amount": 80,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_pages",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 150,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 300,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 500,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 700,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 700,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 9280
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://www.agepi.gov.md/en/inventions/fees) and the PCT Applicant's Guide, Annex MD.I. 15 claims, 2 independent, 30 pages. filing_fee 100 + claims_fee 200 + exam_fee 400 + exam_independent 100 + exam_dependent 80 + exam_pages 150 + grant_fee 100 + grant_pages 150 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 100 + renewal_5 100 + renewal_6 300 + renewal_7 300 + renewal_8 300 + renewal_9 300 + renewal_10 300 + renewal_11 500 + renewal_12 500 + renewal_13 500 + renewal_14 500 + renewal_15 500 + renewal_16 700 + renewal_17 700 + renewal_18 700 + renewal_19 700 + renewal_20 700 = 9280 EUR. 13 dependent claims. Annual fees run from filing, year 1 included. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "MD-4",
+    "title": "Direct filing in Moldova, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "md-4",
+      "label": "Direct filing in Moldova, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "MD",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "MD"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 30,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 60,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_independent",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_dependent",
+          "amount": 12,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_pages",
+          "amount": 22.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 22.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 15,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 45,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 45,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 45,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 45,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 45,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 492
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://www.agepi.gov.md/en/inventions/fees) and the PCT Applicant's Guide, Annex MD.I. 15 claims, 2 independent, 30 pages. filing_fee 15 + claims_fee 30 + exam_fee 60 + exam_independent 15 + exam_dependent 12 + exam_pages 22.5 + grant_fee 15 + grant_pages 22.5 + renewal_1 15 + renewal_2 15 + renewal_3 15 + renewal_4 15 + renewal_5 15 + renewal_6 45 + renewal_7 45 + renewal_8 45 + renewal_9 45 + renewal_10 45 = 492 EUR. 13 dependent claims. Annual fees run from filing, year 1 included. An individual pays 15% of each fee. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]
