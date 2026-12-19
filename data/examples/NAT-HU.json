@@ -1,0 +1,363 @@
+[
+  {
+    "id": "NAT-HU-1",
+    "title": "Direct national filing, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-hu-1",
+      "label": "Direct national filing, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-HU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-HU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "HUF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 50000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "claims_11_20",
+          "amount": 12500,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 86000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 47500,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 112800,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 10000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 75000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 104000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 200000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 200000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 215000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 215000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 223000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 223000,
+          "currency": "HUF"
+        }
+      ],
+      "total_by_currency": {
+        "HUF": 3310800
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 50000 + claims_11_20 12500 + exam_fee 86000 + grant_fee 47500 + grant_pages 112800 + renewal_3 10000 + renewal_4 75000 + renewal_5 104000 + renewal_6 141000 + renewal_7 141000 + renewal_8 141000 + renewal_9 141000 + renewal_10 141000 + renewal_11 200000 + renewal_12 200000 + renewal_13 208000 + renewal_14 208000 + renewal_15 208000 + renewal_16 208000 + renewal_17 215000 + renewal_18 215000 + renewal_19 223000 + renewal_20 223000 HUF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "NAT-HU-2",
+    "title": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-hu-2",
+      "label": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NAT-HU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "HUF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 50000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "nat_claims_11_20",
+          "amount": 12500,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 86000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 47500,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 112800,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 10000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 75000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 104000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 141000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 200000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 200000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 208000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 215000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 215000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 223000,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 223000,
+          "currency": "HUF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "HUF": 3310800
+      }
+    },
+    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 50000 + nat_claims_11_20 12500 + exam_fee 86000 + grant_fee 47500 + grant_pages 112800 + renewal_3 10000 + renewal_4 75000 + renewal_5 104000 + renewal_6 141000 + renewal_7 141000 + renewal_8 141000 + renewal_9 141000 + renewal_10 141000 + renewal_11 200000 + renewal_12 200000 + renewal_13 208000 + renewal_14 208000 + renewal_15 208000 + renewal_16 208000 + renewal_17 215000 + renewal_18 215000 + renewal_19 223000 + renewal_20 223000 HUF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

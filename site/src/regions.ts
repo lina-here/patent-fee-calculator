@@ -7,10 +7,14 @@ const FIXED: Record<string, string> = {
   EA: "Eurasian Patent Office (EAPO)",
   OA: "OAPI (West and Central Africa)",
 };
+// European country with a national entry (NAT-DE) beside its European-patent entry (DE): two-letter country code of either.
+export const countryCode = (code: string): string => code.replace(/^NAT-/, "");
+
 const names = new Intl.DisplayNames(["en"], { type: "region", fallback: "none" });
 
 // undefined: not a known code
-export function countryOf(code: string): string | undefined {
+export function countryOf(office: string): string | undefined {
+  const code = countryCode(office);
   if (Object.hasOwn(FIXED, code)) return FIXED[code];
   try {
     return names.of(code);

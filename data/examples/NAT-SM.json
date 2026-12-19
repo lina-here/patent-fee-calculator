@@ -1,0 +1,157 @@
+[
+  {
+    "id": "NAT-SM-1",
+    "title": "Direct national filing, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-sm-1",
+      "label": "Direct national filing, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-SM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-SM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 170,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "pages_fee",
+          "amount": 100,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 2468,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 70,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 70,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 70,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 70,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 140,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 140,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 140,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 140,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 270,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 400,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 460,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 530,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 600,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 650,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 7298
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 170 + pages_fee 100 + search_fee 2468 + renewal_4 70 + renewal_5 70 + renewal_6 70 + renewal_7 70 + renewal_8 140 + renewal_9 140 + renewal_10 140 + renewal_11 140 + renewal_12 270 + renewal_13 270 + renewal_14 270 + renewal_15 270 + renewal_16 400 + renewal_17 460 + renewal_18 530 + renewal_19 600 + renewal_20 650 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -1,0 +1,1243 @@
+{
+ "office": "NAT-GB",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 27,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GB&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (GB), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/gb.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 27",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "GBP": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007 Schedule 2: renewal fees in whole GBP; no rounding rule needed (no reduction applied); minor unit 0.01",
+     "page_updated": "2026-04-01"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Application fee, filed online and paid on filing",
+   "versions": [
+    {
+     "amount": 75,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 75
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "National fee for an international application",
+   "versions": [
+    {
+     "amount": 40,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 40
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "Search fee, requested online",
+   "versions": [
+    {
+     "amount": 200,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_search_fee",
+   "stage": "search",
+   "name": "Search fee, requested online, international search report available",
+   "versions": [
+    {
+     "amount": 160,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 160
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 25",
+   "versions": [
+    {
+     "amount": 27,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 25
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 27
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over 25",
+   "versions": [
+    {
+     "amount": 27,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 25
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 27
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Substantive examination fee, requested online",
+   "versions": [
+    {
+     "amount": 130,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 130
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "pages_fee",
+   "stage": "examination",
+   "name": "For each page of description over 35",
+   "versions": [
+    {
+     "amount": 13,
+     "currency": "GBP",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_description",
+    "over": 35
+   },
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Patents (Fees) Rules 2007, Schedule 1, as amended by SI 2026/183 from 1 April 2026",
+     "page_updated": "2026-12-19",
+     "amount": 13
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 70,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 90,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 4th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 90,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 4th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 70,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 4th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 90,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 5th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 70,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 90,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 120,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 5th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 120,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 5th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 90,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 5th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 120,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 6th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 90,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 110,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 150,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 6th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 150,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 6th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 110,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 6th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 150,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 7th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 110,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 130,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 170,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 7th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 170,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 7th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 130,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 7th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 170,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 8th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 130,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 150,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 200,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 8th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 200,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 8th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 150,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 8th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 200,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 9th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 150,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 170,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 230,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 9th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 230,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 9th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 170,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 9th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 230,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 10th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 170,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 190,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 250,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 10th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 250,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 10th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 190,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 10th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 250,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 11th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 190,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 220,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 290,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 11th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 290,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 11th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 220,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 11th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 290,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 12th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 220,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 260,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 340,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 12th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 340,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 12th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 260,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 12th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 340,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 13th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 260,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 300,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 400,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 13th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 400,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 13th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 300,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 13th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 400,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 14th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 300,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 360,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 480,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 14th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 480,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 14th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 360,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 14th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 480,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 15th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 360,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 420,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 560,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 15th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 560,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 15th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 420,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 15th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 560,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 16th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 420,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 470,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 620,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 16th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 620,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 16th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 470,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 16th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 620,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 17th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 470,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 520,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 690,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 17th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 690,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 17th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 520,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 17th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 690,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 18th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 520,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 570,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 760,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 18th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 760,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 18th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 570,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 18th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 760,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 19th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 570,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 610,
+     "currency": "GBP",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-03-31"
+    },
+    {
+     "amount": 810,
+     "currency": "GBP",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3292/schedule/2",
+     "part": "Patents (Fees) Rules 2007, Schedule 2, Part 1 Renewal fee, 19th anniversary of date of filing (latest revised version, amended by SI 2026/183)",
+     "page_updated": "2026-04-01",
+     "amount": 810,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "Intellectual Property Fees (Miscellaneous Amendments, Revocation and Transitional Provisions) Rules 2026 (SI 2026/183), Schedule 3, Part 1, Table 3, 19th anniversary, current amount; in force 1 April 2026 (rule 1)",
+     "page_updated": "2026-04-01",
+     "amount": 610,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+     "part": "SI 2026/183, Schedule 3, Part 1, Table 3, 19th anniversary, revised amount; rule 34(1): the old amount still applies to a renewal date before 1 April 2026",
+     "page_updated": "2026-04-01",
+     "amount": 810,
+     "valid_from": "2026-04-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/uk.html",
+     "part": "National Law relating to the EPC (2026), VI.A United Kingdom, item 1 Amount of fees, 20th year (situation January 2026, before the April 2026 increase)",
+     "page_updated": "2026-01-01",
+     "amount": 610,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.legislation.gov.uk/uksi/2007/3291/rule/38",
+     "part": "Patents Rules 2007 r. 38: renewal date = anniversary of the date of filing; renewal period three months ending with the last day of the month in which the renewal date falls",
+     "page_updated": "2011-10-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in United Kingdom. It does not go through the European Patent Office.",
+  "Application, search and examination fees are those in force since 1 April 2026; they are also used for earlier dates in 2026.",
+  "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
+  "Grant assumed 27 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

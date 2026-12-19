@@ -52,6 +52,8 @@ translation?, up_participant?, direct_only?, pct_note?}]`
 
 - `code`: WIPO code (`US`, `EP`, `JP`...), `IB`, `UP`; international-phase authority = `<ROLE>-<CODE>` (`ISA-EP`).
 - `kind`: `national|regional|international_authority|unitary|validation_state|extension_state`.
+- `NAT-<CC>` (`national`): EPC state's own national patent, filed at its office; separate from that state's `validation_state` entry `<CC>` (European patent).
+  Map areas use the `NAT-` code. PCT national route closed there -> `direct_only` with `pct_note`.
 - `extension_state`: non-EPC state whose extension/validation fee is paid to the EPO (EP.json records `ext_fee_<CODE>`);
   needs no fee file; `gate` stays all `null`: covered when `EP` is approved (engine and form use EP's gate).
 - `validation_state`: EPC state where a granted European patent is validated; fee file `fees/<CODE>.json` (validation

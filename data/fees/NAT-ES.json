@@ -1,0 +1,900 @@
+{
+ "office": "NAT-ES",
+ "timing": {
+  "entry_months": 30,
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (ES), Summary: time limit for entry into the national phase 30 months from the priority date",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026: amounts stated in EUR with two decimals (e.g. 18,85 €); no rounding rule stated; amounts kept to the EUR minor unit, 0.01 (no reductions modelled)",
+     "page_updated": "2026-06-17"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee, filed online",
+   "versions": [
+    {
+     "amount": 87.03,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex ES.I",
+     "page_updated": "2026-12-19",
+     "amount": 87.03
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing fee, filed online",
+   "versions": [
+    {
+     "amount": 87.03,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex ES.I",
+     "page_updated": "2026-12-19",
+     "amount": 87.03
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "priority_fee",
+   "stage": "filing",
+   "name": "Priority claim, each",
+   "versions": [
+    {
+     "amount": 17.04,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "priority_claims",
+    "over": 0
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex ES.I",
+     "page_updated": "2026-12-19",
+     "amount": 17.04
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "State of the art report (IET)",
+   "versions": [
+    {
+     "amount": 593.65,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex ES.I",
+     "page_updated": "2026-12-19",
+     "amount": 593.65
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_search_fee",
+   "stage": "search",
+   "name": "State of the art report (IET)",
+   "versions": [
+    {
+     "amount": 593.65,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex ES.I",
+     "page_updated": "2026-12-19",
+     "amount": 593.65
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Substantive examination",
+   "versions": [
+    {
+     "amount": 337.96,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex ES.I",
+     "page_updated": "2026-12-19",
+     "amount": 337.96
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 18.85,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 3rd year EUR 18.85; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 18.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 3ª anualidad, clave IP03, 18,85 €",
+     "page_updated": "2026-06-17",
+     "amount": 18.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 23.52,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 4th year EUR 23.52; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 23.52
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 4ª anualidad, clave IP04, 23,52 €",
+     "page_updated": "2026-06-17",
+     "amount": 23.52
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 45.0,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 5th year EUR 45.00; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 45.0
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 5ª anualidad, clave IP05, 45,00 €",
+     "page_updated": "2026-06-17",
+     "amount": 45.0
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 66.41,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 6th year EUR 66.41; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 66.41
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 6ª anualidad, clave IP06, 66,41 €",
+     "page_updated": "2026-06-17",
+     "amount": 66.41
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 109.63,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 7th year EUR 109.63; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 109.63
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 7ª anualidad, clave IP07, 109,63 €",
+     "page_updated": "2026-06-17",
+     "amount": 109.63
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 136.47,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 8th year EUR 136.47; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 136.47
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 8ª anualidad, clave IP08, 136,47 €",
+     "page_updated": "2026-06-17",
+     "amount": 136.47
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 171.26,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 9th year EUR 171.26; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 171.26
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 9ª anualidad, clave IP09, 171,26 €",
+     "page_updated": "2026-06-17",
+     "amount": 171.26
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 220.4,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 10th year EUR 220.40; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 220.4
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 10ª anualidad, clave IP10, 220,40 €",
+     "page_updated": "2026-06-17",
+     "amount": 220.4
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 276.27,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 11th year EUR 276.27; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 276.27
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 11ª anualidad, clave IP11, 276,27 €",
+     "page_updated": "2026-06-17",
+     "amount": 276.27
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 324.37,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 12th year EUR 324.37; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 324.37
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 12ª anualidad, clave IP12, 324,37 €",
+     "page_updated": "2026-06-17",
+     "amount": 324.37
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 372.39,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 13th year EUR 372.39; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 372.39
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 13ª anualidad, clave IP13, 372,39 €",
+     "page_updated": "2026-06-17",
+     "amount": 372.39
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 420.86,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 14th year EUR 420.86; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 420.86
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 14ª anualidad, clave IP14, 420,86 €",
+     "page_updated": "2026-06-17",
+     "amount": 420.86
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 449.45,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 15th year EUR 449.45; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 449.45
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 15ª anualidad, clave IP15, 449,45 €",
+     "page_updated": "2026-06-17",
+     "amount": 449.45
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 468.07,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 16th year EUR 468.07; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 468.07
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 16ª anualidad, clave IP16, 468,07 €",
+     "page_updated": "2026-06-17",
+     "amount": 468.07
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 499.85,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 17th year EUR 499.85; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 17ª anualidad, clave IP17, 499,85 €",
+     "page_updated": "2026-06-17",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 499.85,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 18th year EUR 499.85; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 18ª anualidad, clave IP18, 499,85 €",
+     "page_updated": "2026-06-17",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 499.85,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 19th year EUR 499.85; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 19ª anualidad, clave IP19, 499,85 €",
+     "page_updated": "2026-06-17",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 499.85,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/es.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Spain: 20th year EUR 499.85; legal basis Art. 161 NPL, Art. 157 and 184 NPL, NPL Annex; due on the last day of the month in which the date of filing occurred, payable without surcharge within 3 months of the due date; fees may be revised at the beginning of each year; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, Anualidades de patentes y modelos de utilidad: 20ª anualidad, clave IP20, 499,85 €",
+     "page_updated": "2026-06-17",
+     "amount": 499.85
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/ManualSolicitanteProteccionDefinitiva.pdf",
+     "part": "OEPM, Manual del solicitante de protección definitiva de una patente europea, 7. Anualidades de patentes europeas: annual fees under the Annex to Law 24/2015 payable to the OEPM from the year of the patent following publication of the mention of grant; devengo on the last day of the anniversary month of the filing date; payable within the following three months",
+     "page_updated": "2024-09-13"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Spain. It does not go through the European Patent Office.",
+  "Not applied: 50% off the filing, search and examination fees for entrepreneurs and small and medium-sized companies, on request and with proof. Part of the search and examination fees can be refunded when an international report is used.",
+  "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

@@ -6161,5 +6161,550 @@
       "sheet": "gates/AR.md"
     },
     "pct_note": "joining the PCT, expected in 2027, not in force yet"
+  },
+  {
+    "code": "NAT-DE",
+    "name": "German Patent and Trade Mark Office (Germany)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DE&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-DE.md"
+    }
+  },
+  {
+    "code": "NAT-FR",
+    "name": "National Institute of Industrial Property (France)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+    "schedule_url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-FR.md"
+    }
+  },
+  {
+    "code": "NAT-GB",
+    "name": "UK Intellectual Property Office (United Kingdom)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GB&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.legislation.gov.uk/uksi/2026/183/made",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-GB.md"
+    }
+  },
+  {
+    "code": "NAT-CH",
+    "name": "Swiss Federal Institute of Intellectual Property (Switzerland)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CH&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-CH.md"
+    }
+  },
+  {
+    "code": "NAT-IT",
+    "name": "Italian Patent and Trademark Office (Italy)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-IT.md"
+    }
+  },
+  {
+    "code": "NAT-ES",
+    "name": "Spanish Patent and Trademark Office (Spain)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-ES.md"
+    }
+  },
+  {
+    "code": "NAT-AT",
+    "name": "Austrian Patent Office (Austria)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.patentamt.at/schutz-anmelden/anmeldegebuehren",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-AT.md"
+    }
+  },
+  {
+    "code": "NAT-SE",
+    "name": "Swedish Intellectual Property Office (Sweden)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-SE.md"
+    }
+  },
+  {
+    "code": "NAT-BE",
+    "name": "Belgian Office for Intellectual Property (Belgium)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+    "schedule_url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-BE.md"
+    }
+  },
+  {
+    "code": "NAT-NL",
+    "name": "Netherlands Patent Office (Netherlands)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.octrooicentrum.nl/octrooien/octrooi-beheren-en-handhaven/overzicht-tarieven-octrooien",
+    "schedule_url": "https://www.octrooicentrum.nl/octrooien/octrooi-beheren-en-handhaven/overzicht-tarieven-octrooien",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-NL.md"
+    }
+  },
+  {
+    "code": "NAT-DK",
+    "name": "Danish Patent and Trademark Office (Denmark)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DK&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-DK.md"
+    }
+  },
+  {
+    "code": "NAT-FI",
+    "name": "Finnish Patent and Registration Office (Finland)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#national_chapter",
+    "schedule_url": "https://prh.fi/en/price-lists/pathakmaks/pathakmaks.html",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-FI.md"
+    }
+  },
+  {
+    "code": "NAT-NO",
+    "name": "Norwegian Industrial Property Office (Norway)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-NO.md"
+    }
+  },
+  {
+    "code": "NAT-PL",
+    "name": "Polish Patent Office (Poland)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PL&doc-lang=en#national_chapter",
+    "schedule_url": "https://uprp.gov.pl/pl/przedmioty-ochrony/wynalazki-i-wzory-uzytkowe/wynalazki-i-wzory-uzytkowe-procedura-krajowa/oplaty-zgloszeniowe",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-PL.md"
+    }
+  },
+  {
+    "code": "NAT-IE",
+    "name": "Intellectual Property Office of Ireland (Ireland)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.ipoi.gov.ie/en/types-of-ip/patents/fees/",
+    "schedule_url": "https://www.ipoi.gov.ie/en/types-of-ip/patents/fees/",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-IE.md"
+    }
+  },
+  {
+    "code": "NAT-PT",
+    "name": "Portuguese Institute of Industrial Property (Portugal)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PT&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PT&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-PT.md"
+    }
+  },
+  {
+    "code": "NAT-CZ",
+    "name": "Industrial Property Office of the Czech Republic (Czechia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CZ&doc-lang=en#national_chapter",
+    "schedule_url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-CZ.md"
+    }
+  },
+  {
+    "code": "NAT-GR",
+    "name": "Hellenic Industrial Property Organisation (Greece)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.obi.gr/en/fees/patent-fees/",
+    "schedule_url": "https://www.obi.gr/en/fees/patent-fees/",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-GR.md"
+    }
+  },
+  {
+    "code": "NAT-HU",
+    "name": "Hungarian Intellectual Property Office (Hungary)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-HU.md"
+    }
+  },
+  {
+    "code": "NAT-RO",
+    "name": "State Office for Inventions and Trademarks (Romania)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RO&doc-lang=en#national_chapter",
+    "schedule_url": "https://osim.ro/images/Ordine_Dispozitii/ordin_79_01.10.2025.pdf",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-RO.md"
+    }
+  },
+  {
+    "code": "NAT-BG",
+    "name": "Bulgarian Patent Office (Bulgaria)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BG&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-BG.md"
+    }
+  },
+  {
+    "code": "NAT-HR",
+    "name": "State Intellectual Property Office (Croatia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HR&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.dziv.hr/files/file/obrasci/patent/Costs-Patents_.pdf",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-HR.md"
+    }
+  },
+  {
+    "code": "NAT-SK",
+    "name": "Industrial Property Office of the Slovak Republic (Slovakia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-SK.md"
+    }
+  },
+  {
+    "code": "NAT-SI",
+    "name": "Slovenian Intellectual Property Office (Slovenia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.wipo.int/wipolex/en/text/473385",
+    "schedule_url": "https://www.wipo.int/wipolex/en/text/473385",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-SI.md"
+    }
+  },
+  {
+    "code": "NAT-EE",
+    "name": "Estonian Patent Office (Estonia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EE&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EE&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-EE.md"
+    }
+  },
+  {
+    "code": "NAT-LV",
+    "name": "Patent Office of the Republic of Latvia (Latvia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.wipo.int/wipolex/en/text/510688",
+    "schedule_url": "https://www.wipo.int/wipolex/en/text/510688",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-LV.md"
+    }
+  },
+  {
+    "code": "NAT-LT",
+    "name": "State Patent Bureau of the Republic of Lithuania (Lithuania)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/lt/lt/lt103lt.html",
+    "schedule_url": "https://wipolex-res.wipo.int/edocs/lexdocs/laws/lt/lt/lt103lt.html",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-LT.md"
+    }
+  },
+  {
+    "code": "NAT-LU",
+    "name": "Luxembourg Intellectual Property Office (Luxembourg)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LU&doc-lang=en#national_chapter",
+    "schedule_url": "https://guichet.public.lu/en/entreprises/gestion-juridique-comptabilite/propriete-intellectuelle/propriete-industrielle/brevet.html",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-LU.md"
+    }
+  },
+  {
+    "code": "NAT-IS",
+    "name": "Icelandic Intellectual Property Office (Iceland)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IS&doc-lang=en#national_chapter",
+    "schedule_url": "https://files.reglugerd.is/pdf/1279-2024/current",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-IS.md"
+    }
+  },
+  {
+    "code": "NAT-RS",
+    "name": "Intellectual Property Office of Serbia (Serbia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RS&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.zis.gov.rs/en/rights/fees/",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-RS.md"
+    }
+  },
+  {
+    "code": "NAT-AL",
+    "name": "General Directorate of Industrial Property (Albania)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AL&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AL&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-AL.md"
+    }
+  },
+  {
+    "code": "NAT-MK",
+    "name": "State Office of Industrial Property (North Macedonia)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MK&doc-lang=en#national_chapter",
+    "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MK&doc-lang=en#national_chapter",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-MK.md"
+    }
+  },
+  {
+    "code": "NAT-MC",
+    "name": "Monaco Intellectual Property Office (Monaco)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://mcipo.gouv.mc/sites/default/files/2024-08/Demande_brevet_202301.pdf",
+    "schedule_url": "https://mcipo.gouv.mc/sites/default/files/2024-08/Demande_brevet_202301.pdf",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-MC.md"
+    }
+  },
+  {
+    "code": "NAT-SM",
+    "name": "State Office for Patents and Trademarks (San Marino)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.consigliograndeegenerale.sm/on-line/home/scheda17187052.html",
+    "schedule_url": "https://www.consigliograndeegenerale.sm/on-line/home/scheda17187052.html",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-SM.md"
+    }
+  },
+  {
+    "code": "NAT-TR",
+    "name": "Turkish Patent and Trademark Office (Türkiye)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#national_chapter",
+    "schedule_url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-TR.md"
+    }
   }
 ]

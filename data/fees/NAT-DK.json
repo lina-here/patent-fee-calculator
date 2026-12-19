@@ -1,0 +1,683 @@
+{
+ "office": "NAT-DK",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 19,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DK&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (DK), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/dk.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 19",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "DKK": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Denmark: amounts in DKK; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Basic application fee",
+   "versions": [
+    {
+     "amount": 3600,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Danish Patent and Trademark Office, prices and fees",
+     "page_updated": "2026-12-19",
+     "amount": 3600
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Basic application fee",
+   "versions": [
+    {
+     "amount": 3600,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Danish Patent and Trademark Office, prices and fees",
+     "page_updated": "2026-12-19",
+     "amount": 3600
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 360,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Danish Patent and Trademark Office, prices and fees",
+     "page_updated": "2026-12-19",
+     "amount": 360
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 360,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Danish Patent and Trademark Office, prices and fees",
+     "page_updated": "2026-12-19",
+     "amount": 360
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Publication fee for grant",
+   "versions": [
+    {
+     "amount": 2675,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Danish Patent and Trademark Office, prices and fees",
+     "page_updated": "2026-12-19",
+     "amount": 2675
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fees, first three years together",
+   "versions": [
+    {
+     "amount": 1980,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Danish Patent and Trademark Office, prices and fees",
+     "page_updated": "2026-12-19",
+     "amount": 1980
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 1470,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 4th year 1470",
+     "page_updated": "2026-01-31",
+     "amount": 1470
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 1670,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 5th year 1670",
+     "page_updated": "2026-01-31",
+     "amount": 1670
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 1865,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 6th year 1865",
+     "page_updated": "2026-01-31",
+     "amount": 1865
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 2135,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 7th year 2135",
+     "page_updated": "2026-01-31",
+     "amount": 2135
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 2410,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 8th year 2410",
+     "page_updated": "2026-01-31",
+     "amount": 2410
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 2735,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 9th year 2735",
+     "page_updated": "2026-01-31",
+     "amount": 2735
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 3070,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 10th year 3070",
+     "page_updated": "2026-01-31",
+     "amount": 3070
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 3415,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 11th year 3415",
+     "page_updated": "2026-01-31",
+     "amount": 3415
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 3745,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 12th year 3745",
+     "page_updated": "2026-01-31",
+     "amount": 3745
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 4080,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 13th year 4080",
+     "page_updated": "2026-01-31",
+     "amount": 4080
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 4415,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 14th year 4415",
+     "page_updated": "2026-01-31",
+     "amount": 4415
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 4820,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 15th year 4820",
+     "page_updated": "2026-01-31",
+     "amount": 4820
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 5220,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 16th year 5220",
+     "page_updated": "2026-01-31",
+     "amount": 5220
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 5620,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 17th year 5620",
+     "page_updated": "2026-01-31",
+     "amount": 5620
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 6030,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 18th year 6030",
+     "page_updated": "2026-01-31",
+     "amount": 6030
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 6425,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 19th year 6425",
+     "page_updated": "2026-01-31",
+     "amount": 6425
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 6830,
+     "currency": "DKK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/dk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Denmark: 20th year 6830",
+     "page_updated": "2026-01-31",
+     "amount": 6830
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Denmark. It does not go through the European Patent Office.",
+  "Search and examination are included in the application fee.",
+  "The publication fee is the Office's own amount. The PCT Applicant's Guide still shows an older 2,230 DKK.",
+  "The annual fees for the first three years are shown as one amount.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 19 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

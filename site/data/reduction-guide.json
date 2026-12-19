@@ -635,5 +635,225 @@
         "checked_on": "2026-12-18"
       }
     }
+  ],
+  "NAT-DE": [],
+  "NAT-FR": [
+    {
+      "saving": "50% off most fees",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    },
+    {
+      "saving": "50% off most fees, 25% off the 6th and 7th annual fees",
+      "who": "Companies with fewer than 250 employees, and non-profit bodies in education or research, on request.",
+      "source": {
+        "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-GB": [],
+  "NAT-CH": [],
+  "NAT-IT": [],
+  "NAT-ES": [
+    {
+      "saving": "50% off filing, search and examination",
+      "who": "Entrepreneurs and small and medium-sized companies, on request and with proof.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-AT": [],
+  "NAT-SE": [],
+  "NAT-BE": [
+    {
+      "saving": "50% off most fees",
+      "who": "Applicants with a low income, with proof. Not on the search fee.",
+      "source": {
+        "url": "https://www.ejustice.just.fgov.be/cgi_loi/change_lg.pl?language=fr&la=F&cn=1986121832&table_name=loi",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-NL": [],
+  "NAT-DK": [],
+  "NAT-FI": [],
+  "NAT-NO": [
+    {
+      "saving": "Application fee of 1,100 NOK instead of 6,050 NOK",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_filing",
+        "individuals_filing_nat"
+      ]
+    },
+    {
+      "saving": "Application fee of 1,100 NOK instead of 6,050 NOK",
+      "who": "Companies with up to 20 full-time staff.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#national_chapter",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-PL": [],
+  "NAT-IE": [],
+  "NAT-PT": [],
+  "NAT-CZ": [
+    {
+      "saving": "50% off the filing fee",
+      "who": "The applicant is the inventor.",
+      "source": {
+        "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-GR": [],
+  "NAT-HU": [
+    {
+      "saving": "50% off filing, search, examination and annual fees",
+      "who": "No foreign priority is claimed.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "75% off these fees",
+      "who": "The applicant is the inventor and claims no foreign priority.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-RO": [],
+  "NAT-BG": [
+    {
+      "saving": "50% off most fees",
+      "who": "Inventors, small and medium-sized companies, schools and research bodies.",
+      "source": {
+        "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-HR": [
+    {
+      "saving": "50% off most fees",
+      "who": "The applicant is the inventor.",
+      "source": {
+        "url": "https://www.dziv.hr/files/file/obrasci/patent/Costs-Patents_.pdf",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "50% off the application fee",
+      "who": "Filing online.",
+      "source": {
+        "url": "https://www.dziv.hr/files/file/obrasci/patent/Costs-Patents_.pdf",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-SK": [
+    {
+      "saving": "Lower filing fee",
+      "who": "The applicant is the inventor.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-SI": [],
+  "NAT-EE": [
+    {
+      "saving": "Filing fee of 56 EUR instead of 225 EUR",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_filing",
+        "individuals_filing_nat"
+      ]
+    }
+  ],
+  "NAT-LV": [
+    {
+      "saving": "60% off most fees",
+      "who": "The applicant is the inventor.",
+      "source": {
+        "url": "https://www.wipo.int/wipolex/en/text/510688",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "80% off most fees",
+      "who": "Pupils and students.",
+      "source": {
+        "url": "https://www.wipo.int/wipolex/en/text/510688",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    },
+    {
+      "saving": "10% off",
+      "who": "Filing and paying with the Office's online form.",
+      "source": {
+        "url": "https://www.wipo.int/wipolex/en/text/510688",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ],
+  "NAT-LT": [
+    {
+      "saving": "50% off filing and grant",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    }
+  ],
+  "NAT-LU": [],
+  "NAT-IS": [],
+  "NAT-RS": [
+    {
+      "saving": "50% off most fees",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    }
+  ],
+  "NAT-AL": [],
+  "NAT-MK": [],
+  "NAT-MC": [],
+  "NAT-SM": [],
+  "NAT-TR": [
+    {
+      "saving": "Search and examination at 2,530 TRY each instead of 5,180 TRY",
+      "who": "Every applicant is an individual. Up to ten applications.",
+      "counts": [
+        "individuals_exam",
+        "individuals_search"
+      ]
+    }
   ]
 }

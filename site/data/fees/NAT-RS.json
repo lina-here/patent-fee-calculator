@@ -1,0 +1,797 @@
+{
+ "office": "NAT-RS",
+ "timing": {
+  "entry_months": 30,
+  "grant_after_months": 18,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RS&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (RS), Summary: time limit for entry into the national phase 30 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/rs.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 18",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "RSD": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Serbia: amounts in RSD; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Patent application, up to ten claims",
+   "versions": [
+    {
+     "amount": 10660,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 10660
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Patent application, up to ten claims",
+   "versions": [
+    {
+     "amount": 10660,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 10660
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 1040,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 1040
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 1040,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 1040
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "State of the art search report",
+   "versions": [
+    {
+     "amount": 21390,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 21390
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Substantive examination",
+   "versions": [
+    {
+     "amount": 10660,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 10660
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_publication_fee",
+   "stage": "grant",
+   "name": "Publication of the grant",
+   "versions": [
+    {
+     "amount": 520,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 520
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "printing_fee",
+   "stage": "grant",
+   "name": "Printing of the patent document, each page",
+   "versions": [
+    {
+     "amount": 280,
+     "currency": "RSD",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_total",
+    "over": 0
+   },
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19",
+     "amount": 280
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 14950,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 3rd year 14 950",
+     "page_updated": "2026-12-07",
+     "amount": 14950
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 18150,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 4th year 18 150",
+     "page_updated": "2026-12-07",
+     "amount": 18150
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 21390,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 5th year 21 390",
+     "page_updated": "2026-12-07",
+     "amount": 21390
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 25620,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 6th year 25 620",
+     "page_updated": "2026-12-07",
+     "amount": 25620
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 29860,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 7th year 29 860",
+     "page_updated": "2026-12-07",
+     "amount": 29860
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 34160,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 8th year 34 160",
+     "page_updated": "2026-12-07",
+     "amount": 34160
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 38450,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 9th year 38 450",
+     "page_updated": "2026-12-07",
+     "amount": 38450
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 42740,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 10th year 42 740",
+     "page_updated": "2026-12-07",
+     "amount": 42740
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 51320,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 11th year 51 320",
+     "page_updated": "2026-12-07",
+     "amount": 51320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 59860,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 12th year 59 860",
+     "page_updated": "2026-12-07",
+     "amount": 59860
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 68430,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 13th year 68 430",
+     "page_updated": "2026-12-07",
+     "amount": 68430
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 76940,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 14th year 76 940",
+     "page_updated": "2026-12-07",
+     "amount": 76940
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 85480,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 15th year 85 480",
+     "page_updated": "2026-12-07",
+     "amount": 85480
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 94050,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 16th year 94 050",
+     "page_updated": "2026-12-07",
+     "amount": 94050
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 102600,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 17th year 102 600",
+     "page_updated": "2026-12-07",
+     "amount": 102600
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 111150,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 18th year 111 150",
+     "page_updated": "2026-12-07",
+     "amount": 111150
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 119680,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 19th year 119 680",
+     "page_updated": "2026-12-07",
+     "amount": 119680
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 128220,
+     "currency": "RSD",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/rs.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Serbia: 20th year 128 220",
+     "page_updated": "2026-12-07",
+     "amount": 128220
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [
+  {
+   "id": "individuals_half",
+   "name": "50% reduction for individuals",
+   "applies_to": [
+    "filing_fee",
+    "nat_filing_fee",
+    "claims_fee",
+    "nat_claims_fee",
+    "search_fee",
+    "exam_fee",
+    "renewal_3",
+    "renewal_4",
+    "renewal_5",
+    "renewal_6",
+    "renewal_7",
+    "renewal_8",
+    "renewal_9",
+    "renewal_10",
+    "renewal_11",
+    "renewal_12",
+    "renewal_13",
+    "renewal_14",
+    "renewal_15",
+    "renewal_16",
+    "renewal_17",
+    "renewal_18",
+    "renewal_19",
+    "renewal_20"
+   ],
+   "pct": 50,
+   "eligibility": {
+    "fact": "applicant.kind",
+    "eq": "natural_person"
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind"
+   ],
+   "explain": "Every applicant is a natural person.",
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Intellectual Property Office of Serbia, fees",
+     "page_updated": "2026-12-19"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Serbia. It does not go through the European Patent Office.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 18 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

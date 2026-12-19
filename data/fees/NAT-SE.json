@@ -1,0 +1,1044 @@
+{
+ "office": "NAT-SE",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 28,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (SE), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/se.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 28",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "SEK": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020) Bilaga: fees stated in whole kronor; no rounding rule needed (no reduction applied); minor unit 0.01",
+     "page_updated": "2025-10-28"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "Search fee",
+   "versions": [
+    {
+     "amount": 2500,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 2500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_search_fee",
+   "stage": "search",
+   "name": "Search fee",
+   "versions": [
+    {
+     "amount": 2500,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 2500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 150,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 150
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 150,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 150
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Grant fee",
+   "versions": [
+    {
+     "amount": 3000,
+     "currency": "SEK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SE), Annex SE.I",
+     "page_updated": "2026-12-19",
+     "amount": 3000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 1600,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 3 1 600 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 1600
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 3 1 600 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 1600
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 3rd year SEK 1 600; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1600
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 1800,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 4 1 800 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 1800
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 4 1 800 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 1800
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 4th year SEK 1 800; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1800
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 2000,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 5 2 000 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 2000
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 5 2 000 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 2000
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 5th year SEK 2 000; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 2000
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 2200,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 6 2 200 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 2200
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 6 2 200 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 2200
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 6th year SEK 2 200; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 2200
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 2400,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 7 2 400 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 2400
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 7 2 400 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 2400
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 7th year SEK 2 400; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 2400
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 2900,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 8 2 900 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 2900
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 8 2 900 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 2900
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 8th year SEK 2 900; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 2900
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 3200,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 9 3 200 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 3200
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 9 3 200 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 3200
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 9th year SEK 3 200; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 3200
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 3500,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 10 3 500 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 3500
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 10 3 500 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 3500
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 10th year SEK 3 500; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 3500
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 4000,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 11 4 000 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 4000
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 11 4 000 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 4000
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 11th year SEK 4 000; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 4000
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 4400,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 12 4 400 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 4400
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 12 4 400 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 4400
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 12th year SEK 4 400; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 4400
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 4900,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 13 4 900 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 4900
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 13 4 900 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 4900
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 13th year SEK 4 900; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 4900
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 5400,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 14 5 400 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 5400
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 14 5 400 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 5400
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 14th year SEK 5 400; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 5400
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 5800,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 15 5 800 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 5800
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 15 5 800 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 5800
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 15th year SEK 5 800; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 5800
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 6300,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 16 6 300 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 6300
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 16 6 300 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 6300
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 16th year SEK 6 300; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 6300
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 6700,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 17 6 700 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 6700
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 17 6 700 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 6700
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 17th year SEK 6 700; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 6700
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 7200,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 18 7 200 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 7200
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 18 7 200 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 7200
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 18th year SEK 7 200; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 7200
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 7600,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 19 7 600 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 7600
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 19 7 600 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 7600
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 19th year SEK 7 600; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 7600
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 8000,
+     "currency": "SEK",
+     "valid_from": "2025-03-15"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentforordning-20241020_sfs-2024-1020/",
+     "part": "Patentförordning (2024:1020)  consolidated text (Ändrad t.o.m. SFS 2025:958)  Bilaga Avdelning B Årsavgifter för patentansökningar och patent: år 20 8 000 kronor",
+     "page_updated": "2025-10-28",
+     "amount": 8000
+    },
+    {
+     "url": "https://svenskforfattningssamling.se/sites/default/files/sfs/2025-01/SFS2025-30.pdf",
+     "part": "SFS 2025:30 (in force 15 March 2025; older rules for annual fees paid before then)  Bilaga Avdelning B: år 20 8 000 kronor; late payment +20 %",
+     "page_updated": "2025-01-28",
+     "amount": 8000
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/se.html",
+     "part": "National Law relating to the EPC (2026 edition  situation in January 2026)  VI.A Payment of renewal fees  Sweden: 20th year SEK 8 000; due before expiry of the month in which the fee year starts; grace 6 months  surcharge 20 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 8000
+    },
+    {
+     "url": "https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/patentlag-2024945_sfs-2024-945/",
+     "part": "Patentlag (2024:945) 12 kap. 3 § fee year counted from the filing date; 5 § fee due by the last day of the calendar month in which the fee year starts; 11 § patent: fee for each fee year starting after the fee year in which the EPO published the grant, the first fee not due earlier than three months after that publication; 1 § no annual fee for a patent with unitary effect",
+     "page_updated": "2024-10-24"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Sweden. It does not go through the European Patent Office.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 28 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

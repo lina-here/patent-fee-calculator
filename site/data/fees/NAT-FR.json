@@ -1,0 +1,922 @@
+{
+ "office": "NAT-FR",
+ "timing": {
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+    "part": "INPI, Tarifs applicables au 2 juillet 2026: no time to grant stated; 24 months is the calculator's own assumption",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI tariff 2 July 2026: annual fees in whole EUR; the only rounding rule stated (note 1, rounded down to the euro) concerns late-payment surcharges, not modelled; minor unit 0.01",
+     "page_updated": "2026-07-02"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee, first annual fee included",
+   "versions": [
+    {
+     "amount": 26,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026",
+     "page_updated": "2026-12-19",
+     "amount": 26
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 42,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026",
+     "page_updated": "2026-12-19",
+     "amount": 42
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "Search report",
+   "versions": [
+    {
+     "amount": 520,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026",
+     "page_updated": "2026-12-19",
+     "amount": 520
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Grant and printing fee",
+   "versions": [
+    {
+     "amount": 90,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026",
+     "page_updated": "2026-12-19",
+     "amount": 90
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_2",
+   "stage": "renewal",
+   "name": "Annual fee, 2nd year",
+   "versions": [
+    {
+     "amount": 38,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 2,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Deuxième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 38
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Deuxième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 38
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 2nd year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 38
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 38,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Troisième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 38
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Troisième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 38
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 3rd year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 38
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 38,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Quatrième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 38
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Quatrième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 38
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 4th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 38
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 38,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Cinquième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 38
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Cinquième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 38
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 5th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 38
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 76,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Sixième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 76
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Sixième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 76
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 6th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 76
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 96,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Septième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 96
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Septième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 96
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 7th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 96
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 136,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Huitième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 136
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Huitième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 136
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 8th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 136
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 180,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Neuvième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 180
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Neuvième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 180
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 9th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 180
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 220,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Dixième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 220
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Dixième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 220
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 10th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 220
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 260,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Onzième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 260
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Onzième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 260
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 11th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 260
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 300,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Douzième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 300
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Douzième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 300
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 12th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 300
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 350,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Treizième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 350
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Treizième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 350
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 13th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 350
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 400,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Quatorzième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 400
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Quatorzième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 400
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 14th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 400
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 460,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Quinzième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 460
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Quinzième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 460
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 15th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 460
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 520,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Seizième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 520
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Seizième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 520
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 16th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 520
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 580,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Dix-septième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 580
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Dix-septième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 580
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 17th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 580
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 650,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Dix-huitième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 650
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Dix-huitième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 650
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 18th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 650
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 730,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Dix-neuvième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 730
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Dix-neuvième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 730
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 19th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 730
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 800,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026 (intitulés), p. 1, Redevance annuelle de maintien en vigueur d'un brevet ou d'un certificat d'utilité, Vingtième annuité, tarif (full rate)",
+     "page_updated": "2026-07-02",
+     "amount": 800
+    },
+    {
+     "url": "https://www.inpi.fr/valoriser-vos-actifs/faire-vivre-votre-brevet/maintenir-son-brevet",
+     "part": "INPI, Maintenir son brevet: Coût des annuités, Vingtième annuité, tarif; annuities payable at the latest on the last day of the anniversary month of filing, then six months with a 50% surcharge",
+     "page_updated": "2025-05-21",
+     "amount": 800
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/fr.html",
+     "part": "National Law relating to the EPC (2026), VI.A France, item 1 Amount of fees, 20th year (Fees Ord. of 24.4.08 as amended); item 2(a) due date last day of the month in which the date of filing occurred; legal basis Art. L. 612-19, R. 613-46, R. 613-47, R. 614-16 (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 800
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [
+  {
+   "id": "individuals_half",
+   "name": "50% reduction for individuals",
+   "applies_to": [
+    "filing_fee",
+    "claims_fee",
+    "search_fee",
+    "grant_fee",
+    "renewal_2",
+    "renewal_3",
+    "renewal_4",
+    "renewal_5"
+   ],
+   "pct": 50,
+   "eligibility": {
+    "fact": "applicant.kind",
+    "eq": "natural_person"
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind"
+   ],
+   "explain": "Every applicant is a natural person.",
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026",
+     "page_updated": "2026-12-19"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "assumptions": [
+  "This is a national patent, filed at the national office in France. It does not go through the European Patent Office.",
+  "Direct filing only: an international (PCT) application can reach France only through the European Patent Office.",
+  "The search fee is 156 EUR instead of 520 EUR when a foreign priority comes with a recognised search report. Not applied.",
+  "The same 50% reduction (25% on the 6th and 7th annual fees) for companies with fewer than 250 employees and non-profit bodies in education or research is not applied: it also depends on who owns the company and must be requested.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

@@ -5,12 +5,12 @@ import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
 import { convert, ratesText } from "./engine/currency";
 import { loadDataset } from "./engine/load";
-import { bandOf, COST_PARTS, type CostPart, countryCost, type CountryCost, sumParts } from "./engine/mapCosts";
+import { bandOf, COST_PARTS, type CostPart, countryCost, type CountryCost } from "./engine/mapCosts";
 import { standardFees } from "./engine/protection";
 import type { Dataset } from "./engine/types";
 import { covered, unitaryOffice } from "./ui/choices";
 import { barList, type BarPart, PART_TEXT } from "./ui/countryBars";
-import { chosenCountries, withCountry } from "./ui/mapChoice";
+import { cannotJoin, chosenCountries, withCountry } from "./ui/mapChoice";
 import { modeRow } from "./ui/modes";
 import { element, formatAmount } from "./ui/results";
 import { type Comparison, decodeComparison, defaultScenario, encodeComparison, type FactDefinitions, RATE_BASE_CURRENCY, todayIso } from "./ui/state";
@@ -28,9 +28,10 @@ type Layer = CostPart | "all";
 const LAYERS: Layer[] = ["all", ...COST_PARTS];
 const LAYER_TITLE: Record<Layer, string> = {
   all: "The cost of a patent", filing: "Filing fees", examination: "Search and examination fees",
-  grant: "Grant, publication and validation fees", renewal: "Renewal fees",
+  grant: "Grant and publication fees", renewal: "Renewal fees",
 };
 const UNITARY_TEXT = "The Unitary Patent is one patent filed at the European Patent Office, granted with unitary effect and renewed for the full term. It covers all the participating EU countries together.";
+const CANNOT_JOIN = "Direct filing only: it cannot be added to your PCT calculation";
 const NO_FEE = "No separate fee counted";
 const WIDTH = 960; // format: drawing units, scaled to the page by the viewBox
 const DOT_RADIUS = 5; // format
@@ -132,9 +133,8 @@ async function startMap(root: HTMLElement): Promise<void> {
       ...(layer === "all" ? [] : [line(`${LAYER_TITLE[layer]}: ${officialOf(cost) > 0 ? amount(officialOf(cost)) : NO_FEE.toLowerCase()}`)]),
       line(`${layer === "all" ? "Official fees" : "All official fees"}: ${amount(cost.official)}`),
       ...(layer === "all" ? COST_PARTS.filter((part) => cost.parts[part] > 0).map((part) => element("span", { className: "tip-part", textContent: `${PART_TEXT[part]}: ${amount(cost.parts[part])}` })) : []),
-      ...(cost.shared ? [line(`of which European Patent Office: ${amount(sumParts(cost.shared))}`)] : []),
       ...(agentsShown() ? [line(`Agent fees: ${agentText(cost)}`), ...(cost.agent !== null ? [line(`Together: about ${amount(shownOf(cost))}`)] : [])] : []),
-      ...(pinned ? [element("a", { href: calculateHref(code), textContent: calculateText(code) })] : []),
+      ...(!pinned ? [] : cannotJoin(active(), code, loaded) ? [line(CANNOT_JOIN)] : [element("a", { href: calculateHref(code), textContent: calculateText(code) })]),
     ];
   };
   const listen = (mark: SVGElement, name: string, code?: string) => {
@@ -225,7 +225,7 @@ async function startMap(root: HTMLElement): Promise<void> {
     }));
     bars.replaceChildren(
       element("summary", { textContent: "Compare all countries in a bar chart" }),
-      element("p", { className: "hint", textContent: "Each European country includes the European Patent Office's fees." + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }),
+      element("p", { className: "hint", textContent: "European countries show a national patent, filed at the country's own office." + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }),
       ...barList(rows, parts, amount),
     );
   }
@@ -238,7 +238,8 @@ async function startMap(root: HTMLElement): Promise<void> {
       element("caption", { className: "visually-hidden", textContent: "Fees by country" }),
       element("thead", {}, [element("tr", {}, header.map((textContent) => element("th", { scope: "col", textContent })))]),
       element("tbody", {}, list.map((cost) => {
-        const link = element("a", { href: calculateHref(cost.office), textContent: nameOf(cost.office), title: calculateText(cost.office) });
+        const link = cannotJoin(active(), cost.office, loaded) ? element("span", { textContent: nameOf(cost.office), title: CANNOT_JOIN })
+          : element("a", { href: calculateHref(cost.office), textContent: nameOf(cost.office), title: calculateText(cost.office) });
         const row = element("tr", {}, [
           element("th", { scope: "row" }, [link]),
           ...[...COST_PARTS.map((part) => amount(cost.parts[part])), amount(cost.official), ...(agentsShown() ? [agentText(cost), cost.agent === null ? "Official fees only" : amount(shownOf(cost))] : [])].map((textContent) => element("td", { textContent })),
@@ -289,10 +290,10 @@ async function startMap(root: HTMLElement): Promise<void> {
     draw();
   });
   const notes = [
-    `One patent filed directly at each office (for Europe, at the European Patent Office), with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
+    `One patent filed directly at each country's own office, with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
     ...(codes.includes("OA") ? ["One OAPI patent covers all its member countries in Africa, so the total is for all of them together."] : []),
     ...(codes.includes("AP") ? ["In the countries of ARIPO, the African regional office, the cost is an ARIPO patent kept in that one country. Kenya and Uganda show their own national patent."] : []),
-    "European countries are reached with one European patent, then validated and renewed in each country. Each is coloured with the European Patent Office's fees included; the calculator counts those fees once when you choose several. The Unitary Patent is in the bar chart and the table, as it covers several countries at once.",
+    "Each European country shows a national patent: filed, examined and renewed at that country's own office. A European patent from the European Patent Office is a separate route: choose that office in the calculator to price it. The Unitary Patent is in the bar chart and the table, as it covers several countries at once.",
     "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
     "Some offices charge one fee for several stages, or nothing at a stage. Those countries are pale yellow when you show that stage alone.",

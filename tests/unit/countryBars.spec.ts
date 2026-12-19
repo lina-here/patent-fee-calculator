@@ -23,20 +23,18 @@ test("a first country: direct filing there for the full term; further ones are a
   const data = await load();
   const first = withCountry(blank(data), "US", data);
   expect(first).toMatchObject({ route: "direct", ro: "US", offices: ["US"], years_budgeted: data.settings.patent_term_years });
-  const second = withCountry({ ...first, years_budgeted: 7 }, "DE", data);
-  expect(second).toMatchObject({ ro: "US", offices: ["US", "EP"], ep_states: ["DE"], up_requested: false, years_budgeted: 7 });
-  expect(withCountry(second, "DE", data)).toEqual(second);
-  expect([...chosenCountries(second, data)].sort()).toEqual(["DE", "EP", "US"]);
+  const second = withCountry({ ...first, years_budgeted: 7 }, "AU", data);
+  expect(second).toMatchObject({ ro: "US", offices: ["US", "AU"], ep_states: [], years_budgeted: 7 });
+  expect(withCountry(second, "AU", data)).toEqual(second);
+  expect([...chosenCountries(second, data)].sort()).toEqual(["AU", "US"]);
 });
 
-test("with unitary effect asked: a state it covers is already chosen, another office leaves it on", async () => {
+test("a European patent with unitary effect: the Unitary Patent is chosen, another office leaves it on", async () => {
   const data = await load();
-  const unitary = { ...withCountry(blank(data), "GB", data), up_requested: true };
-  expect(chosenCountries(unitary, data).has("DE")).toBe(true);
-  expect(withCountry(unitary, "DE", data)).toMatchObject({ ep_states: ["GB"], up_requested: true });
+  const unitary = withCountry(blank(data), "UP", data);
+  expect([...chosenCountries(unitary, data)].sort()).toEqual(["EP", "UP"]);
   expect(withCountry(unitary, "US", data).up_requested).toBe(true);
 });
-
 for (const route of ["direct", "pct"] as const) {
   test(`bars (${route}): parts add up to each row, rows to the total`, async () => {
     const data = await load();

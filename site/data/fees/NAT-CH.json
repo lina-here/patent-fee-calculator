@@ -1,0 +1,1447 @@
+{
+ "office": "NAT-CH",
+ "timing": {
+  "entry_months": 30,
+  "grant_after_months": 12,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CH&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (CH), Summary: time limit for entry into the national phase 30 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/ch.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 12",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "CHF": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE annex: fees stated in whole francs (Fr. ...–); no rounding rule stated; amounts kept to the CHF minor unit, 0.01 (no reductions apply)",
+     "page_updated": "2026-05-20"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 200,
+     "currency": "CHF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 200,
+     "currency": "CHF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over ten (until the end of 2026)",
+   "versions": [
+    {
+     "amount": 50,
+     "currency": "CHF",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-12-31"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over ten (until the end of 2026)",
+   "versions": [
+    {
+     "amount": 50,
+     "currency": "CHF",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-12-31"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee_2027",
+   "stage": "filing",
+   "name": "For each claim over fifteen (from 2027)",
+   "versions": [
+    {
+     "amount": 50,
+     "currency": "CHF",
+     "valid_from": "2027-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 15
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee_2027",
+   "stage": "entry",
+   "name": "For each claim over fifteen (from 2027)",
+   "versions": [
+    {
+     "amount": 50,
+     "currency": "CHF",
+     "valid_from": "2027-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 15
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "Search fee (compulsory from 2027)",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "CHF",
+     "valid_from": "2027-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_search_fee",
+   "stage": "search",
+   "name": "Search fee (compulsory from 2027)",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "CHF",
+     "valid_from": "2027-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Examination fee",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "CHF",
+     "valid_from": "2026-01-01",
+     "valid_to": "2026-12-31"
+    },
+    {
+     "amount": 400,
+     "currency": "CHF",
+     "valid_from": "2027-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 500,
+     "valid_from": "2026-01-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, overview of the new patent fees 2027 (old and new amounts)",
+     "page_updated": "2026-12-19",
+     "amount": 400,
+     "valid_from": "2027-01-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 0,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 90,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: table starts with the 4th year; no 3rd-year fee",
+     "page_updated": "2026-01-31"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, year 3: no fee ('-') for due dates up to 28.2.2027",
+     "page_updated": "2026-05-19"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 3 CHF 90",
+     "page_updated": "2026-05-19",
+     "amount": 90,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 3. Jahr nach der Anmeldung (code 2330, Art. 14(1), Art. 140 PatV): CHF 90; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law; Art. 11b(2): a 3rd-year fee is owed only when it falls due on or after 1 March 2027",
+     "page_updated": "2026-05-20",
+     "amount": 90,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/Entwurf_PatV_DE.pdf",
+     "part": "Patent Ordinance (PatV, SR 232.141), total revision approved 20 May 2026, in force 1 January 2027 (provisional text), Art. 140: annual fees for the patent paid to the IGE in advance, first for the patent year following the mention of grant in the European Patent Bulletin, at the earliest from the beginning of the third year after filing; Art. 14(3): due on the last day of the month in which the filing date falls",
+     "page_updated": "2026-05-20"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 100,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 110,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 4th year CHF 100; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 100,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 4th year CHF 100",
+     "page_updated": "2019-05-31",
+     "amount": 100,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 4 CHF 100",
+     "page_updated": "2026-05-19",
+     "amount": 100,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 4 CHF 110",
+     "page_updated": "2026-05-19",
+     "amount": 110,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 4. Jahr nach der Anmeldung (code 2340, Art. 14(1), Art. 140 PatV): CHF 110; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 110,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 120,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 130,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 5th year CHF 120; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 120,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 5th year CHF 120",
+     "page_updated": "2019-05-31",
+     "amount": 120,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 5 CHF 120",
+     "page_updated": "2026-05-19",
+     "amount": 120,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 5 CHF 130",
+     "page_updated": "2026-05-19",
+     "amount": 130,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 5. Jahr nach der Anmeldung (code 2350, Art. 14(1), Art. 140 PatV): CHF 130; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 130,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 140,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 150,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 6th year CHF 140; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 140,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 6th year CHF 140",
+     "page_updated": "2019-05-31",
+     "amount": 140,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 6 CHF 140",
+     "page_updated": "2026-05-19",
+     "amount": 140,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 6 CHF 150",
+     "page_updated": "2026-05-19",
+     "amount": 150,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 6. Jahr nach der Anmeldung (code 2360, Art. 14(1), Art. 140 PatV): CHF 150; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 150,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 160,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 170,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 7th year CHF 160; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 160,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 7th year CHF 160",
+     "page_updated": "2019-05-31",
+     "amount": 160,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 7 CHF 160",
+     "page_updated": "2026-05-19",
+     "amount": 160,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 7 CHF 170",
+     "page_updated": "2026-05-19",
+     "amount": 170,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 7. Jahr nach der Anmeldung (code 2370, Art. 14(1), Art. 140 PatV): CHF 170; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 170,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 180,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 190,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 8th year CHF 180; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 180,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 8th year CHF 180",
+     "page_updated": "2019-05-31",
+     "amount": 180,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 8 CHF 180",
+     "page_updated": "2026-05-19",
+     "amount": 180,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 8 CHF 190",
+     "page_updated": "2026-05-19",
+     "amount": 190,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 8. Jahr nach der Anmeldung (code 2380, Art. 14(1), Art. 140 PatV): CHF 190; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 190,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 220,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 230,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 9th year CHF 220; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 220,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 9th year CHF 220",
+     "page_updated": "2019-05-31",
+     "amount": 220,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 9 CHF 220",
+     "page_updated": "2026-05-19",
+     "amount": 220,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 9 CHF 230",
+     "page_updated": "2026-05-19",
+     "amount": 230,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 9. Jahr nach der Anmeldung (code 2390, Art. 14(1), Art. 140 PatV): CHF 230; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 230,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 260,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 270,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 10th year CHF 260; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 260,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 10th year CHF 260",
+     "page_updated": "2019-05-31",
+     "amount": 260,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 10 CHF 260",
+     "page_updated": "2026-05-19",
+     "amount": 260,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 10 CHF 270",
+     "page_updated": "2026-05-19",
+     "amount": 270,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 10. Jahr nach der Anmeldung (code 2400, Art. 14(1), Art. 140 PatV): CHF 270; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 270,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 300,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 310,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 11th year CHF 300; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 300,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 11th year CHF 300",
+     "page_updated": "2019-05-31",
+     "amount": 300,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 11 CHF 300",
+     "page_updated": "2026-05-19",
+     "amount": 300,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 11 CHF 310",
+     "page_updated": "2026-05-19",
+     "amount": 310,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 11. Jahr nach der Anmeldung (code 2410, Art. 14(1), Art. 140 PatV): CHF 310; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 310,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 340,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 370,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 12th year CHF 340; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 340,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 12th year CHF 340",
+     "page_updated": "2019-05-31",
+     "amount": 340,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 12 CHF 340",
+     "page_updated": "2026-05-19",
+     "amount": 340,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 12 CHF 370",
+     "page_updated": "2026-05-19",
+     "amount": 370,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 12. Jahr nach der Anmeldung (code 2420, Art. 14(1), Art. 140 PatV): CHF 370; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 370,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 400,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 430,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 13th year CHF 400; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 400,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 13th year CHF 400",
+     "page_updated": "2019-05-31",
+     "amount": 400,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 13 CHF 400",
+     "page_updated": "2026-05-19",
+     "amount": 400,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 13 CHF 430",
+     "page_updated": "2026-05-19",
+     "amount": 430,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 13. Jahr nach der Anmeldung (code 2430, Art. 14(1), Art. 140 PatV): CHF 430; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 430,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 460,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 490,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 14th year CHF 460; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 460,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 14th year CHF 460",
+     "page_updated": "2019-05-31",
+     "amount": 460,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 14 CHF 460",
+     "page_updated": "2026-05-19",
+     "amount": 460,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 14 CHF 490",
+     "page_updated": "2026-05-19",
+     "amount": 490,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 14. Jahr nach der Anmeldung (code 2440, Art. 14(1), Art. 140 PatV): CHF 490; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 490,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 520,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 570,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 15th year CHF 520; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 520,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 15th year CHF 520",
+     "page_updated": "2019-05-31",
+     "amount": 520,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 15 CHF 520",
+     "page_updated": "2026-05-19",
+     "amount": 520,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 15 CHF 570",
+     "page_updated": "2026-05-19",
+     "amount": 570,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 15. Jahr nach der Anmeldung (code 2450, Art. 14(1), Art. 140 PatV): CHF 570; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 570,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 600,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 650,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 16th year CHF 600; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 600,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 16th year CHF 600",
+     "page_updated": "2019-05-31",
+     "amount": 600,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 16 CHF 600",
+     "page_updated": "2026-05-19",
+     "amount": 600,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 16 CHF 650",
+     "page_updated": "2026-05-19",
+     "amount": 650,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 16. Jahr nach der Anmeldung (code 2460, Art. 14(1), Art. 140 PatV): CHF 650; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 650,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 680,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 730,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 17th year CHF 680; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 680,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 17th year CHF 680",
+     "page_updated": "2019-05-31",
+     "amount": 680,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 17 CHF 680",
+     "page_updated": "2026-05-19",
+     "amount": 680,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 17 CHF 730",
+     "page_updated": "2026-05-19",
+     "amount": 730,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 17. Jahr nach der Anmeldung (code 2470, Art. 14(1), Art. 140 PatV): CHF 730; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 730,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 760,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 820,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 18th year CHF 760; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 760,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 18th year CHF 760",
+     "page_updated": "2019-05-31",
+     "amount": 760,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 18 CHF 760",
+     "page_updated": "2026-05-19",
+     "amount": 760,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 18 CHF 820",
+     "page_updated": "2026-05-19",
+     "amount": 820,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 18. Jahr nach der Anmeldung (code 2480, Art. 14(1), Art. 140 PatV): CHF 820; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 820,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 860,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 910,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 19th year CHF 860; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 860,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 19th year CHF 860",
+     "page_updated": "2019-05-31",
+     "amount": 860,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 19 CHF 860",
+     "page_updated": "2026-05-19",
+     "amount": 860,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 19 CHF 910",
+     "page_updated": "2026-05-19",
+     "amount": 910,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 19. Jahr nach der Anmeldung (code 2490, Art. 14(1), Art. 140 PatV): CHF 910; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 910,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 960,
+     "currency": "CHF",
+     "valid_from": "2019-07-01",
+     "valid_to": "2027-02-28"
+    },
+    {
+     "amount": 1000,
+     "currency": "CHF",
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/ch.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Switzerland/Liechtenstein: 20th year CHF 960; legal basis Art. 41 PA, Art. 18, 118a PO; due on the last day of the month in which the filing date occurred; footnote: for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 960,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.epo.org/en/legal/official-journal/2019/05/a53.html",
+     "part": "OJ EPO 2019, A53, Switzerland/Liechtenstein: renewal fees for Swiss and patents, rates applying from 1 July 2019 (Federal Council approval of 17 April 2019): 20th year CHF 960",
+     "page_updated": "2019-05-31",
+     "amount": 960,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit bis 28.2.2027: year 20 CHF 960",
+     "page_updated": "2026-05-19",
+     "amount": 960,
+     "valid_from": "2019-07-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/schuetzen/patente/d/UEbersicht_neue_Gebuehren_CH-Patent_2027_de.pdf",
+     "part": "IGE, Überblick über die neuen Gebühren für das Schweizer Patent (20 May 2026), Jahresgebühren, column Gebühr in CHF bei Fälligkeit ab 1.3.2027: year 20 CHF 1000",
+     "page_updated": "2026-05-19",
+     "amount": 1000,
+     "valid_from": "2027-03-01"
+    },
+    {
+     "url": "https://www.ige.ch/fileadmin/user_upload/recht/national/d/Patentrecht/AEnderung_vom_29.10.2025_der_GebV-IGE_DE.pdf",
+     "part": "GebV-IGE (SR 232.148), amendment of 29 October 2025 (provisional text; in force 1 January 2027), Annex No. 3, Jahresgebühr für das 20. Jahr nach der Anmeldung (code 2500, Art. 14(1), Art. 140 PatV): CHF 1000; Art. 11b(1): annual fees falling due before 1 March 2027 follow the previous law",
+     "page_updated": "2026-05-20",
+     "amount": 1000,
+     "valid_from": "2027-03-01"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Switzerland. It does not go through the European Patent Office.",
+  "Switzerland and Liechtenstein are one territory: one patent covers both.",
+  "The fees change on 1 January 2027: a search becomes compulsory (500 CHF), the examination fee falls to 400 CHF and claims are charged from the 16th. Each fee here follows the date it falls due. The optional full examination (300 CHF) is not in the total.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 12 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

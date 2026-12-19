@@ -18,14 +18,13 @@ const load = async (): Promise<Dataset> => {
     return { ok: true, status: 200, json: async () => (path === "index.json" ? files : read(path)) };
   }));
 };
-const viaEpo = (data: Dataset, code: string) => data.offices.find((office) => office.code === code)!.kind === "validation_state";
 const standard = (data: Dataset, code: string): Scenario =>
-  normalise({ ...defaultScenario(data, read("facts.json"), TODAY), route: "direct", ...(viaEpo(data, code) ? { ro: "EP", offices: ["EP"], ep_states: [code] } : { ro: code, offices: [code] }) }, data);
+  normalise({ ...defaultScenario(data, read("facts.json"), TODAY), route: "direct", ro: code, offices: [code] }, data);
 
 test("every approved office is on the map and its parts add up to the calculator's estimate", async () => {
   const data = await load();
   const map = read("map.json") as { areas: Record<string, string[]> };
-  for (const office of data.offices.filter((o) => (o.kind === "national" || o.kind === "validation_state") && o.gate.approved_on)) {
+  for (const office of data.offices.filter((o) => o.kind === "national" && o.gate.approved_on)) {
     expect(Object.keys(map.areas)).toContain(office.code);
     const scenario = standard(data, office.code);
     const cost = countryCost(office.code, scenario, data, TODAY)!;
@@ -44,14 +43,18 @@ test("each area belongs to one country and has a shape or a dot", () => {
   for (const [code, list] of Object.entries(map.areas)) expect(code in map.dots || list.every((id) => drawn.has(id)), code).toBe(true);
 });
 
-test("two European countries: the EPO's fees once, each country's own added, as the calculator", async () => {
+test("a European country is its national patent: no European Patent Office fee, also beside a European patent", async () => {
   const data = await load();
-  const [de, fr] = ["DE", "FR"].map((code) => countryCost(code, standard(data, code), data, TODAY)!);
-  const both = calculate({ ...standard(data, "DE"), ep_states: ["DE", "FR"] }, data, TODAY).totals.display!;
-  expect(sumParts(de.shared!)).toBeGreaterThan(0);
-  expect(de.shared).toEqual(fr.shared);
-  expect(Math.abs(de.official + fr.official - sumParts(fr.shared!) - Number(both.within) - Number(both.projected))).toBeLessThan(0.05);
-  expect(countryCost("US", standard(data, "US"), data, TODAY)!.shared).toBeNull();
+  data.offices.find((office) => office.code === "NAT-DE")!.gate.approved_on = TODAY;
+  const blank = { ...defaultScenario(data, read("facts.json"), TODAY), offices: [], ep_states: [], display_currency: "EUR" };
+  const scenario = withCountry(blank, "NAT-DE", data);
+  expect(scenario).toMatchObject({ route: "direct", ro: "NAT-DE", offices: ["NAT-DE"], ep_states: [] });
+  expect(new Set(calculate(scenario, data, TODAY).lines.map((line) => line.office))).toEqual(new Set(["NAT-DE"]));
+  const cost = countryCost("NAT-DE", scenario, data, TODAY)!;
+  expect([cost.parts.filing, cost.parts.examination, cost.parts.grant]).toEqual([40, 350, 0]); // EUR, German schedule of fees
+  const european = { ...scenario, offices: ["EP"], ep_states: ["DE"] };
+  expect(chosenCountries(european, data).has("NAT-DE")).toBe(false);
+  expect(withCountry(european, "NAT-DE", data)).toMatchObject({ offices: ["EP", "NAT-DE"], ep_states: ["DE"] });
 });
 
 test("the agent fee is the middle of a closed range; an open or missing one is left out", async () => {

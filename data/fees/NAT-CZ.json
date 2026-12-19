@@ -1,0 +1,728 @@
+{
+ "office": "NAT-CZ",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CZ&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (CZ), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "CZK": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Czechia: amounts in CZK; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 1200,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Industrial Property Office, fees for inventions",
+     "page_updated": "2026-12-19",
+     "amount": 1200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 1200,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Industrial Property Office, fees for inventions",
+     "page_updated": "2026-12-19",
+     "amount": 1200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Full examination",
+   "versions": [
+    {
+     "amount": 3000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Industrial Property Office, fees for inventions",
+     "page_updated": "2026-12-19",
+     "amount": 3000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_claims",
+   "stage": "examination",
+   "name": "Examination, for each claim over ten",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Industrial Property Office, fees for inventions",
+     "page_updated": "2026-12-19",
+     "amount": 500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Issue of the patent, up to ten pages",
+   "versions": [
+    {
+     "amount": 1600,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Industrial Property Office, fees for inventions",
+     "page_updated": "2026-12-19",
+     "amount": 1600
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_pages",
+   "stage": "grant",
+   "name": "Issue of the patent, for each page over ten",
+   "versions": [
+    {
+     "amount": 100,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_total",
+    "over": 10
+   },
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Industrial Property Office, fees for inventions",
+     "page_updated": "2026-12-19",
+     "amount": 100
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_1",
+   "stage": "renewal",
+   "name": "Annual fee, 1st year",
+   "versions": [
+    {
+     "amount": 1000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 1,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 2nd year 1 000",
+     "page_updated": "2026-01-31",
+     "amount": 1000
+    }
+   ],
+   "checked_on": "2026-12-18"
+  },
+  {
+   "id": "renewal_2",
+   "stage": "renewal",
+   "name": "Annual fee, 2nd year",
+   "versions": [
+    {
+     "amount": 1000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 2,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 2nd year 1 000",
+     "page_updated": "2026-01-31",
+     "amount": 1000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 1000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 3rd year 1 000",
+     "page_updated": "2026-01-31",
+     "amount": 1000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 1000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 4th year 1 000",
+     "page_updated": "2026-01-31",
+     "amount": 1000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 2000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 5th year 2 000",
+     "page_updated": "2026-01-31",
+     "amount": 2000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 2000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 6th year 2 000",
+     "page_updated": "2026-01-31",
+     "amount": 2000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 2000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 7th year 2 000",
+     "page_updated": "2026-01-31",
+     "amount": 2000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 2000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 8th year 2 000",
+     "page_updated": "2026-01-31",
+     "amount": 2000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 3000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 9th year 3 000",
+     "page_updated": "2026-01-31",
+     "amount": 3000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 4000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 10th year 4 000",
+     "page_updated": "2026-01-31",
+     "amount": 4000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 6000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 11th year 6 000",
+     "page_updated": "2026-01-31",
+     "amount": 6000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 8000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 12th year 8 000",
+     "page_updated": "2026-01-31",
+     "amount": 8000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 10000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 13th year 10 000",
+     "page_updated": "2026-01-31",
+     "amount": 10000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 12000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 14th year 12 000",
+     "page_updated": "2026-01-31",
+     "amount": 12000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 14000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 15th year 14 000",
+     "page_updated": "2026-01-31",
+     "amount": 14000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 16000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 16th year 16 000",
+     "page_updated": "2026-01-31",
+     "amount": 16000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 18000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 17th year 18 000",
+     "page_updated": "2026-01-31",
+     "amount": 18000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 20000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 18th year 20 000",
+     "page_updated": "2026-01-31",
+     "amount": 20000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 22000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 19th year 22 000",
+     "page_updated": "2026-01-31",
+     "amount": 22000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 24000,
+     "currency": "CZK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/cz.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Czechia: 20th year 24 000",
+     "page_updated": "2026-01-31",
+     "amount": 24000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Czechia. It does not go through the European Patent Office.",
+  "Not applied: 50% off the filing fee when the applicant is the inventor.",
+  "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

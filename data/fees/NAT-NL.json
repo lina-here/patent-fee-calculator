@@ -1,0 +1,653 @@
+{
+ "office": "NAT-NL",
+ "timing": {
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://www.octrooicentrum.nl/octrooien/octrooi-beheren-en-handhaven/overzicht-tarieven-octrooien",
+    "part": "Octrooicentrum Nederland, Overzicht tarieven octrooien: no time to grant stated; 24 months is the calculator's own assumption",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7) as amended by Stb. 2008, 124: fees set in whole EUR; no rounding rule needed (no reduction applied); minor unit 0.01",
+     "page_updated": "2008-04-22"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee, filed online",
+   "versions": [
+    {
+     "amount": 80,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.octrooicentrum.nl/octrooien/octrooi-beheren-en-handhaven/overzicht-tarieven-octrooien",
+     "part": "Octrooicentrum Nederland, Overzicht tarieven octrooien",
+     "page_updated": "2026-12-19",
+     "amount": 80
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "National search",
+   "versions": [
+    {
+     "amount": 100,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.octrooicentrum.nl/octrooien/octrooi-beheren-en-handhaven/overzicht-tarieven-octrooien",
+     "part": "Octrooicentrum Nederland, Overzicht tarieven octrooien",
+     "page_updated": "2026-12-19",
+     "amount": 100
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 40,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het vierde jaar € 40; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 40
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 4 (4th year) EUR 40; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 40
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 100,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het vijfde jaar € 100; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 100
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 5 (5th year) EUR 100; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 100
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 160,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het zesde jaar € 160; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 160
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 6 (6th year) EUR 160; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 160
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 220,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het zevende jaar € 220; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 220
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 7 (7th year) EUR 220; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 220
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 280,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het achtste jaar € 280; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 280
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 8 (8th year) EUR 280; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 280
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 340,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het negende jaar € 340; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 340
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 9 (9th year) EUR 340; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 340
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 400,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het tiende jaar € 400; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 400
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 10 (10th year) EUR 400; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 400
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 500,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het elfde jaar € 500; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 500
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 11 (11th year) EUR 500; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 600,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het twaalfde jaar € 600; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 600
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 12 (12th year) EUR 600; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 600
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 700,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het dertiende jaar € 700; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 700
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 13 (13th year) EUR 700; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 700
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 800,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het veertiende jaar € 800; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 800
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 14 (14th year) EUR 800; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 800
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 900,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het vijftiende jaar € 900; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 900
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 15 (15th year) EUR 900; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 900
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 1000,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het zestiende jaar € 1.000; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 1000
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 16 (16th year) EUR 1 000; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 1100,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het zeventiende jaar € 1.100; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 1100
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 17 (17th year) EUR 1 100; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1100
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 1200,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het achttiende jaar € 1.200; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 1200
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 18 (18th year) EUR 1 200; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 1300,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het negentiende jaar € 1.300; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 1300
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 19 (19th year) EUR 1 300; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1300
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 1400,
+     "currency": "EUR",
+     "valid_from": "2008-06-05"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://zoek.officielebekendmakingen.nl/stb-2008-124.html",
+     "part": "Staatsblad 2008, 124 (Besluit van 8 april 2008, in force 5 June 2008), Artikel I A c: Uitvoeringsbesluit Rijksoctrooiwet 1995 art. 6(7), instandhoudingstaks for an octrooi or Europees octrooi, het twintigste jaar € 1.400; toelichting: fixed fee per year counted from filing, from the fourth year",
+     "page_updated": "2008-04-22",
+     "amount": 1400
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/nl.html",
+     "part": "National Law relating to the EPC (2026 edition, situation in January 2026), VI.A Payment of renewal fees, Netherlands: fee no. 20 (20th year) EUR 1 400; fee number = patent year counted from the date of filing (Art. 6(7) PR); due on the last day of the month in which the anniversary of the date of filing falls (Art. 61(1), (2) PA); grace 6 months, surcharge 50 %; for the first renewal fee see Art. 141(2) EPC",
+     "page_updated": "2026-01-31",
+     "amount": 1400
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Netherlands. It does not go through the European Patent Office.",
+  "Direct filing only: an international (PCT) application can reach Netherlands only through the European Patent Office.",
+  "The national search is recognised only in the Netherlands. An international-type search, recognised abroad, costs 794 EUR instead of 100 EUR.",
+  "The patent is granted without examination of novelty or inventive step.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

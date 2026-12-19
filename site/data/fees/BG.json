@@ -204,6 +204,12 @@
       "payable": "after_grant",
       "sources": [
         {
+          "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+          "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1, item 16 b), 4th year",
+          "page_updated": "2026-10-19",
+          "amount": 22
+        },
+        {
           "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
           "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 22,00",
           "page_updated": "2026-12-07",
@@ -215,10 +221,7 @@
           "page_updated": "2026-04-01"
         }
       ],
-      "checked_on": "2026-12-19",
-      "held": {
-        "reason": "Two official pages differ: the EPO's table (updated 7 December 2026) says 22.00 EUR, the WIPO Guide (1 February 2026) says 20.45 EUR. Left out until clear."
-      }
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_5",
@@ -819,7 +822,7 @@
     "Renewal fees are the euro amounts in force from 1 January 2026.",
     "Pages of the translation are taken as the pages of the application.",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
-    "Amounts: EPO, National Law relating to the EPC, 2026 edition; renewal fees as updated on 7 December 2026. The WIPO Guide lists the same renewal fees, except for the 4th year, which is left out.",
+    "Amounts: EPO, National Law relating to the EPC, 2026 edition; renewal fees as updated on 7 December 2026. The WIPO Guide lists the same renewal fees, except for the 4th year, where the Bulgarian Patent Office's own tariff (22.00 EUR) is used.",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."
   ]
 }

@@ -1,0 +1,637 @@
+{
+ "office": "NAT-LV",
+ "timing": {
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://www.wipo.int/wipolex/en/text/510688",
+    "part": "Cabinet Regulation No. 723, price list of the Patent Office: no time to grant stated; 24 months is the calculator's own assumption",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Latvia: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 120,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.wipo.int/wipolex/en/text/510688",
+     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
+     "page_updated": "2026-12-19",
+     "amount": 120
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 20,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.wipo.int/wipolex/en/text/510688",
+     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
+     "page_updated": "2026-12-19",
+     "amount": 20
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Grant and publication of the patent",
+   "versions": [
+    {
+     "amount": 90,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.wipo.int/wipolex/en/text/510688",
+     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
+     "page_updated": "2026-12-19",
+     "amount": 90
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_pages",
+   "stage": "grant",
+   "name": "Publication, for each page over ten",
+   "versions": [
+    {
+     "amount": 5,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_total",
+    "over": 10
+   },
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.wipo.int/wipolex/en/text/510688",
+     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
+     "page_updated": "2026-12-19",
+     "amount": 5
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 90,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 3rd year 90",
+     "page_updated": "2026-01-31",
+     "amount": 90
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 120,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 4th year 120",
+     "page_updated": "2026-01-31",
+     "amount": 120
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 140,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 5th year 140",
+     "page_updated": "2026-01-31",
+     "amount": 140
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 160,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 6th year 160",
+     "page_updated": "2026-01-31",
+     "amount": 160
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 180,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 7th year 180",
+     "page_updated": "2026-01-31",
+     "amount": 180
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 220,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 8th year 220",
+     "page_updated": "2026-01-31",
+     "amount": 220
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 270,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 9th year 270",
+     "page_updated": "2026-01-31",
+     "amount": 270
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 10th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 11th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 12th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 13th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 14th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 15th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 420,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 16th year 420",
+     "page_updated": "2026-01-31",
+     "amount": 420
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 420,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 17th year 420",
+     "page_updated": "2026-01-31",
+     "amount": 420
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 420,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 18th year 420",
+     "page_updated": "2026-01-31",
+     "amount": 420
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 420,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 19th year 420",
+     "page_updated": "2026-01-31",
+     "amount": 420
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 420,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/lv.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Latvia: 20th year 420",
+     "page_updated": "2026-01-31",
+     "amount": 420
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Latvia. It does not go through the European Patent Office.",
+  "Direct filing only: an international (PCT) application can reach Latvia only through the European Patent Office.",
+  "The Office does not search or examine for novelty.",
+  "Not applied: 10% off when the Office's online form is used for filing and payment.",
+  "Not applied: inventors pay 40% of most fees, pupils and students 20%.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

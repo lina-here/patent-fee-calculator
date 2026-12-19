@@ -1,4 +1,4 @@
-import { countryOf } from "../regions";
+import { countryCode, countryOf } from "../regions";
 import { isRose } from "./preview";
 import { KIND_TEXT } from "./summary";
 export { KIND_TEXT };
@@ -73,7 +73,7 @@ const COUNT_MEANING: Record<keyof Counts, string> = {
 
 // Office's short name in a hint: the country (CN -> China), else the office's own name (EP, IB, RO-xx).
 function hintOfficeName(code: string, data: Pick<Dataset, "offices">): string {
-  if (/^[A-Z][A-Z]$/.test(code) && code !== "EP" && code !== "UP") return regionName(code); // format
+  if (/^[A-Z][A-Z]$/.test(countryCode(code)) && code !== "EP" && code !== "UP") return regionName(code); // format
   return data.offices.find((office) => office.code === code)?.name ?? code;
 }
 
@@ -1120,7 +1120,7 @@ function officeFilter(section: HTMLElement, previous: string): void {
     for (const row of rows) {
       const code = row.querySelector("input")!.id.slice("office-".length);
       const label = row.querySelector("label")!;
-      const region = code === EP_CODE ? "Europe (EPO)" : /^[A-Z][A-Z]$/.test(code) ? countryOf(code) : undefined;
+      const region = code === EP_CODE ? "Europe (EPO)" : /^[A-Z][A-Z]$/.test(countryCode(code)) ? countryOf(code) : undefined;
       if (region) {
         label.title = label.textContent ?? "";
         label.textContent = region;
@@ -1139,7 +1139,7 @@ function officeFilter(section: HTMLElement, previous: string): void {
     for (const row of rows) {
       const code = row.querySelector("input")!.id.slice("office-".length);
       const label = row.querySelector("label")!;
-      row.hidden = !label.textContent?.toLowerCase().includes(query) && !label.title.toLowerCase().includes(query) && code.toLowerCase() !== query;
+      row.hidden = !label.textContent?.toLowerCase().includes(query) && !label.title.toLowerCase().includes(query) && countryCode(code).toLowerCase() !== query;
       if (isRose() && query === "" && !LISTED_FIRST.has(code) && !row.querySelector("input")!.checked) {
         row.hidden = true;
         unlisted++;

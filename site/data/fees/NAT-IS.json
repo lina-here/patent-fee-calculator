@@ -1,0 +1,711 @@
+{
+ "office": "NAT-IS",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 84,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IS&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (IS), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/is.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 84",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "ISK": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Iceland: amounts in ISK; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Application fee",
+   "versions": [
+    {
+     "amount": 76000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 76000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Application fee",
+   "versions": [
+    {
+     "amount": 76000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 76000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 4900,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 4900
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 4900,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 4900
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Publication fee on grant, up to 40 pages",
+   "versions": [
+    {
+     "amount": 40000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 40000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_pages",
+   "stage": "grant",
+   "name": "Publication, for each page over 40",
+   "versions": [
+    {
+     "amount": 1500,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_total",
+    "over": 40
+   },
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 1500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fees, first three years together",
+   "versions": [
+    {
+     "amount": 39000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://files.reglugerd.is/pdf/1279-2024/current",
+     "part": "Regulation No. 1279/2024 on fees",
+     "page_updated": "2026-12-19",
+     "amount": 39000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 24000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 4th year 24 000",
+     "page_updated": "2026-01-31",
+     "amount": 24000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 27000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 5th year 27 000",
+     "page_updated": "2026-01-31",
+     "amount": 27000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 30000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 6th year 30 000",
+     "page_updated": "2026-01-31",
+     "amount": 30000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 35000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 7th year 35 000",
+     "page_updated": "2026-01-31",
+     "amount": 35000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 39000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 8th year 39 000",
+     "page_updated": "2026-01-31",
+     "amount": 39000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 45000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 9th year 45 000",
+     "page_updated": "2026-01-31",
+     "amount": 45000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 50000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 10th year 50 000",
+     "page_updated": "2026-01-31",
+     "amount": 50000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 56000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 11th year 56 000",
+     "page_updated": "2026-01-31",
+     "amount": 56000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 61000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 12th year 61 000",
+     "page_updated": "2026-01-31",
+     "amount": 61000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 67000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 13th year 67 000",
+     "page_updated": "2026-01-31",
+     "amount": 67000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 72000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 14th year 72 000",
+     "page_updated": "2026-01-31",
+     "amount": 72000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 79000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 15th year 79 000",
+     "page_updated": "2026-01-31",
+     "amount": 79000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 85000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 16th year 85 000",
+     "page_updated": "2026-01-31",
+     "amount": 85000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 92000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 17th year 92 000",
+     "page_updated": "2026-01-31",
+     "amount": 92000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 98000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 18th year 98 000",
+     "page_updated": "2026-01-31",
+     "amount": 98000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 105000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 19th year 105 000",
+     "page_updated": "2026-01-31",
+     "amount": 105000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 111000,
+     "currency": "ISK",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/is.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Iceland: 20th year 111 000",
+     "page_updated": "2026-01-31",
+     "amount": 111000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Iceland. It does not go through the European Patent Office.",
+  "Search and examination are included in the application fee.",
+  "The annual fees for the first three years are shown as one amount.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 84 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

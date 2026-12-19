@@ -12,8 +12,7 @@ export const PART_OF: Partial<Record<FeeRecord["stage"], CostPart>> = { search: 
 export interface CountryCost {
   office: string;
   parts: Record<CostPart, number>; // official fees, display currency
-  official: number; // everything this country alone costs, the EPO's fees included
-  shared: Record<CostPart, number> | null; // of which the EPO's: paid once however many of its states are chosen
+  official: number; // everything this country alone costs
   agent: number | null; // middle of the published range; null: none published, or no upper end
   agentDetail: OfficeEstimate | null;
 }
@@ -22,22 +21,18 @@ export interface CountryCost {
 export function countryCost(office: string, standard: Scenario, data: Dataset, today: string): CountryCost | null {
   const scenario: Scenario = { ...standard, attorney: { quotes: {} } };
   const { lines } = calculate(scenario, data, today);
-  const empty = (): Record<CostPart, number> => ({ filing: 0, examination: 0, grant: 0, renewal: 0 });
-  const parts = empty();
-  const shared = scenario.offices.includes(office) ? null : empty(); // a state reached through the EPO
+  const parts: Record<CostPart, number> = { filing: 0, examination: 0, grant: 0, renewal: 0 };
   for (const line of lines) {
     const amount = convert(line.amount, line.currency, scenario.display_currency, data.rates);
     if (amount === null) return null;
-    const part = PART_OF[line.stage] ?? "filing";
-    parts[part] += amount;
-    if (shared && line.office !== office) shared[part] += amount;
+    parts[PART_OF[line.stage] ?? "filing"] += amount;
   }
   // ro left out: every country is priced as a filing of a text already written, none as the one it was written for
   const estimate = attorneyEstimate({ ...scenario, ro: undefined }, data, lines);
   const agentDetail = estimate?.offices[0] ?? null;
   const range = agentDetail?.total ?? null;
   return {
-    office, parts, shared, agentDetail,
+    office, parts, agentDetail,
     official: sumParts(parts),
     agent: range && range.high !== null ? (range.low + range.high) / 2 : null, // unit: middle of two
   };

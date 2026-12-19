@@ -1,0 +1,648 @@
+{
+ "office": "NAT-SK",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (SK), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Slovakia: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee, filed online",
+   "versions": [
+    {
+     "amount": 50,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I",
+     "page_updated": "2026-12-19",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing fee, filed online",
+   "versions": [
+    {
+     "amount": 50,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I",
+     "page_updated": "2026-12-19",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Examination fee",
+   "versions": [
+    {
+     "amount": 170,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I",
+     "page_updated": "2026-12-19",
+     "amount": 170
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_claims",
+   "stage": "examination",
+   "name": "Examination, for each claim over ten",
+   "versions": [
+    {
+     "amount": 30,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I",
+     "page_updated": "2026-12-19",
+     "amount": 30
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Issue of the patent specification",
+   "versions": [
+    {
+     "amount": 110,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I",
+     "page_updated": "2026-12-19",
+     "amount": 110
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 80,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 3rd year 80",
+     "page_updated": "2026-01-31",
+     "amount": 80
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 100,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 4th year 100",
+     "page_updated": "2026-01-31",
+     "amount": 100
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 120,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 5th year 120",
+     "page_updated": "2026-01-31",
+     "amount": 120
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 140,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 6th year 140",
+     "page_updated": "2026-01-31",
+     "amount": 140
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 160,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 7th year 160",
+     "page_updated": "2026-01-31",
+     "amount": 160
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 180,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 8th year 180",
+     "page_updated": "2026-01-31",
+     "amount": 180
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 200,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 9th year 200",
+     "page_updated": "2026-01-31",
+     "amount": 200
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 240,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 10th year 240",
+     "page_updated": "2026-01-31",
+     "amount": 240
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 280,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 11th year 280",
+     "page_updated": "2026-01-31",
+     "amount": 280
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 320,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 12th year 320",
+     "page_updated": "2026-01-31",
+     "amount": 320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 360,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 13th year 360",
+     "page_updated": "2026-01-31",
+     "amount": 360
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 400,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 14th year 400",
+     "page_updated": "2026-01-31",
+     "amount": 400
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 440,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 15th year 440",
+     "page_updated": "2026-01-31",
+     "amount": 440
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 480,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 16th year 480",
+     "page_updated": "2026-01-31",
+     "amount": 480
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 560,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 17th year 560",
+     "page_updated": "2026-01-31",
+     "amount": 560
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 640,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 18th year 640",
+     "page_updated": "2026-01-31",
+     "amount": 640
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 720,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 19th year 720",
+     "page_updated": "2026-01-31",
+     "amount": 720
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 800,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "grant"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/sk.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovakia: 20th year 800",
+     "page_updated": "2026-01-31",
+     "amount": 800
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Slovakia. It does not go through the European Patent Office.",
+  "Filing costs 100 EUR; filing online takes 50% off.",
+  "Not applied: a lower filing fee when the applicant is the inventor.",
+  "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

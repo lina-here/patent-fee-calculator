@@ -1,0 +1,353 @@
+[
+  {
+    "id": "NAT-NO-1",
+    "title": "Direct national filing, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-no-1",
+      "label": "Direct national filing, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-NO",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-NO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "NOK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 6050,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 1650,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1600,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 5280,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 2730,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1760,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 2150,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 2600,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2860,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 3320,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 3710,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4160,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 4550,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 5010,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 5460,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 5850,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 6310,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 6760,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 7150,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 7540,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 8060,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 8450,
+          "currency": "NOK"
+        }
+      ],
+      "total_by_currency": {
+        "NOK": 103010
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 6050 + claims_fee 1650 + grant_fee 1600 + grant_pages 5280 + renewal_3 2730 + renewal_4 1760 + renewal_5 2150 + renewal_6 2600 + renewal_7 2860 + renewal_8 3320 + renewal_9 3710 + renewal_10 4160 + renewal_11 4550 + renewal_12 5010 + renewal_13 5460 + renewal_14 5850 + renewal_15 6310 + renewal_16 6760 + renewal_17 7150 + renewal_18 7540 + renewal_19 8060 + renewal_20 8450 NOK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "NAT-NO-2",
+    "title": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-no-2",
+      "label": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NAT-NO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "NOK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 6050,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 1650,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1600,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 5280,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 2730,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1760,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 2150,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 2600,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2860,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 3320,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 3710,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 4160,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 4550,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 5010,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 5460,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 5850,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 6310,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 6760,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 7150,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 7540,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 8060,
+          "currency": "NOK"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 8450,
+          "currency": "NOK"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "NOK": 103010
+      }
+    },
+    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 6050 + nat_claims_fee 1650 + grant_fee 1600 + grant_pages 5280 + renewal_3 2730 + renewal_4 1760 + renewal_5 2150 + renewal_6 2600 + renewal_7 2860 + renewal_8 3320 + renewal_9 3710 + renewal_10 4160 + renewal_11 4550 + renewal_12 5010 + renewal_13 5460 + renewal_14 5850 + renewal_15 6310 + renewal_16 6760 + renewal_17 7150 + renewal_18 7540 + renewal_19 8060 + renewal_20 8450 NOK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

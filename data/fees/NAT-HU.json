@@ -1,0 +1,1050 @@
+{
+ "office": "NAT-HU",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 26,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (HU), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/hu.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 26",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "HUF": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Hungary: amounts in HUF; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing and search fee",
+   "versions": [
+    {
+     "amount": 50000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 50000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing and search fee",
+   "versions": [
+    {
+     "amount": 50000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": false
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 50000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee_chapter2",
+   "stage": "entry",
+   "name": "Filing and search fee, after international preliminary examination",
+   "versions": [
+    {
+     "amount": 25000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": true
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 25000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_11_20",
+   "stage": "filing",
+   "name": "For each claim from 11 to 20",
+   "versions": [
+    {
+     "amount": 2500,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10,
+    "upto": 20
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 2500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_11_20",
+   "stage": "entry",
+   "name": "For each claim from 11 to 20",
+   "versions": [
+    {
+     "amount": 2500,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10,
+    "upto": 20
+   },
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": false
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 2500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_11_20_chapter2",
+   "stage": "entry",
+   "name": "For each claim from 11 to 20, after international preliminary examination",
+   "versions": [
+    {
+     "amount": 1250,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10,
+    "upto": 20
+   },
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": true
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 1250
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_21_30",
+   "stage": "filing",
+   "name": "For each claim from 21 to 30",
+   "versions": [
+    {
+     "amount": 5000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 20,
+    "upto": 30
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 5000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_21_30",
+   "stage": "entry",
+   "name": "For each claim from 21 to 30",
+   "versions": [
+    {
+     "amount": 5000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 20,
+    "upto": 30
+   },
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": false
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 5000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_21_30_chapter2",
+   "stage": "entry",
+   "name": "For each claim from 21 to 30, after international preliminary examination",
+   "versions": [
+    {
+     "amount": 2500,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 20,
+    "upto": 30
+   },
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": true
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 2500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_31",
+   "stage": "filing",
+   "name": "For each claim over 30",
+   "versions": [
+    {
+     "amount": 7500,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 30
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 7500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_31",
+   "stage": "entry",
+   "name": "For each claim over 30",
+   "versions": [
+    {
+     "amount": 7500,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 30
+   },
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": false
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 7500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_31_chapter2",
+   "stage": "entry",
+   "name": "For each claim over 30, after international preliminary examination",
+   "versions": [
+    {
+     "amount": 3750,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 30
+   },
+   "when": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "pct"
+     },
+     {
+      "fact": "chapter2",
+      "eq": true
+     }
+    ]
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 3750
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Examination fee",
+   "versions": [
+    {
+     "amount": 86000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 86000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Grant and printing fee, six pages included",
+   "versions": [
+    {
+     "amount": 47500,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 47500
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_pages",
+   "stage": "grant",
+   "name": "Grant and printing, for each page over six",
+   "versions": [
+    {
+     "amount": 4700,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_total",
+    "over": 6
+   },
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
+     "page_updated": "2026-12-19",
+     "amount": 4700
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 10000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 3rd year 10 000",
+     "page_updated": "2026-01-31",
+     "amount": 10000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 75000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 4th year 75 000",
+     "page_updated": "2026-01-31",
+     "amount": 75000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 104000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 5th year 104 000",
+     "page_updated": "2026-01-31",
+     "amount": 104000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 141000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 6th year 141 000",
+     "page_updated": "2026-01-31",
+     "amount": 141000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 141000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 7th year 141 000",
+     "page_updated": "2026-01-31",
+     "amount": 141000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 141000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 8th year 141 000",
+     "page_updated": "2026-01-31",
+     "amount": 141000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 141000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 9th year 141 000",
+     "page_updated": "2026-01-31",
+     "amount": 141000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 141000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 10th year 141 000",
+     "page_updated": "2026-01-31",
+     "amount": 141000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 200000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 11th year 200 000",
+     "page_updated": "2026-01-31",
+     "amount": 200000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 200000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 12th year 200 000",
+     "page_updated": "2026-01-31",
+     "amount": 200000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 208000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 13th year 208 000",
+     "page_updated": "2026-01-31",
+     "amount": 208000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 208000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 14th year 208 000",
+     "page_updated": "2026-01-31",
+     "amount": 208000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 208000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 15th year 208 000",
+     "page_updated": "2026-01-31",
+     "amount": 208000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 208000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 16th year 208 000",
+     "page_updated": "2026-01-31",
+     "amount": 208000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 215000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 17th year 215 000",
+     "page_updated": "2026-01-31",
+     "amount": 215000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 215000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 18th year 215 000",
+     "page_updated": "2026-01-31",
+     "amount": 215000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 223000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 19th year 223 000",
+     "page_updated": "2026-01-31",
+     "amount": 223000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 223000,
+     "currency": "HUF",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/hu.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Hungary: 20th year 223 000",
+     "page_updated": "2026-01-31",
+     "amount": 223000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Hungary. It does not go through the European Patent Office.",
+  "The filing and search fee, the examination fee and the annual fees are halved when no foreign priority is claimed. Not applied, so the total is high for a first filing in Hungary.",
+  "Not applied: an applicant who is the inventor and claims no foreign priority pays a quarter.",
+  "The Guide's fee for each claim from 21 to 30 is 5,000 HUF; the EPO's 2026 national law tables show 5,100 HUF.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 26 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

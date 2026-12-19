@@ -1,0 +1,343 @@
+[
+  {
+    "id": "NAT-CH-1",
+    "title": "Direct national filing, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-ch-1",
+      "label": "Direct national filing, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-CH",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-CH"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 200,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 250,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 500,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 90,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 110,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 170,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 190,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 230,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 270,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 310,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 370,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 430,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 490,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 570,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 650,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 730,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 820,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 910,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1000,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 8570
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 200 + claims_fee 250 + exam_fee 500 + renewal_3 90 + renewal_4 110 + renewal_5 130 + renewal_6 150 + renewal_7 170 + renewal_8 190 + renewal_9 230 + renewal_10 270 + renewal_11 310 + renewal_12 370 + renewal_13 430 + renewal_14 490 + renewal_15 570 + renewal_16 650 + renewal_17 730 + renewal_18 820 + renewal_19 910 + renewal_20 1000 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "NAT-CH-2",
+    "title": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-ch-2",
+      "label": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NAT-CH"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 200,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 400,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "nat_search_fee",
+          "amount": 500,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 90,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 110,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 170,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 190,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 230,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 270,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 310,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 370,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 430,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 490,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 570,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 650,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 730,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 820,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 910,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1000,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "CHF": 8720
+      }
+    },
+    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 200 + exam_fee 400 + nat_search_fee 500 + renewal_3 90 + renewal_4 110 + renewal_5 130 + renewal_6 150 + renewal_7 170 + renewal_8 190 + renewal_9 230 + renewal_10 270 + renewal_11 310 + renewal_12 370 + renewal_13 430 + renewal_14 490 + renewal_15 570 + renewal_16 650 + renewal_17 730 + renewal_18 820 + renewal_19 910 + renewal_20 1000 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

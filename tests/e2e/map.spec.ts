@@ -68,16 +68,35 @@ test("a second country is added to the calculation; Escape and a click elsewhere
   await expect(page.locator("#office-AU")).toBeChecked();
 });
 
-test("a European country opens as one European patent validated there, without unitary effect", async ({ page }) => {
+test("a European country opens as a national filing there, without the European Patent Office", async ({ page }) => {
   await ready(page);
   const official = number(await row(page, "Germany").locator("td").nth(officialCell).textContent());
   await page.locator(".map-figures:not(.map-bars) > summary").click();
   await page.getByRole("link", { name: "Germany" }).click();
-  await expect(page.locator("#office-EP")).toBeChecked();
-  await expect(page.locator("#up-requested")).not.toBeChecked();
+  await expect(page.locator("#office-NAT-DE")).toBeChecked();
+  await expect(page.locator("#office-EP")).not.toBeChecked();
   expect(Math.abs((await estimate(page)) - official)).toBeLessThanOrEqual(1);
-  await expect(page.locator('#results .country-bars li[data-office="EP"]')).toHaveCount(1);
-  await expect(page.locator('#results .country-bars li[data-office="DE"]')).toHaveCount(1);
+  await expect(page.locator('#results .country-bars li[data-office="NAT-DE"]')).toHaveCount(1);
+  await expect(page.locator('#results .country-bars li[data-office="EP"]')).toHaveCount(0);
+});
+
+test("a direct-only country says why it cannot join a PCT calculation", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#office-US").check(); // the form opens on the PCT route
+  await page.getByRole("link", { name: "World map" }).click();
+  await expect(page.locator("#cost-map")).toHaveAttribute("data-ready", "true");
+  await page.locator(".map-figures:not(.map-bars) > summary").click();
+  await expect(page.getByRole("link", { name: "Germany" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "France" })).toHaveCount(0);
+  await expect(page.getByRole("rowheader", { name: "France" }).locator("span")).toHaveAttribute("title", /Direct filing only/);
+});
+
+test("a European country is found by its name or its code", async ({ page }) => {
+  await page.goto("/");
+  for (const query of ["france", "FR"]) {
+    await page.locator("#office-filter").fill(query);
+    await expect(page.locator("#office-NAT-FR")).toBeVisible();
+  }
 });
 
 test("currency changes the figures, not the colours; a bad link is ignored; no sideways scroll on a phone", async ({ page }) => {

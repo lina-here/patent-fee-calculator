@@ -1,0 +1,998 @@
+{
+ "office": "NAT-DE",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DE&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (DE), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage: annual fees set in whole EUR; no rounding rule needed (no reduction applied); minor unit 0.01",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-11"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Application fee, filed electronically, up to ten claims",
+   "versions": [
+    {
+     "amount": 40,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex (schedule of fees), Part A",
+     "page_updated": "2026-12-19",
+     "amount": 40
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "Application fee, for each claim over ten",
+   "versions": [
+    {
+     "amount": 20,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex (schedule of fees), Part A",
+     "page_updated": "2026-12-19",
+     "amount": 20
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "National fee for an international application, up to ten claims",
+   "versions": [
+    {
+     "amount": 60,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex (schedule of fees), Part A",
+     "page_updated": "2026-12-19",
+     "amount": 60
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "National fee, for each claim over ten",
+   "versions": [
+    {
+     "amount": 30,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex (schedule of fees), Part A",
+     "page_updated": "2026-12-19",
+     "amount": 30
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Examination fee",
+   "versions": [
+    {
+     "amount": 350,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex (schedule of fees), Part A",
+     "page_updated": "2026-12-19",
+     "amount": 350
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_exam_fee",
+   "stage": "examination",
+   "name": "Examination fee, international search report available",
+   "versions": [
+    {
+     "amount": 150,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex (schedule of fees), Part A",
+     "page_updated": "2026-12-19",
+     "amount": 150
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 70,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 030, Jahresgebühr für das 3. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 70
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 3rd year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 70
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 70,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 040, Jahresgebühr für das 4. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 70
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 4th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 70
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 100,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 050, Jahresgebühr für das 5. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 100
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 5th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 100
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 150,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 060, Jahresgebühr für das 6. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 150
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 6th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 150
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 210,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 070, Jahresgebühr für das 7. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 210
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 7th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 210
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 280,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 080, Jahresgebühr für das 8. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 280
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 8th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 280
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 350,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 090, Jahresgebühr für das 9. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 350
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 9th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 350
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 430,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 100, Jahresgebühr für das 10. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 430
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 10th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 430
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 540,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 110, Jahresgebühr für das 11. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 540
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 11th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 540
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 680,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 120, Jahresgebühr für das 12. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 680
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 12th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 680
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 830,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 130, Jahresgebühr für das 13. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 830
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 13th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 830
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 980,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 140, Jahresgebühr für das 14. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 980
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 14th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 980
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 1130,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 150, Jahresgebühr für das 15. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 1130
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 15th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 1130
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 1310,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 160, Jahresgebühr für das 16. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 1310
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 16th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 1310
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 1490,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 170, Jahresgebühr für das 17. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 1490
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 17th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 1490
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 1670,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 180, Jahresgebühr für das 18. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 1670
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 18th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 1670
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 1840,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 190, Jahresgebühr für das 19. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 1840
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 19th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 1840
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 2030,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "PatKostG Anlage (zu § 2 Abs. 1), Gebührenverzeichnis A.I.2, Nr. 312 200, Jahresgebühr für das 20. Patentjahr; consolidated text Stand: zuletzt geändert durch Art. 3 G v. 22.10.2026",
+     "page_updated": "2026-10-22",
+     "amount": 2030
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/de.html",
+     "part": "National Law relating to the EPC (2026), VI.A Germany, item 1 Amount of fees, 20th year (situation January 2026)",
+     "page_updated": "2026-01-01",
+     "amount": 2030
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/intpat_bkg/art_ii__7.html",
+     "part": "IntPatÜG Art. II § 7(1): annual fees under § 17 PatG for the patent with effect for Germany, owed only for the years following the year in which the mention of grant was published in the European Patent Bulletin; consolidated text Stand: zuletzt geändert durch Art. 1 G v. 20.8.2021, 2023 I Nr. 175 (page shows no date; fetch date used)",
+     "page_updated": "2026-12-11"
+    },
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/__3.html",
+     "part": "PatKostG § 3(2): annual fees for patents fall due for the following protection period on the last day of the month that corresponds by name to the month of the filing date",
+     "page_updated": "2026-10-22"
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Germany. It does not go through the European Patent Office.",
+  "The separate search (300 EUR, optional) is not in the total. If it is requested first, the examination fee falls from 350 to 150 EUR.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

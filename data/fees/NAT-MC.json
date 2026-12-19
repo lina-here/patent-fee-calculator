@@ -1,0 +1,604 @@
+{
+ "office": "NAT-MC",
+ "timing": {
+  "grant_after_months": 11,
+  "sources": [
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/mc.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 11",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Monaco: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing of a patent application",
+   "versions": [
+    {
+     "amount": 30,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://mcipo.gouv.mc/sites/default/files/2024-08/Demande_brevet_202301.pdf",
+     "part": "Monaco patent application form, section 10, fees",
+     "page_updated": "2026-12-19",
+     "amount": 30
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "first_annuity",
+   "stage": "filing",
+   "name": "First annual fee",
+   "versions": [
+    {
+     "amount": 1,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://mcipo.gouv.mc/sites/default/files/2024-08/Demande_brevet_202301.pdf",
+     "part": "Monaco patent application form, section 10, fees",
+     "page_updated": "2026-12-19",
+     "amount": 1
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_2",
+   "stage": "renewal",
+   "name": "Annual fee, 2nd year",
+   "versions": [
+    {
+     "amount": 30,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 2,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 2nd year 30",
+     "page_updated": "2026-01-31",
+     "amount": 30
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 55,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 3rd year 55",
+     "page_updated": "2026-01-31",
+     "amount": 55
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 65,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 4th year 65",
+     "page_updated": "2026-01-31",
+     "amount": 65
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 105,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 5th year 105",
+     "page_updated": "2026-01-31",
+     "amount": 105
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 140,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 6th year 140",
+     "page_updated": "2026-01-31",
+     "amount": 140
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 160,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 7th year 160",
+     "page_updated": "2026-01-31",
+     "amount": 160
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 170,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 8th year 170",
+     "page_updated": "2026-01-31",
+     "amount": 170
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 185,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 9th year 185",
+     "page_updated": "2026-01-31",
+     "amount": 185
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 205,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 10th year 205",
+     "page_updated": "2026-01-31",
+     "amount": 205
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 250,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 11th year 250",
+     "page_updated": "2026-01-31",
+     "amount": 250
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 300,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 12th year 300",
+     "page_updated": "2026-01-31",
+     "amount": 300
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 335,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 13th year 335",
+     "page_updated": "2026-01-31",
+     "amount": 335
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 385,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 14th year 385",
+     "page_updated": "2026-01-31",
+     "amount": 385
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 410,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 15th year 410",
+     "page_updated": "2026-01-31",
+     "amount": 410
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 425,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 16th year 425",
+     "page_updated": "2026-01-31",
+     "amount": 425
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 435,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 17th year 435",
+     "page_updated": "2026-01-31",
+     "amount": 435
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 440,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 18th year 440",
+     "page_updated": "2026-01-31",
+     "amount": 440
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 460,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 19th year 460",
+     "page_updated": "2026-01-31",
+     "amount": 460
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 495,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/mc.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Monaco: 20th year 495",
+     "page_updated": "2026-01-31",
+     "amount": 495
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Monaco. It does not go through the European Patent Office.",
+  "Direct filing only: an international (PCT) application can reach Monaco only through the European Patent Office.",
+  "A search report is optional (2,543 EUR, or 198.40 EUR at the reduced rate) and not in the total. The patent is granted without examination.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 11 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

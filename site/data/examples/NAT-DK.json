@@ -1,0 +1,343 @@
+[
+  {
+    "id": "NAT-DK-1",
+    "title": "Direct national filing, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-dk-1",
+      "label": "Direct national filing, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-DK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-DK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "DKK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 3600,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 1800,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 2675,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1980,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1470,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1670,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1865,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2135,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2410,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2735,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 3070,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 3415,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 3745,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 4080,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4415,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 4820,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 5220,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 5620,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 6030,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 6425,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 6830,
+          "currency": "DKK"
+        }
+      ],
+      "total_by_currency": {
+        "DKK": 76010
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 3600 + claims_fee 1800 + grant_fee 2675 + renewal_3 1980 + renewal_4 1470 + renewal_5 1670 + renewal_6 1865 + renewal_7 2135 + renewal_8 2410 + renewal_9 2735 + renewal_10 3070 + renewal_11 3415 + renewal_12 3745 + renewal_13 4080 + renewal_14 4415 + renewal_15 4820 + renewal_16 5220 + renewal_17 5620 + renewal_18 6030 + renewal_19 6425 + renewal_20 6830 DKK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "NAT-DK-2",
+    "title": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-dk-2",
+      "label": "PCT national phase, RO/US, ISA US, 15 claims, 30 pages, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "NAT-DK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "DKK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 3600,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 1800,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 2675,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1980,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1470,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1670,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1865,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 2135,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2410,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2735,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 3070,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 3415,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 3745,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 4080,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 4415,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 4820,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 5220,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 5620,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 6030,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 6425,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 6830,
+          "currency": "DKK"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "DKK": 76010
+      }
+    },
+    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 3600 + nat_claims_fee 1800 + grant_fee 2675 + renewal_3 1980 + renewal_4 1470 + renewal_5 1670 + renewal_6 1865 + renewal_7 2135 + renewal_8 2410 + renewal_9 2735 + renewal_10 3070 + renewal_11 3415 + renewal_12 3745 + renewal_13 4080 + renewal_14 4415 + renewal_15 4820 + renewal_16 5220 + renewal_17 5620 + renewal_18 6030 + renewal_19 6425 + renewal_20 6830 DKK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -1,0 +1,968 @@
+{
+ "office": "NAT-BG",
+ "timing": {
+  "entry_months": 31,
+  "grant_after_months": 24,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BG&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (BG), Summary: time limit for entry into the national phase 31 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/bg.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 24",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "EUR": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Bulgaria: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 20.45,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 20.45
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "Filing fee",
+   "versions": [
+    {
+     "amount": 20.45,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 20.45
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "claims_fee",
+   "stage": "filing",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 10.23,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 10.23
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_claims_fee",
+   "stage": "entry",
+   "name": "For each claim over 10",
+   "versions": [
+    {
+     "amount": 10.23,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "claims_total",
+    "over": 10
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 10.23
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "priority_fee",
+   "stage": "filing",
+   "name": "Priority claim, each",
+   "versions": [
+    {
+     "amount": 10.23,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "priority_claims",
+    "over": 0
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 10.23
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_priority_fee",
+   "stage": "entry",
+   "name": "Priority claim, each",
+   "versions": [
+    {
+     "amount": 10.23,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "priority_claims",
+    "over": 0
+   },
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 10.23
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "formal_exam_fee",
+   "stage": "examination",
+   "name": "Check of formal requirements",
+   "versions": [
+    {
+     "amount": 20.45,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 20.45
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "preliminary_exam_fee",
+   "stage": "examination",
+   "name": "Preliminary examination, one invention",
+   "versions": [
+    {
+     "amount": 76.69,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 76.69
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Search and examination, one invention",
+   "versions": [
+    {
+     "amount": 92.03,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 92.03
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "publication_fee",
+   "stage": "filing",
+   "name": "Publication of the application",
+   "versions": [
+    {
+     "amount": 35.79,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 35.79
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_publication_fee",
+   "stage": "entry",
+   "name": "Publication of the application",
+   "versions": [
+    {
+     "amount": 35.79,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 35.79
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_fee",
+   "stage": "grant",
+   "name": "Grant of the patent",
+   "versions": [
+    {
+     "amount": 35.79,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 35.79
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "register_fee",
+   "stage": "grant",
+   "name": "Entry of the specification in the register, up to ten pages",
+   "versions": [
+    {
+     "amount": 40.9,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 40.9
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "register_pages",
+   "stage": "grant",
+   "name": "Entry of the specification, for each page over ten",
+   "versions": [
+    {
+     "amount": 5.11,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "pages_total",
+    "over": 10
+   },
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 5.11
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "grant_publication_fee",
+   "stage": "grant",
+   "name": "Publication of the independent claims on grant",
+   "versions": [
+    {
+     "amount": 25.56,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "grant",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 25.56
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fees, first three years together",
+   "versions": [
+    {
+     "amount": 61.35,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1",
+     "page_updated": "2026-12-19",
+     "amount": 61.35
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 22.0,
+     "currency": "EUR",
+     "valid_from": "2026-12-07"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1, item 16 b), 4th year",
+     "page_updated": "2026-10-19",
+     "amount": 22
+    },
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 22,00",
+     "page_updated": "2026-12-07",
+     "amount": 22.0
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 71.58,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 5th year 71,58",
+     "page_updated": "2026-12-07",
+     "amount": 71.58
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 92.03,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03",
+     "page_updated": "2026-12-07",
+     "amount": 92.03
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 112.48,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48",
+     "page_updated": "2026-12-07",
+     "amount": 112.48
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 138.05,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05",
+     "page_updated": "2026-12-07",
+     "amount": 138.05
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 194.29,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29",
+     "page_updated": "2026-12-07",
+     "amount": 194.29
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 255.65,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65",
+     "page_updated": "2026-12-07",
+     "amount": 255.65
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 306.78,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 11th year 306,78",
+     "page_updated": "2026-12-07",
+     "amount": 306.78
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 357.9,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 12th year 357,90",
+     "page_updated": "2026-12-07",
+     "amount": 357.9
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 409.03,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 13th year 409,03",
+     "page_updated": "2026-12-07",
+     "amount": 409.03
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 460.16,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 14th year 460,16",
+     "page_updated": "2026-12-07",
+     "amount": 460.16
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 511.29,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 15th year 511,29",
+     "page_updated": "2026-12-07",
+     "amount": 511.29
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 562.42,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 16th year 562,42",
+     "page_updated": "2026-12-07",
+     "amount": 562.42
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 613.55,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 17th year 613,55",
+     "page_updated": "2026-12-07",
+     "amount": 613.55
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 664.68,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 18th year 664,68",
+     "page_updated": "2026-12-07",
+     "amount": 664.68
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 766.94,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 19th year 766,94",
+     "page_updated": "2026-12-07",
+     "amount": 766.94
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 869.2,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "grant",
+    "day": "month_end"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/bg.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 20th year 869,20",
+     "page_updated": "2026-12-07",
+     "amount": 869.2
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Bulgaria. It does not go through the European Patent Office.",
+  "One invention is assumed.",
+  "Not applied: 50% off most fees for inventors, small and medium-sized companies, schools and research bodies.",
+  "The annual fees for the first three years are shown as one amount.",
+  "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
+  "Grant assumed 24 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

@@ -1,0 +1,730 @@
+{
+ "office": "NAT-TR",
+ "timing": {
+  "entry_months": 30,
+  "grant_after_months": 26,
+  "sources": [
+   {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#national_chapter",
+    "part": "PCT Applicant's Guide, National Chapter (TR), Summary: time limit for entry into the national phase 30 months from the priority date",
+    "page_updated": "2026-12-19"
+   },
+   {
+    "url": "https://www.wipo.int/edocs/statistics-country-profile/en/tr.pdf",
+    "part": "WIPO Intellectual property statistical country profile 2025: grant delay in months, rounded up to 26",
+    "page_updated": "2026-12-19"
+   }
+  ],
+  "checked_on": "2026-12-19"
+ },
+ "rounding": {
+  "TRY": {
+   "step": 0.01,
+   "mode": "half_up",
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A, Türkiye: amounts in TRY; no rounding rule stated (smallest currency unit used)",
+     "page_updated": "2026-01-31"
+    }
+   ],
+   "checked_on": "2026-12-18"
+  }
+ },
+ "fees": [
+  {
+   "id": "filing_fee",
+   "stage": "filing",
+   "name": "Patent application fee",
+   "versions": [
+    {
+     "amount": 620,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 620
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "nat_filing_fee",
+   "stage": "entry",
+   "name": "National phase entry fee under the PCT",
+   "versions": [
+    {
+     "amount": 16890,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "pct"
+   },
+   "due": {
+    "base": "entry",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 16890
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "priority_fee",
+   "stage": "filing",
+   "name": "Priority claim, each",
+   "versions": [
+    {
+     "amount": 1000,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "quantity": {
+    "measure": "priority_claims",
+    "over": 0
+   },
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 1000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "search_fee",
+   "stage": "search",
+   "name": "Search report fee",
+   "versions": [
+    {
+     "amount": 5180,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "when": {
+    "fact": "route",
+    "eq": "direct"
+   },
+   "due": {
+    "base": "filing",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 5180
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "exam_fee",
+   "stage": "examination",
+   "name": "Examination report fee",
+   "versions": [
+    {
+     "amount": 5180,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "base": "examination_request",
+    "months": 0
+   },
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 5180
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_3",
+   "stage": "renewal",
+   "name": "Annual fee, 3rd year",
+   "versions": [
+    {
+     "amount": 3800,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 3,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 3rd year 3 800",
+     "page_updated": "2026-01-31",
+     "amount": 3800
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_4",
+   "stage": "renewal",
+   "name": "Annual fee, 4th year",
+   "versions": [
+    {
+     "amount": 4280,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 4,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 4th year 4 280",
+     "page_updated": "2026-01-31",
+     "amount": 4280
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_5",
+   "stage": "renewal",
+   "name": "Annual fee, 5th year",
+   "versions": [
+    {
+     "amount": 5720,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 5,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 5th year 5 720",
+     "page_updated": "2026-01-31",
+     "amount": 5720
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_6",
+   "stage": "renewal",
+   "name": "Annual fee, 6th year",
+   "versions": [
+    {
+     "amount": 7040,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 6,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 6th year 7 040",
+     "page_updated": "2026-01-31",
+     "amount": 7040
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_7",
+   "stage": "renewal",
+   "name": "Annual fee, 7th year",
+   "versions": [
+    {
+     "amount": 7730,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 7,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 7th year 7 730",
+     "page_updated": "2026-01-31",
+     "amount": 7730
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_8",
+   "stage": "renewal",
+   "name": "Annual fee, 8th year",
+   "versions": [
+    {
+     "amount": 8530,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 8,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 8th year 8 530",
+     "page_updated": "2026-01-31",
+     "amount": 8530
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_9",
+   "stage": "renewal",
+   "name": "Annual fee, 9th year",
+   "versions": [
+    {
+     "amount": 9220,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 9,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 9th year 9 220",
+     "page_updated": "2026-01-31",
+     "amount": 9220
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_10",
+   "stage": "renewal",
+   "name": "Annual fee, 10th year",
+   "versions": [
+    {
+     "amount": 10000,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 10,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 10th year 10 000",
+     "page_updated": "2026-01-31",
+     "amount": 10000
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_11",
+   "stage": "renewal",
+   "name": "Annual fee, 11th year",
+   "versions": [
+    {
+     "amount": 11230,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 11,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 11th year 11 230",
+     "page_updated": "2026-01-31",
+     "amount": 11230
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_12",
+   "stage": "renewal",
+   "name": "Annual fee, 12th year",
+   "versions": [
+    {
+     "amount": 12910,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 12,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 12th year 12 910",
+     "page_updated": "2026-01-31",
+     "amount": 12910
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_13",
+   "stage": "renewal",
+   "name": "Annual fee, 13th year",
+   "versions": [
+    {
+     "amount": 14750,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 13,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 13th year 14 750",
+     "page_updated": "2026-01-31",
+     "amount": 14750
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_14",
+   "stage": "renewal",
+   "name": "Annual fee, 14th year",
+   "versions": [
+    {
+     "amount": 16580,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 14,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 14th year 16 580",
+     "page_updated": "2026-01-31",
+     "amount": 16580
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_15",
+   "stage": "renewal",
+   "name": "Annual fee, 15th year",
+   "versions": [
+    {
+     "amount": 18940,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 15,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 15th year 18 940",
+     "page_updated": "2026-01-31",
+     "amount": 18940
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_16",
+   "stage": "renewal",
+   "name": "Annual fee, 16th year",
+   "versions": [
+    {
+     "amount": 20620,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 16,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 16th year 20 620",
+     "page_updated": "2026-01-31",
+     "amount": 20620
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_17",
+   "stage": "renewal",
+   "name": "Annual fee, 17th year",
+   "versions": [
+    {
+     "amount": 22800,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 17,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 17th year 22 800",
+     "page_updated": "2026-01-31",
+     "amount": 22800
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_18",
+   "stage": "renewal",
+   "name": "Annual fee, 18th year",
+   "versions": [
+    {
+     "amount": 24320,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 18,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 18th year 24 320",
+     "page_updated": "2026-01-31",
+     "amount": 24320
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_19",
+   "stage": "renewal",
+   "name": "Annual fee, 19th year",
+   "versions": [
+    {
+     "amount": 25600,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 19,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 19th year 25 600",
+     "page_updated": "2026-01-31",
+     "amount": 25600
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "renewal_20",
+   "stage": "renewal",
+   "name": "Annual fee, 20th year",
+   "versions": [
+    {
+     "amount": 26650,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "due": {
+    "renewal_year": 20,
+    "base": "filing",
+    "catch_up": "entry"
+   },
+   "sources": [
+    {
+     "url": "https://www.epo.org/en/legal/national-law/2026/via/tr.html",
+     "part": "National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Türkiye: 20th year 26 650",
+     "page_updated": "2026-01-31",
+     "amount": 26650
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "reductions": [
+  {
+   "id": "individuals_search",
+   "name": "Lower search fee for individuals",
+   "applies_to": [
+    "search_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 2530,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "eligibility": {
+    "fact": "applicant.kind",
+    "eq": "natural_person"
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind"
+   ],
+   "explain": "Every applicant is a natural person (up to ten applications).",
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 2530
+    }
+   ],
+   "checked_on": "2026-12-19"
+  },
+  {
+   "id": "individuals_exam",
+   "name": "Lower examination fee for individuals",
+   "applies_to": [
+    "exam_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 2530,
+     "currency": "TRY",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "eligibility": {
+    "fact": "applicant.kind",
+    "eq": "natural_person"
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind"
+   ],
+   "explain": "Every applicant is a natural person (up to ten applications).",
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/patent-islem-ucretleri",
+     "part": "Turkish Patent and Trademark Office, patent fees 2026, total amount with VAT",
+     "page_updated": "2026-12-19",
+     "amount": 2530
+    }
+   ],
+   "checked_on": "2026-12-19"
+  }
+ ],
+ "assumptions": [
+  "This is a national patent, filed at the national office in Türkiye. It does not go through the European Patent Office.",
+  "All amounts include VAT.",
+  "The patent certificate (3,800 TRY) is optional and not in the total: the patent is granted without it.",
+  "Annual fees count from the filing date and are also due while the application is pending.",
+  "Grant assumed 26 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Examination is taken as requested with the filing.",
+  "Fee names are translated or shortened.",
+  "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
+  "Not included: translations, late payment, extensions of time, restoration, oppositions, appeals, attorney fees."
+ ]
+}

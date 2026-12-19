@@ -1,5 +1,5 @@
 {
- "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office or validation state (reached through the EPO). dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius.",
+ "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius.",
  "areas": {
   "US": [
    "840"
@@ -41,97 +41,97 @@
   "ZA": [
    "710"
   ],
-  "DE": [
+  "NAT-DE": [
    "276"
   ],
-  "FR": [
+  "NAT-FR": [
    "250"
   ],
-  "GB": [
+  "NAT-GB": [
    "826"
   ],
-  "CH": [
+  "NAT-CH": [
    "756"
   ],
-  "IT": [
+  "NAT-IT": [
    "380"
   ],
-  "ES": [
+  "NAT-ES": [
    "724"
   ],
-  "AT": [
+  "NAT-AT": [
    "040"
   ],
-  "SE": [
+  "NAT-SE": [
    "752"
   ],
-  "BE": [
+  "NAT-BE": [
    "056"
   ],
-  "NL": [
+  "NAT-NL": [
    "528"
   ],
-  "DK": [
+  "NAT-DK": [
    "208"
   ],
-  "FI": [
+  "NAT-FI": [
    "246"
   ],
-  "NO": [
+  "NAT-NO": [
    "578"
   ],
-  "PL": [
+  "NAT-PL": [
    "616"
   ],
-  "IE": [
+  "NAT-IE": [
    "372"
   ],
-  "PT": [
+  "NAT-PT": [
    "620"
   ],
-  "CZ": [
+  "NAT-CZ": [
    "203"
   ],
-  "GR": [
+  "NAT-GR": [
    "300"
   ],
-  "HU": [
+  "NAT-HU": [
    "348"
   ],
-  "RO": [
+  "NAT-RO": [
    "642"
   ],
-  "BG": [
+  "NAT-BG": [
    "100"
   ],
-  "SK": [
+  "NAT-SK": [
    "703"
   ],
-  "SI": [
+  "NAT-SI": [
    "705"
   ],
-  "EE": [
+  "NAT-EE": [
    "233"
   ],
-  "LV": [
+  "NAT-LV": [
    "428"
   ],
-  "LT": [
+  "NAT-LT": [
    "440"
   ],
-  "LU": [
+  "NAT-LU": [
    "442"
   ],
-  "CY": [
+  "NAT-CY": [
    "196"
   ],
-  "TR": [
+  "NAT-TR": [
    "792"
   ],
-  "MC": [
+  "NAT-MC": [
    "492"
   ],
-  "SM": [
+  "NAT-SM": [
    "674"
   ],
   "TH": [
@@ -173,19 +173,19 @@
   "AE": [
    "784"
   ],
-  "AL": [
+  "NAT-AL": [
    "008"
   ],
-  "MK": [
+  "NAT-MK": [
    "807"
   ],
-  "RS": [
+  "NAT-RS": [
    "688"
   ],
-  "HR": [
+  "NAT-HR": [
    "191"
   ],
-  "IS": [
+  "NAT-IS": [
    "352"
   ],
   "EG": [
@@ -277,12 +277,12 @@
    103.81696,
    1.35904
   ],
-  "MC": [
+  "NAT-MC": [
    7.42,
    43.74,
    2.5
   ],
-  "SM": [
+  "NAT-SM": [
    12.46,
    43.94,
    2.5
