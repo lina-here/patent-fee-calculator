@@ -1,0 +1,322 @@
+[
+  {
+    "id": "IPEA-RU-1",
+    "title": "RO/IB, ISA RU, IPEA RU (Chapter II), Swiss company, language ru",
+    "scenario": {
+      "id": "ipea-ru-1",
+      "label": "RO/IB, ISA RU, IPEA RU (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "RU",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "ru",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "RU"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB_ru",
+          "amount": 90,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee_own_ru",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 251,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1220,
+        "RUB": 5000,
+        "USD": 251
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row RU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB_ru 90 CHF + prelim_exam_fee_own_ru 5000 RUB + handling_fee 251 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "IPEA-RU-2",
+    "title": "RO/IB, ISA RU, IPEA RU (Chapter II), Swiss company, language en",
+    "scenario": {
+      "id": "ipea-ru-2",
+      "label": "RO/IB, ISA RU, IPEA RU (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "RU",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "RU"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB_en",
+          "amount": 448,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee_own_en",
+          "amount": 18000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 251,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1578,
+        "RUB": 18000,
+        "USD": 251
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row RU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB_en 448 CHF + prelim_exam_fee_own_en 18000 RUB + handling_fee 251 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "IPEA-RU-3",
+    "title": "RO/IB, ISA AT, IPEA RU (Chapter II), Swiss company, language ru",
+    "scenario": {
+      "id": "ipea-ru-3",
+      "label": "RO/IB, ISA AT, IPEA RU (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "AT",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "ru",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "RU"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1734,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee_other_ru",
+          "amount": 7000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 251,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2864,
+        "RUB": 7000,
+        "USD": 251
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row RU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1734 CHF + prelim_exam_fee_other_ru 7000 RUB + handling_fee 251 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "IPEA-RU-4",
+    "title": "RO/IB, ISA AT, IPEA RU (Chapter II), Swiss company, language en",
+    "scenario": {
+      "id": "ipea-ru-4",
+      "label": "RO/IB, ISA AT, IPEA RU (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "AT",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "RU"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1734,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee_other_en",
+          "amount": 26000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 251,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2864,
+        "RUB": 26000,
+        "USD": 251
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row RU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1734 CHF + prelim_exam_fee_other_en 26000 RUB + handling_fee 251 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

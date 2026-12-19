@@ -1,0 +1,920 @@
+{
+  "office": "ISA-RU",
+  "rounding": {
+    "CHF": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in CHF; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "RUB": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in RUB; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "search_fee_USD_ru",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in Russian",
+      "versions": [
+        {
+          "amount": 104,
+          "currency": "USD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 110,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "AM",
+              "AZ",
+              "BY",
+              "GE",
+              "IR",
+              "KG",
+              "KZ",
+              "MD",
+              "SA",
+              "SY",
+              "TJ",
+              "TM",
+              "UZ",
+              "ZW"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ru"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 104,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 104,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 167: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 110,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_EUR_ru",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in Russian",
+      "versions": [
+        {
+          "amount": 93,
+          "currency": "EUR",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 99,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "BG",
+              "RO"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ru"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 93,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 93,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 167: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 99,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_CHF_ru",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in Russian",
+      "versions": [
+        {
+          "amount": 84,
+          "currency": "CHF",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 90,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "CO",
+              "CU",
+              "ID",
+              "KP",
+              "MA",
+              "MN",
+              "OA",
+              "VN"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ru"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 84,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 84,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 November 2026, page 161: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-19",
+          "amount": 90,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_RUB_ru",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in Russian",
+      "versions": [
+        {
+          "amount": 9000,
+          "currency": "RUB",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "EA",
+              "RU"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ru"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 9000,
+          "currency": "RUB",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 9000,
+          "currency": "RUB",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_IB_ru",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in Russian",
+      "versions": [
+        {
+          "amount": 84,
+          "currency": "CHF",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 90,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "amount": 93,
+          "currency": "EUR",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 99,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "amount": 104,
+          "currency": "USD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 110,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "IB"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ru"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 84,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 84,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 November 2026, page 161: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-19",
+          "amount": 90,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 93,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 93,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 167: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 99,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 104,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 104,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 167: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 110,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_USD_en",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in English",
+      "versions": [
+        {
+          "amount": 520,
+          "currency": "USD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 550,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "AM",
+              "AZ",
+              "BY",
+              "GE",
+              "IR",
+              "KG",
+              "KZ",
+              "MD",
+              "SA",
+              "SY",
+              "TJ",
+              "TM",
+              "UZ",
+              "ZW"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ru"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 520,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 520,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 168: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 550,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_EUR_en",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in English",
+      "versions": [
+        {
+          "amount": 463,
+          "currency": "EUR",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 495,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "BG",
+              "RO"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ru"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 463,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 463,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 168: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 495,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_CHF_en",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in English",
+      "versions": [
+        {
+          "amount": 420,
+          "currency": "CHF",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 448,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "CO",
+              "CU",
+              "ID",
+              "KP",
+              "MA",
+              "MN",
+              "OA",
+              "VN"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ru"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 420,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 420,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 November 2026, page 162: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-19",
+          "amount": 448,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_RUB_en",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in English",
+      "versions": [
+        {
+          "amount": 45000,
+          "currency": "RUB",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "EA",
+              "RU"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ru"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 45000,
+          "currency": "RUB",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 45000,
+          "currency": "RUB",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_IB_en",
+      "stage": "search",
+      "name": "International search fee (Federal Service for Intellectual Property), search in English",
+      "versions": [
+        {
+          "amount": 420,
+          "currency": "CHF",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 448,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "amount": 463,
+          "currency": "EUR",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 495,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "amount": 520,
+          "currency": "USD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2027-01-31"
+        },
+        {
+          "amount": 550,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "IB"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ru"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 420,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 420,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 November 2026, page 162: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-19",
+          "amount": 448,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 463,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 463,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 168: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 495,
+          "currency": "EUR",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+          "part": "Annex D (RU), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-11-01",
+          "amount": 520,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row RU",
+          "page_updated": "2026-11-01",
+          "amount": 520,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 December 2026, page 168: search fee amount applicable from 2027-02-01",
+          "page_updated": "2026-12-03",
+          "amount": 550,
+          "currency": "USD",
+          "valid_from": "2027-02-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [],
+  "assumptions": [
+    "Searches in Russian cost less: choose Russian as the filing language.",
+    "The search fee is paid to the receiving Office, one month from receipt of the international application (PCT Rule 16.1(f)), counted from the international filing date.",
+    "The amount shown is the one fixed in the currency the receiving Office collects, or in US dollars or Swiss francs where the Office collects the equivalent in its own currency.",
+    "Amounts: PCT Applicant's Guide, Annex D, the PCT Fee Tables of 1 November 2026 and the PCT Gazette up to 10 December 2026. Amounts without a start date are taken as in force from 1 January 2026.",
+    "Which receiving Offices may use this Authority: Annex C of each Office. Limits on language and number of applications are not checked.",
+    "Not included: additional search fees, protest fee, late payment, sequence listing and copies."
+  ]
+}

@@ -14,6 +14,7 @@ type Measure =
   | "drawings_sheets"
   | "priority_claims"
   | "states_designated"
+  | "member_states" // states chosen at a regional office charging per state, at least one
   | "states_extension";
 type FactValue = string | number | boolean | string[];
 
@@ -81,7 +82,7 @@ export interface FeeRecord {
   // grant_year_and_after: renewal_year dues only; the year containing grant falls due at grant, later years as after_grant
   // grant_calendar_year_and_after: as grant_year_and_after, years counted by calendar year (MX)
   payable?: "before_grant" | "after_grant" | "grant_year_and_after" | "grant_calendar_year_and_after" | "always";
-  payer_office?: string; // offices.json code collecting the fee, when not this file's office
+  payer_office?: string; // offices.json code collecting the fee, when not this file's office; "RO" = the chosen receiving Office
   credit?: boolean; // true = amount credited back (refund or offset): subtracts from totals
   // credit withheld (0 + refusal) unless eligibility holds per join (as a reduction's); missing facts never earn it
   credit_eligibility?: { eligibility: Condition; join: "all" | "any" | "first"; facts_needed: string[]; explain: string };
@@ -150,6 +151,8 @@ export interface Office {
   gate: { approved_on: IsoDate | null; approved_by: string | null; sheet: string | null };
   competence?: Competence; // ISA, IPEA, SISA entries: which filings may use it; absent = not restricted
   translation?: Translation; // validation_state entries only (required there)
+  fee_note?: string; // regional offices: what their total leaves out, shown once chosen
+  member_states?: string[]; // regional offices with a fee per state: country codes the applicant chooses from
   direct_only?: boolean; // national or regional office outside the PCT: no national phase, direct filing only
   pct_note?: string; // direct_only office joining the PCT: shown instead of "not in the PCT"
   up_participant?: boolean; // validation_state entries only: state takes part in the Unitary Patent
@@ -168,6 +171,7 @@ export interface Competence {
   ro: string[];
   isa?: string[];
   isa_excluded?: string[];
+  isa_by_ro?: Record<string, string[]>; // for these receiving Offices, this list replaces isa
   sources?: Source[]; // guide pages the lists come from (PCT Applicant's Guide Annex C/E); recheck watches them
 }
 
@@ -257,6 +261,7 @@ export interface Scenario {
   offices: string[];
   ep_states: string[];
   ext_states: string[];
+  member_states?: Record<string, string[]>; // by regional office: member states chosen; none = one state budgeted
   up_requested: boolean;
   entry_extended: Record<string, boolean>;
   years_budgeted: number;
@@ -307,6 +312,19 @@ interface Example {
   checked_on: IsoDate;
 }
 
+// data/searching-authorities.json: what an International Searching Authority offers, in plain words (PCT Applicant's Guide,
+// Annex D). limits: by receiving Office, "*" = every one.
+export interface SearchingAuthority {
+  languages: string;
+  earlier_search?: string;
+  lower_fees?: string;
+  limits?: Record<string, string>;
+  later?: string;
+  other?: string;
+  sources: Source[];
+  checked_on: IsoDate;
+}
+
 // data/reduction-guide.json: who gets lower fees at an office, in plain words. counts: reduction ids of the office's fee
 // file (the calculator applies them); without it the rule is information only and has its own source.
 export interface ReductionRule {
@@ -326,5 +344,6 @@ export interface Dataset {
   } | null;
   examples: Record<string, Example[]>; // by office code
   attorney?: Record<string, AttorneyFile>; // by office code
+  searching_authorities?: Record<string, SearchingAuthority>; // by ISA code
   reduction_guide?: Record<string, ReductionRule[]>; // by office code; empty list = the office has none
 }

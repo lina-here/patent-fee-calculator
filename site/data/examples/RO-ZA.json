@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-ZA-1",
+    "title": "RO/ZA, XML filing, 35 sheets, ZA company",
+    "scenario": {
+      "id": "ro-za-1",
+      "label": "RO/ZA, XML filing, 35 sheets, ZA company",
+      "route": "pct",
+      "ro": "ZA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ZA company",
+          "kind": "company",
+          "nationality": "ZA",
+          "residence": "ZA",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 525,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 20760,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 1500,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "ZAR": 22785
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row ZA (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 26800 minus 6040.0 (XML filing), 5 sheets over 30 at 300. transmittal_fee 525 ZAR + intl_filing_fee 20760 ZAR + intl_sheet_fee 1500 ZAR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-ZA-2",
+    "title": "RO/ZA, paper filing, 30 sheets, ZA natural person",
+    "scenario": {
+      "id": "ro-za-2",
+      "label": "RO/ZA, paper filing, 30 sheets, ZA natural person",
+      "route": "pct",
+      "ro": "ZA",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ZA natural person",
+          "kind": "natural_person",
+          "nationality": "ZA",
+          "residence": "ZA",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "ZAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 525,
+          "currency": "ZAR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 2680,
+          "currency": "ZAR"
+        }
+      ],
+      "total_by_currency": {
+        "ZAR": 3205
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row ZA (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 26800, 90% off. transmittal_fee 525 ZAR + intl_filing_fee 2680 ZAR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

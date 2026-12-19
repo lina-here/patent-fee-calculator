@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-BW-1",
+    "title": "RO/BW, XML filing, 35 sheets, BW company",
+    "scenario": {
+      "id": "ro-bw-1",
+      "label": "RO/BW, XML filing, 35 sheets, BW company",
+      "route": "pct",
+      "ro": "BW",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "BW company",
+          "kind": "company",
+          "nationality": "BW",
+          "residence": "BW",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 95,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 1812
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row BW (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 5 sheets over 30 at 19. transmittal_fee 50 USD + intl_filing_fee 1667 USD + intl_sheet_fee 95 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-BW-2",
+    "title": "RO/BW, paper filing, 30 sheets, BW natural person",
+    "scenario": {
+      "id": "ro-bw-2",
+      "label": "RO/BW, paper filing, 30 sheets, BW natural person",
+      "route": "pct",
+      "ro": "BW",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "BW natural person",
+          "kind": "natural_person",
+          "nationality": "BW",
+          "residence": "BW",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 166.7,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 216.7
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row BW (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 90% off. transmittal_fee 50 USD + intl_filing_fee 166.7 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

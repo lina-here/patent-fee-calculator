@@ -7,7 +7,7 @@ from pathlib import Path
 
 import pytest
 
-from scripts.copy_data import INDEX_NAME, copy_data
+from scripts.copy_data import BUNDLE_NAME, INDEX_NAME, copy_data
 
 REPO = Path(__file__).resolve().parents[2]
 SHA_PIN = re.compile(r"^\s*(?:-\s*)?uses:\s*[^@\s]+@[0-9a-f]{40}(?:\s|$)")
@@ -73,8 +73,11 @@ def test_copy_data_output_equals_data_folder_json(tmp_path):
     expected = tree(REPO / "data", "*.json")
     output = tree(destination)
     index = json.loads(output.pop(INDEX_NAME))
+    bundle = json.loads(output.pop(BUNDLE_NAME))
     assert output == expected
-    assert copied == index == sorted(expected)
+    assert copied == sorted(expected)
+    assert index == sorted([*expected, BUNDLE_NAME])
+    assert bundle == {name: json.loads(text) for name, text in expected.items() if name.startswith(("fees/", "attorney/"))}
 
 
 def test_committed_site_data_matches_a_fresh_copy(tmp_path):
@@ -95,9 +98,9 @@ def test_copy_data_removes_stale_files(tmp_path):
     copied = copy_data(source, destination)
 
     assert copied == ["offices.json", "offices/ep.json"]
-    assert sorted(tree(destination)) == [INDEX_NAME, "offices.json", "offices/ep.json"]
+    assert sorted(tree(destination)) == [BUNDLE_NAME, INDEX_NAME, "offices.json", "offices/ep.json"]
     assert not (destination / "old").exists()
-    assert json.loads((destination / INDEX_NAME).read_text()) == copied
+    assert json.loads((destination / INDEX_NAME).read_text()) == [BUNDLE_NAME, *copied]
 
 
 def test_copy_data_copies_only_json(tmp_path):
@@ -108,13 +111,14 @@ def test_copy_data_copies_only_json(tmp_path):
     (source / "fees" / "README.txt").write_text("notes\n")
     destination = tmp_path / "out"
     assert copy_data(source, destination) == ["offices.json"]
-    assert sorted(tree(destination)) == [INDEX_NAME, "offices.json"]
+    assert sorted(tree(destination)) == [BUNDLE_NAME, INDEX_NAME, "offices.json"]
 
 
-def test_copy_data_refuses_a_source_file_named_like_the_index(tmp_path):
+@pytest.mark.parametrize("name", [INDEX_NAME, BUNDLE_NAME])
+def test_copy_data_refuses_a_source_file_named_like_a_generated_one(tmp_path, name):
     source = tmp_path / "data"
     source.mkdir()
-    (source / INDEX_NAME).write_text("[]\n")
+    (source / name).write_text("[]\n")
     with pytest.raises(ValueError):
         copy_data(source, tmp_path / "out")
 

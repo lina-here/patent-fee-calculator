@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-MT-1",
+    "title": "RO/MT, XML filing, 35 sheets, MT company",
+    "scenario": {
+      "id": "ro-mt-1",
+      "label": "RO/MT, XML filing, 35 sheets, MT company",
+      "route": "pct",
+      "ro": "MT",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MT company",
+          "kind": "company",
+          "nationality": "MT",
+          "residence": "MT",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 55,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1428,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 80,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 1563
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row MT (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1428, 5 sheets over 30 at 16. transmittal_fee 55 EUR + intl_filing_fee 1428 EUR + intl_sheet_fee 80 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-MT-2",
+    "title": "RO/MT, paper filing, 30 sheets, MT natural person",
+    "scenario": {
+      "id": "ro-mt-2",
+      "label": "RO/MT, paper filing, 30 sheets, MT natural person",
+      "route": "pct",
+      "ro": "MT",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MT natural person",
+          "kind": "natural_person",
+          "nationality": "MT",
+          "residence": "MT",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 55,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 142.8,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 197.8
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row MT (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1428, 90% off. transmittal_fee 55 EUR + intl_filing_fee 142.8 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

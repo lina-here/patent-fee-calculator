@@ -596,5 +596,44 @@
         "renewal_20_individual"
       ]
     }
+  ],
+  "AP": [],
+  "EA": [
+    {
+      "saving": "90% off",
+      "who": "Every applicant is an individual from a member state of the Eurasian Patent Organization.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees",
+        "checked_on": "2026-12-18"
+      }
+    },
+    {
+      "saving": "70% off",
+      "who": "Every applicant is a state research or educational organization of a member state.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees",
+        "checked_on": "2026-12-18"
+      }
+    },
+    {
+      "saving": "50% off",
+      "who": "Every applicant is an individual from one of the other countries on the Office's list.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees",
+        "checked_on": "2026-12-18"
+      }
+    },
+    {
+      "saving": "10% off",
+      "who": "Every applicant is a company based in a member state.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees",
+        "checked_on": "2026-12-18"
+      }
+    }
   ]
 }

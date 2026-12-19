@@ -47,6 +47,20 @@ test("load reads index: settings, offices, fee files by office, examples by code
   expect(requested).not.toContain("site-data/facts.json");
 });
 
+test("bundle.json in the index: fee and attorney files come from it, nothing one by one, no examples", async () => {
+  const { fetchFn, requested } = fakeFetch({
+    "d/index.json": ["attorney/CH.json", "bundle.json", "examples/CH.json", "fees/CH.json", "offices.json", "settings.json"],
+    "d/bundle.json": { "attorney/CH.json": { office: "CH", figures: [] }, "fees/CH.json": chFile },
+    "d/offices.json": offices,
+    "d/settings.json": settings,
+  });
+  const data = await loadDataset("d", fetchFn);
+  expect(data.files).toEqual({ CH: chFile });
+  expect(Object.keys(data.attorney ?? {})).toEqual(["CH"]);
+  expect(data.examples).toEqual({});
+  expect(requested.sort()).toEqual(["d/bundle.json", "d/index.json", "d/offices.json", "d/settings.json"]);
+});
+
 test("no rates.json in the index: rates null", async () => {
   const { fetchFn } = fakeFetch({
     "d/index.json": ["offices.json", "settings.json"],

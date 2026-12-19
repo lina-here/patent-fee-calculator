@@ -625,6 +625,43 @@
   ],
   "reductions": [
     {
+      "id": "own_search_report",
+      "name": "Reduction for an established international search report",
+      "applies_to": [
+        "exam_fee",
+        "exam_claims_fee"
+      ],
+      "pct": 50,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "RU"
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "isa",
+        "route"
+      ],
+      "explain": "PCT national phase: the Russian Office (Rospatent) made the international search.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (RU), Annex RU.I, Fees: 50% where the international search report has been established by the Federal Service for Intellectual Property (Rospatent)",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "search_report_established",
       "name": "Reduction for an established international search report",
       "applies_to": [
@@ -633,16 +670,27 @@
       ],
       "pct": 10,
       "eligibility": {
-        "fact": "route",
-        "eq": "pct"
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "isa",
+              "eq": "RU"
+            }
+          }
+        ]
       },
       "join": "all",
       "order": 2,
       "stacks": false,
       "facts_needed": [
+        "isa",
         "route"
       ],
-      "explain": "PCT national phase: an international search report has been established.",
+      "explain": "PCT national phase: another authority made the international search.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
@@ -658,7 +706,6 @@
     "Amounts: PCT Applicant's Guide, Annex RU.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "Electronic patent assumed; a patent on paper costs 3,000 RUB more.",
     "The grant fee of 10,000 RUB covers the annual fees of the first five years (government decree No. 941, item 1.17).",
-    "Not applied: 50% off the examination fee where Rospatent made the international search.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

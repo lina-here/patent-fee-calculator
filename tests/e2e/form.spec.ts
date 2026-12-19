@@ -644,7 +644,7 @@ test.describe("scenario form: answers, errors, accessibility", () => {
 
   test("authorities without an approved file are shown disabled, never selectable", async ({ page }) => {
     await open(page);
-    await expect(page.locator("#ro option[value=JP]")).toHaveText("Japan Office (receiving Office) (not covered yet)");
+    await expect(page.locator("#ro option[value=JP]")).toHaveText("Japan: Japan Office (not covered yet)");
     await expect(page.locator("#ro option[value=JP]")).toBeDisabled();
     // RO/XB: the only competent ISA (JP) is not covered -> one disabled placeholder and a Guide hint
     await page.locator("#ro").selectOption("XB");
@@ -653,6 +653,16 @@ test.describe("scenario form: answers, errors, accessibility", () => {
     await expect(page.locator("#isa-none")).toContainText("No covered authority yet: see the Guide");
     await expect(page.locator("#isa-none a")).toHaveAttribute("href", /guide\.example\.org/);
     await expect.poll(async () => (await scenarioOf(page)).isa).toBeUndefined();
+  });
+
+  test("searching authorities are compared under their select, and the choice is marked", async ({ page }) => {
+    await open(page);
+    await expect(page.locator("#isa-about")).toContainText("Search fee:");
+    const chosen = await page.locator("#isa option:checked").innerText();
+    const fold = page.locator(".isa-compare");
+    if (!(await fold.evaluate((node: HTMLDetailsElement) => node.open))) await fold.locator("> summary").click();
+    await expect(fold.locator(".isa-card")).toHaveCount(await page.locator("#isa option:not([disabled])").count());
+    await expect(fold.locator(".isa-card", { hasText: "(chosen)" })).toContainText(chosen);
   });
 
   test("hints are tied to their controls", async ({ page }) => {

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-MY-1",
+    "title": "RO/MY, XML filing, 35 sheets, MY company",
+    "scenario": {
+      "id": "ro-my-1",
+      "label": "RO/MY, XML filing, 35 sheets, MY company",
+      "route": "pct",
+      "ro": "MY",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MY company",
+          "kind": "company",
+          "nationality": "MY",
+          "residence": "MY",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 550,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 75,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "MYR": 550,
+        "CHF": 1105
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row MY (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330 minus 300.0 (XML filing), 5 sheets over 30 at 15. transmittal_fee 550 MYR + intl_filing_fee 1030 CHF + intl_sheet_fee 75 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-MY-2",
+    "title": "RO/MY, paper filing, 30 sheets, MY natural person",
+    "scenario": {
+      "id": "ro-my-2",
+      "label": "RO/MY, paper filing, 30 sheets, MY natural person",
+      "route": "pct",
+      "ro": "MY",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "MY natural person",
+          "kind": "natural_person",
+          "nationality": "MY",
+          "residence": "MY",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 550,
+          "currency": "MYR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 133,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "MYR": 550,
+        "CHF": 133
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row MY (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330, 90% off. transmittal_fee 550 MYR + intl_filing_fee 133 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

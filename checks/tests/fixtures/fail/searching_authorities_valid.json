@@ -1,0 +1,27 @@
+{
+ "_fixture": "hand-made",
+ "about": "Limits name a receiving Office the authority does not serve.",
+ "expect": "limits names 'ZZ', not served",
+ "patch": [
+  {
+   "op": "set",
+   "file": "searching-authorities.json",
+   "value": {
+    "XA": {
+     "languages": "English",
+     "limits": {
+      "ZZ": "Up to 100 applications a quarter."
+     },
+     "sources": [
+      {
+       "url": "https://www.wipo.int/guide",
+       "part": "Annex D",
+       "page_updated": "2026-12-01"
+      }
+     ],
+     "checked_on": "2026-12-01"
+    }
+   }
+  }
+ ]
+}

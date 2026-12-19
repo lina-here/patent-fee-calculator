@@ -78,12 +78,17 @@ translation?, up_participant?, direct_only?, pct_note?}]`
   `sheet` non-empty (audit trail). Office on only when `approved_on` set (Lina's review of `sheet`).
 - Approved office -> `examples/<CODE>.json` must exist, non-empty.
 - `competence` (only on `ISA-`, `IPEA-`, `SISA-` entries; absent = not restricted): `{ro: string[], isa?: string[],
-  isa_excluded?: string[]}`. `ro` = receiving Offices (`<CODE>` of `RO-<CODE>`, e.g. `US`, `IB`) whose filings may
+  isa_excluded?: string[], isa_by_ro?: {RO: string[]}}`. `ro` = receiving Offices (`<CODE>` of `RO-<CODE>`, e.g. `US`, `IB`) whose filings may
   use the authority; `isa` = it acts only when one of these ISAs searched (`<CODE>` of `ISA-<CODE>`);
-  `isa_excluded` = not when one of these searched. Lists non-empty; codes must be offices.json entries. Source = the
+  `isa_excluded` = not when one of these searched; `isa_by_ro` = for these receiving Offices (each in `ro`), this list
+  replaces `isa` (empty = none). Other lists non-empty; codes must be offices.json entries. Source = the
   entry's `guide_url` (PCT Applicant's Guide, Annexes C, E and SISA); optional `sources` (non-empty, source rules as
   fees) cite the exact Annex parts with `page_updated`. Language, quota and nationality limits not
   modelled: the form says so.
+
+- `fee_note` (regional offices only): what the office's total leaves out; shown once the office is chosen.
+- `member_states` (regional offices only): country codes the applicant chooses from where the office charges per state;
+  scenario `member_states` {office: codes}; quantity measure `member_states` = those chosen, at least 1.
 
 ## fees/<CODE>.json, fees/intl/<ROLE>-<CODE>.json
 
@@ -131,7 +136,8 @@ no other keys. `id` unique in its file.
   fee is paid at registration).
   `grant_calendar_year_and_after`: renewal_year dues only; year N = calendar year of base + N - 1; years before the
   grant's calendar year dropped, that year due at grant, later years at their start (MX Tarifa SEGUNDA).
-- `payer_office`: `offices.json` code that collects the fee when not the file's office (e.g. RO collects ISA search fee).
+- `payer_office`: `offices.json` code that collects the fee when not the file's office (e.g. RO collects ISA search fee);
+  `RO` = the scenario's receiving Office.
 - `credit`: `true` = amount credited back (refund or offset); subtracts from totals.
 - `credit_if`: only with `credit: true`; a reduction id of the same file (need not list this fee in `applies_to`).
   Credit applies only when that reduction's eligibility holds for the scenario (same join, same facts); else the
@@ -218,6 +224,12 @@ hosts.json, which authorises official fees only.
 Per approved national or regional office, who gets lower fees, in plain words for visitors (`[]` = the office has no such
 reduction): `saving`, `who`, and either `counts` (ids of that office's applicant reductions: the calculator applies them)
 or `source` {`url`, `part`, `checked_on`} for a rule the calculator cannot check, so shows at the full fee.
+
+## searching-authorities.json
+
+Per `ISA-` entry (key = its code without `ISA-`), what visitors read when choosing: `languages`, optional
+`earlier_search` (refund), `lower_fees`, `later` (savings in the national phase the fee files hold), `other`, `limits`
+({receiving Office or `*`: text}), `sources`, `checked_on`. Source: PCT Applicant's Guide, Annex D.
 
 ## recheck.json
 

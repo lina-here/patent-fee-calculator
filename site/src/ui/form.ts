@@ -22,16 +22,18 @@ import {
   epStates,
   extensionStates,
   ipeaChoices,
+  memberStates,
   isaChoices,
   sisChoices,
   officesOfKind,
   unitaryOffice,
   usFavourableAsked,
 } from "./choices";
+import { feeText, offerFacts, plainName, searchOffers } from "./searchingAuthorities";
 import { isCompanySize, SIZE_LABELS, SIZE_BANDS, SIZE_FACTS, type SizeAnswer } from "../engine/size";
 import { announce } from "./live";
 import { ADVANCED, versionOf } from "./version";
-import { COUNT_FIELDS, DEFAULT_LANGUAGE, type FactDefinitions, isRealDate, isYearsInRange, RATE_BASE_CURRENCY } from "./state";
+import { COUNT_FIELDS, DEFAULT_LANGUAGE, type FactDefinitions, isRealDate, isYearsInRange, RATE_BASE_CURRENCY, todayIso } from "./state";
 
 // Scenario form: fieldsets Route, National fees, Calculation; advanced version adds Applicants, Application size, Filing
 // details, Application size by office (renderForm). Native controls, a label on each, DOM order = visual order. Text and number fields change the scenario in place;
@@ -133,6 +135,9 @@ export const ROUTE_TEXT: Record<string, string> = {
 };
 const FORMAT_TEXT: Record<string, string> = { xml: "Electronic (XML)", pdf: "Electronic (PDF)", paper: "Paper" };
 const AUTHORITY_NOTE = "Language, quota and nationality limits are not checked: see the Guide.";
+const RECEIVING_HINT = "File where an applicant is a national or resident, or with the International Bureau of WIPO, open to applicants of every PCT country.";
+const SEARCH_HINT = "Those your receiving Office accepts, lowest search fee first. Open one for languages, refunds and limits.";
+const IB_SEARCH_HINT = "With the International Bureau, you can use only the authorities that the Office of your own country accepts. Lowest search fee first.";
 const NOT_COVERED = " (not covered yet)";
 const NO_COVERED_AUTHORITY = "No covered authority yet";
 const ATTORNEY_SECTION = "Attorney and agent fees";
@@ -175,16 +180,16 @@ interface Option {
   value: string;
   text: string;
   disabled?: boolean; // shown, never selectable (authority not covered yet)
+  group?: string; // options of one group follow each other; drawn under its heading
 }
 
 function select(id: string, label: string, options: Option[], value: string, update: Update, set: (s: Scenario, v: string) => void) {
-  const control = element(
-    "select",
-    {},
-    options.map((option) =>
-      element("option", { value: option.value, textContent: option.text, disabled: option.disabled ?? false, selected: option.value === value }),
-    ),
-  );
+  const choice = (option: Option) =>
+    element("option", { value: option.value, textContent: option.text, disabled: option.disabled ?? false, selected: option.value === value });
+  const control = element("select", {}, options.filter((option) => option.group === undefined).map(choice));
+  for (const group of new Set(options.map((option) => option.group))) {
+    if (group !== undefined) control.append(element("optgroup", { label: group }, options.filter((option) => option.group === group).map(choice)));
+  }
   control.addEventListener("change", () => update((s) => set(s, control.value), true));
   return field(id, label, control);
 }
@@ -344,9 +349,53 @@ function notCoveredList(id: string, offices: Office[]): HTMLElement[] {
 const authorityOptions = (offices: Office[]): Option[] =>
   offices.map((office) =>
     covered(office)
-      ? { value: authorityCode(office), text: office.name }
-      : { value: authorityCode(office), text: office.name + NOT_COVERED, disabled: true },
+      ? { value: authorityCode(office), text: plainName(office) }
+      : { value: authorityCode(office), text: plainName(office) + NOT_COVERED, disabled: true },
   );
+
+// Receiving Offices: the busiest first, then every one by country.
+const BUSIEST_RECEIVING = ["US", "CN", "JP", "KR", EP_CODE, "IB"];
+export function receivingOptions(offices: Office[]): Option[] {
+  const label = (office: Office): string => {
+    const country = countryOf(authorityCode(office));
+    const name = plainName(office);
+    return country === undefined || country === name ? name : `${country}: ${name.replace(` (${country})`, "")}`;
+  };
+  const options = authorityOptions(offices).map((option, i) => ({ ...option, text: label(offices[i]) + (option.disabled ? NOT_COVERED : "") }));
+  const busiest = BUSIEST_RECEIVING.flatMap((code) => options.filter((option) => option.value === code));
+  const others = options.filter((option) => !busiest.includes(option)).sort((a, b) => a.text.localeCompare(b.text));
+  return [...busiest.map((option) => ({ ...option, group: "Most used" })), ...others.map((option) => ({ ...option, group: "All others, A to Z" }))];
+}
+
+// The chosen searching authority in one line, and the ones this receiving Office accepts side by side (folded).
+function searchingInfo(s: Scenario, data: Dataset): HTMLElement[] {
+  if (s.isa === undefined) return [];
+  const offers = searchOffers(s, data, todayIso());
+  const chosen = offers.find((offer) => offer.code === s.isa);
+  if (!chosen) return [];
+  const languages = data.searching_authorities?.[chosen.code]?.languages;
+  const about = [`Search fee: ${feeText(chosen, s.display_currency)}.`, languages ? `Searches in ${languages}.` : ""].filter(Boolean).join(" ");
+  const line = element("p", { className: "hint", id: "isa-about", textContent: about });
+  const cards = offers.map((offer) => {
+    const office = data.offices.find((o) => o.code === `ISA-${offer.code}`);
+    const facts = element("dl", {}, offerFacts(offer, s, data).flatMap(([term, text]) => [element("dt", { textContent: term }), element("dd", { textContent: text })]));
+    const name = element("span", { textContent: offer.code === s.isa ? `${offer.name} (chosen)` : offer.name });
+    const card = element("details", { className: "isa-card", open: offers.length === 1 }, [
+      element("summary", {}, [name, element("span", { className: "isa-fee", textContent: feeText(offer, s.display_currency) })]),
+      facts,
+    ]);
+    if (office) card.append(element("p", { className: "hint" }, [guideLink(office, `Guide: ${offer.name}`)]));
+    card.dataset.isa = offer.code;
+    return card;
+  });
+  const fold = element("details", { className: "option-fold isa-compare" }, [
+    element("summary", { textContent: offers.length === 1 ? "About this searching authority" : `Compare the searching authorities (${offers.length})` }),
+    element("p", { className: "hint", textContent: offers.length === 1 ? "The only one your receiving Office accepts." : s.ro === "IB" ? IB_SEARCH_HINT : SEARCH_HINT }),
+    ...cards,
+  ]);
+  fold.dataset.fold = "isa-compare";
+  return [line, fold];
+}
 
 // Authority select (RO, ISA, IPEA). No covered choice -> one disabled placeholder and a hint with a Guide link.
 function authoritySelect(
@@ -358,9 +407,10 @@ function authoritySelect(
   describe: string,
   update: Update,
   set: (s: Scenario, v: string) => void,
+  options: Option[] = authorityOptions(offices),
 ): HTMLElement[] {
   if (offices.some(covered)) {
-    return [describedBy(select(id, label, authorityOptions(offices), value ?? NOTHING, update, set), describe)];
+    return [describedBy(select(id, label, options, value ?? NOTHING, update, set), describe)];
   }
   const placeholder: Option = { value: NOTHING, text: NO_COVERED_AUTHORITY, disabled: true };
   const hintId = `${id}-none`;
@@ -528,11 +578,12 @@ function routeFieldset(s: Scenario, context: FormContext, update: Update): HTMLF
     const ros = authorities(data, "RO");
     if (ros.some(covered) && s.protection !== "utility_model") {
       const ro = ros.find((office) => authorityCode(office) === s.ro);
-      children.push(...authoritySelect("ro", "Receiving Office", ros, s.ro, ro ?? ros[0], AUTHORITY_NOTE_ID, update, (target, v) => (target.ro = v)));
+      children.push(...authoritySelect("ro", "Receiving Office", ros, s.ro, ro ?? ros[0], "ro-hint", update, (target, v) => (target.ro = v), receivingOptions(ros)));
+      children.push(element("p", { className: "hint", id: "ro-hint", textContent: RECEIVING_HINT }));
       const isas = isaChoices(data, s.ro);
       if (s.ro === undefined) children.push(element("p", { textContent: "Choose a covered receiving Office first." }));
       else if (isas.length === 0) children.push(element("p", { textContent: "No International Searching Authority is listed for this receiving Office." }));
-      else children.push(...authoritySelect("isa", "International Searching Authority", isas, s.isa, ro, AUTHORITY_NOTE_ID, update, (target, v) => (target.isa = v)));
+      else children.push(...authoritySelect("isa", "International Searching Authority", isas, s.isa, ro, AUTHORITY_NOTE_ID, update, (target, v) => (target.isa = v)), ...searchingInfo(s, data));
       const note = element("p", { className: "hint", id: AUTHORITY_NOTE_ID }, [AUTHORITY_NOTE]);
       if (ro) note.append(" ", guideLink(ro, `Guide: ${ro.name}`));
       children.push(note);
@@ -733,6 +784,22 @@ function stateGroup(
   return fieldset(legend, children);
 }
 
+// Regional office with a fee per member state: which ones. None chosen -> one is counted (engine quantity.ts).
+function memberFieldset(s: Scenario, code: string, members: string[], data: Dataset, update: Update): HTMLElement {
+  const chosen = s.member_states?.[code] ?? [];
+  const named = members.map((state) => ({ state, name: countryOf(state) ?? state })).sort((a, b) => a.name.localeCompare(b.name));
+  const title = `${hintOfficeName(code, data)}: states (${chosen.length ? `${chosen.length} chosen` : "one counted"})`;
+  return optionFold(`members-${code}`, title, chosen.length > 0, [
+    element("p", { className: "hint", textContent: "Each state adds its own designation fee and yearly fee. With none chosen, the total counts one state." }),
+    ...named.map(({ state, name }) =>
+      checkbox(`member-${code}-${state}`, name, chosen.includes(state), update, (target, on) => {
+        const list = ((target.member_states ??= {})[code] ??= []);
+        toggle(list, state, on);
+      }),
+    ),
+  ]);
+}
+
 function officesFieldset(s: Scenario, context: FormContext, update: Update): HTMLFieldSetElement {
   const { data } = context;
   const children: Child[] = [];
@@ -795,6 +862,12 @@ function officesFieldset(s: Scenario, context: FormContext, update: Update): HTM
         ]),
       ]),
     );
+  }
+  for (const code of s.offices) {
+    const members = memberStates(data, code);
+    if (members.length) children.push(memberFieldset(s, code, members, data, update));
+    const note = data.offices.find((office) => office.code === code)?.fee_note;
+    if (note) children.push(element("p", { className: "hint", id: `fee-note-${code}`, textContent: `${hintOfficeName(code, data)}: ${note}` }));
   }
   return fieldset(OFFICES_SECTION, children);
 }

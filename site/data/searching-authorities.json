@@ -1,0 +1,360 @@
+{
+  "US": {
+    "languages": "English",
+    "lower_fees": "Small entities pay 40% and micro entities 20% of the fee.",
+    "later": "A lower search fee later in the United States.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#ISA",
+        "part": "Annex D (US), International Searching Authority",
+        "page_updated": "2026-12-03"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "EP": {
+    "languages": "English, French or German",
+    "earlier_search": "A refund for an earlier search it made itself, in full or in part; the EPO sets the rate.",
+    "lower_fees": "75% less for natural persons who are nationals and residents of low or lower middle income States, and for applicants from States with an EPO validation agreement.",
+    "limits": {
+      "NL": "Also accepts Dutch.",
+      "CN": "Pilot: applications in English only, up to 3,000 a year, until 30 November 2031."
+    },
+    "later": "No supplementary search fee later at the EPO.",
+    "other": "Accepts informal comments on earlier search results with the filing (PCT Direct).",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#ISA",
+        "part": "Annex D (EP), International Searching Authority",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "JP": {
+    "languages": "Japanese or English",
+    "earlier_search": "A partial refund, on request, for an earlier search it made itself.",
+    "limits": {
+      "US": "Up to 10,000 applications in five years, to 30 June 2028, and 500 a quarter.",
+      "KR": "Only applications in Japanese, or with a Japanese translation."
+    },
+    "later": "A lower examination fee later in Japan.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#ISA",
+        "part": "Annex D (JP), International Searching Authority",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "KR": {
+    "languages": "Korean or English",
+    "earlier_search": "75% refund, on request, for an earlier search it made itself.",
+    "lower_fees": "75% less for nationals and residents of 13 States, among them Mexico, Colombia, Malaysia, the Philippines and Viet Nam.",
+    "later": "A lower examination fee later in South Korea.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+        "part": "Annex D (KR), International Searching Authority",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "CN": {
+    "languages": "Chinese or English",
+    "earlier_search": "75% refund where an earlier search covers all or most of the search.",
+    "later": "No examination fee later in China.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+        "part": "Annex D (CN), International Searching Authority",
+        "page_updated": "2026-10-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "AT": {
+    "languages": "English, French or German",
+    "earlier_search": "25% to 75% refund for an earlier search.",
+    "lower_fees": "75% less for natural persons who are nationals and residents of a State this Office serves.",
+    "later": "A lower supplementary search fee later at the EPO.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#ISA",
+        "part": "Annex D (AT), International Searching Authority",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "AU": {
+    "languages": "English",
+    "earlier_search": "Up to 50% refund for an earlier search.",
+    "limits": {
+      "US": "Up to 250 applications a quarter."
+    },
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#ISA",
+        "part": "Annex D (AU), International Searching Authority",
+        "page_updated": "2026-08-20"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "BR": {
+    "languages": "Portuguese, Spanish or English, by receiving Office",
+    "earlier_search": "25% refund for an earlier search.",
+    "lower_fees": "50% less under the conditions of a Brazilian ordinance (not applied here).",
+    "limits": {
+      "*": "Spanish only from Offices of Latin America and the Caribbean; English only from Offices outside that region."
+    },
+    "later": "A lower examination fee later in Brazil.",
+    "other": "Accepts informal comments on earlier search results with the filing.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#ISA",
+        "part": "Annex D (BR), International Searching Authority",
+        "page_updated": "2026-10-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "CA": {
+    "languages": "English or French",
+    "earlier_search": "Up to 25% refund, on request, for an earlier search.",
+    "later": "A lower examination fee later in Canada.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en#ISA",
+        "part": "Annex D (CA), International Searching Authority",
+        "page_updated": "2026-08-31"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "CL": {
+    "languages": "English or Spanish",
+    "earlier_search": "25% refund for an earlier search it made itself.",
+    "lower_fees": "Much lower fees for nationals and residents of States with the 90% filing fee reduction, and for their universities.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#ISA",
+        "part": "Annex D (CL), International Searching Authority",
+        "page_updated": "2026-08-19"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "EA": {
+    "languages": "Russian or English",
+    "earlier_search": "25% to 75% refund for an earlier search.",
+    "lower_fees": "A search in Russian costs far less than one in English.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#ISA",
+        "part": "Annex D (EA), International Searching Authority",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "EG": {
+    "languages": "Arabic or English, by receiving Office",
+    "earlier_search": "50% refund, on request, for an earlier search.",
+    "lower_fees": "25% less for nationals and residents of low and middle income States.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+        "part": "Annex D (EG), International Searching Authority",
+        "page_updated": "2026-09-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "ES": {
+    "languages": "English or Spanish",
+    "earlier_search": "50% or 100% refund for an earlier search it made itself.",
+    "lower_fees": "75% less for nationals and residents of low and middle income States outside the European Patent Convention.",
+    "later": "A lower supplementary search fee later at the EPO.",
+    "other": "Accepts informal comments on earlier search results with the filing (PCT Direct).",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#ISA",
+        "part": "Annex D (ES), International Searching Authority",
+        "page_updated": "2026-04-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "FI": {
+    "languages": "English, Finnish or Swedish",
+    "earlier_search": "EUR 300 refund for an earlier search by this Office, a Nordic patent authority or the EPO.",
+    "later": "A lower supplementary search fee later at the EPO.",
+    "other": "Accepts informal comments on earlier search results with the filing (PCT Direct).",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#ISA",
+        "part": "Annex D (FI), International Searching Authority",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "IL": {
+    "languages": "English",
+    "earlier_search": "50% refund for an earlier search.",
+    "limits": {
+      "US": "Up to 100 applications a quarter."
+    },
+    "other": "Accepts informal comments on earlier search results with the filing (PCT Direct).",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#ISA",
+        "part": "Annex D (IL), International Searching Authority",
+        "page_updated": "2026-08-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "IN": {
+    "languages": "English",
+    "earlier_search": "25% to 50% refund for an earlier search it made itself.",
+    "lower_fees": "Natural persons, startups, small entities and educational institutions pay a quarter of the fee.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#ISA",
+        "part": "Annex D (IN), International Searching Authority",
+        "page_updated": "2026-07-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "PH": {
+    "languages": "English",
+    "earlier_search": "50% refund for an earlier search it made itself.",
+    "lower_fees": "Small entities and Philippine government bodies pay a third of the fee (not applied here).",
+    "limits": {
+      "US": "Up to 75 applications a quarter."
+    },
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#ISA",
+        "part": "Annex D (PH), International Searching Authority",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "RU": {
+    "languages": "Russian or English",
+    "earlier_search": "25% to 75% refund for an earlier search.",
+    "lower_fees": "A search in Russian costs far less than one in English.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+        "part": "Annex D (RU), International Searching Authority",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "SA": {
+    "languages": "Arabic or English",
+    "earlier_search": "25% to 75% refund for an earlier search.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#ISA",
+        "part": "Annex D (SA), International Searching Authority",
+        "page_updated": "2026-02-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "SE": {
+    "languages": "Danish, English, Finnish, French, Norwegian or Swedish",
+    "earlier_search": "A partial refund for an earlier search it made itself.",
+    "limits": {
+      "DK": "French is not accepted from this receiving Office.",
+      "FI": "French is not accepted from this receiving Office.",
+      "IS": "French is not accepted from this receiving Office.",
+      "NO": "French is not accepted from this receiving Office.",
+      "SE": "French is not accepted from this receiving Office."
+    },
+    "later": "A lower supplementary search fee later at the EPO.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#ISA",
+        "part": "Annex D (SE), International Searching Authority",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "SG": {
+    "languages": "Chinese or English",
+    "earlier_search": "25% to 75% refund for an earlier search.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#ISA",
+        "part": "Annex D (SG), International Searching Authority",
+        "page_updated": "2026-11-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "TR": {
+    "languages": "English or Turkish",
+    "earlier_search": "50% refund for an earlier search.",
+    "later": "A lower supplementary search fee later at the EPO.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#ISA",
+        "part": "Annex D (TR), International Searching Authority",
+        "page_updated": "2026-04-10"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "UA": {
+    "languages": "English, French, German, Russian or Ukrainian",
+    "earlier_search": "25% to 75% refund for an earlier search.",
+    "lower_fees": "A search in Ukrainian or Russian costs a third of one in English, French or German.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#ISA",
+        "part": "Annex D (UA), International Searching Authority",
+        "page_updated": "2026-01-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "XN": {
+    "languages": "Danish, English, Icelandic, Norwegian or Swedish",
+    "earlier_search": "25% or 50% refund for an earlier search.",
+    "later": "A lower supplementary search fee later at the EPO.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XN&doc-lang=en#ISA",
+        "part": "Annex D (XN), International Searching Authority",
+        "page_updated": "2026-12-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  },
+  "XV": {
+    "languages": "Czech, English, Hungarian, Polish or Slovak",
+    "earlier_search": "40% or 50% refund for an earlier search.",
+    "later": "A lower supplementary search fee later at the EPO.",
+    "sources": [
+      {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XV&doc-lang=en#ISA",
+        "part": "Annex D (XV), International Searching Authority",
+        "page_updated": "2026-08-01"
+      }
+    ],
+    "checked_on": "2026-12-18"
+  }
+}

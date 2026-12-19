@@ -1,0 +1,718 @@
+{
+  "office": "RO-IT",
+  "rounding": {
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Fees payable: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "intl_filing_fee",
+      "stage": "international",
+      "name": "International filing fee",
+      "versions": [
+        {
+          "amount": 1428,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Annex C (IT), Fees payable to the RO, International filing fee",
+          "page_updated": "2026-01-01",
+          "amount": 1428,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row IT, International filing fee",
+          "page_updated": "2026-11-01",
+          "amount": 1428,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r15",
+          "part": "Rule 15.3 (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "intl_sheet_fee",
+      "stage": "international",
+      "name": "International filing fee: each sheet over 30",
+      "versions": [
+        {
+          "amount": 16,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "sheets",
+        "over": 30
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Annex C (IT), Fees payable to the RO, Fee per sheet in excess of 30",
+          "page_updated": "2026-01-01",
+          "amount": 16,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row IT, Fee per sheet over 30",
+          "page_updated": "2026-11-01",
+          "amount": 16,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r15",
+          "part": "Rule 15.3 (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "transmittal_fee",
+      "stage": "international",
+      "name": "Transmittal fee",
+      "versions": [
+        {
+          "amount": 30.99,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Annex C (IT), Fees payable to the RO, Transmittal fee",
+          "page_updated": "2026-01-01",
+          "amount": 30.99,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row IT, Transmittal fee",
+          "page_updated": "2026-11-01",
+          "amount": 30.99,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r14",
+          "part": "Rule 14.1(c) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "efiling_reduction_pdf",
+      "applies_to": [
+        "intl_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1213,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "filing_format",
+        "eq": "pdf"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": true,
+      "facts_needed": [
+        "filing_format"
+      ],
+      "explain": "Electronic filing reduction, Schedule of Fees item 4(b): EUR 1,428 - EUR 215 = EUR 1,213 (filing fee minus the reduction).",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Annex C (IT), Fees payable to the RO, Reductions (under Schedule of Fees, item 4), Electronic filing (the request in character coded format)",
+          "page_updated": "2026-01-01",
+          "amount": 215,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row IT, E-filing reduction Item 4(b)",
+          "page_updated": "2026-11-01",
+          "amount": 215,
+          "currency": "EUR"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "efiling_reduction_xml",
+      "applies_to": [
+        "intl_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1106,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "filing_format",
+        "eq": "xml"
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": true,
+      "facts_needed": [
+        "filing_format"
+      ],
+      "explain": "Electronic filing reduction, Schedule of Fees item 4(c): EUR 1,428 - EUR 322 = EUR 1,106 (filing fee minus the reduction).",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Annex C (IT), Fees payable to the RO, Reductions (under Schedule of Fees, item 4), Electronic filing (the request, description, claims and abstract in character coded format)",
+          "page_updated": "2026-01-01",
+          "amount": 322,
+          "currency": "EUR"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(a), row IT, E-filing reduction Item 4(c)",
+          "page_updated": "2026-11-01",
+          "amount": 322,
+          "currency": "EUR"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "reduction_90",
+      "applies_to": [
+        "intl_filing_fee",
+        "intl_sheet_fee"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "any": [
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AL",
+                  "DZ",
+                  "AO",
+                  "AG",
+                  "AM",
+                  "AZ",
+                  "BH",
+                  "BB",
+                  "BY",
+                  "BZ",
+                  "BJ",
+                  "BA",
+                  "BW",
+                  "BR",
+                  "BG",
+                  "BF",
+                  "CV",
+                  "KH",
+                  "CM",
+                  "CF",
+                  "TD",
+                  "CL",
+                  "CN",
+                  "CO",
+                  "KM",
+                  "CG",
+                  "CR",
+                  "CI",
+                  "HR",
+                  "CU",
+                  "CZ",
+                  "KP",
+                  "DJ",
+                  "DM",
+                  "DO",
+                  "EC",
+                  "EG",
+                  "SV",
+                  "GQ",
+                  "EE",
+                  "SZ",
+                  "GA",
+                  "GM",
+                  "GE",
+                  "GH",
+                  "GR",
+                  "GD",
+                  "GT",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HU",
+                  "IN",
+                  "ID",
+                  "IR",
+                  "IQ",
+                  "JM",
+                  "JO",
+                  "KZ",
+                  "KE",
+                  "KW",
+                  "KG",
+                  "LA",
+                  "LV",
+                  "LS",
+                  "LR",
+                  "LY",
+                  "LT",
+                  "MG",
+                  "MW",
+                  "MY",
+                  "ML",
+                  "MT",
+                  "MR",
+                  "MU",
+                  "MX",
+                  "MN",
+                  "ME",
+                  "MA",
+                  "MZ",
+                  "NA",
+                  "NI",
+                  "NE",
+                  "NG",
+                  "MK",
+                  "OM",
+                  "PA",
+                  "PG",
+                  "PE",
+                  "PH",
+                  "PL",
+                  "PT",
+                  "MD",
+                  "RO",
+                  "RU",
+                  "RW",
+                  "KN",
+                  "LC",
+                  "VC",
+                  "WS",
+                  "ST",
+                  "SA",
+                  "SN",
+                  "RS",
+                  "SC",
+                  "SL",
+                  "SK",
+                  "SI",
+                  "ZA",
+                  "LK",
+                  "SD",
+                  "SY",
+                  "TJ",
+                  "TH",
+                  "TG",
+                  "TT",
+                  "TN",
+                  "TR",
+                  "TM",
+                  "UG",
+                  "UA",
+                  "TZ",
+                  "UY",
+                  "UZ",
+                  "VN",
+                  "ZM",
+                  "ZW",
+                  "AF",
+                  "AR",
+                  "BS",
+                  "BD",
+                  "BT",
+                  "BO",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "FJ",
+                  "GY",
+                  "HT",
+                  "KI",
+                  "LB",
+                  "MV",
+                  "MH",
+                  "FM",
+                  "MM",
+                  "NR",
+                  "NP",
+                  "PK",
+                  "PW",
+                  "PY",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "SR",
+                  "TL",
+                  "TO",
+                  "TV",
+                  "VU",
+                  "VE",
+                  "YE"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AL",
+                  "DZ",
+                  "AO",
+                  "AG",
+                  "AM",
+                  "AZ",
+                  "BH",
+                  "BB",
+                  "BY",
+                  "BZ",
+                  "BJ",
+                  "BA",
+                  "BW",
+                  "BR",
+                  "BG",
+                  "BF",
+                  "CV",
+                  "KH",
+                  "CM",
+                  "CF",
+                  "TD",
+                  "CL",
+                  "CN",
+                  "CO",
+                  "KM",
+                  "CG",
+                  "CR",
+                  "CI",
+                  "HR",
+                  "CU",
+                  "CZ",
+                  "KP",
+                  "DJ",
+                  "DM",
+                  "DO",
+                  "EC",
+                  "EG",
+                  "SV",
+                  "GQ",
+                  "EE",
+                  "SZ",
+                  "GA",
+                  "GM",
+                  "GE",
+                  "GH",
+                  "GR",
+                  "GD",
+                  "GT",
+                  "GN",
+                  "GW",
+                  "HN",
+                  "HU",
+                  "IN",
+                  "ID",
+                  "IR",
+                  "IQ",
+                  "JM",
+                  "JO",
+                  "KZ",
+                  "KE",
+                  "KW",
+                  "KG",
+                  "LA",
+                  "LV",
+                  "LS",
+                  "LR",
+                  "LY",
+                  "LT",
+                  "MG",
+                  "MW",
+                  "MY",
+                  "ML",
+                  "MT",
+                  "MR",
+                  "MU",
+                  "MX",
+                  "MN",
+                  "ME",
+                  "MA",
+                  "MZ",
+                  "NA",
+                  "NI",
+                  "NE",
+                  "NG",
+                  "MK",
+                  "OM",
+                  "PA",
+                  "PG",
+                  "PE",
+                  "PH",
+                  "PL",
+                  "PT",
+                  "MD",
+                  "RO",
+                  "RU",
+                  "RW",
+                  "KN",
+                  "LC",
+                  "VC",
+                  "WS",
+                  "ST",
+                  "SA",
+                  "SN",
+                  "RS",
+                  "SC",
+                  "SL",
+                  "SK",
+                  "SI",
+                  "ZA",
+                  "LK",
+                  "SD",
+                  "SY",
+                  "TJ",
+                  "TH",
+                  "TG",
+                  "TT",
+                  "TN",
+                  "TR",
+                  "TM",
+                  "UG",
+                  "UA",
+                  "TZ",
+                  "UY",
+                  "UZ",
+                  "VN",
+                  "ZM",
+                  "ZW",
+                  "AF",
+                  "AR",
+                  "BS",
+                  "BD",
+                  "BT",
+                  "BO",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "FJ",
+                  "GY",
+                  "HT",
+                  "KI",
+                  "LB",
+                  "MV",
+                  "MH",
+                  "FM",
+                  "MM",
+                  "NR",
+                  "NP",
+                  "PK",
+                  "PW",
+                  "PY",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "SR",
+                  "TL",
+                  "TO",
+                  "TV",
+                  "VU",
+                  "VE",
+                  "YE"
+                ]
+              }
+            ]
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AO",
+                  "BJ",
+                  "BF",
+                  "KH",
+                  "CF",
+                  "TD",
+                  "KM",
+                  "DJ",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "LA",
+                  "LS",
+                  "LR",
+                  "MG",
+                  "MW",
+                  "ML",
+                  "MR",
+                  "MZ",
+                  "NE",
+                  "RW",
+                  "ST",
+                  "SN",
+                  "SL",
+                  "SD",
+                  "TG",
+                  "UG",
+                  "TZ",
+                  "ZM",
+                  "AF",
+                  "BD",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "HT",
+                  "KI",
+                  "MM",
+                  "NP",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "TL",
+                  "TV",
+                  "YE"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AO",
+                  "BJ",
+                  "BF",
+                  "KH",
+                  "CF",
+                  "TD",
+                  "KM",
+                  "DJ",
+                  "GM",
+                  "GN",
+                  "GW",
+                  "LA",
+                  "LS",
+                  "LR",
+                  "MG",
+                  "MW",
+                  "ML",
+                  "MR",
+                  "MZ",
+                  "NE",
+                  "RW",
+                  "ST",
+                  "SN",
+                  "SL",
+                  "SD",
+                  "TG",
+                  "UG",
+                  "TZ",
+                  "ZM",
+                  "AF",
+                  "BD",
+                  "BI",
+                  "CD",
+                  "ER",
+                  "ET",
+                  "HT",
+                  "KI",
+                  "MM",
+                  "NP",
+                  "SB",
+                  "SO",
+                  "SS",
+                  "TL",
+                  "TV",
+                  "YE"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": true,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "90% off the international filing fee and the fee per sheet over 30 (after any e-filing reduction) when every applicant is either a natural person who is a national of and resides in a State on WIPO list 1, or any applicant who is a national of and resides in a least developed country on WIPO list 2 (Schedule of Fees, item 5).",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+          "part": "Schedule of Fees, item 5 (90% reduction of item 1 as reduced under item 4)",
+          "page_updated": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fee-reduction.pdf",
+          "part": "Applicability of 90% Reduction in Certain PCT Fees (applicable on or after 7 January 2025), lists 1(a), 1(b), 2(a), 2(b)",
+          "page_updated": "2025-01-07"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+          "part": "Annex C (IT), Fees payable to the RO, International filing fee (reduced by 90% if certain conditions apply, refer to Annex C(IB))",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "Amounts: PCT Applicant's Guide, Annex C, and the PCT Fee Tables of 1 November 2026. They are taken as in force from 1 January 2026; some may have been set later in the year.",
+    "Due one month from receipt of the international application (PCT Rules 14.1(c) and 15.3), counted from the international filing date.",
+    "Filing format 'xml' = request, description, claims and abstract in character coded format (Schedule of Fees item 4(c)); 'pdf' = body in PDF with the request in character coded format (item 4(b)); 'paper' = no reduction.",
+    "90% reduction: nationality and residence are each checked against the list; the Schedule's beneficial-owner proviso is not checked.",
+    "Who may file here: nationals and residents of the States listed in the Guide. The calculator does not check this.",
+    "Not included: priority document, restoration of the right of priority, late payment. The search fee is shown under the International Searching Authority."
+  ]
+}

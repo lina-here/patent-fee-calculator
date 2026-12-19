@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-GH-1",
+    "title": "RO/GH, XML filing, 35 sheets, GH company",
+    "scenario": {
+      "id": "ro-gh-1",
+      "label": "RO/GH, XML filing, 35 sheets, GH company",
+      "route": "pct",
+      "ro": "GH",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "GH company",
+          "kind": "company",
+          "nationality": "GH",
+          "residence": "GH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 5000,
+          "currency": "GHS"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 95,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "GHS": 5000,
+        "USD": 1762
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row GH (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 5 sheets over 30 at 19. transmittal_fee 5000 GHS + intl_filing_fee 1667 USD + intl_sheet_fee 95 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-GH-2",
+    "title": "RO/GH, paper filing, 30 sheets, GH natural person",
+    "scenario": {
+      "id": "ro-gh-2",
+      "label": "RO/GH, paper filing, 30 sheets, GH natural person",
+      "route": "pct",
+      "ro": "GH",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "GH natural person",
+          "kind": "natural_person",
+          "nationality": "GH",
+          "residence": "GH",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 2500,
+          "currency": "GHS"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 166.7,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "GHS": 2500,
+        "USD": 166.7
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row GH (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 90% off. transmittal_fee 2500 GHS + intl_filing_fee 166.7 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -285,3 +285,16 @@ test.describe("an office outside the PCT", () => {
     expect(normalise(scenario({ route: "direct", offices }), withDirectOnly()).offices).toEqual(offices);
   });
 });
+
+test.describe("member states of a regional office", () => {
+  const regional = { offices: [office("AP", "regional", { member_states: ["KE", "UG"] })], files: {} } as unknown as Dataset;
+
+  test("only its own member states are kept, each once", () => {
+    const s = normalise(scenario({ offices: ["AP"], member_states: { AP: ["KE", "KE", "DE"], XX: ["KE"] } }), regional);
+    expect(s.member_states).toEqual({ AP: ["KE"] });
+  });
+
+  test("office not chosen: its states are dropped", () => {
+    expect(normalise(scenario({ offices: [], member_states: { AP: ["KE"] } }), regional).member_states).toBeUndefined();
+  });
+});

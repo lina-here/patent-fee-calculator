@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ISA-PH-1",
+    "title": "RO/PH with ISA PH, filed 15 October 2026",
+    "scenario": {
+      "id": "isa-ph-1",
+      "label": "RO/PH with ISA PH, filed 15 October 2026",
+      "route": "pct",
+      "ro": "PH",
+      "isa": "PH",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "PH company",
+          "kind": "company",
+          "nationality": "PH",
+          "residence": "PH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {},
+      "intl_filing_date": "2026-10-15"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 4200,
+          "currency": "PHP"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1291,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 600,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "PHP": 4200,
+        "USD": 1891
+      }
+    },
+    "worked": "Fees due 2026-11-15. PCT Fee Tables, Table I(b), row PH (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): 600 USD. Table I(a), row PH: international filing fee 1667 minus 376.0 (XML filing). transmittal_fee 4200 PHP + intl_filing_fee 1291 USD + search_fee_USD 600 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ISA-PH-2",
+    "title": "RO/IB with ISA PH, Swiss company",
+    "scenario": {
+      "id": "isa-ph-2",
+      "label": "RO/IB with ISA PH, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "PH",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 479,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1609
+      }
+    },
+    "worked": "Filed 2027-06-01, fees due 2027-07-01. Search fee in CHF in force then (Fee Tables, Table I(b), or the PCT Gazette of November and December 2026): 479. RO/IB: 100 + 1,330 - 300. transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 479 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

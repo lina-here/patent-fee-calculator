@@ -224,7 +224,7 @@ function isAttorneyChoice(value: unknown): boolean {
 export function isScenario(value: unknown, facts: FactDefinitions, limits: ScenarioLimits): value is Scenario {
   if (!isObject(value)) return false;
   if (!REQUIRED.every((key) => key in value)) return false;
-  if (!onlyKeys(value, [...REQUIRED, ...OPTIONAL_CODES, ...OPTIONAL_FLAGS, "intl_filing_date", "protection", "version", "attorney"])) return false;
+  if (!onlyKeys(value, [...REQUIRED, ...OPTIONAL_CODES, ...OPTIONAL_FLAGS, "intl_filing_date", "protection", "version", "attorney", "member_states"])) return false;
   const v = value;
   return (
     (v.version === undefined || v.version === "advanced") &&
@@ -254,6 +254,7 @@ export function isScenario(value: unknown, facts: FactDefinitions, limits: Scena
     isTextList(v.offices) &&
     isTextList(v.ep_states) &&
     isTextList(v.ext_states) &&
+    (v.member_states === undefined || (isObject(v.member_states) && Object.values(v.member_states).every(isTextList))) &&
     typeof v.up_requested === "boolean" &&
     isObject(v.entry_extended) &&
     Object.values(v.entry_extended).every((flag) => typeof flag === "boolean") &&

@@ -55,6 +55,7 @@ SCENARIO_FACTS = [
 ]
 MEASURE_WORDS = {
     **COUNT_WORDS, "claims_dependent": "dependent claims", "states_designated": "states designated", "states_extension": "extension states",
+    "member_states": "member states chosen (at least one)",
 }
 ROUNDING_MODE_WORDS = {"half_up": "half up", "down": "down", "up": "up"}
 TRANSLATION_WORDS = {"none": "none", "claims": "the claims", "full": "the full text", "other": "other"}
@@ -241,7 +242,8 @@ def fee_section(office_file: dict, facts: dict) -> list[str]:
         if fee.get("priced_on") == "intl_filing":
             lines.append("- Uses the amount in force on the international filing date, not on the due date.")
         if "payer_office" in fee:
-            lines.append(f"- Collected by {fee['payer_office']}")
+            payer = fee["payer_office"]
+            lines.append(f"- Collected by {'the receiving Office' if payer == 'RO' else payer}")
         lines.append(f"- Source: {source_text(fee['sources'])}; last checked {fee['checked_on']}")
         if "held" in fee:
             lines.append(f"- HELD (not used in totals): {fee['held']['reason']}")

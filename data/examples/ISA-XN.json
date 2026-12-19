@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ISA-XN-1",
+    "title": "RO/DK with ISA XN, filed 15 October 2026",
+    "scenario": {
+      "id": "isa-xn-1",
+      "label": "RO/DK with ISA XN, filed 15 October 2026",
+      "route": "pct",
+      "ro": "DK",
+      "isa": "XN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DK company",
+          "kind": "company",
+          "nationality": "DK",
+          "residence": "DK",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "DKK",
+      "overrides": {},
+      "intl_filing_date": "2026-10-15"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 950,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 8260,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "search_fee_DKK",
+          "amount": 14080,
+          "currency": "DKK"
+        }
+      ],
+      "total_by_currency": {
+        "DKK": 23290
+      }
+    },
+    "worked": "Fees due 2026-11-15. PCT Fee Tables, Table I(b), row XN (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): 14080 DKK. Table I(a), row DK: international filing fee 10660 minus 2400.0 (XML filing). transmittal_fee 950 DKK + intl_filing_fee 8260 DKK + search_fee_DKK 14080 DKK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ISA-XN-2",
+    "title": "RO/IB with ISA XN, Swiss company",
+    "scenario": {
+      "id": "isa-xn-2",
+      "label": "RO/IB with ISA XN, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "XN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1734,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2864
+      }
+    },
+    "worked": "Filed 2027-06-01, fees due 2027-07-01. Search fee in CHF in force then (Fee Tables, Table I(b), or the PCT Gazette of November and December 2026): 1734. RO/IB: 100 + 1,330 - 300. transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1734 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

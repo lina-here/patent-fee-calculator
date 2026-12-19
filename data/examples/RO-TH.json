@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-TH-1",
+    "title": "RO/TH, XML filing, 35 sheets, TH company",
+    "scenario": {
+      "id": "ro-th-1",
+      "label": "RO/TH, XML filing, 35 sheets, TH company",
+      "route": "pct",
+      "ro": "TH",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "TH company",
+          "kind": "company",
+          "nationality": "TH",
+          "residence": "TH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 3000,
+          "currency": "THB"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 75,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "THB": 3000,
+        "CHF": 1105
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row TH (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330 minus 300.0 (XML filing), 5 sheets over 30 at 15. transmittal_fee 3000 THB + intl_filing_fee 1030 CHF + intl_sheet_fee 75 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-TH-2",
+    "title": "RO/TH, paper filing, 30 sheets, TH natural person",
+    "scenario": {
+      "id": "ro-th-2",
+      "label": "RO/TH, paper filing, 30 sheets, TH natural person",
+      "route": "pct",
+      "ro": "TH",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "TH natural person",
+          "kind": "natural_person",
+          "nationality": "TH",
+          "residence": "TH",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 3000,
+          "currency": "THB"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 133,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "THB": 3000,
+        "CHF": 133
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row TH (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330, 90% off. transmittal_fee 3000 THB + intl_filing_fee 133 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

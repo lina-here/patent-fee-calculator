@@ -1,5 +1,6 @@
 // Short plain-language summary of the scenario, shown above the totals: says what was chosen, so the reader sees why
 // these fees appear. Built from the scenario only: no amounts, no dates.
+import { countryOf } from "../regions";
 import { SIZE_LABELS } from "../engine/size";
 import type { Dataset, Scenario } from "../engine/types";
 import { ADVANCED, versionOf } from "./version";
@@ -47,6 +48,9 @@ export function scenarioSummary(s: Scenario, data: Pick<Dataset, "offices" | "se
     if (s.ep_states.length) european.push(`validated in ${listText(s.ep_states.map(name))}`);
     if (s.ext_states.length) european.push(`extended to ${listText(s.ext_states.map(name))}`);
     if (european.length) sentences.push(`European patent: ${european.join("; ")}.`);
+  }
+  for (const [code, states] of Object.entries(s.member_states ?? {})) {
+    if (s.offices.includes(code) && states.length) sentences.push(`${name(code)}: ${listText(states.map((state) => countryOf(state) ?? state))}.`);
   }
   if (advanced && data.settings.applicant_discounts && s.protection !== "utility_model" && s.applicants.length) {
     const applicants = s.applicants.map((a) => {

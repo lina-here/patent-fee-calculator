@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-HU-1",
+    "title": "RO/HU, XML filing, 35 sheets, HU company",
+    "scenario": {
+      "id": "ro-hu-1",
+      "label": "RO/HU, XML filing, 35 sheets, HU company",
+      "route": "pct",
+      "ro": "HU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "HU company",
+          "kind": "company",
+          "nationality": "HU",
+          "residence": "HU",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "HUF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 15500,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 400800,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 29000,
+          "currency": "HUF"
+        }
+      ],
+      "total_by_currency": {
+        "HUF": 445300
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row HU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 517500 minus 116700.0 (XML filing), 5 sheets over 30 at 5800. transmittal_fee 15500 HUF + intl_filing_fee 400800 HUF + intl_sheet_fee 29000 HUF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-HU-2",
+    "title": "RO/HU, paper filing, 30 sheets, HU natural person",
+    "scenario": {
+      "id": "ro-hu-2",
+      "label": "RO/HU, paper filing, 30 sheets, HU natural person",
+      "route": "pct",
+      "ro": "HU",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "HU natural person",
+          "kind": "natural_person",
+          "nationality": "HU",
+          "residence": "HU",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "HUF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 15500,
+          "currency": "HUF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 51750,
+          "currency": "HUF"
+        }
+      ],
+      "total_by_currency": {
+        "HUF": 67250
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row HU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 517500, 90% off. transmittal_fee 15500 HUF + intl_filing_fee 51750 HUF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

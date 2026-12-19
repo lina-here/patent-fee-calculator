@@ -90,6 +90,1701 @@
     }
   },
   {
+    "code": "RO-AL",
+    "name": "General Directorate of Industrial Property (GDIP) (Albania) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AL&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-AL.md"
+    }
+  },
+  {
+    "code": "RO-AM",
+    "name": "Intellectual Property Office of the Republic of Armenia (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AM&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-AM.md"
+    }
+  },
+  {
+    "code": "RO-AP",
+    "name": "African Regional Intellectual Property Organization (ARIPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AP&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-AP.md"
+    }
+  },
+  {
+    "code": "RO-AT",
+    "name": "Austrian Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-AT.md"
+    }
+  },
+  {
+    "code": "RO-AU",
+    "name": "Australian Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-AU.md"
+    }
+  },
+  {
+    "code": "RO-AZ",
+    "name": "Intellectual Property Agency of the Republic of Azerbaijan (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-AZ.md"
+    }
+  },
+  {
+    "code": "RO-BA",
+    "name": "Institute for Intellectual Property of Bosnia and Herzegovina (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BA.md"
+    }
+  },
+  {
+    "code": "RO-BG",
+    "name": "Patent Office of the Republic of Bulgaria (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BG&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BG.md"
+    }
+  },
+  {
+    "code": "RO-BH",
+    "name": "Directorate of Foreign Trade & Industrial Property, National Patent Office (Bahrain) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BH&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BH.md"
+    }
+  },
+  {
+    "code": "RO-BN",
+    "name": "Brunei Darussalam Intellectual Property Office (BruIPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BN.md"
+    }
+  },
+  {
+    "code": "RO-BR",
+    "name": "National Institute of Industrial Property (Brazil) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BR.md"
+    }
+  },
+  {
+    "code": "RO-BW",
+    "name": "Companies and Intellectual Property Authority (CIPA) (Botswana) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BW.md"
+    }
+  },
+  {
+    "code": "RO-BY",
+    "name": "National Center of Intellectual Property (Belarus) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BY.md"
+    }
+  },
+  {
+    "code": "RO-BZ",
+    "name": "Belize Intellectual Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-BZ.md"
+    }
+  },
+  {
+    "code": "RO-CA",
+    "name": "Canadian Intellectual Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CA.md"
+    }
+  },
+  {
+    "code": "RO-CH",
+    "name": "Swiss Federal Institute of Intellectual Property (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CH&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CH.md"
+    }
+  },
+  {
+    "code": "RO-CL",
+    "name": "National Institute of Industrial Property (Chile) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CL.md"
+    }
+  },
+  {
+    "code": "RO-CO",
+    "name": "Superintendence of Industry and Commerce (Colombia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CO.md"
+    }
+  },
+  {
+    "code": "RO-CR",
+    "name": "Registry of Intellectual Property (Costa Rica) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CR.md"
+    }
+  },
+  {
+    "code": "RO-CU",
+    "name": "Cuban Industrial Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CU&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CU.md"
+    }
+  },
+  {
+    "code": "RO-CV",
+    "name": "Institute for Quality Management and Intellectual Property (IGQPI) (Cabo Verde) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CV&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CV.md"
+    }
+  },
+  {
+    "code": "RO-CY",
+    "name": "Department of Registrar of Companies and Intellectual Property (Cyprus) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CY&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CY.md"
+    }
+  },
+  {
+    "code": "RO-CZ",
+    "name": "Industrial Property Office of the Czech Republic (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-CZ.md"
+    }
+  },
+  {
+    "code": "RO-DE",
+    "name": "German Patent and Trade Mark Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-DE.md"
+    }
+  },
+  {
+    "code": "RO-DJ",
+    "name": "Office of Industrial Property and Commerce of Djibouti (ODPIC) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-DJ.md"
+    }
+  },
+  {
+    "code": "RO-DK",
+    "name": "Danish Patent and Trademark Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DK&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-DK.md"
+    }
+  },
+  {
+    "code": "RO-DO",
+    "name": "National Office of Industrial Property (Dominican Republic) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DO&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-DO.md"
+    }
+  },
+  {
+    "code": "RO-DZ",
+    "name": "Algerian National Institute of Industrial Property (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-DZ.md"
+    }
+  },
+  {
+    "code": "RO-EA",
+    "name": "Eurasian Patent Office (EAPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-EA.md"
+    }
+  },
+  {
+    "code": "RO-EC",
+    "name": "National Service of Intellectual Rights (SENADI) (Ecuador) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-EC.md"
+    }
+  },
+  {
+    "code": "RO-EE",
+    "name": "Estonian Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-EE.md"
+    }
+  },
+  {
+    "code": "RO-EG",
+    "name": "Egyptian Intellectual Property Authority (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-EG.md"
+    }
+  },
+  {
+    "code": "RO-ES",
+    "name": "Spanish Patent and Trademark Office (OEPM) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-ES.md"
+    }
+  },
+  {
+    "code": "RO-FI",
+    "name": "Finnish Patent and Registration Office (PRH) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-FI.md"
+    }
+  },
+  {
+    "code": "RO-FR",
+    "name": "National Institute of Industrial Property (INPI) (France) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-FR.md"
+    }
+  },
+  {
+    "code": "RO-GB",
+    "name": "Intellectual Property Office (United Kingdom) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GB&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-GB.md"
+    }
+  },
+  {
+    "code": "RO-GE",
+    "name": "National Intellectual Property Center of Georgia (SAKPATENTI) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-GE.md"
+    }
+  },
+  {
+    "code": "RO-GH",
+    "name": "Registrar General's Department (Ghana) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-GH.md"
+    }
+  },
+  {
+    "code": "RO-GR",
+    "name": "Hellenic Industrial Property Organization (OBI) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-GR.md"
+    }
+  },
+  {
+    "code": "RO-HN",
+    "name": "Directorate General of Intellectual Property (Honduras) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-HN.md"
+    }
+  },
+  {
+    "code": "RO-HR",
+    "name": "State Intellectual Property Office (Croatia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-HR.md"
+    }
+  },
+  {
+    "code": "RO-HU",
+    "name": "Hungarian Intellectual Property Office (HIPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-HU.md"
+    }
+  },
+  {
+    "code": "RO-ID",
+    "name": "Directorate General of Intellectual Property (Indonesia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ID&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-ID.md"
+    }
+  },
+  {
+    "code": "RO-IE",
+    "name": "Intellectual Property Office of Ireland (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IE.md"
+    }
+  },
+  {
+    "code": "RO-IL",
+    "name": "Israel Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IL.md"
+    }
+  },
+  {
+    "code": "RO-IN",
+    "name": "Indian Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IN.md"
+    }
+  },
+  {
+    "code": "RO-IQ",
+    "name": "Iraqi Patent Office (IQPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IQ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IQ.md"
+    }
+  },
+  {
+    "code": "RO-IR",
+    "name": "Intellectual Property Center (Islamic Republic of Iran) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IR.md"
+    }
+  },
+  {
+    "code": "RO-IS",
+    "name": "Icelandic Intellectual Property Office (ISIPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IS&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IS.md"
+    }
+  },
+  {
+    "code": "RO-IT",
+    "name": "Italian Patent and Trademark Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-IT.md"
+    }
+  },
+  {
+    "code": "RO-JM",
+    "name": "Jamaica Intellectual Property Office (JIPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-JM.md"
+    }
+  },
+  {
+    "code": "RO-JO",
+    "name": "Industrial Property Protection Directorate, Ministry of Industry, Trade and Supply (Jordan) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JO&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-JO.md"
+    }
+  },
+  {
+    "code": "RO-KE",
+    "name": "Kenya Industrial Property Institute (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KE.md"
+    }
+  },
+  {
+    "code": "RO-KG",
+    "name": "Ministry of Science, Higher Education and Innovation of the Kyrgyz Republic (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KG&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KG.md"
+    }
+  },
+  {
+    "code": "RO-KH",
+    "name": "Department of Industrial Property (DIP), Ministry of Industry, Science, Technology and Innovation (MISTI) (Cambodia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KH&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KH.md"
+    }
+  },
+  {
+    "code": "RO-KN",
+    "name": "Intellectual Property Office of St. Kitts and Nevis (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KN.md"
+    }
+  },
+  {
+    "code": "RO-KP",
+    "name": "Intellectual Property Administration (IPA) of the Democratic People’s Republic of Korea (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KP&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KP.md"
+    }
+  },
+  {
+    "code": "RO-KZ",
+    "name": "National Institute of Intellectual Property (NIIP) (Kazakhstan) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-KZ.md"
+    }
+  },
+  {
+    "code": "RO-LR",
+    "name": "Liberia Intellectual Property Office (LIPO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-LR.md"
+    }
+  },
+  {
+    "code": "RO-LS",
+    "name": "Registrar General's Office (Lesotho) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-LS.md"
+    }
+  },
+  {
+    "code": "RO-LT",
+    "name": "Lithuanian Intellectual Property Office (LINTA) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LT&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-LT.md"
+    }
+  },
+  {
+    "code": "RO-LU",
+    "name": "Intellectual Property Office (Luxembourg) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LU&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-LU.md"
+    }
+  },
+  {
+    "code": "RO-LV",
+    "name": "Patent Office of the Republic of Latvia (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LV&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-LV.md"
+    }
+  },
+  {
+    "code": "RO-LY",
+    "name": "Libyan Industrial Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LY&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-LY.md"
+    }
+  },
+  {
+    "code": "RO-MA",
+    "name": "Moroccan Office of Industrial and Commercial Property (OMPIC) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MA.md"
+    }
+  },
+  {
+    "code": "RO-MD",
+    "name": "State Agency on Intellectual Property (Republic of Moldova) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MD&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MD.md"
+    }
+  },
+  {
+    "code": "RO-MK",
+    "name": "State Office of Industrial Property (North Macedonia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MK&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MK.md"
+    }
+  },
+  {
+    "code": "RO-MN",
+    "name": "Intellectual Property Office of Mongolia (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MN.md"
+    }
+  },
+  {
+    "code": "RO-MT",
+    "name": "Industrial Property Registrations Directorate, Commerce Department (Malta) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MT&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MT.md"
+    }
+  },
+  {
+    "code": "RO-MU",
+    "name": "Industrial Property Office of Mauritius (IPOM) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MU&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MU.md"
+    }
+  },
+  {
+    "code": "RO-MW",
+    "name": "Ministry of Justice, Department of the Registrar General (Malawi) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MW&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MW.md"
+    }
+  },
+  {
+    "code": "RO-MX",
+    "name": "Mexican Institute of Industrial Property (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MX.md"
+    }
+  },
+  {
+    "code": "RO-MY",
+    "name": "Intellectual Property Corporation of Malaysia (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MY&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-MY.md"
+    }
+  },
+  {
+    "code": "RO-NI",
+    "name": "Registry of Intellectual Property (Nicaragua) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NI&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-NI.md"
+    }
+  },
+  {
+    "code": "RO-NL",
+    "name": "Netherlands Patent Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NL&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-NL.md"
+    }
+  },
+  {
+    "code": "RO-NO",
+    "name": "Norwegian Industrial Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-NO.md"
+    }
+  },
+  {
+    "code": "RO-NZ",
+    "name": "Intellectual Property Office of New Zealand (IPONZ) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-NZ.md"
+    }
+  },
+  {
+    "code": "RO-OA",
+    "name": "African Intellectual Property Organization (OAPI) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-OA.md"
+    }
+  },
+  {
+    "code": "RO-OM",
+    "name": "National Intellectual Property Office (Ministry of Commerce, Industry and Investment Promotion) (Oman) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-OM.md"
+    }
+  },
+  {
+    "code": "RO-PA",
+    "name": "Directorate General of the Industrial Property Registry (DIGERPI) (Panama) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-PA.md"
+    }
+  },
+  {
+    "code": "RO-PE",
+    "name": "National Institute for the Defense of Competition and Intellectual Property Protection (Peru) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-PE.md"
+    }
+  },
+  {
+    "code": "RO-PG",
+    "name": "Intellectual Property Office of Papua New Guinea (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-PG.md"
+    }
+  },
+  {
+    "code": "RO-PH",
+    "name": "Intellectual Property Office of the Philippines (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-PH.md"
+    }
+  },
+  {
+    "code": "RO-PL",
+    "name": "Patent Office of the Republic of Poland (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PL&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-PL.md"
+    }
+  },
+  {
+    "code": "RO-PT",
+    "name": "National Institute of Industrial Property (Portugal) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PT&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-PT.md"
+    }
+  },
+  {
+    "code": "RO-QA",
+    "name": "Intellectual Property Department (Qatar) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=QA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-QA.md"
+    }
+  },
+  {
+    "code": "RO-RO",
+    "name": "State Office for Inventions and Trademarks (Romania) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RO&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-RO.md"
+    }
+  },
+  {
+    "code": "RO-RS",
+    "name": "Intellectual Property Office (Serbia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RS&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-RS.md"
+    }
+  },
+  {
+    "code": "RO-RU",
+    "name": "Federal Service for Intellectual Property (Rospatent) (Russian Federation) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-RU.md"
+    }
+  },
+  {
+    "code": "RO-SA",
+    "name": "Saudi Authority for Intellectual Property (SAIP) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SA.md"
+    }
+  },
+  {
+    "code": "RO-SC",
+    "name": "Registration Division, Department of Legal Affairs (Seychelles) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SC.md"
+    }
+  },
+  {
+    "code": "RO-SD",
+    "name": "Registrar General of Intellectual Property Department (Sudan) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SD&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SD.md"
+    }
+  },
+  {
+    "code": "RO-SE",
+    "name": "Swedish Intellectual Property Office (PRV) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SE.md"
+    }
+  },
+  {
+    "code": "RO-SG",
+    "name": "Intellectual Property Office of Singapore (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SG.md"
+    }
+  },
+  {
+    "code": "RO-SI",
+    "name": "Slovenian Intellectual Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SI&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SI.md"
+    }
+  },
+  {
+    "code": "RO-SK",
+    "name": "Industrial Property Office of the Slovak Republic (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SK.md"
+    }
+  },
+  {
+    "code": "RO-SV",
+    "name": "National Center of Registries (CNR) (El Salvador) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SV&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SV.md"
+    }
+  },
+  {
+    "code": "RO-SY",
+    "name": "Directorate of Commercial and Industrial Property Protection (Syrian Arab Republic) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SY&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-SY.md"
+    }
+  },
+  {
+    "code": "RO-TH",
+    "name": "Department of Intellectual Property (DIP) (Thailand) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-TH.md"
+    }
+  },
+  {
+    "code": "RO-TJ",
+    "name": "National Center for Patents and Information under the Ministry of Economic Development and Trade of the Republic of Tajikistan (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TJ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-TJ.md"
+    }
+  },
+  {
+    "code": "RO-TM",
+    "name": "State Service for Intellectual Property of the Ministry of Finance and Economy of Turkmenistan (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-TM.md"
+    }
+  },
+  {
+    "code": "RO-TN",
+    "name": "National Institute for Standardization and Industrial Property (INNORPI) (Tunisia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-TN.md"
+    }
+  },
+  {
+    "code": "RO-TR",
+    "name": "Turkish Patent and Trademark Office (TÜRKPATENT) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-TR.md"
+    }
+  },
+  {
+    "code": "RO-TT",
+    "name": "Intellectual Property Office, Ministry of Land and Legal Affairs (Trinidad and Tobago) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TT&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-TT.md"
+    }
+  },
+  {
+    "code": "RO-UA",
+    "name": "Ukrainian National Office for Intellectual Property and Innovations (UANIPIO) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-UA.md"
+    }
+  },
+  {
+    "code": "RO-UG",
+    "name": "Uganda Registration Services Bureau (URSB) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UG&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-UG.md"
+    }
+  },
+  {
+    "code": "RO-UY",
+    "name": "National Directorate of Industrial Property and Software Registry (DNPIRS) (Uruguay) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UY&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-UY.md"
+    }
+  },
+  {
+    "code": "RO-UZ",
+    "name": "Intellectual Property Agency under the Ministry of Justice of the Republic of Uzbekistan (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UZ&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-UZ.md"
+    }
+  },
+  {
+    "code": "RO-VN",
+    "name": "Intellectual Property Office of Viet Nam (IP Viet Nam) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-VN.md"
+    }
+  },
+  {
+    "code": "RO-WS",
+    "name": "Ministry of Commerce, Industry and Labour (MCIL) (Samoa) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-WS.md"
+    }
+  },
+  {
+    "code": "RO-ZA",
+    "name": "Companies and Intellectual Property Commission (CIPC) (South Africa) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZA&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-ZA.md"
+    }
+  },
+  {
+    "code": "RO-ZM",
+    "name": "Patents and Companies Registration Agency (PACRA) (Zambia) (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZM&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-ZM.md"
+    }
+  },
+  {
+    "code": "RO-ZW",
+    "name": "Zimbabwe Intellectual Property Office (receiving Office)",
+    "kind": "international_authority",
+    "roles": [
+      "RO"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ZW&doc-lang=en#RO",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/RO-ZW.md"
+    }
+  },
+  {
     "code": "IB",
     "name": "International Bureau of WIPO",
     "kind": "international_authority",
@@ -120,6 +1815,27 @@
     },
     "competence": {
       "ro": [
+        "BH",
+        "BR",
+        "CL",
+        "DO",
+        "EG",
+        "GE",
+        "IL",
+        "IN",
+        "JO",
+        "KN",
+        "MX",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PH",
+        "QA",
+        "SA",
+        "TH",
+        "TT",
+        "ZA",
         "US",
         "IB"
       ]
@@ -141,6 +1857,115 @@
     },
     "competence": {
       "ro": [
+        "AL",
+        "AM",
+        "AP",
+        "AT",
+        "AU",
+        "AZ",
+        "BA",
+        "BG",
+        "BH",
+        "BN",
+        "BR",
+        "BW",
+        "BY",
+        "BZ",
+        "CH",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DO",
+        "DZ",
+        "EA",
+        "EC",
+        "EE",
+        "EG",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GE",
+        "GH",
+        "GR",
+        "HN",
+        "HR",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IN",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JM",
+        "JO",
+        "KE",
+        "KG",
+        "KH",
+        "KN",
+        "KZ",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MD",
+        "MK",
+        "MN",
+        "MT",
+        "MU",
+        "MW",
+        "MX",
+        "MY",
+        "NI",
+        "NL",
+        "NO",
+        "NZ",
+        "OA",
+        "OM",
+        "PA",
+        "PE",
+        "PH",
+        "PL",
+        "PT",
+        "QA",
+        "RO",
+        "RS",
+        "RU",
+        "SA",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "SV",
+        "SY",
+        "TH",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "TT",
+        "UA",
+        "UG",
+        "UY",
+        "UZ",
+        "VN",
+        "WS",
+        "ZA",
+        "ZW",
         "US",
         "EP",
         "JP",
@@ -165,6 +1990,17 @@
     },
     "competence": {
       "ro": [
+        "BN",
+        "ID",
+        "IN",
+        "KH",
+        "MY",
+        "PH",
+        "SA",
+        "SG",
+        "TH",
+        "UY",
+        "VN",
         "US",
         "JP",
         "KR",
@@ -188,6 +2024,23 @@
     },
     "competence": {
       "ro": [
+        "AU",
+        "BN",
+        "CL",
+        "CO",
+        "CV",
+        "ID",
+        "KH",
+        "MN",
+        "MX",
+        "MY",
+        "NZ",
+        "PE",
+        "PH",
+        "SA",
+        "SG",
+        "TH",
+        "VN",
         "US",
         "KR",
         "IB"
@@ -210,7 +2063,616 @@
     },
     "competence": {
       "ro": [
+        "GH",
+        "IN",
+        "IR",
+        "KE",
+        "KH",
+        "KP",
+        "LR",
+        "SA",
+        "TH",
+        "ZW",
         "CN",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-AT",
+    "name": "Austrian Patent Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-AT.md"
+    },
+    "competence": {
+      "ro": [
+        "AP",
+        "BH",
+        "BR",
+        "CO",
+        "CU",
+        "CV",
+        "DJ",
+        "DZ",
+        "EG",
+        "GE",
+        "GH",
+        "IN",
+        "JM",
+        "JO",
+        "KE",
+        "KP",
+        "LR",
+        "LS",
+        "LY",
+        "MA",
+        "MU",
+        "MX",
+        "OA",
+        "OM",
+        "PE",
+        "SG",
+        "SY",
+        "TT",
+        "UG",
+        "VN",
+        "ZA",
+        "ZM",
+        "ZW",
+        "KR",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-AU",
+    "name": "Australian Patent Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-AU.md"
+    },
+    "competence": {
+      "ro": [
+        "AU",
+        "BN",
+        "GH",
+        "ID",
+        "IN",
+        "IQ",
+        "JM",
+        "JO",
+        "KE",
+        "LR",
+        "MU",
+        "MY",
+        "NZ",
+        "OM",
+        "PG",
+        "PH",
+        "SG",
+        "TH",
+        "VN",
+        "ZA",
+        "ZW",
+        "US",
+        "KR",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-BR",
+    "name": "National Institute of Industrial Property (Brazil) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-BR.md"
+    },
+    "competence": {
+      "ro": [
+        "BR",
+        "CL",
+        "CO",
+        "CU",
+        "CV",
+        "PA",
+        "PE",
+        "UY",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-CA",
+    "name": "Canadian Intellectual Property Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-CA.md"
+    },
+    "competence": {
+      "ro": [
+        "BZ",
+        "CA",
+        "IQ",
+        "JM",
+        "SA",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-CL",
+    "name": "National Institute of Industrial Property (Chile) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-CL.md"
+    },
+    "competence": {
+      "ro": [
+        "BR",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DO",
+        "EC",
+        "MX",
+        "PA",
+        "PE",
+        "SV",
+        "TT",
+        "UY",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-EA",
+    "name": "Eurasian Patent Office (EAPO) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-EA.md"
+    },
+    "competence": {
+      "ro": [
+        "AM",
+        "AZ",
+        "BY",
+        "EA",
+        "KG",
+        "KZ",
+        "RU",
+        "TJ",
+        "TM",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-EG",
+    "name": "Egyptian Intellectual Property Authority (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-EG.md"
+    },
+    "competence": {
+      "ro": [
+        "DJ",
+        "EG",
+        "IQ",
+        "OM",
+        "QA",
+        "SA",
+        "SD",
+        "SY",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-ES",
+    "name": "Spanish Patent and Trademark Office (OEPM) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-ES.md"
+    },
+    "competence": {
+      "ro": [
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DO",
+        "EC",
+        "ES",
+        "HN",
+        "MX",
+        "NI",
+        "PA",
+        "PE",
+        "SV",
+        "UY",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-FI",
+    "name": "Finnish Patent and Registration Office (PRH) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-FI.md"
+    },
+    "competence": {
+      "ro": [
+        "FI",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-IL",
+    "name": "Israel Patent Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-IL.md"
+    },
+    "competence": {
+      "ro": [
+        "GE",
+        "IL",
+        "US",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-IN",
+    "name": "Indian Patent Office (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-IN.md"
+    },
+    "competence": {
+      "ro": [
+        "IN",
+        "IR",
+        "JP",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-PH",
+    "name": "Intellectual Property Office of the Philippines (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-PH.md"
+    },
+    "competence": {
+      "ro": [
+        "PH",
+        "WS",
+        "US",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-RU",
+    "name": "Federal Service for Intellectual Property (Rospatent) (Russian Federation) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-RU.md"
+    },
+    "competence": {
+      "ro": [
+        "AM",
+        "AZ",
+        "BG",
+        "BY",
+        "CO",
+        "CU",
+        "EA",
+        "GE",
+        "ID",
+        "IR",
+        "KG",
+        "KP",
+        "KZ",
+        "MA",
+        "MD",
+        "MN",
+        "OA",
+        "RO",
+        "RU",
+        "SA",
+        "SY",
+        "TJ",
+        "TM",
+        "UZ",
+        "VN",
+        "ZW",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-SA",
+    "name": "Saudi Authority for Intellectual Property (SAIP) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-SA.md"
+    },
+    "competence": {
+      "ro": [
+        "BH",
+        "OM",
+        "QA",
+        "RU",
+        "SA",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-SE",
+    "name": "Swedish Intellectual Property Office (PRV) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-SE.md"
+    },
+    "competence": {
+      "ro": [
+        "AP",
+        "BR",
+        "DK",
+        "FI",
+        "GH",
+        "IN",
+        "IS",
+        "KE",
+        "LR",
+        "MA",
+        "MX",
+        "NO",
+        "OA",
+        "SE",
+        "TT",
+        "VN",
+        "ZM",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-SG",
+    "name": "Intellectual Property Office of Singapore (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-SG.md"
+    },
+    "competence": {
+      "ro": [
+        "AU",
+        "BN",
+        "ID",
+        "KH",
+        "MX",
+        "SA",
+        "SG",
+        "TH",
+        "TT",
+        "UG",
+        "VN",
+        "US",
+        "JP",
+        "KR",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-TR",
+    "name": "Turkish Patent and Trademark Office (TÜRKPATENT) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-TR.md"
+    },
+    "competence": {
+      "ro": [
+        "IQ",
+        "TR",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-UA",
+    "name": "Ukrainian National Office for Intellectual Property and Innovations (UANIPIO) (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-UA.md"
+    },
+    "competence": {
+      "ro": [
+        "UA",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-XN",
+    "name": "Nordic Patent Institute (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XN&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-XN.md"
+    },
+    "competence": {
+      "ro": [
+        "DK",
+        "IS",
+        "NO",
+        "SE",
+        "IB"
+      ]
+    }
+  },
+  {
+    "code": "ISA-XV",
+    "name": "Visegrad Patent Institute (International Searching Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "ISA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XV&doc-lang=en#ISA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/ISA-XV.md"
+    },
+    "competence": {
+      "ro": [
+        "CZ",
+        "HU",
+        "LT",
+        "PL",
+        "RS",
+        "SK",
         "IB"
       ]
     }
@@ -231,11 +2693,51 @@
     },
     "competence": {
       "ro": [
+        "BH",
+        "BR",
+        "CL",
+        "DO",
+        "EG",
+        "GE",
+        "IL",
+        "IN",
+        "JO",
+        "KN",
+        "MX",
+        "NZ",
+        "OM",
+        "PA",
+        "PE",
+        "PH",
+        "QA",
+        "SA",
+        "TH",
+        "TT",
+        "ZA",
         "US",
         "IB"
       ],
       "isa": [
         "US"
+      ],
+      "isa_by_ro": {
+        "US": [
+          "US",
+          "AU",
+          "EP",
+          "IL",
+          "JP",
+          "KR",
+          "PH",
+          "SG"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en#IPEA",
+          "part": "Annex E (US): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-12-03"
+        }
       ]
     }
   },
@@ -255,14 +2757,147 @@
     },
     "competence": {
       "ro": [
-        "EP",
+        "AL",
+        "AM",
+        "AP",
+        "AT",
+        "AU",
+        "AZ",
+        "BA",
+        "BG",
+        "BH",
+        "BN",
+        "BR",
+        "BW",
+        "BY",
+        "BZ",
+        "CH",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DO",
+        "DZ",
+        "EA",
+        "EC",
+        "EE",
+        "EG",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GE",
+        "GH",
+        "GR",
+        "HN",
+        "HR",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IN",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JM",
+        "JO",
+        "KE",
+        "KG",
+        "KH",
+        "KN",
+        "KZ",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MD",
+        "MK",
+        "MN",
+        "MT",
+        "MU",
+        "MW",
+        "MX",
+        "MY",
+        "NI",
+        "NL",
+        "NO",
+        "NZ",
+        "OA",
+        "OM",
+        "PA",
+        "PE",
+        "PH",
+        "PL",
+        "PT",
+        "QA",
+        "RO",
+        "RS",
+        "RU",
+        "SA",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "SV",
+        "SY",
+        "TH",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "TT",
+        "UA",
+        "UG",
+        "UZ",
+        "VN",
+        "WS",
+        "ZA",
+        "ZW",
         "US",
+        "EP",
         "JP",
         "CN",
         "IB"
       ],
       "isa": [
-        "EP"
+        "EP",
+        "AT",
+        "ES",
+        "FI",
+        "SE",
+        "TR",
+        "XN",
+        "XV"
+      ],
+      "isa_by_ro": {
+        "CV": [
+          "EP"
+        ],
+        "IQ": [
+          "EP"
+        ],
+        "JM": [
+          "EP"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EP&doc-lang=en#IPEA",
+          "part": "Annex E (EP): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-12-01"
+        }
       ]
     }
   },
@@ -282,13 +2917,30 @@
     },
     "competence": {
       "ro": [
+        "BN",
+        "ID",
+        "IN",
+        "KH",
+        "MY",
+        "PH",
+        "SA",
+        "SG",
+        "TH",
+        "VN",
+        "US",
         "JP",
         "KR",
-        "US",
         "IB"
       ],
       "isa": [
         "JP"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JP&doc-lang=en#IPEA",
+          "part": "Annex E (JP): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-11-01"
+        }
       ]
     }
   },
@@ -308,22 +2960,31 @@
     },
     "competence": {
       "ro": [
-        "KR",
+        "AU",
+        "BN",
+        "CL",
+        "CO",
+        "CV",
+        "ID",
+        "KH",
+        "MN",
+        "MX",
+        "MY",
+        "NZ",
+        "PE",
+        "PH",
+        "SA",
+        "SG",
+        "TH",
+        "VN",
         "US",
+        "KR",
         "IB"
-      ],
-      "isa": [
-        "KR"
       ],
       "sources": [
         {
-          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=US&doc-lang=en",
-          "part": "Competent International Preliminary Examining Authority: KR, US, AU, EP, IL, JP, PH, SG; This Authority is competent only if the international search is or has been carried out by that Office",
-          "page_updated": "2026-12-03"
-        },
-        {
-          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en",
-          "part": "The Office is competent only if the international search is or has been carried out by that Office",
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#IPEA",
+          "part": "Annex E (KR): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
           "page_updated": "2026-12-01"
         }
       ]
@@ -345,11 +3006,802 @@
     },
     "competence": {
       "ro": [
+        "GH",
+        "IN",
+        "IR",
+        "KE",
+        "KH",
+        "KP",
+        "LR",
+        "SA",
+        "TH",
+        "ZW",
         "CN",
         "IB"
       ],
       "isa": [
         "CN"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#IPEA",
+          "part": "Annex E (CN): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-10-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-AT",
+    "name": "Austrian Patent Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-AT.md"
+    },
+    "competence": {
+      "ro": [
+        "AP",
+        "BH",
+        "BR",
+        "CO",
+        "CU",
+        "CV",
+        "DJ",
+        "DZ",
+        "EG",
+        "GE",
+        "GH",
+        "IN",
+        "JM",
+        "JO",
+        "KE",
+        "KP",
+        "LR",
+        "LS",
+        "LY",
+        "MA",
+        "MU",
+        "MX",
+        "OA",
+        "OM",
+        "PE",
+        "SG",
+        "SY",
+        "TT",
+        "UG",
+        "VN",
+        "ZA",
+        "ZM",
+        "ZW",
+        "KR",
+        "IB"
+      ],
+      "isa_by_ro": {
+        "BH": [
+          "AT"
+        ],
+        "JM": [
+          "AT"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#IPEA",
+          "part": "Annex E (AT): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-11-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-AU",
+    "name": "Australian Patent Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-AU.md"
+    },
+    "competence": {
+      "ro": [
+        "AU",
+        "BN",
+        "GH",
+        "ID",
+        "IN",
+        "IQ",
+        "JM",
+        "JO",
+        "KE",
+        "LR",
+        "MU",
+        "MY",
+        "NZ",
+        "OM",
+        "PG",
+        "PH",
+        "SG",
+        "TH",
+        "VN",
+        "ZA",
+        "ZW",
+        "US",
+        "KR",
+        "IB"
+      ],
+      "isa_by_ro": {
+        "JM": [
+          "AU"
+        ],
+        "US": [
+          "AU"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AU&doc-lang=en#IPEA",
+          "part": "Annex E (AU): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-08-20"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-BR",
+    "name": "National Institute of Industrial Property (Brazil) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-BR.md"
+    },
+    "competence": {
+      "ro": [
+        "BR",
+        "CL",
+        "CO",
+        "CU",
+        "CV",
+        "PA",
+        "PE",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#IPEA",
+          "part": "Annex E (BR): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-10-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-CA",
+    "name": "Canadian Intellectual Property Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-CA.md"
+    },
+    "competence": {
+      "ro": [
+        "BZ",
+        "CA",
+        "IQ",
+        "JM",
+        "SA",
+        "IB"
+      ],
+      "isa": [
+        "CA"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CA&doc-lang=en#IPEA",
+          "part": "Annex E (CA): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-08-31"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-CL",
+    "name": "National Institute of Industrial Property (Chile) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-CL.md"
+    },
+    "competence": {
+      "ro": [
+        "BR",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DO",
+        "EC",
+        "MX",
+        "PA",
+        "PE",
+        "SV",
+        "TT",
+        "IB"
+      ],
+      "isa": [
+        "CL"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#IPEA",
+          "part": "Annex E (CL): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-08-19"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-EA",
+    "name": "Eurasian Patent Office (EAPO) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-EA.md"
+    },
+    "competence": {
+      "ro": [
+        "AM",
+        "AZ",
+        "BY",
+        "EA",
+        "KG",
+        "KZ",
+        "RU",
+        "TJ",
+        "TM",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#IPEA",
+          "part": "Annex E (EA): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-11-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-EG",
+    "name": "Egyptian Intellectual Property Authority (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-EG.md"
+    },
+    "competence": {
+      "ro": [
+        "DJ",
+        "EG",
+        "IQ",
+        "OM",
+        "QA",
+        "SA",
+        "SD",
+        "SY",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#IPEA",
+          "part": "Annex E (EG): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-09-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-ES",
+    "name": "Spanish Patent and Trademark Office (OEPM) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-ES.md"
+    },
+    "competence": {
+      "ro": [
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "DO",
+        "EC",
+        "ES",
+        "HN",
+        "MX",
+        "NI",
+        "PA",
+        "PE",
+        "SV",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#IPEA",
+          "part": "Annex E (ES): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-04-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-FI",
+    "name": "Finnish Patent and Registration Office (PRH) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-FI.md"
+    },
+    "competence": {
+      "ro": [
+        "FI",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#IPEA",
+          "part": "Annex E (FI): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-IL",
+    "name": "Israel Patent Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-IL.md"
+    },
+    "competence": {
+      "ro": [
+        "GE",
+        "IL",
+        "US",
+        "IB"
+      ],
+      "isa_by_ro": {
+        "GE": [
+          "IL"
+        ],
+        "US": [
+          "IL"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#IPEA",
+          "part": "Annex E (IL): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-08-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-IN",
+    "name": "Indian Patent Office (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-IN.md"
+    },
+    "competence": {
+      "ro": [
+        "IN",
+        "IR",
+        "JP",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IN&doc-lang=en#IPEA",
+          "part": "Annex E (IN): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-07-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-PH",
+    "name": "Intellectual Property Office of the Philippines (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-PH.md"
+    },
+    "competence": {
+      "ro": [
+        "PH",
+        "WS",
+        "US",
+        "IB"
+      ],
+      "isa_by_ro": {
+        "US": [
+          "PH"
+        ]
+      },
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PH&doc-lang=en#IPEA",
+          "part": "Annex E (PH): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-01-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-RU",
+    "name": "Federal Service for Intellectual Property (Rospatent) (Russian Federation) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-RU.md"
+    },
+    "competence": {
+      "ro": [
+        "AM",
+        "AZ",
+        "BG",
+        "BY",
+        "CO",
+        "CU",
+        "EA",
+        "GE",
+        "ID",
+        "IR",
+        "KG",
+        "KP",
+        "KZ",
+        "MA",
+        "MD",
+        "MN",
+        "OA",
+        "RO",
+        "RU",
+        "SA",
+        "SY",
+        "TJ",
+        "TM",
+        "UZ",
+        "VN",
+        "ZW",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#IPEA",
+          "part": "Annex E (RU): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-11-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-SA",
+    "name": "Saudi Authority for Intellectual Property (SAIP) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-SA.md"
+    },
+    "competence": {
+      "ro": [
+        "BH",
+        "OM",
+        "QA",
+        "RU",
+        "SA",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#IPEA",
+          "part": "Annex E (SA): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-02-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-SE",
+    "name": "Swedish Intellectual Property Office (PRV) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-SE.md"
+    },
+    "competence": {
+      "ro": [
+        "AP",
+        "BR",
+        "DK",
+        "FI",
+        "GH",
+        "IN",
+        "IS",
+        "KE",
+        "LR",
+        "MA",
+        "MX",
+        "NO",
+        "OA",
+        "SE",
+        "TT",
+        "VN",
+        "ZM",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SE&doc-lang=en#IPEA",
+          "part": "Annex E (SE): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-SG",
+    "name": "Intellectual Property Office of Singapore (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-SG.md"
+    },
+    "competence": {
+      "ro": [
+        "AU",
+        "BN",
+        "ID",
+        "KH",
+        "MX",
+        "SA",
+        "SG",
+        "TH",
+        "TT",
+        "UG",
+        "VN",
+        "US",
+        "JP",
+        "KR",
+        "IB"
+      ],
+      "isa": [
+        "SG"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SG&doc-lang=en#IPEA",
+          "part": "Annex E (SG): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-11-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-TR",
+    "name": "Turkish Patent and Trademark Office (TÜRKPATENT) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-TR.md"
+    },
+    "competence": {
+      "ro": [
+        "IQ",
+        "TR",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#IPEA",
+          "part": "Annex E (TR): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-04-10"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-UA",
+    "name": "Ukrainian National Office for Intellectual Property and Innovations (UANIPIO) (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-UA.md"
+    },
+    "competence": {
+      "ro": [
+        "UA",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#IPEA",
+          "part": "Annex E (UA): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-01-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-XN",
+    "name": "Nordic Patent Institute (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XN&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-XN.md"
+    },
+    "competence": {
+      "ro": [
+        "DK",
+        "IS",
+        "NO",
+        "SE",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XN&doc-lang=en#IPEA",
+          "part": "Annex E (XN): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-12-01"
+        }
+      ]
+    }
+  },
+  {
+    "code": "IPEA-XV",
+    "name": "Visegrad Patent Institute (International Preliminary Examining Authority)",
+    "kind": "international_authority",
+    "roles": [
+      "IPEA"
+    ],
+    "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XV&doc-lang=en#IPEA",
+    "schedule_url": "https://www.wipo.int/en/web/pct-system/texts/rules/rtax",
+    "gate": {
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/IPEA-XV.md"
+    },
+    "competence": {
+      "ro": [
+        "CZ",
+        "HU",
+        "LT",
+        "PL",
+        "RS",
+        "SK",
+        "IB"
+      ],
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=XV&doc-lang=en#IPEA",
+          "part": "Annex E (XV): competent for these receiving Offices, and restrictions on its competence; conditions per receiving Office in Annex C of that Office",
+          "page_updated": "2026-08-01"
+        }
       ]
     }
   },
@@ -369,6 +3821,119 @@
     },
     "competence": {
       "ro": [
+        "AL",
+        "AM",
+        "AP",
+        "AT",
+        "AU",
+        "AZ",
+        "BA",
+        "BG",
+        "BH",
+        "BN",
+        "BR",
+        "BW",
+        "BY",
+        "BZ",
+        "CA",
+        "CH",
+        "CL",
+        "CO",
+        "CR",
+        "CU",
+        "CV",
+        "CY",
+        "CZ",
+        "DE",
+        "DJ",
+        "DK",
+        "DO",
+        "DZ",
+        "EA",
+        "EC",
+        "EE",
+        "EG",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GE",
+        "GH",
+        "GR",
+        "HN",
+        "HR",
+        "HU",
+        "ID",
+        "IE",
+        "IL",
+        "IN",
+        "IQ",
+        "IR",
+        "IS",
+        "IT",
+        "JM",
+        "JO",
+        "KE",
+        "KG",
+        "KH",
+        "KN",
+        "KP",
+        "KZ",
+        "LR",
+        "LS",
+        "LT",
+        "LU",
+        "LV",
+        "LY",
+        "MA",
+        "MD",
+        "MK",
+        "MN",
+        "MT",
+        "MU",
+        "MW",
+        "MX",
+        "MY",
+        "NI",
+        "NL",
+        "NO",
+        "NZ",
+        "OA",
+        "OM",
+        "PA",
+        "PE",
+        "PG",
+        "PH",
+        "PL",
+        "PT",
+        "QA",
+        "RO",
+        "RS",
+        "RU",
+        "SA",
+        "SC",
+        "SD",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "SV",
+        "SY",
+        "TH",
+        "TJ",
+        "TM",
+        "TN",
+        "TR",
+        "TT",
+        "UA",
+        "UG",
+        "UY",
+        "UZ",
+        "VN",
+        "WS",
+        "ZA",
+        "ZM",
+        "ZW",
         "US",
         "EP",
         "JP",
@@ -1717,7 +5282,7 @@
   },
   {
     "code": "AP",
-    "name": "African Regional Intellectual Property Organization",
+    "name": "African Regional Intellectual Property Organization (ARIPO)",
     "kind": "regional",
     "roles": [
       "DO"
@@ -1725,10 +5290,33 @@
     "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AP&doc-lang=en#national_chapter",
     "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AP&doc-lang=en#national_chapter",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
-    }
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/AP.md"
+    },
+    "member_states": [
+      "BW",
+      "CV",
+      "SZ",
+      "GM",
+      "GH",
+      "KE",
+      "LS",
+      "LR",
+      "MW",
+      "MU",
+      "MZ",
+      "NA",
+      "RW",
+      "ST",
+      "SC",
+      "SL",
+      "SD",
+      "UG",
+      "TZ",
+      "ZM",
+      "ZW"
+    ]
   },
   {
     "code": "RU",
@@ -2467,7 +6055,7 @@
   },
   {
     "code": "EA",
-    "name": "Eurasian Patent Organization",
+    "name": "Eurasian Patent Office (EAPO)",
     "kind": "regional",
     "roles": [
       "DO"
@@ -2475,10 +6063,11 @@
     "guide_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
     "schedule_url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
     "gate": {
-      "approved_on": null,
-      "approved_by": null,
-      "sheet": null
-    }
+      "approved_on": "2026-12-19",
+      "approved_by": "Lina",
+      "sheet": "gates/EA.md"
+    },
+    "fee_note": "Yearly fees are counted for Russia only. Each other member state where you keep the patent adds its own."
   },
   {
     "code": "PH",

@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-IL-1",
+    "title": "RO/IL, XML filing, 35 sheets, IL company",
+    "scenario": {
+      "id": "ro-il-1",
+      "label": "RO/IL, XML filing, 35 sheets, IL company",
+      "route": "pct",
+      "ro": "IL",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IL company",
+          "kind": "company",
+          "nationality": "IL",
+          "residence": "IL",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 656,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1291,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 95,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "ILS": 656,
+        "USD": 1386
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row IL (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667 minus 376.0 (XML filing), 5 sheets over 30 at 19. transmittal_fee 656 ILS + intl_filing_fee 1291 USD + intl_sheet_fee 95 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-IL-2",
+    "title": "RO/IL, paper filing, 30 sheets, IL natural person",
+    "scenario": {
+      "id": "ro-il-2",
+      "label": "RO/IL, paper filing, 30 sheets, IL natural person",
+      "route": "pct",
+      "ro": "IL",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IL natural person",
+          "kind": "natural_person",
+          "nationality": "IL",
+          "residence": "IL",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 656,
+          "currency": "ILS"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1667,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "ILS": 656,
+        "USD": 1667
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row IL (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667. transmittal_fee 656 ILS + intl_filing_fee 1667 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

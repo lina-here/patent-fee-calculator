@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ISA-XV-1",
+    "title": "RO/CZ with ISA XV, filed 15 October 2026",
+    "scenario": {
+      "id": "isa-xv-1",
+      "label": "RO/CZ with ISA XV, filed 15 October 2026",
+      "route": "pct",
+      "ro": "CZ",
+      "isa": "XV",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CZ company",
+          "kind": "company",
+          "nationality": "CZ",
+          "residence": "CZ",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {},
+      "intl_filing_date": "2026-10-15"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 1500,
+          "currency": "CZK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee_EUR",
+          "amount": 1885,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "CZK": 1500,
+        "EUR": 2991
+      }
+    },
+    "worked": "Fees due 2026-11-15. PCT Fee Tables, Table I(b), row XV (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): 1885 EUR. Table I(a), row CZ: international filing fee 1428 minus 322.0 (XML filing). transmittal_fee 1500 CZK + intl_filing_fee 1106 EUR + search_fee_EUR 1885 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ISA-XV-2",
+    "title": "RO/IB with ISA XV, Swiss company",
+    "scenario": {
+      "id": "isa-xv-2",
+      "label": "RO/IB with ISA XV, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "XV",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1734,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2864
+      }
+    },
+    "worked": "Filed 2027-06-01, fees due 2027-07-01. Search fee in CHF in force then (Fee Tables, Table I(b), or the PCT Gazette of November and December 2026): 1734. RO/IB: 100 + 1,330 - 300. transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1734 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

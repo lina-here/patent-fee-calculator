@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-SA-1",
+    "title": "RO/SA, XML filing, 35 sheets, SA company",
+    "scenario": {
+      "id": "ro-sa-1",
+      "label": "RO/SA, XML filing, 35 sheets, SA company",
+      "route": "pct",
+      "ro": "SA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SA company",
+          "kind": "company",
+          "nationality": "SA",
+          "residence": "SA",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 4840,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 350,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 100,
+        "SAR": 5190
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SA (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 6250 minus 1410.0 (XML filing), 5 sheets over 30 at 70. transmittal_fee 100 USD + intl_filing_fee 4840 SAR + intl_sheet_fee 350 SAR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-SA-2",
+    "title": "RO/SA, paper filing, 30 sheets, SA natural person",
+    "scenario": {
+      "id": "ro-sa-2",
+      "label": "RO/SA, paper filing, 30 sheets, SA natural person",
+      "route": "pct",
+      "ro": "SA",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SA natural person",
+          "kind": "natural_person",
+          "nationality": "SA",
+          "residence": "SA",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 625,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 100,
+        "SAR": 625
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SA (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 6250, 90% off. transmittal_fee 100 USD + intl_filing_fee 625 SAR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

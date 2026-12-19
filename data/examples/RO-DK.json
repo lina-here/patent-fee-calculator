@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-DK-1",
+    "title": "RO/DK, XML filing, 35 sheets, DK company",
+    "scenario": {
+      "id": "ro-dk-1",
+      "label": "RO/DK, XML filing, 35 sheets, DK company",
+      "route": "pct",
+      "ro": "DK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DK company",
+          "kind": "company",
+          "nationality": "DK",
+          "residence": "DK",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "DKK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 950,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 8260,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 600,
+          "currency": "DKK"
+        }
+      ],
+      "total_by_currency": {
+        "DKK": 9810
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row DK (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 10660 minus 2400.0 (XML filing), 5 sheets over 30 at 120. transmittal_fee 950 DKK + intl_filing_fee 8260 DKK + intl_sheet_fee 600 DKK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-DK-2",
+    "title": "RO/DK, paper filing, 30 sheets, DK natural person",
+    "scenario": {
+      "id": "ro-dk-2",
+      "label": "RO/DK, paper filing, 30 sheets, DK natural person",
+      "route": "pct",
+      "ro": "DK",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DK natural person",
+          "kind": "natural_person",
+          "nationality": "DK",
+          "residence": "DK",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "DKK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 950,
+          "currency": "DKK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 10660,
+          "currency": "DKK"
+        }
+      ],
+      "total_by_currency": {
+        "DKK": 11610
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row DK (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 10660. transmittal_fee 950 DKK + intl_filing_fee 10660 DKK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

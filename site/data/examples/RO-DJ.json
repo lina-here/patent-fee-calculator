@@ -1,0 +1,119 @@
+[
+  {
+    "id": "RO-DJ-1",
+    "title": "RO/DJ, XML filing, 35 sheets, DJ company",
+    "scenario": {
+      "id": "ro-dj-1",
+      "label": "RO/DJ, XML filing, 35 sheets, DJ company",
+      "route": "pct",
+      "ro": "DJ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DJ company",
+          "kind": "company",
+          "nationality": "DJ",
+          "residence": "DJ",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 129.1,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 9.5,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 138.6
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row DJ (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667 minus 376.0 (XML filing), 90% off, 5 sheets over 30 at 19, 90% off. intl_filing_fee 129.1 USD + intl_sheet_fee 9.5 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-DJ-2",
+    "title": "RO/DJ, paper filing, 30 sheets, DJ natural person",
+    "scenario": {
+      "id": "ro-dj-2",
+      "label": "RO/DJ, paper filing, 30 sheets, DJ natural person",
+      "route": "pct",
+      "ro": "DJ",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "DJ natural person",
+          "kind": "natural_person",
+          "nationality": "DJ",
+          "residence": "DJ",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 166.7,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 166.7
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row DJ (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 90% off. intl_filing_fee 166.7 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

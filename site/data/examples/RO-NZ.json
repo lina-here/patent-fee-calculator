@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-NZ-1",
+    "title": "RO/NZ, XML filing, 35 sheets, NZ company",
+    "scenario": {
+      "id": "ro-nz-1",
+      "label": "RO/NZ, XML filing, 35 sheets, NZ company",
+      "route": "pct",
+      "ro": "NZ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "NZ company",
+          "kind": "company",
+          "nationality": "NZ",
+          "residence": "NZ",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 207,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 2218,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 160,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "NZD": 2585
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row NZ (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 2864 minus 646.0 (XML filing), 5 sheets over 30 at 32. transmittal_fee 207 NZD + intl_filing_fee 2218 NZD + intl_sheet_fee 160 NZD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-NZ-2",
+    "title": "RO/NZ, paper filing, 30 sheets, NZ natural person",
+    "scenario": {
+      "id": "ro-nz-2",
+      "label": "RO/NZ, paper filing, 30 sheets, NZ natural person",
+      "route": "pct",
+      "ro": "NZ",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "NZ natural person",
+          "kind": "natural_person",
+          "nationality": "NZ",
+          "residence": "NZ",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "NZD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 207,
+          "currency": "NZD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 2864,
+          "currency": "NZD"
+        }
+      ],
+      "total_by_currency": {
+        "NZD": 3071
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row NZ (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 2864. transmittal_fee 207 NZD + intl_filing_fee 2864 NZD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

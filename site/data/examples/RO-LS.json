@@ -1,0 +1,119 @@
+[
+  {
+    "id": "RO-LS-1",
+    "title": "RO/LS, XML filing, 35 sheets, LS company",
+    "scenario": {
+      "id": "ro-ls-1",
+      "label": "RO/LS, XML filing, 35 sheets, LS company",
+      "route": "pct",
+      "ro": "LS",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "LS company",
+          "kind": "company",
+          "nationality": "LS",
+          "residence": "LS",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 133,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 7.5,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 140.5
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row LS (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330, 90% off, 5 sheets over 30 at 15, 90% off. intl_filing_fee 133 CHF + intl_sheet_fee 7.5 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-LS-2",
+    "title": "RO/LS, paper filing, 30 sheets, LS natural person",
+    "scenario": {
+      "id": "ro-ls-2",
+      "label": "RO/LS, paper filing, 30 sheets, LS natural person",
+      "route": "pct",
+      "ro": "LS",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "LS natural person",
+          "kind": "natural_person",
+          "nationality": "LS",
+          "residence": "LS",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 133,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 133
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row LS (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330, 90% off. intl_filing_fee 133 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

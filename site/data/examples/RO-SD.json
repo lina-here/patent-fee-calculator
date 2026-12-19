@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-SD-1",
+    "title": "RO/SD, XML filing, 35 sheets, SD company",
+    "scenario": {
+      "id": "ro-sd-1",
+      "label": "RO/SD, XML filing, 35 sheets, SD company",
+      "route": "pct",
+      "ro": "SD",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SD company",
+          "kind": "company",
+          "nationality": "SD",
+          "residence": "SD",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 50,
+          "currency": "SDG"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 103,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 7.5,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "SDG": 50,
+        "CHF": 110.5
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SD (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330 minus 300.0 (XML filing), 90% off, 5 sheets over 30 at 15, 90% off. transmittal_fee 50 SDG + intl_filing_fee 103 CHF + intl_sheet_fee 7.5 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-SD-2",
+    "title": "RO/SD, paper filing, 30 sheets, SD natural person",
+    "scenario": {
+      "id": "ro-sd-2",
+      "label": "RO/SD, paper filing, 30 sheets, SD natural person",
+      "route": "pct",
+      "ro": "SD",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SD natural person",
+          "kind": "natural_person",
+          "nationality": "SD",
+          "residence": "SD",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 50,
+          "currency": "SDG"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 133,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "SDG": 50,
+        "CHF": 133
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SD (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1330, 90% off. transmittal_fee 50 SDG + intl_filing_fee 133 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

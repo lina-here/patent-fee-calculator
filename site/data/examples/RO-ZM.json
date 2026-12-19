@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-ZM-1",
+    "title": "RO/ZM, XML filing, 35 sheets, ZM company",
+    "scenario": {
+      "id": "ro-zm-1",
+      "label": "RO/ZM, XML filing, 35 sheets, ZM company",
+      "route": "pct",
+      "ro": "ZM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ZM company",
+          "kind": "company",
+          "nationality": "ZM",
+          "residence": "ZM",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 129.1,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 9.5,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 188.6
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row ZM (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667 minus 376.0 (XML filing), 90% off, 5 sheets over 30 at 19, 90% off. transmittal_fee 50 USD + intl_filing_fee 129.1 USD + intl_sheet_fee 9.5 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-ZM-2",
+    "title": "RO/ZM, paper filing, 30 sheets, ZM natural person",
+    "scenario": {
+      "id": "ro-zm-2",
+      "label": "RO/ZM, paper filing, 30 sheets, ZM natural person",
+      "route": "pct",
+      "ro": "ZM",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ZM natural person",
+          "kind": "natural_person",
+          "nationality": "ZM",
+          "residence": "ZM",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 166.7,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 216.7
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row ZM (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 90% off. transmittal_fee 50 USD + intl_filing_fee 166.7 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -1012,3 +1012,15 @@ input.inherited {
 .reduction-guide li { margin: 0 0 .6rem; font-size: .875rem; }
 .reduction-guide li > * { display: block; }
 .reduction-guide li .hint { margin: .1rem 0 0; }
+
+/* searching authorities side by side: one line each, facts inside */
+.isa-compare { margin: .2rem 0 .9rem; }
+.isa-card { border-top: 1px solid var(--color-border); }
+.isa-card > summary { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; font-size: .875rem; cursor: pointer; }
+.isa-card > summary::-webkit-details-marker { display: none; }
+.isa-card > summary > :first-child::before { content: "+ "; color: var(--color-link); font-weight: 600; }
+.isa-card[open] > summary > :first-child::before { content: "\2212 "; }
+.isa-fee { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.isa-card dl { margin: 0 0 .5rem; font-size: .875rem; }
+.isa-card dt { font-weight: 600; }
+.isa-card dd { margin: 0 0 .4rem; }

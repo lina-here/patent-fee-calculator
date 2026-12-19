@@ -88,6 +88,13 @@ test("hash round-trips iper_favourable and a false applicant answer", () => {
   expect(decodeHash(encodeHash(favourable), facts, limits)).toEqual(favourable);
 });
 
+test("member_states: absent or lists of codes by office; hash round-trips them", () => {
+  const chosen: Scenario = { ...base, offices: ["AP"], member_states: { AP: ["KE", "UG"] } };
+  expect(isScenario(chosen, facts, limits)).toBe(true);
+  expect(isScenario({ ...base, member_states: { AP: "KE" } }, facts, limits)).toBe(false);
+  expect(decodeHash(encodeHash(chosen), facts, limits)).toEqual(chosen);
+});
+
 test("a hash that is not a scenario hash reads as empty", () => {
   expect(decodeHash("#results", facts, limits)).toBe("empty");
   expect(decodeHash("", facts, limits)).toBe("empty");

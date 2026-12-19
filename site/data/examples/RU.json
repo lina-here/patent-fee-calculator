@@ -550,5 +550,118 @@
     "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (RU), Annex RU.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 4000 + claims_fee 5000 + exam_fee 14000 + exam_claims_fee 10000 + grant_fee 10000 + renewal_6 3000 + renewal_7 4000 + renewal_8 4000 + renewal_9 6000 + renewal_10 6000 = 66000 RUB. The grant fee covers years 1-5. Today's amounts are used for every later year.",
     "author": "independent",
     "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RU-5",
+    "title": "PCT in RU, RO/IB, the Office's own international search, Swiss company",
+    "scenario": {
+      "id": "ru-5",
+      "label": "PCT in RU, RO/IB, the Office's own international search, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "RU",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "RU"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "RUB",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB_en",
+          "amount": 448,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 7000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "exam_claims_fee",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 10000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 4000,
+          "currency": "RUB"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "RUB"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1578,
+        "RUB": 47000
+      }
+    },
+    "worked": "International phase as in ISA-RU-4. National lines as in RU-1, with 50% instead of 10% off exam_fee and exam_claims_fee because the Office made the international search (PCT Applicant's Guide, National Chapter (RU), Exemptions, reductions or refunds of fees).",
+    "author": "independent",
+    "checked_on": "2026-12-19"
   }
 ]

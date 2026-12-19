@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-AM-1",
+    "title": "RO/AM, XML filing, 35 sheets, AM company",
+    "scenario": {
+      "id": "ro-am-1",
+      "label": "RO/AM, XML filing, 35 sheets, AM company",
+      "route": "pct",
+      "ro": "AM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "AM company",
+          "kind": "company",
+          "nationality": "AM",
+          "residence": "AM",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 32000,
+          "currency": "AMD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1667,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 95,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "AMD": 32000,
+        "USD": 1762
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row AM (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 5 sheets over 30 at 19. transmittal_fee 32000 AMD + intl_filing_fee 1667 USD + intl_sheet_fee 95 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-AM-2",
+    "title": "RO/AM, paper filing, 30 sheets, AM natural person",
+    "scenario": {
+      "id": "ro-am-2",
+      "label": "RO/AM, paper filing, 30 sheets, AM natural person",
+      "route": "pct",
+      "ro": "AM",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "AM natural person",
+          "kind": "natural_person",
+          "nationality": "AM",
+          "residence": "AM",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 32000,
+          "currency": "AMD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 166.7,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "AMD": 32000,
+        "USD": 166.7
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row AM (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 90% off. transmittal_fee 32000 AMD + intl_filing_fee 166.7 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

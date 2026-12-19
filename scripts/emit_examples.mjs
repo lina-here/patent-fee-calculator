@@ -36,7 +36,9 @@ const siteData = option("--site-data") ?? join(repo, "site", "data");
 const readFetch = async (url) => {
   try {
     const text = readFileSync(join(siteData, url.replace(/^data\//, "")), "utf-8");
-    return { ok: true, status: 200, json: async () => JSON.parse(text) };
+    const parsed = JSON.parse(text);
+    // without the bundle the loader reads every file, examples included
+    return { ok: true, status: 200, json: async () => (url.endsWith("/index.json") ? parsed.filter((path) => path !== "bundle.json") : parsed) };
   } catch {
     return { ok: false, status: 404, json: async () => null };
   }

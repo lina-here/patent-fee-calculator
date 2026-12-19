@@ -37,7 +37,7 @@
         {
           "amount": 232,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -66,7 +66,7 @@
         {
           "amount": 232,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -95,7 +95,7 @@
         {
           "amount": 100,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -114,7 +114,11 @@
           "amount": 100
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "designation_fee",
@@ -124,7 +128,7 @@
         {
           "amount": 100,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -143,7 +147,11 @@
           "amount": 100
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "exam_fee",
@@ -153,7 +161,7 @@
         {
           "amount": 1000,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -178,7 +186,7 @@
         {
           "amount": 500,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -203,7 +211,7 @@
         {
           "amount": 500,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -228,7 +236,7 @@
         {
           "amount": 20,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -258,7 +266,7 @@
         {
           "amount": 30,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -287,7 +295,7 @@
         {
           "amount": 100,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -317,7 +325,7 @@
         {
           "amount": 200,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -341,12 +349,12 @@
     {
       "id": "renewal_1",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 1st anniversary of the international filing date",
+      "name": "Annual fee per designated State, 1st anniversary of the international filing date",
       "versions": [
         {
           "amount": 50,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -362,17 +370,21 @@
           "amount": 50
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_2",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 2nd anniversary of the international filing date",
+      "name": "Annual fee per designated State, 2nd anniversary of the international filing date",
       "versions": [
         {
           "amount": 70,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -388,17 +400,21 @@
           "amount": 70
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_3",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 3rd anniversary of the international filing date",
+      "name": "Annual fee per designated State, 3rd anniversary of the international filing date",
       "versions": [
         {
           "amount": 90,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -414,17 +430,21 @@
           "amount": 90
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_4",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 4th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 4th anniversary of the international filing date",
       "versions": [
         {
           "amount": 110,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -440,17 +460,21 @@
           "amount": 110
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_5",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 5th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 5th anniversary of the international filing date",
       "versions": [
         {
           "amount": 130,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -466,17 +490,21 @@
           "amount": 130
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_6",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 6th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 6th anniversary of the international filing date",
       "versions": [
         {
           "amount": 150,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -492,17 +520,21 @@
           "amount": 150
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_7",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 7th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 7th anniversary of the international filing date",
       "versions": [
         {
           "amount": 170,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -518,17 +550,21 @@
           "amount": 170
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_8",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 8th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 8th anniversary of the international filing date",
       "versions": [
         {
           "amount": 190,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -544,17 +580,21 @@
           "amount": 190
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_9",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 9th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 9th anniversary of the international filing date",
       "versions": [
         {
           "amount": 210,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -570,17 +610,21 @@
           "amount": 210
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_10",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 10th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 10th anniversary of the international filing date",
       "versions": [
         {
           "amount": 230,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -596,17 +640,21 @@
           "amount": 230
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_11",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 11th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 11th anniversary of the international filing date",
       "versions": [
         {
           "amount": 250,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -622,17 +670,21 @@
           "amount": 250
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_12",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 12th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 12th anniversary of the international filing date",
       "versions": [
         {
           "amount": 270,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -648,17 +700,21 @@
           "amount": 270
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_13",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 13th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 13th anniversary of the international filing date",
       "versions": [
         {
           "amount": 290,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -674,17 +730,21 @@
           "amount": 290
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_14",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 14th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 14th anniversary of the international filing date",
       "versions": [
         {
           "amount": 310,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -700,17 +760,21 @@
           "amount": 310
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_15",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 15th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 15th anniversary of the international filing date",
       "versions": [
         {
           "amount": 330,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -726,17 +790,21 @@
           "amount": 330
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_16",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 16th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 16th anniversary of the international filing date",
       "versions": [
         {
           "amount": 380,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -752,17 +820,21 @@
           "amount": 380
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_17",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 17th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 17th anniversary of the international filing date",
       "versions": [
         {
           "amount": 430,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -778,17 +850,21 @@
           "amount": 430
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_18",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 18th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 18th anniversary of the international filing date",
       "versions": [
         {
           "amount": 480,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -804,17 +880,21 @@
           "amount": 480
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     },
     {
       "id": "renewal_19",
       "stage": "renewal",
-      "name": "Annual fee for one designated State, 19th anniversary of the international filing date",
+      "name": "Annual fee per designated State, 19th anniversary of the international filing date",
       "versions": [
         {
           "amount": 530,
           "currency": "USD",
-          "valid_from": "2026-02-27"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -830,17 +910,22 @@
           "amount": 530
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-18",
+      "quantity": {
+        "measure": "member_states",
+        "over": 0
+      }
     }
   ],
   "reductions": [],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex AP.I, in the version valid from 27 February 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Budgeted for ONE designated State: each further State adds its designation fee and its annual fees.",
+    "Amounts: PCT Applicant's Guide, Annex AP.I, in the version valid from 27 February 2026. The Annex gives no start date per fee, so each amount is taken as in force from 1 January 2026; some may have been set later in the year.",
+    "Designation and annual fees are counted for each State you choose; with none chosen, for one State.",
     "Online filing assumed. Not included: prior art search fee of 300 USD, as the Guide does not say when it is due.",
     "Annual fees for anniversaries before entry are taken as due at entry (Guide, AP.08).",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
-    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees.",
+    "The 21 States you can choose are the parties to the Harare Protocol (WIPO Lex)."
   ]
 }

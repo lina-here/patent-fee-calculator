@@ -113,6 +113,20 @@ function scenario(extra: Partial<Scenario> = {}): Scenario {
 const ids = (r: ReturnType<typeof calculate>) => r.lines.map((l) => l.fee_id);
 
 test.describe("calculate", () => {
+  test("member_states: a fee per state chosen at that office, one when none is chosen", () => {
+    const data = dataset([file("AP", [fee("designation", 100, "CHF", { quantity: { measure: "member_states", over: 0 } })])]);
+    const amount = (extra: Partial<Scenario>) => calculate(scenario({ offices: ["AP"], ...extra }), data, today).lines[0].amount;
+    expect(amount({})).toBe(100);
+    expect(amount({ member_states: { AP: ["KE", "UG", "ZM"] } })).toBe(300);
+    expect(amount({ member_states: { EA: ["KZ", "AM"] } })).toBe(100);
+  });
+
+  test("payer_office RO: the line names the scenario's receiving Office", () => {
+    const search = fee("search", 800, "CHF", { payer_office: "RO" });
+    const r = calculate(scenario({ ro: "AT", isa: "EP", offices: [] }), dataset([file("ISA-EP", [search])]), today);
+    expect(r.lines.map((line) => line.payer_office)).toEqual(["RO-AT"]);
+  });
+
   test("held fee absent: no line, flagged held", () => {
     const data = dataset([file("CH", [fee("national", 1000, "CHF"), fee("disputed", 500, "CHF", { held: { reason: "x" } })])]);
     const r = calculate(scenario(), data, today);

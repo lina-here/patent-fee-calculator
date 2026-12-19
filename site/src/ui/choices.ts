@@ -42,7 +42,8 @@ export function isaChoices(data: Dataset, ro: string | undefined): Office[] {
 
 export function ipeaChoices(data: Dataset, ro: string | undefined, isa: string | undefined): Office[] {
   return authorities(data, "IPEA").filter(
-    (office) => listed(office.competence?.ro, ro) && listed(office.competence?.isa, isa),
+    (office) => listed(office.competence?.ro, ro) &&
+      listed(office.competence?.isa_by_ro?.[ro ?? ""] ?? office.competence?.isa, isa),
   );
 }
 
@@ -53,8 +54,9 @@ export function sisChoices(data: Dataset, ro: string | undefined, isa: string | 
   );
 }
 
-// First covered choice; none covered -> undefined.
-export function firstChoice(list: Office[]): string | undefined {
+// The preferred code when covered, else the first covered choice; none covered -> undefined.
+export function firstChoice(list: Office[], preferred?: string): string | undefined {
+  if (has(list, preferred)) return preferred;
   const office = list.find(covered);
   return office ? authorityCode(office) : undefined;
 }
@@ -72,6 +74,10 @@ export const directOnly = (data: Dataset, code: string): boolean =>
 export const epStates = (data: Dataset): Office[] => officesOfKind(data, ["validation_state"]);
 
 export const extensionStates = (data: Dataset): Office[] => officesOfKind(data, ["extension_state"]);
+
+// Countries a regional office charges a fee for each of (empty: no such choice there).
+export const memberStates = (data: Dataset, code: string): string[] =>
+  data.offices.find((office) => office.code === code)?.member_states ?? [];
 
 export const unitaryOffice = (data: Dataset): Office | undefined => officesOfKind(data, ["unitary"])[0];
 
@@ -121,10 +127,10 @@ export function normalise(input: Scenario, data: Dataset): Scenario {
     const ros = authorities(data, "RO");
     if (!has(ros, s.ro)) setOptional(s, "ro", firstChoice(ros));
     const isas = isaChoices(data, s.ro);
-    if (!has(isas, s.isa)) setOptional(s, "isa", firstChoice(isas));
+    if (!has(isas, s.isa)) setOptional(s, "isa", firstChoice(isas, s.ro));
     if (s.chapter2) {
       const ipeas = ipeaChoices(data, s.ro, s.isa);
-      if (!has(ipeas, s.ipea)) setOptional(s, "ipea", firstChoice(ipeas));
+      if (!has(ipeas, s.ipea)) setOptional(s, "ipea", firstChoice(ipeas, s.isa));
     }
     if (s.sis !== undefined && !has(sisChoices(data, s.ro, s.isa), s.sis)) delete s.sis;
   } else {
@@ -151,6 +157,15 @@ export function normalise(input: Scenario, data: Dataset): Scenario {
     s.ep_states = [];
     s.ext_states = [];
     s.up_requested = false;
+  }
+  if (s.member_states) {
+    for (const [code, chosen] of Object.entries(s.member_states)) {
+      const members = memberStates(data, code);
+      const kept = s.offices.includes(code) ? unique(chosen).filter((state) => members.includes(state)) : [];
+      if (kept.length) s.member_states[code] = kept;
+      else delete s.member_states[code];
+    }
+    if (Object.keys(s.member_states).length === 0) delete s.member_states;
   }
   if (s.protection === "utility_model") delete s.attorney; // published prices are for patents
   if (s.attorney) {

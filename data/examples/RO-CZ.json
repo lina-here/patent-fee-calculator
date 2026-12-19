@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-CZ-1",
+    "title": "RO/CZ, XML filing, 35 sheets, CZ company",
+    "scenario": {
+      "id": "ro-cz-1",
+      "label": "RO/CZ, XML filing, 35 sheets, CZ company",
+      "route": "pct",
+      "ro": "CZ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CZ company",
+          "kind": "company",
+          "nationality": "CZ",
+          "residence": "CZ",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 1500,
+          "currency": "CZK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 80,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "CZK": 1500,
+        "EUR": 1186
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row CZ (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1428 minus 322.0 (XML filing), 5 sheets over 30 at 16. transmittal_fee 1500 CZK + intl_filing_fee 1106 EUR + intl_sheet_fee 80 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-CZ-2",
+    "title": "RO/CZ, paper filing, 30 sheets, CZ natural person",
+    "scenario": {
+      "id": "ro-cz-2",
+      "label": "RO/CZ, paper filing, 30 sheets, CZ natural person",
+      "route": "pct",
+      "ro": "CZ",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CZ natural person",
+          "kind": "natural_person",
+          "nationality": "CZ",
+          "residence": "CZ",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 1500,
+          "currency": "CZK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 142.8,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "CZK": 1500,
+        "EUR": 142.8
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row CZ (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1428, 90% off. transmittal_fee 1500 CZK + intl_filing_fee 142.8 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

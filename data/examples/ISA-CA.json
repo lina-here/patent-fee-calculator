@@ -1,0 +1,137 @@
+[
+  {
+    "id": "ISA-CA-1",
+    "title": "RO/CA with ISA CA, filed 15 October 2026",
+    "scenario": {
+      "id": "isa-ca-1",
+      "label": "RO/CA with ISA CA, filed 15 October 2026",
+      "route": "pct",
+      "ro": "CA",
+      "isa": "CA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CA company",
+          "kind": "company",
+          "nationality": "CA",
+          "residence": "CA",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CAD",
+      "overrides": {},
+      "intl_filing_date": "2026-10-15"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 446.03,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1802,
+          "currency": "CAD"
+        },
+        {
+          "fee_id": "search_fee_CAD",
+          "amount": 2380.26,
+          "currency": "CAD"
+        }
+      ],
+      "total_by_currency": {
+        "CAD": 4628.29
+      }
+    },
+    "worked": "Fees due 2026-11-15. PCT Fee Tables, Table I(b), row CA (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): 2380.26 CAD. Table I(a), row CA: international filing fee 2327 minus 525.0 (XML filing). transmittal_fee 446.03 CAD + intl_filing_fee 1802 CAD + search_fee_CAD 2380.26 CAD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ISA-CA-2",
+    "title": "RO/IB with ISA CA, Swiss company",
+    "scenario": {
+      "id": "isa-ca-2",
+      "label": "RO/IB with ISA CA, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "CA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1430,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2560
+      }
+    },
+    "worked": "Filed 2027-06-01, fees due 2027-07-01. Search fee in CHF in force then (Fee Tables, Table I(b), or the PCT Gazette of November and December 2026): 1430. RO/IB: 100 + 1,330 - 300. transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1430 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

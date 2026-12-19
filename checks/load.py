@@ -41,6 +41,7 @@ PAYABLE = {"before_grant", "after_grant", "grant_year_and_after", "grant_calenda
 MEASURES = {
     "claims_total", "claims_independent", "claims_dependent", "claims_multiple_dependent", "pages_total", "pages_description", "sheets",
     "drawings_sheets", "priority_claims", "states_designated", "states_extension",
+    "member_states",
 }
 ROUNDING_MODES = {"half_up", "down", "up"}
 JOINS = {"all", "any", "first"}
@@ -74,8 +75,10 @@ EXAMINATION_REQUEST_BASES = {"priority", "filing", "entry"}
 OFFICE_KEYS = {"code", "name", "kind", "roles", "guide_url", "schedule_url", "gate"}
 GATE_KEYS = {"approved_on", "approved_by", "sheet"}
 COMPETENCE_ROLES = {"ISA", "IPEA", "SISA"}  # entries that may carry competence
+SEARCHING_TEXTS = {"earlier_search", "lower_fees", "later", "other"}
+CHOSEN_RO = "RO"  # payer_office value: the receiving Office of the scenario
 COMPETENCE_KEYS = {"ro"}
-COMPETENCE_OPTIONAL = {"isa", "isa_excluded", "sources"}  # sources: the guide pages the lists come from
+COMPETENCE_OPTIONAL = {"isa", "isa_excluded", "isa_by_ro", "sources"}  # sources: the guide pages the lists come from
 TRANSLATION_KEYS = {"requirement", "text", "sources"}  # validation_state entries only, required there
 TRANSLATION_REQUIREMENTS = {"none", "claims", "full", "other"}
 EUROPEAN_DATES_KINDS = {"validation_state", "unitary"}  # no timing of their own: dates come from the EP file
@@ -97,7 +100,7 @@ SCENARIO_REQUIRED = {
     "id", "label", "route", "chapter2", "filing_format", "language", "priority_date", "applicants", "counts", "offices",
     "ep_states", "ext_states", "up_requested", "entry_extended", "years_budgeted", "display_currency", "overrides",
 }
-SCENARIO_OPTIONAL = {"ro", "isa", "ipea", "sis", "intl_filing_date", "iper_favourable", "include_renewals"}  # include_renewals absent = true
+SCENARIO_OPTIONAL = {"member_states", "ro", "isa", "ipea", "sis", "intl_filing_date", "iper_favourable", "include_renewals"}  # include_renewals absent = true
 COUNTS_KEYS = {
     "claims_total", "claims_independent", "claims_multiple_dependent", "pages_total", "pages_description", "sheets",
     "drawings_sheets",
@@ -140,6 +143,7 @@ def load_dataset(data_dir: Path = DATA_DIR) -> dict:
         "attorney": {path.stem: read_json(path) for path in sorted((data_dir / "attorney").glob("*.json"))},
         "rates": read_json(data_dir / "rates.json") if (data_dir / "rates.json").exists() else None,
         "reduction_guide": read_json(data_dir / "reduction-guide.json") if (data_dir / "reduction-guide.json").exists() else None,
+        "searching_authorities": read_json(data_dir / "searching-authorities.json") if (data_dir / "searching-authorities.json").exists() else None,
         "examples": {path.stem: read_json(path) for path in sorted((data_dir / "examples").glob("*.json"))},
     }
 
@@ -630,6 +634,16 @@ def office_competence_valid(dataset) -> list[str]:
                 problems.append(f"{where}: {key} must be a non-empty list of codes")
                 continue
             problems += [f"{where}: {key} names unknown {what} {value!r}" for value in values if value not in codes]
+        if "isa_by_ro" in as_dict(competence):
+            by_ro, offices_served = as_dict(competence["isa_by_ro"]), as_list(competence.get("ro"))
+            if not by_ro:
+                problems.append(f"{where}: isa_by_ro must be a non-empty object")
+            for ro, values in by_ro.items():
+                if ro not in offices_served:
+                    problems.append(f"{where}: isa_by_ro names {ro!r}, not in ro")
+                unknown = [value for value in as_list(values) if value not in known["isa"][0]]
+                if not isinstance(values, list) or unknown:
+                    problems.append(f"{where}: isa_by_ro {ro}: a list of searching Authorities, unknown {unknown}")
     return problems
 
 
@@ -902,10 +916,16 @@ def records_match_schema(dataset) -> list[str]:
     office_codes = set()
     for index, office in enumerate(as_list(dataset["offices"])):
         where = f"offices/{as_dict(office).get('code', index)}"
-        problems += keys_problems(where, office, OFFICE_KEYS, {"competence", "translation", "up_participant", "direct_only", "pct_note"})
+        problems += keys_problems(where, office, OFFICE_KEYS, {"competence", "translation", "up_participant", "direct_only", "pct_note", "member_states", "fee_note"})
         office = as_dict(office)
         problems += translation_problems(where, office)
         problems += up_participant_problems(where, office)
+        if "fee_note" in office and (office.get("kind") != "regional" or not is_text(office["fee_note"])):
+            problems.append(f"{where}: fee_note only as text, on regional entries")
+        if "member_states" in office:
+            members = as_list(office["member_states"])
+            if office.get("kind") != "regional" or not members or not all(re.fullmatch(r"[A-Z]{2}", str(code)) for code in members):
+                problems.append(f"{where}: member_states only on regional entries, a non-empty list of country codes")
         problems += direct_only_problems(where, office, as_dict(dataset["files"].get(office.get("code"))))
         if office.get("code") in office_codes:
             problems.append(f"{where}: code repeated")
@@ -937,7 +957,7 @@ def records_match_schema(dataset) -> list[str]:
     problems += credit_unless_problems(dataset["files"])
     for where, fee in fees(dataset):
         problems += fee_problems(where, fee)
-        if "payer_office" in fee and fee["payer_office"] not in office_codes:
+        if "payer_office" in fee and fee["payer_office"] not in office_codes | {CHOSEN_RO}:
             problems.append(f"{where}: payer_office {fee['payer_office']!r} not an offices.json code")
     for where, sources in source_lists(dataset):
         for index, source in enumerate(as_list(sources)):
@@ -1135,6 +1155,30 @@ def reduction_guide_matches_fees(dataset) -> list[str]:
     return problems
 
 
+def searching_authorities_valid(dataset) -> list[str]:
+    """searching-authorities.json: one record per ISA- entry; plain texts; limits name receiving Offices it serves."""
+    records = dataset.get("searching_authorities")
+    if records is None:
+        return []
+    entries = {office["code"][4:]: office for office in dataset["offices"] if str(office.get("code")).startswith("ISA-")}
+    problems = []
+    if set(records) != set(entries):
+        problems.append(f"searching-authorities: differ from the ISA entries: {sorted(set(records) ^ set(entries))}")
+    for code, record in records.items():
+        where = f"searching-authorities/{code}"
+        problems += keys_problems(where, record, {"languages", "sources", "checked_on"}, SEARCHING_TEXTS | {"limits"})
+        record = as_dict(record)
+        texts = [record.get(key) for key in SEARCHING_TEXTS | {"languages"} if key in record]
+        texts += list(as_dict(record.get("limits")).values())
+        if not all(is_text(text) for text in texts):
+            problems.append(f"{where}: every text non-empty")
+        if not as_list(record.get("sources")):
+            problems.append(f"{where}: sources must be a non-empty list")
+        served = as_list(as_dict(as_dict(entries.get(code)).get("competence")).get("ro"))
+        problems += [f"{where}: limits names {ro!r}, not served" for ro in as_dict(record.get("limits")) if ro not in [*served, "*"]]
+    return problems
+
+
 DATA_CHECKS = {
     check.__name__: check
     for check in (
@@ -1142,6 +1186,7 @@ DATA_CHECKS = {
         entry_fees_name_their_route,
         fee_currencies_have_a_rate,
         reduction_guide_matches_fees,
+        searching_authorities_valid,
         every_amount_has_source_and_checked_on,
         sources_on_allowed_hosts,
         conditions_use_known_facts,

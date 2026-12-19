@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-ES-1",
+    "title": "RO/ES, XML filing, 35 sheets, ES company",
+    "scenario": {
+      "id": "ro-es-1",
+      "label": "RO/ES, XML filing, 35 sheets, ES company",
+      "route": "pct",
+      "ro": "ES",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ES company",
+          "kind": "company",
+          "nationality": "ES",
+          "residence": "ES",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 75.75,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1106,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 80,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 1261.75
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row ES (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1428 minus 322.0 (XML filing), 5 sheets over 30 at 16. transmittal_fee 75.75 EUR + intl_filing_fee 1106 EUR + intl_sheet_fee 80 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-ES-2",
+    "title": "RO/ES, paper filing, 30 sheets, ES natural person",
+    "scenario": {
+      "id": "ro-es-2",
+      "label": "RO/ES, paper filing, 30 sheets, ES natural person",
+      "route": "pct",
+      "ro": "ES",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "ES natural person",
+          "kind": "natural_person",
+          "nationality": "ES",
+          "residence": "ES",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 75.75,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1428,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 1503.75
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row ES (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1428. transmittal_fee 75.75 EUR + intl_filing_fee 1428 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

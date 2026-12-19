@@ -11,6 +11,8 @@ import { EUROPEAN_PATENT_OFFICE, europeanPatentCovered, gateOffice, takesEuropea
 import type { AppliedReduction, Dataset, Facts, FeeRecord, OfficeFile, Scenario } from "./types";
 import { inForce, versionFor } from "./versions";
 
+const CHOSEN_RO = "RO"; // payer_office value: the receiving Office of the scenario (RO-<CODE>)
+
 export interface Line {
   office: string; // file the fee comes from
   fee_id: string;
@@ -265,7 +267,7 @@ export function calculate(s: Scenario, data: Dataset, today: string): Result {
       }
       if (picked.held_flat) line.held_flat = true;
       if (r.credit) line.credit = true;
-      if (r.payer_office) line.payer_office = r.payer_office;
+      if (r.payer_office) line.payer_office = r.payer_office === CHOSEN_RO ? `${CHOSEN_RO}-${s.ro}` : r.payer_office;
       lines.push(line);
     }
     capCredits(lines, file, code);

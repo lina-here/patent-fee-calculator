@@ -1,0 +1,138 @@
+[
+  {
+    "id": "ISA-SA-1",
+    "title": "RO/SA with ISA SA, filed 15 October 2026",
+    "scenario": {
+      "id": "isa-sa-1",
+      "label": "RO/SA with ISA SA, filed 15 October 2026",
+      "route": "pct",
+      "ro": "SA",
+      "isa": "SA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SA company",
+          "kind": "company",
+          "nationality": "SA",
+          "residence": "SA",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SAR",
+      "overrides": {},
+      "intl_filing_date": "2026-10-15"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 4840,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "search_fee_SAR",
+          "amount": 1000,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 100,
+        "SAR": 5840
+      }
+    },
+    "worked": "Fees due 2026-11-15. PCT Fee Tables, Table I(b), row SA (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): 1000 SAR. Table I(a), row SA: international filing fee 6250 minus 1410.0 (XML filing). transmittal_fee 100 USD + intl_filing_fee 4840 SAR + search_fee_SAR 1000 SAR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ISA-SA-2",
+    "title": "RO/IB with ISA SA, Swiss company",
+    "scenario": {
+      "id": "isa-sa-2",
+      "label": "RO/IB with ISA SA, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "SA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 213,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1343
+      }
+    },
+    "worked": "Filed 2027-06-01, fees due 2027-07-01. Search fee in CHF in force then (Fee Tables, Table I(b), or the PCT Gazette of November and December 2026): 213. RO/IB: 100 + 1,330 - 300. transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 213 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

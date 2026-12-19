@@ -72,7 +72,7 @@
         "base": "intl_filing",
         "months": 1
       },
-      "payer_office": "RO-CN",
+      "payer_office": "RO",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
@@ -94,6 +94,124 @@
           "page_updated": "2025-11-13",
           "amount": 2100,
           "currency": "CNY"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_USD",
+      "stage": "search",
+      "name": "International search fee (CNIPA)",
+      "versions": [
+        {
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "GH",
+          "IN",
+          "IR",
+          "KE",
+          "KH",
+          "LR",
+          "SA",
+          "ZW"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-25",
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row CN",
+          "page_updated": "2026-11-01",
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 6 August 2026, page 121: CNIPA search fee equivalent USD from 1 October 2026",
+          "page_updated": "2026-08-06",
+          "amount": 310,
+          "currency": "USD",
+          "valid_from": "2026-10-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_CHF",
+      "stage": "search",
+      "name": "International search fee (CNIPA)",
+      "versions": [
+        {
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "KP",
+          "TH"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CN&doc-lang=en#ISA",
+          "part": "Annex D (CN), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-25",
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row CN",
+          "page_updated": "2026-11-01",
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 30 July 2026, page 117: CNIPA search fee equivalent CHF from 1 September 2026",
+          "page_updated": "2026-07-30",
+          "amount": 249,
+          "currency": "CHF",
+          "valid_from": "2026-09-01"
         },
         {
           "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
@@ -235,7 +353,6 @@
   "assumptions": [
     "Rounding: no rule stated in the sources; reduced amounts are kept to the currency's minor unit (cents for CHF, CNY, EUR, USD; whole units for JPY, KRW), half up",
     "Search fee due one month from receipt of the international application (PCT Rule 16.1(f)), counted from the international filing date; paid to the receiving Office in its currency.",
-    "One record per receiving Office currency: RO/US USD, RO/EP EUR, RO/JP JPY, RO/KR KRW, RO/CN CNY; RO/IB one record with concurrent CHF, EUR and USD versions (display currency picks).",
     "Reference-currency amounts valid from 2026-01-01 = equivalent-amount table of Official Notices (PCT Gazette) 13 November 2025 (amounts with effect from 1 January 2026); the amount may be older.",
     "not included: additional search fee for lack of unity (PCT Rule 40.2).",
     "not included: protest fee (PCT Rule 40.2(e)).",
@@ -245,6 +362,7 @@
     "not included: cost of copies of cited documents (PCT Rules 44.3, 94.1ter).",
     "Competence (which receiving Office may use this Authority) per Annex C of each receiving Office: an Office not competent has no record; quotas and language limits on competence are not checked.",
     "not applied: any CNIPA reduction of the international search fee: none stated in Annex D (CN); CNIPA fee page not fetched in this run.",
-    "Competent for receiving Offices CN and IB (applicants from States whose Office names CNIPA); not US, EP, JP, KR."
+    "The amount shown is the one fixed in the currency the receiving Office collects, or in US dollars or Swiss francs where the Office collects the equivalent in its own currency.",
+    "Receiving Offices that may use this Authority: Annex C of each Office in the PCT Applicant's Guide, checked 2026-12-18."
   ]
 }

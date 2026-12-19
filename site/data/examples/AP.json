@@ -1,0 +1,540 @@
+[
+  {
+    "id": "AP-1",
+    "title": "PCT national phase in ARIPO, no State chosen (one counted), 8 years",
+    "scenario": {
+      "id": "ap-1",
+      "label": "PCT national phase in ARIPO, no State chosen (one counted), 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 232,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1000,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "pub_claims_11",
+          "amount": 1000,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 70,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 90,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 110,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 130,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 170,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 8203
+      }
+    },
+    "worked": "International phase as in ZA-1: 285 + 1,416 + 2,400 USD. ARIPO's official fee list (https://www.aripo.org/storage/resources-fee-schedules/1740752827_Patent%20Fees.pdf): filing online 232, designation 100 and the annual fee per State, 1 State(s); examination 1,000; grant 500; publication 500, 20 a page from page 31, 100 a claim from claim 11. 20 claims, 30 pages. nat_filing_fee 232 + nat_designation_fee 100 + exam_fee 1000 + grant_fee 500 + publication_fee 500 + pub_claims_11 1000 + renewal_1 50 + renewal_2 70 + renewal_3 90 + renewal_4 110 + renewal_5 130 + renewal_6 150 + renewal_7 170 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AP-2",
+    "title": "PCT national phase in ARIPO, Kenya, Tanzania and Uganda, 20 years",
+    "scenario": {
+      "id": "ap-2",
+      "label": "PCT national phase in ARIPO, Kenya, Tanzania and Uganda, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {},
+      "member_states": {
+        "AP": [
+          "KE",
+          "TZ",
+          "UG"
+        ]
+      }
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 232,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_designation_fee",
+          "amount": 300,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1000,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "pub_claims_11",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 210,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 270,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 330,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 390,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 450,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 510,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 570,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 630,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 690,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 750,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 810,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 870,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 930,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 990,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1140,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1290,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1440,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1590,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 21143
+      }
+    },
+    "worked": "International phase as in ZA-1: 285 + 1,416 + 2,400 USD. ARIPO's official fee list (https://www.aripo.org/storage/resources-fee-schedules/1740752827_Patent%20Fees.pdf): filing online 232, designation 100 and the annual fee per State, 3 State(s); examination 1,000; grant 500; publication 500, 20 a page from page 31, 100 a claim from claim 11. 15 claims, 30 pages. nat_filing_fee 232 + nat_designation_fee 300 + exam_fee 1000 + grant_fee 500 + publication_fee 500 + pub_claims_11 500 + renewal_1 150 + renewal_2 210 + renewal_3 270 + renewal_4 330 + renewal_5 390 + renewal_6 450 + renewal_7 510 + renewal_8 570 + renewal_9 630 + renewal_10 690 + renewal_11 750 + renewal_12 810 + renewal_13 870 + renewal_14 930 + renewal_15 990 + renewal_16 1140 + renewal_17 1290 + renewal_18 1440 + renewal_19 1590 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AP-3",
+    "title": "Direct filing at ARIPO, Ghana and Zambia, 25 claims, 45 pages, 20 years",
+    "scenario": {
+      "id": "ap-3",
+      "label": "Direct filing at ARIPO, Ghana and Zambia, 25 claims, 45 pages, 20 years",
+      "route": "direct",
+      "ro": "AP",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US applicant",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 3,
+        "claims_multiple_dependent": 0,
+        "pages_total": 45,
+        "pages_description": 34,
+        "sheets": 45,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AP"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {},
+      "member_states": {
+        "AP": [
+          "GH",
+          "ZM"
+        ]
+      }
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 232,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "designation_fee",
+          "amount": 200,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1000,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "pub_pages_31",
+          "amount": 300,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "pub_claims_11",
+          "amount": 1500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 140,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 180,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 220,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 260,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 340,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 380,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 420,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 460,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 540,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 580,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 620,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 660,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 760,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 860,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 960,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1060,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 13572
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. ARIPO's official fee list (https://www.aripo.org/storage/resources-fee-schedules/1740752827_Patent%20Fees.pdf): filing online 232, designation 100 and the annual fee per State, 2 State(s); examination 1,000; grant 500; publication 500, 20 a page from page 31, 100 a claim from claim 11. 25 claims, 45 pages. filing_fee 232 + designation_fee 200 + exam_fee 1000 + grant_fee 500 + publication_fee 500 + pub_pages_31 300 + pub_claims_11 1500 + renewal_1 100 + renewal_2 140 + renewal_3 180 + renewal_4 220 + renewal_5 260 + renewal_6 300 + renewal_7 340 + renewal_8 380 + renewal_9 420 + renewal_10 460 + renewal_11 500 + renewal_12 540 + renewal_13 580 + renewal_14 620 + renewal_15 660 + renewal_16 760 + renewal_17 860 + renewal_18 960 + renewal_19 1060 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

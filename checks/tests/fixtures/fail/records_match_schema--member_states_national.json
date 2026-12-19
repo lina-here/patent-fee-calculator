@@ -1,0 +1,15 @@
+{
+ "_fixture": "hand-made",
+ "about": "member_states on a national office.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "0.member_states",
+   "value": [
+    "KE"
+   ]
+  }
+ ],
+ "expect": "member_states only on regional entries"
+}

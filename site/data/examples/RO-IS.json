@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-IS-1",
+    "title": "RO/IS, XML filing, 35 sheets, IS company",
+    "scenario": {
+      "id": "ro-is-1",
+      "label": "RO/IS, XML filing, 35 sheets, IS company",
+      "route": "pct",
+      "ro": "IS",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IS company",
+          "kind": "company",
+          "nationality": "IS",
+          "residence": "IS",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "ISK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 20300,
+          "currency": "ISK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 156700,
+          "currency": "ISK"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 11500,
+          "currency": "ISK"
+        }
+      ],
+      "total_by_currency": {
+        "ISK": 188500
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row IS (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 202400 minus 45700.0 (XML filing), 5 sheets over 30 at 2300. transmittal_fee 20300 ISK + intl_filing_fee 156700 ISK + intl_sheet_fee 11500 ISK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-IS-2",
+    "title": "RO/IS, paper filing, 30 sheets, IS natural person",
+    "scenario": {
+      "id": "ro-is-2",
+      "label": "RO/IS, paper filing, 30 sheets, IS natural person",
+      "route": "pct",
+      "ro": "IS",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IS natural person",
+          "kind": "natural_person",
+          "nationality": "IS",
+          "residence": "IS",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "ISK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 20300,
+          "currency": "ISK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 202400,
+          "currency": "ISK"
+        }
+      ],
+      "total_by_currency": {
+        "ISK": 222700
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row IS (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 202400. transmittal_fee 20300 ISK + intl_filing_fee 202400 ISK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

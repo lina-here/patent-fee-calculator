@@ -1,0 +1,133 @@
+[
+  {
+    "id": "ISA-IN-1",
+    "title": "RO/IN with ISA IN, filed 15 October 2026",
+    "scenario": {
+      "id": "isa-in-1",
+      "label": "RO/IN with ISA IN, filed 15 October 2026",
+      "route": "pct",
+      "ro": "IN",
+      "isa": "IN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "IN company",
+          "kind": "company",
+          "nationality": "IN",
+          "residence": "IN",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {},
+      "intl_filing_date": "2026-10-15"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1291,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_INR",
+          "amount": 10000,
+          "currency": "INR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 1291,
+        "INR": 10000
+      }
+    },
+    "worked": "Fees due 2026-11-15. PCT Fee Tables, Table I(b), row IN (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): 10000 INR. Table I(a), row IN: international filing fee 1667 minus 376.0 (XML filing). intl_filing_fee 1291 USD + search_fee_INR 10000 INR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "ISA-IN-2",
+    "title": "RO/IB with ISA IN, Swiss company",
+    "scenario": {
+      "id": "isa-in-2",
+      "label": "RO/IB with ISA IN, Swiss company",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "IN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 84,
+          "currency": "CHF"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 1214
+      }
+    },
+    "worked": "Filed 2027-06-01, fees due 2027-07-01. Search fee in CHF in force then (Fee Tables, Table I(b), or the PCT Gazette of November and December 2026): 84. RO/IB: 100 + 1,330 - 300. transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 84 CHF.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

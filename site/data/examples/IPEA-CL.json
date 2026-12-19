@@ -1,0 +1,81 @@
+[
+  {
+    "id": "IPEA-CL-1",
+    "title": "RO/IB, ISA CL, IPEA CL (Chapter II), Swiss company, language en",
+    "scenario": {
+      "id": "ipea-cl-1",
+      "label": "RO/IB, ISA CL, IPEA CL (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "CL",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "CL"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1596,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee",
+          "amount": 1500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 251,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2726,
+        "USD": 1751
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row CL (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1596 CHF + prelim_exam_fee 1500 USD + handling_fee 251 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

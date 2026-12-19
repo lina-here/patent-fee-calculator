@@ -35,7 +35,7 @@
         {
           "amount": 70000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -64,7 +64,7 @@
         {
           "amount": 70000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -93,7 +93,7 @@
         {
           "amount": 7000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -127,7 +127,7 @@
         {
           "amount": 7000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -161,7 +161,7 @@
         {
           "amount": 7500,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -195,7 +195,7 @@
         {
           "amount": 7500,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -229,7 +229,7 @@
         {
           "amount": 8000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -262,7 +262,7 @@
         {
           "amount": 8000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -295,7 +295,7 @@
         {
           "amount": 70000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -320,7 +320,7 @@
         {
           "amount": 40000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -350,7 +350,7 @@
         {
           "amount": 25000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -379,7 +379,7 @@
         {
           "amount": 45000,
           "currency": "RUB",
-          "valid_from": "2026-11-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -404,7 +404,7 @@
         {
           "amount": 3750,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -431,7 +431,7 @@
         {
           "amount": 5000,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -458,7 +458,7 @@
         {
           "amount": 5000,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -485,7 +485,7 @@
         {
           "amount": 7500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -512,7 +512,7 @@
         {
           "amount": 7500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -539,7 +539,7 @@
         {
           "amount": 10000,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -566,7 +566,7 @@
         {
           "amount": 10000,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -593,7 +593,7 @@
         {
           "amount": 13750,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -620,7 +620,7 @@
         {
           "amount": 13750,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -647,7 +647,7 @@
         {
           "amount": 17500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -674,7 +674,7 @@
         {
           "amount": 17500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -701,7 +701,7 @@
         {
           "amount": 17500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -728,7 +728,7 @@
         {
           "amount": 17500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -755,7 +755,7 @@
         {
           "amount": 22500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -782,7 +782,7 @@
         {
           "amount": 22500,
           "currency": "RUB",
-          "valid_from": "2026-12-18"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -804,6 +804,42 @@
   ],
   "reductions": [
     {
+      "id": "own_search_report",
+      "name": "Reduction for an established international search report",
+      "applies_to": [
+        "nat_procedural_fee"
+      ],
+      "pct": 40,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "fact": "isa",
+            "eq": "EA"
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "isa",
+        "route"
+      ],
+      "explain": "PCT national phase: the Eurasian Office made the international search.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: 40% where an international search report has been established by the EAPO",
+          "page_updated": "2026-11-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
       "id": "search_report_established",
       "name": "Reduction for an established international search report",
       "applies_to": [
@@ -811,16 +847,27 @@
       ],
       "pct": 25,
       "eligibility": {
-        "fact": "route",
-        "eq": "pct"
+        "all": [
+          {
+            "fact": "route",
+            "eq": "pct"
+          },
+          {
+            "not": {
+              "fact": "isa",
+              "eq": "EA"
+            }
+          }
+        ]
       },
       "join": "all",
       "order": 2,
       "stacks": false,
       "facts_needed": [
+        "isa",
         "route"
       ],
-      "explain": "PCT national phase: an international search report has been established.",
+      "explain": "PCT national phase: another authority made the international search.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
@@ -833,10 +880,10 @@
   ],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex EA.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex EA.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is taken as in force from 1 January 2026; some may have been set later in the year.",
     "Maintenance is budgeted for ONE member state, the Russian Federation (no fee for years 1 to 5). Each member state in which the patent is kept in force adds its own yearly fee, set by that state and paid to the Eurasian Office: Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.",
     "Maintenance fees are paid yearly after grant, on the anniversary of filing. Their amounts are those shown by the Office on 18 December 2026.",
-    "Not applied: 90%, 70%, 50% and 10% reductions for applicants from member states and some other states, and 40% off the procedural fee where the Eurasian Office itself made the international search.",
+    "Not applied: 90%, 70%, 50% and 10% reductions for applicants from member states and some other states.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

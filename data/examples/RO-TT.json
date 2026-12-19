@@ -1,0 +1,131 @@
+[
+  {
+    "id": "RO-TT-1",
+    "title": "RO/TT, XML filing, 35 sheets, TT company",
+    "scenario": {
+      "id": "ro-tt-1",
+      "label": "RO/TT, XML filing, 35 sheets, TT company",
+      "route": "pct",
+      "ro": "TT",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "TT company",
+          "kind": "company",
+          "nationality": "TT",
+          "residence": "TT",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 750,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1291,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 95,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "TTD": 750,
+        "USD": 1386
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row TT (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667 minus 376.0 (XML filing), 5 sheets over 30 at 19. transmittal_fee 750 TTD + intl_filing_fee 1291 USD + intl_sheet_fee 95 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-TT-2",
+    "title": "RO/TT, paper filing, 30 sheets, TT natural person",
+    "scenario": {
+      "id": "ro-tt-2",
+      "label": "RO/TT, paper filing, 30 sheets, TT natural person",
+      "route": "pct",
+      "ro": "TT",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "TT natural person",
+          "kind": "natural_person",
+          "nationality": "TT",
+          "residence": "TT",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 750,
+          "currency": "TTD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 166.7,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "TTD": 750,
+        "USD": 166.7
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row TT (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 1667, 90% off. transmittal_fee 750 TTD + intl_filing_fee 166.7 USD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -48,6 +48,42 @@
         }
       ],
       "checked_on": "2026-12-10"
+    },
+    "SGD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in SGD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "AUD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in AUD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "NZD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in NZD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-12-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
     }
   },
   "fees": [
@@ -67,7 +103,13 @@
           {
             "fact": "ro",
             "in": [
-              "US"
+              "US",
+              "CL",
+              "KH",
+              "MX",
+              "PE",
+              "PH",
+              "SA"
             ]
           },
           {
@@ -80,7 +122,7 @@
         "base": "intl_filing",
         "months": 1
       },
-      "payer_office": "RO-US",
+      "payer_office": "RO",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
@@ -127,7 +169,13 @@
           {
             "fact": "ro",
             "in": [
-              "US"
+              "US",
+              "CL",
+              "KH",
+              "MX",
+              "PE",
+              "PH",
+              "SA"
             ]
           },
           {
@@ -142,7 +190,7 @@
         "base": "intl_filing",
         "months": 1
       },
-      "payer_office": "RO-US",
+      "payer_office": "RO",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
@@ -202,7 +250,7 @@
         "base": "intl_filing",
         "months": 1
       },
-      "payer_office": "RO-KR",
+      "payer_office": "RO",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
@@ -264,7 +312,7 @@
         "base": "intl_filing",
         "months": 1
       },
-      "payer_office": "RO-KR",
+      "payer_office": "RO",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
@@ -294,6 +342,730 @@
         }
       ],
       "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_AUD_ko",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in Korean",
+      "versions": [
+        {
+          "amount": 437,
+          "currency": "AUD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 484,
+          "currency": "AUD",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "AU"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ko"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row KR",
+          "page_updated": "2026-11-01",
+          "amount": 437,
+          "currency": "AUD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 November 2026, page 153: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-05",
+          "amount": 484,
+          "currency": "AUD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_AUD_en",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in English",
+      "versions": [
+        {
+          "amount": 1166,
+          "currency": "AUD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1292,
+          "currency": "AUD",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "AU"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ko"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-01",
+          "amount": 1166,
+          "currency": "AUD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row KR",
+          "page_updated": "2026-11-01",
+          "amount": 1166,
+          "currency": "AUD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 November 2026, page 153: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-05",
+          "amount": 1292,
+          "currency": "AUD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_CHF_ko",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in Korean",
+      "versions": [
+        {
+          "amount": 258,
+          "currency": "CHF",
+          "valid_from": "2026-11-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 279,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "BN",
+              "CO",
+              "ID",
+              "MN",
+              "MY",
+              "TH",
+              "VN"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ko"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-10-22",
+          "amount": 258,
+          "currency": "CHF",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (IAs in Korean)",
+          "page_updated": "2026-11-01",
+          "amount": 258,
+          "currency": "CHF",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (From 1.1.2027)",
+          "page_updated": "2026-11-01",
+          "amount": 279,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 September 2026, page 130: CHF and EUR from 1 November 2026, Korean",
+          "page_updated": "2026-09-03",
+          "amount": 258,
+          "currency": "CHF",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 November 2026, page 153: CHF and EUR from 1 January 2027, Korean",
+          "page_updated": "2026-11-05",
+          "amount": 279,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_CHF_en",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in English",
+      "versions": [
+        {
+          "amount": 688,
+          "currency": "CHF",
+          "valid_from": "2026-11-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 745,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "BN",
+              "CO",
+              "ID",
+              "MN",
+              "MY",
+              "TH",
+              "VN"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ko"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-10-22",
+          "amount": 688,
+          "currency": "CHF",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (IAs in English)",
+          "page_updated": "2026-11-01",
+          "amount": 688,
+          "currency": "CHF",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (From 1.1.2027)",
+          "page_updated": "2026-11-01",
+          "amount": 745,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 September 2026, page 130: CHF and EUR from 1 November 2026, English",
+          "page_updated": "2026-09-03",
+          "amount": 688,
+          "currency": "CHF",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 November 2026, page 153: CHF and EUR from 1 January 2027, English",
+          "page_updated": "2026-11-05",
+          "amount": 745,
+          "currency": "CHF",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_EUR_ko",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in Korean",
+      "versions": [
+        {
+          "amount": 275,
+          "currency": "EUR",
+          "valid_from": "2026-11-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 301,
+          "currency": "EUR",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "CV"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ko"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-10-22",
+          "amount": 275,
+          "currency": "EUR",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (IAs in Korean)",
+          "page_updated": "2026-11-01",
+          "amount": 275,
+          "currency": "EUR",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (From 1.1.2027)",
+          "page_updated": "2026-11-01",
+          "amount": 301,
+          "currency": "EUR",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 September 2026, page 130: CHF and EUR from 1 November 2026, Korean",
+          "page_updated": "2026-09-03",
+          "amount": 275,
+          "currency": "EUR",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 November 2026, page 153: CHF and EUR from 1 January 2027, Korean",
+          "page_updated": "2026-11-05",
+          "amount": 301,
+          "currency": "EUR",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_EUR_en",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in English",
+      "versions": [
+        {
+          "amount": 733,
+          "currency": "EUR",
+          "valid_from": "2026-11-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 804,
+          "currency": "EUR",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "CV"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ko"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-10-22",
+          "amount": 733,
+          "currency": "EUR",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (IAs in English)",
+          "page_updated": "2026-11-01",
+          "amount": 733,
+          "currency": "EUR",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b) Search fees, row KR (From 1.1.2027)",
+          "page_updated": "2026-11-01",
+          "amount": 804,
+          "currency": "EUR",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 3 September 2026, page 130: CHF and EUR from 1 November 2026, English",
+          "page_updated": "2026-09-03",
+          "amount": 733,
+          "currency": "EUR",
+          "valid_from": "2026-11-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 5 November 2026, page 153: CHF and EUR from 1 January 2027, English",
+          "page_updated": "2026-11-05",
+          "amount": 804,
+          "currency": "EUR",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (search fee due within one month from receipt of the international application)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-10"
+    },
+    {
+      "id": "search_fee_NZD_ko",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in Korean",
+      "versions": [
+        {
+          "amount": 539,
+          "currency": "NZD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-11-30"
+        },
+        {
+          "amount": 599,
+          "currency": "NZD",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "NZ"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ko"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row KR",
+          "page_updated": "2026-11-01",
+          "amount": 539,
+          "currency": "NZD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 22 October 2026, page 146: search fee amount applicable from 2026-12-01",
+          "page_updated": "2026-10-22",
+          "amount": 599,
+          "currency": "NZD",
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_NZD_en",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in English",
+      "versions": [
+        {
+          "amount": 1436,
+          "currency": "NZD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-11-30"
+        },
+        {
+          "amount": 1597,
+          "currency": "NZD",
+          "valid_from": "2026-12-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "NZ"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ko"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row KR",
+          "page_updated": "2026-11-01",
+          "amount": 1436,
+          "currency": "NZD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-01",
+          "amount": 1597,
+          "currency": "NZD",
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 22 October 2026, page 146: search fee amount applicable from 2026-12-01",
+          "page_updated": "2026-10-22",
+          "amount": 1597,
+          "currency": "NZD",
+          "valid_from": "2026-12-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_SGD_ko",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in Korean",
+      "versions": [
+        {
+          "amount": 419,
+          "currency": "SGD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "SG"
+            ]
+          },
+          {
+            "fact": "language",
+            "eq": "ko"
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row KR",
+          "page_updated": "2026-11-01",
+          "amount": 419,
+          "currency": "SGD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_SGD_en",
+      "stage": "search",
+      "name": "International search fee (KIPO), application in English",
+      "versions": [
+        {
+          "amount": 1117,
+          "currency": "SGD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "all": [
+          {
+            "fact": "ro",
+            "in": [
+              "SG"
+            ]
+          },
+          {
+            "not": {
+              "fact": "language",
+              "eq": "ko"
+            }
+          }
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#ISA",
+          "part": "Annex D (KR), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-12-01",
+          "amount": 1117,
+          "currency": "SGD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row KR",
+          "page_updated": "2026-11-01",
+          "amount": 1117,
+          "currency": "SGD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
     },
     {
       "id": "search_fee_IB_ko",
@@ -636,6 +1408,16 @@
         "search_fee_USD_en",
         "search_fee_KRW_ko",
         "search_fee_KRW_en",
+        "search_fee_AUD_ko",
+        "search_fee_AUD_en",
+        "search_fee_CHF_ko",
+        "search_fee_CHF_en",
+        "search_fee_EUR_ko",
+        "search_fee_EUR_en",
+        "search_fee_NZD_ko",
+        "search_fee_NZD_en",
+        "search_fee_SGD_ko",
+        "search_fee_SGD_en",
         "search_fee_IB_ko",
         "search_fee_IB_en"
       ],
@@ -701,7 +1483,6 @@
   "assumptions": [
     "Rounding: no rule stated in the sources; reduced amounts are kept to the currency's minor unit (cents for CHF, CNY, EUR, USD; whole units for JPY, KRW), half up",
     "Search fee due one month from receipt of the international application (PCT Rule 16.1(f)), counted from the international filing date; paid to the receiving Office in its currency.",
-    "One record per receiving Office currency: RO/US USD, RO/EP EUR, RO/JP JPY, RO/KR KRW, RO/CN CNY; RO/IB one record with concurrent CHF, EUR and USD versions (display currency picks).",
     "Reference-currency amounts valid from 2026-01-01 = equivalent-amount table of Official Notices (PCT Gazette) 13 November 2025 (amounts with effect from 1 January 2026); the amount may be older.",
     "not included: additional search fee for lack of unity (PCT Rule 40.2).",
     "not included: protest fee (PCT Rule 40.2(e)).",
@@ -713,6 +1494,7 @@
     "Language: 'ko' = filed in Korean (or Korean translation under Rule 12.3): Korean-language fee; any other language = English-language fee.",
     "75% reduction: nationality and residence are each checked against the list, not that they are the same State.",
     "not applied: any KIPO reduction for Korean individuals or SMEs on the international search fee: none stated in Annex D (KR); KIPO fee page not fetched in this run.",
-    "Competent for receiving Offices US, KR and IB; not EP, JP, CN."
+    "The amount shown is the one fixed in the currency the receiving Office collects, or in US dollars or Swiss francs where the Office collects the equivalent in its own currency.",
+    "Receiving Offices that may use this Authority: Annex C of each Office in the PCT Applicant's Guide, checked 2026-12-18."
   ]
 }

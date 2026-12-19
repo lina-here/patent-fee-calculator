@@ -1,6 +1,6 @@
 import type { Counts, Quantity, Scenario } from "./types";
 
-type DerivedMeasure = "claims_dependent" | "states_designated" | "states_extension";
+type DerivedMeasure = "claims_dependent" | "states_designated" | "states_extension" | "member_states";
 // Counts (priority_claims filled) plus dependent claims and the state-list sizes; countsFor fills them.
 export type MeasureCounts = Required<Counts> & Record<DerivedMeasure, number>;
 
@@ -20,7 +20,7 @@ export function quantityFor(q: Quantity | undefined, counts: Counts & Partial<Re
 }
 
 // Per field: grant stage -> grant_counts, then office counts override, then global; other stages skip grant_counts.
-// priority_claims absent everywhere -> 0.
+// priority_claims absent everywhere -> 0. member_states: those chosen at this office, at least one (a patent needs one).
 export function countsFor(s: Scenario, office: string, stage: string): MeasureCounts {
   const override = s.overrides[office];
   const layers = [override?.counts, stage === "grant" ? override?.grant_counts : undefined];
@@ -31,5 +31,5 @@ export function countsFor(s: Scenario, office: string, stage: string): MeasureCo
     }
   }
   const claims_dependent = Math.max(0, merged.claims_total - merged.claims_independent);
-  return { ...merged, claims_dependent, states_designated: s.ep_states.length, states_extension: s.ext_states.length };
+  return { ...merged, claims_dependent, states_designated: s.ep_states.length, states_extension: s.ext_states.length, member_states: Math.max(1, s.member_states?.[office]?.length ?? 0) };
 }

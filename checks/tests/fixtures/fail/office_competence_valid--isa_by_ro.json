@@ -1,0 +1,17 @@
+{
+ "_fixture": "hand-made",
+ "about": "isa_by_ro names a receiving Office outside the entry's ro list.",
+ "patch": [
+  {
+   "op": "set",
+   "file": "offices.json",
+   "path": "1.competence.isa_by_ro",
+   "value": {
+    "ZZ": [
+     "XA"
+    ]
+   }
+  }
+ ],
+ "expect": "isa_by_ro names 'ZZ', not in ro"
+}

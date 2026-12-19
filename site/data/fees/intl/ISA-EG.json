@@ -1,0 +1,623 @@
+{
+  "office": "ISA-EG",
+  "rounding": {
+    "CHF": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in CHF; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-09-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "EGP": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in EGP; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-09-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "EUR": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in EUR; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-09-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    "USD": {
+      "step": 0.01,
+      "mode": "half_up",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Fees payable: amounts in USD; no rounding rule stated (smallest currency unit used)",
+          "page_updated": "2026-09-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  },
+  "fees": [
+    {
+      "id": "search_fee_USD",
+      "stage": "search",
+      "name": "International search fee (Egyptian Intellectual Property Authority)",
+      "versions": [
+        {
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 74,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "DJ",
+          "IQ",
+          "OM",
+          "QA",
+          "SA",
+          "SY"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-01",
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row EG",
+          "page_updated": "2026-11-01",
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 November 2026, page 161: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-19",
+          "amount": 74,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_EGP",
+      "stage": "search",
+      "name": "International search fee (Egyptian Intellectual Property Authority)",
+      "versions": [
+        {
+          "amount": 4000,
+          "currency": "EGP",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "EG"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-01",
+          "amount": 4000,
+          "currency": "EGP",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row EG",
+          "page_updated": "2026-11-01",
+          "amount": 4000,
+          "currency": "EGP",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_CHF",
+      "stage": "search",
+      "name": "International search fee (Egyptian Intellectual Property Authority)",
+      "versions": [
+        {
+          "amount": 64,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "SD"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-01",
+          "amount": 64,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row EG",
+          "page_updated": "2026-11-01",
+          "amount": 64,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    },
+    {
+      "id": "search_fee_IB",
+      "stage": "search",
+      "name": "International search fee (Egyptian Intellectual Property Authority)",
+      "versions": [
+        {
+          "amount": 64,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "amount": 70,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 74,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "ro",
+        "in": [
+          "IB"
+        ]
+      },
+      "due": {
+        "base": "intl_filing",
+        "months": 1
+      },
+      "payer_office": "RO",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-01",
+          "amount": 64,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row EG",
+          "page_updated": "2026-11-01",
+          "amount": 64,
+          "currency": "CHF",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-01",
+          "amount": 70,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row EG",
+          "page_updated": "2026-11-01",
+          "amount": 70,
+          "currency": "EUR",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Fees payable to the ISA, Search fee (PCT Rule 16)",
+          "page_updated": "2026-09-01",
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf",
+          "part": "PCT Fee Tables (amounts on 1 November 2026), Table I(b), Search fees, row EG",
+          "page_updated": "2026-11-01",
+          "amount": 80,
+          "currency": "USD",
+          "valid_from": "2026-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices26.pdf",
+          "part": "Official Notices (PCT Gazette) 19 November 2026, page 161: search fee amount applicable from 2027-01-01",
+          "page_updated": "2026-11-19",
+          "amount": 74,
+          "currency": "USD",
+          "valid_from": "2027-01-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/texts/rules/r16",
+          "part": "Rule 16.1(f) (time limit: one month from receipt)",
+          "page_updated": "2026-01-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "reductions": [
+    {
+      "id": "reduction_25",
+      "applies_to": [
+        "search_fee_USD",
+        "search_fee_EGP",
+        "search_fee_CHF",
+        "search_fee_IB"
+      ],
+      "pct": 25,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.nationality",
+            "in": [
+              "AF",
+              "AM",
+              "AO",
+              "AR",
+              "AZ",
+              "BA",
+              "BD",
+              "BF",
+              "BI",
+              "BJ",
+              "BO",
+              "BR",
+              "BT",
+              "BW",
+              "BY",
+              "BZ",
+              "CD",
+              "CF",
+              "CG",
+              "CI",
+              "CM",
+              "CN",
+              "CO",
+              "CU",
+              "CV",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "ER",
+              "ET",
+              "FJ",
+              "FM",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GM",
+              "GN",
+              "GQ",
+              "GT",
+              "GW",
+              "HN",
+              "HT",
+              "ID",
+              "IN",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KP",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "ML",
+              "MM",
+              "MN",
+              "MR",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NG",
+              "NI",
+              "NP",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PY",
+              "RW",
+              "SB",
+              "SD",
+              "SL",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SY",
+              "SZ",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UZ",
+              "VC",
+              "VE",
+              "VN",
+              "VU",
+              "WS",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
+            ]
+          },
+          {
+            "fact": "applicant.residence",
+            "in": [
+              "AF",
+              "AM",
+              "AO",
+              "AR",
+              "AZ",
+              "BA",
+              "BD",
+              "BF",
+              "BI",
+              "BJ",
+              "BO",
+              "BR",
+              "BT",
+              "BW",
+              "BY",
+              "BZ",
+              "CD",
+              "CF",
+              "CG",
+              "CI",
+              "CM",
+              "CN",
+              "CO",
+              "CU",
+              "CV",
+              "DJ",
+              "DM",
+              "DO",
+              "DZ",
+              "EC",
+              "EG",
+              "ER",
+              "ET",
+              "FJ",
+              "FM",
+              "GA",
+              "GD",
+              "GE",
+              "GH",
+              "GM",
+              "GN",
+              "GQ",
+              "GT",
+              "GW",
+              "HN",
+              "HT",
+              "ID",
+              "IN",
+              "IQ",
+              "IR",
+              "JM",
+              "JO",
+              "KE",
+              "KG",
+              "KH",
+              "KI",
+              "KM",
+              "KP",
+              "KZ",
+              "LA",
+              "LB",
+              "LC",
+              "LK",
+              "LR",
+              "LS",
+              "LY",
+              "MA",
+              "MD",
+              "ME",
+              "MG",
+              "MH",
+              "ML",
+              "MM",
+              "MN",
+              "MR",
+              "MU",
+              "MV",
+              "MW",
+              "MX",
+              "MY",
+              "MZ",
+              "NA",
+              "NE",
+              "NG",
+              "NI",
+              "NP",
+              "PE",
+              "PG",
+              "PH",
+              "PK",
+              "PY",
+              "RW",
+              "SB",
+              "SD",
+              "SL",
+              "SN",
+              "SO",
+              "SR",
+              "SS",
+              "ST",
+              "SV",
+              "SY",
+              "SZ",
+              "TD",
+              "TG",
+              "TH",
+              "TJ",
+              "TL",
+              "TM",
+              "TN",
+              "TO",
+              "TV",
+              "TZ",
+              "UA",
+              "UG",
+              "UZ",
+              "VC",
+              "VE",
+              "VN",
+              "VU",
+              "WS",
+              "YE",
+              "ZA",
+              "ZM",
+              "ZW"
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "25% off the search fee when every applicant is a national of and resides in a low or middle income State (World Bank).",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#ISA",
+          "part": "Annex D (EG), Search fee: 25% reduction",
+          "page_updated": "2026-09-01"
+        },
+        {
+          "url": "https://www.wipo.int/en/web/pct-system/fees/oepm_fee_reduction",
+          "part": "List of low and middle income States (World Bank) not party to the European Patent Convention",
+          "page_updated": "2026-04-01"
+        }
+      ],
+      "checked_on": "2026-12-18"
+    }
+  ],
+  "assumptions": [
+    "25% reduction: checked against the list of low and middle income States that are not party to the European Patent Convention; applicants from Albania, North Macedonia, Serbia and Türkiye may also qualify.",
+    "The search fee is paid to the receiving Office, one month from receipt of the international application (PCT Rule 16.1(f)), counted from the international filing date.",
+    "The amount shown is the one fixed in the currency the receiving Office collects, or in US dollars or Swiss francs where the Office collects the equivalent in its own currency.",
+    "Amounts: PCT Applicant's Guide, Annex D, the PCT Fee Tables of 1 November 2026 and the PCT Gazette up to 10 December 2026. Amounts without a start date are taken as in force from 1 January 2026.",
+    "Which receiving Offices may use this Authority: Annex C of each Office. Limits on language and number of applications are not checked.",
+    "Not included: additional search fees, protest fee, late payment, sequence listing and copies."
+  ]
+}

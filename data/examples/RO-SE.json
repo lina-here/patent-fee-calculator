@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-SE-1",
+    "title": "RO/SE, XML filing, 35 sheets, SE company",
+    "scenario": {
+      "id": "ro-se-1",
+      "label": "RO/SE, XML filing, 35 sheets, SE company",
+      "route": "pct",
+      "ro": "SE",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SE company",
+          "kind": "company",
+          "nationality": "SE",
+          "residence": "SE",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SEK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 1200,
+          "currency": "SEK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 12140,
+          "currency": "SEK"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 900,
+          "currency": "SEK"
+        }
+      ],
+      "total_by_currency": {
+        "SEK": 14240
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SE (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 15680 minus 3540.0 (XML filing), 5 sheets over 30 at 180. transmittal_fee 1200 SEK + intl_filing_fee 12140 SEK + intl_sheet_fee 900 SEK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-SE-2",
+    "title": "RO/SE, paper filing, 30 sheets, SE natural person",
+    "scenario": {
+      "id": "ro-se-2",
+      "label": "RO/SE, paper filing, 30 sheets, SE natural person",
+      "route": "pct",
+      "ro": "SE",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SE natural person",
+          "kind": "natural_person",
+          "nationality": "SE",
+          "residence": "SE",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SEK",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 1200,
+          "currency": "SEK"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 15680,
+          "currency": "SEK"
+        }
+      ],
+      "total_by_currency": {
+        "SEK": 16880
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SE (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 15680. transmittal_fee 1200 SEK + intl_filing_fee 15680 SEK.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

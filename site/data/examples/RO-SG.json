@@ -1,0 +1,129 @@
+[
+  {
+    "id": "RO-SG-1",
+    "title": "RO/SG, XML filing, 35 sheets, SG company",
+    "scenario": {
+      "id": "ro-sg-1",
+      "label": "RO/SG, XML filing, 35 sheets, SG company",
+      "route": "pct",
+      "ro": "SG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SG company",
+          "kind": "company",
+          "nationality": "SG",
+          "residence": "SG",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 35,
+        "pages_description": 24,
+        "sheets": 35,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 150,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1670,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "intl_sheet_fee",
+          "amount": 120,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "SGD": 1940
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SG (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 2156 minus 486.0 (XML filing), 5 sheets over 30 at 24. transmittal_fee 150 SGD + intl_filing_fee 1670 SGD + intl_sheet_fee 120 SGD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "RO-SG-2",
+    "title": "RO/SG, paper filing, 30 sheets, SG natural person",
+    "scenario": {
+      "id": "ro-sg-2",
+      "label": "RO/SG, paper filing, 30 sheets, SG natural person",
+      "route": "pct",
+      "ro": "SG",
+      "chapter2": false,
+      "filing_format": "paper",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "SG natural person",
+          "kind": "natural_person",
+          "nationality": "SG",
+          "residence": "SG",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "SGD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 150,
+          "currency": "SGD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 2156,
+          "currency": "SGD"
+        }
+      ],
+      "total_by_currency": {
+        "SGD": 2306
+      }
+    },
+    "worked": "Filed 2027-06-01 (priority + 12 months), fees due 2027-07-01. PCT Fee Tables, Table I(a), row SG (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf): international filing fee 2156. transmittal_fee 150 SGD + intl_filing_fee 2156 SGD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

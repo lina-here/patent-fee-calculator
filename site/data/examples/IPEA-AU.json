@@ -1,0 +1,160 @@
+[
+  {
+    "id": "IPEA-AU-1",
+    "title": "RO/IB, ISA AU, IPEA AU (Chapter II), Swiss company, language en",
+    "scenario": {
+      "id": "ipea-au-1",
+      "label": "RO/IB, ISA AU, IPEA AU (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "AU",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "AU"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1239,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee_own",
+          "amount": 590,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 355,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2369,
+        "AUD": 945
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row AU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1239 CHF + prelim_exam_fee_own 590 AUD + handling_fee 355 AUD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "IPEA-AU-2",
+    "title": "RO/IB, ISA AT, IPEA AU (Chapter II), Swiss company, language en",
+    "scenario": {
+      "id": "ipea-au-2",
+      "label": "RO/IB, ISA AT, IPEA AU (Chapter II), Swiss company, language",
+      "route": "pct",
+      "ro": "IB",
+      "isa": "AT",
+      "chapter2": true,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "CH company",
+          "kind": "company",
+          "nationality": "CH",
+          "residence": "CH",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5
+      },
+      "offices": [],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "display_currency": "CHF",
+      "overrides": {},
+      "ipea": "AU"
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 100,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1030,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "search_fee_IB",
+          "amount": 1734,
+          "currency": "CHF"
+        },
+        {
+          "fee_id": "prelim_exam_fee_other",
+          "amount": 820,
+          "currency": "AUD"
+        },
+        {
+          "fee_id": "handling_fee",
+          "amount": 355,
+          "currency": "AUD"
+        }
+      ],
+      "total_by_currency": {
+        "CHF": 2864,
+        "AUD": 1175
+      }
+    },
+    "worked": "Preliminary examination and handling fees due 2028-04-01 (priority + 22 months). PCT Fee Tables, Table II, row AU (https://www.wipo.int/documents/d/pct-system/docs-en-fees.pdf). transmittal_fee 100 CHF + intl_filing_fee 1030 CHF + search_fee_IB 1734 CHF + prelim_exam_fee_other 820 AUD + handling_fee 355 AUD.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]
