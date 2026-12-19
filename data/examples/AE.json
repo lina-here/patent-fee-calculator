@@ -1,0 +1,619 @@
+[
+  {
+    "id": "AE-1",
+    "title": "PCT national phase in the United Arab Emirates, RO/US, ISA US, US large company, 35 claims, 8 years",
+    "scenario": {
+      "id": "ae-1",
+      "label": "PCT national phase in the United Arab Emirates, RO/US, ISA US, US large company, 35 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 35,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "AED",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 7000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_claims_11_30",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_claims_31_50",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 800,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 840,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 880,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 920,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 960,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1040,
+          "currency": "AED"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "AED": 18240
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (AE), Annex AE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AE&doc-lang=en#national_chapter), not from the calculator. 35 claims, 30 pages. nat_filing_fee 2000 + exam_fee 7000 + exam_claims_11_30 1000 + exam_claims_31_50 1000 + publication_fee 800 + renewal_2 800 + renewal_3 840 + renewal_4 880 + renewal_5 920 + renewal_6 960 + renewal_7 1000 + renewal_8 1040 = 18240 AED. Search and first examination for 35 claims is 9000 AED on the Ministry of Economy and Tourism's service page (https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2). Annual fees for years 2-8, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AE-2",
+    "title": "PCT national phase in the United Arab Emirates, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ae-2",
+      "label": "PCT national phase in the United Arab Emirates, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "AED",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 7000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_claims_11_30",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 800,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 840,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 880,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 920,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 960,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1040,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 1080,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1120,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1160,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1200,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1240,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1280,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1320,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1360,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1400,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1440,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1480,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1520,
+          "currency": "AED"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "AED": 32840
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (AE), Annex AE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AE&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 2000 + exam_fee 7000 + exam_claims_11_30 1000 + publication_fee 800 + renewal_2 800 + renewal_3 840 + renewal_4 880 + renewal_5 920 + renewal_6 960 + renewal_7 1000 + renewal_8 1040 + renewal_9 1080 + renewal_10 1120 + renewal_11 1160 + renewal_12 1200 + renewal_13 1240 + renewal_14 1280 + renewal_15 1320 + renewal_16 1360 + renewal_17 1400 + renewal_18 1440 + renewal_19 1480 + renewal_20 1520 = 32840 AED. Search and first examination for 15 claims is 8000 AED on the Ministry of Economy and Tourism's service page (https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2). Annual fees for years 2-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AE-3",
+    "title": "Direct filing in the United Arab Emirates, no priority, US company, 20 years",
+    "scenario": {
+      "id": "ae-3",
+      "label": "Direct filing in the United Arab Emirates, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "AE",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "AED",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 7000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_claims_11_30",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 800,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 840,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 880,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 920,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 960,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1040,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 1080,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1120,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1160,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1200,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1240,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1280,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1320,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1360,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1400,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1440,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1480,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 1520,
+          "currency": "AED"
+        }
+      ],
+      "total_by_currency": {
+        "AED": 32840
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (AE), Annex AE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AE&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 2000 + exam_fee 7000 + exam_claims_11_30 1000 + publication_fee 800 + renewal_2 800 + renewal_3 840 + renewal_4 880 + renewal_5 920 + renewal_6 960 + renewal_7 1000 + renewal_8 1040 + renewal_9 1080 + renewal_10 1120 + renewal_11 1160 + renewal_12 1200 + renewal_13 1240 + renewal_14 1280 + renewal_15 1320 + renewal_16 1360 + renewal_17 1400 + renewal_18 1440 + renewal_19 1480 + renewal_20 1520 = 32840 AED. Search and first examination for 15 claims is 8000 AED on the Ministry of Economy and Tourism's service page (https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2). Annual fees for years 2-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "AE-4",
+    "title": "Direct filing in the United Arab Emirates, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "ae-4",
+      "label": "Direct filing in the United Arab Emirates, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "AE",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "AED",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 7000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "exam_claims_11_30",
+          "amount": 1000,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 400,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 400,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 420,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 440,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 460,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 480,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 500,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 520,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 540,
+          "currency": "AED"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 560,
+          "currency": "AED"
+        }
+      ],
+      "total_by_currency": {
+        "AED": 13720
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (AE), Annex AE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AE&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 1000 + exam_fee 7000 + exam_claims_11_30 1000 + publication_fee 400 + renewal_2 400 + renewal_3 420 + renewal_4 440 + renewal_5 460 + renewal_6 480 + renewal_7 500 + renewal_8 520 + renewal_9 540 + renewal_10 560 = 13720 AED. Search and first examination for 15 claims is 8000 AED on the Ministry of Economy and Tourism's service page (https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2). Annual fees for years 2-10, counted from the filing date. An individual pays half of each fee except search and examination. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

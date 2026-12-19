@@ -3,7 +3,7 @@ import { attorneyBox, attorneyHeadline } from "./attorney";
 import { countriesBox } from "./countryBars";
 import { isRose, simplifyResults } from "./preview";
 import { codesFor, type Flag, type Line, type Result } from "../engine/calculate";
-import { convert } from "../engine/currency";
+import { convert, ratesText } from "../engine/currency";
 import { add, exact, type Fraction, subtract, toNumber } from "../engine/rounding";
 import { SIZE_FACTS } from "../engine/size";
 import type { Refusal } from "../engine/reductions";
@@ -159,13 +159,8 @@ export function estimateTotal(display: NonNullable<Result["totals"]["display"]>)
   return roundTo(toNumber(add(exact(display.within), exact(display.projected))), minorUnit(display.currency));
 }
 
-function rateNote(display: NonNullable<Result["totals"]["display"]>, ratesSource: string): string {
-  return display.rate_date ? `at ${ratesSource} rates of ${display.rate_date}` : "(no rate date)";
-}
-
-export function estimateText(display: NonNullable<Result["totals"]["display"]>, ratesSource: string): string {
-  const amount = formatAmount(estimateTotal(display), display.currency);
-  return `About ${amount} ${rateNote(display, ratesSource)}`;
+function rateNote(display: NonNullable<Result["totals"]["display"]>, data: Dataset, currencies: string[]): string {
+  return display.rate_date ? `at ${ratesText(data, display.rate_date, currencies)}` : "(no rate date)";
 }
 
 export function partialNote(missing: string[]): string {
@@ -671,7 +666,7 @@ export function totalsBox(result: Result, data: Dataset, scenario: Scenario, fac
     box.append(element("p", { className: "estimate", textContent: NO_ESTIMATE }));
   } else if (display) {
     const amount = formatAmount(estimateTotal(display), display.currency);
-    const rate = rateNote(display, data.settings.rates_source);
+    const rate = rateNote(display, data, currencyCodes(result));
     const estimate = element("p", { className: "estimate" }, [
       "About ", element("strong", { textContent: amount }), ` ${rate}.`,
     ]);

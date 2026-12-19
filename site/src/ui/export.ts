@@ -1,3 +1,4 @@
+import { ratesText } from "../engine/currency";
 import { codesFor, type Line, type Result } from "../engine/calculate";
 import { forProtection } from "../engine/protection";
 import { SIZE_LABELS } from "../engine/size";
@@ -90,7 +91,7 @@ function estimate(result: Result, data: Dataset): { label: string; amount: numbe
   const convertible = currencyCodes(result).filter((currency) => !display?.missing.includes(currency));
   if (!display || convertible.length === 0) return { label: NO_ESTIMATE, amount: null, currency: "", rateDate: "" };
   const basis = display.rate_date
-    ? `Estimate in ${display.currency} at ${data.settings.rates_source} rates of ${display.rate_date}`
+    ? `Estimate in ${display.currency} at ${ratesText(data, display.rate_date, currencyCodes(result))}`
     : `Estimate in ${display.currency} (no rate date)`;
   return {
     label: display.partial ? `${basis} (partial: leaves out ${display.missing.join(", ")})` : basis,

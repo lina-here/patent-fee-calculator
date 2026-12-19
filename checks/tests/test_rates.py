@@ -5,9 +5,10 @@ from pathlib import Path
 
 import pytest
 
-from scripts.fetch_rates import ECB_DAILY_URL, main, parse_ecb, write_rates
+from scripts.fetch_rates import ECB_DAILY_URL, main, parse_ecb, parse_inforeuro, write_rates
 
 FIXTURE = Path(__file__).resolve().parent / "fixtures" / "rates" / "eurofxref-daily.xml"
+MONTHLY = FIXTURE.with_name("inforeuro.json")
 
 
 def test_parses_date_and_rates_per_euro():
@@ -55,7 +56,7 @@ def test_main_writes_nothing_when_the_xml_is_bad(tmp_path, monkeypatch):
     target = tmp_path / "rates.json"
     monkeypatch.setattr("scripts.fetch_rates.RATES_PATH", target)
     with pytest.raises(ValueError):
-        main([str(bad)])
+        main([str(bad), str(MONTHLY)])
     assert not target.exists()
 
 
@@ -65,3 +66,24 @@ def test_currency_code_must_be_three_capital_letters(code):
     assert xml != FIXTURE.read_text(encoding="utf-8")
     with pytest.raises(ValueError, match="currency"):
         parse_ecb(xml)
+
+
+def test_main_adds_only_the_currencies_the_ecb_lacks(tmp_path, monkeypatch):
+    target = tmp_path / "rates.json"
+    monkeypatch.setattr("scripts.fetch_rates.RATES_PATH", target)
+    monkeypatch.setattr("scripts.fetch_rates.REPO", tmp_path)
+    assert main([str(FIXTURE), str(MONTHLY)]) == 0
+    written = json.loads(target.read_text(encoding="utf-8"))
+    assert written["per_eur"]["USD"] == 1.05
+    assert written["other"]["per_eur"] == {"CLP": 1140.25, "XAF": 655.957}
+    assert (written["other"]["name"], written["other"]["date"]) == ("European Commission", "2026-12-01")
+
+
+@pytest.mark.parametrize("row", [
+    {"isoA3Code": "CLP", "value": 0}, {"isoA3Code": "CLP", "value": None}, {"isoA3Code": "CLP", "value": True},
+    {"isoA3Code": "../x", "value": 2}, {"isoA3Code": "XAF", "value": 600},
+])
+def test_bad_monthly_rates_fail(row):
+    rows = [*json.loads(MONTHLY.read_text(encoding="utf-8")), row]
+    with pytest.raises(ValueError, match="InforEuro"):
+        parse_inforeuro(json.dumps(rows), 2026, 12, {"USD"})

@@ -1,8 +1,10 @@
-"""Fetch the ECB euro foreign exchange reference rates (daily XML) and write data/rates.json.
+"""Fetch the ECB euro foreign exchange reference rates (daily XML) and, for the currencies the ECB leaves out, the
+European Commission's monthly accounting rates (InforEuro); write data/rates.json.
 
-Shape: {source, date, per_eur: {<CUR>: units per euro}} (site/src/engine/types.ts Dataset.rates). Rates convert
+Shape: {source, date, per_eur: {<CUR>: units per euro}, other: {source, name, date, per_eur}} (site/src/engine/types.ts
+Dataset.rates). Rates convert
 totals for display only. Run monthly by .github/workflows/rates.yml (opens a pull request), or by hand:
-`python3 scripts/fetch_rates.py [downloaded.xml]`, then `npm run build`.
+`python3 scripts/fetch_rates.py [downloaded.xml downloaded.json]`, then `npm run build`.
 """
 
 import json
@@ -16,6 +18,8 @@ from pathlib import Path
 
 ECB_DAILY_URL = "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
 ECB_NAMESPACE = "{http://www.ecb.int/vocabulary/2002-08-01/eurofxref}"
+INFOREURO_URL = "https://ec.europa.eu/budg/inforeuro/api/public/monthly-rates?lang=EN&year={year}&month={month}"
+INFOREURO_NAME = "European Commission"
 TIMEOUT_SECONDS = 30
 REPO = Path(__file__).resolve().parents[1]
 RATES_PATH = REPO / "data" / "rates.json"
@@ -52,19 +56,46 @@ def parse_ecb(xml_text: str) -> dict:
     return {"source": ECB_DAILY_URL, "date": dated.get("time"), "per_eur": dict(sorted(per_eur.items()))}
 
 
+def parse_inforeuro(json_text: str, year: int, month: int, leave_out: set[str]) -> dict:
+    """Monthly rates without the currencies in leave_out (the ECB's, and the euro). One currency, two rates -> error."""
+    per_eur: dict[str, float] = {}
+    for row in json.loads(json_text):
+        currency, rate = row.get("isoA3Code"), row.get("value")
+        if currency == "EUR" or currency in leave_out:
+            continue
+        # codes become keys of committed JSON: three capital letters only, never other text from the feed
+        if not isinstance(currency, str) or not re.fullmatch(r"[A-Z]{3}", currency):
+            raise ValueError(f"InforEuro: currency code not three capital letters: {currency!r}")
+        if isinstance(rate, bool) or not isinstance(rate, (int, float)) or not (math.isfinite(rate) and rate > 0):
+            raise ValueError(f"InforEuro: rate not a positive finite number for {currency}")
+        if per_eur.setdefault(currency, rate) != rate:
+            raise ValueError(f"InforEuro: two rates for {currency}")
+    if not per_eur:
+        raise ValueError("InforEuro: no rates")
+    return {
+        "source": INFOREURO_URL.format(year=year, month=month), "name": INFOREURO_NAME,
+        "date": date(year, month, 1).isoformat(), "per_eur": dict(sorted(per_eur.items())),
+    }
+
+
+def download(url: str) -> str:
+    with urllib.request.urlopen(url, timeout=TIMEOUT_SECONDS) as response:
+        return response.read().decode("utf-8")
+
+
 def write_rates(rates: dict, path: Path = RATES_PATH) -> None:
     path.write_text(json.dumps(rates, indent=2) + "\n", encoding="utf-8")
 
 
 def main(argv: list[str]) -> int:
-    """No argument: download the XML. One argument: a downloaded copy of it (a Python without CA certificates)."""
-    if argv:
-        rates = parse_ecb(Path(argv[0]).read_text(encoding="utf-8"))
-    else:
-        with urllib.request.urlopen(ECB_DAILY_URL, timeout=TIMEOUT_SECONDS) as response:
-            rates = parse_ecb(response.read().decode("utf-8"))
+    """No argument: download both. Two arguments: downloaded copies, the XML and the month's JSON (a Python without CA
+    certificates). The Commission's month is the month of the ECB date."""
+    rates = parse_ecb(Path(argv[0]).read_text(encoding="utf-8") if argv else download(ECB_DAILY_URL))
+    day = date.fromisoformat(rates["date"])
+    monthly = Path(argv[1]).read_text(encoding="utf-8") if argv else download(INFOREURO_URL.format(year=day.year, month=day.month))
+    rates["other"] = parse_inforeuro(monthly, day.year, day.month, set(rates["per_eur"]))
     write_rates(rates, RATES_PATH)
-    print(f"wrote {len(rates['per_eur'])} rates dated {rates['date']} to {RATES_PATH.relative_to(REPO)}")
+    print(f"wrote {len(rates['per_eur'])} ECB rates dated {rates['date']} and {len(rates['other']['per_eur'])} Commission rates to {RATES_PATH.relative_to(REPO)}")
     return 0
 
 

@@ -1,0 +1,354 @@
+[
+  {
+    "id": "CL-1",
+    "title": "PCT national phase in Chile, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "cl-1",
+      "label": "PCT national phase in Chile, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "CLP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 72802,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 12000,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 873624,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "maintenance_1_10",
+          "amount": 218406,
+          "currency": "CLP"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "CLP": 1176832
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (CL), Annex CL.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 72802 + nat_publication_fee 12000 + exam_fee 873624 + maintenance_1_10 218406 = 1176832 CLP. December 2026 values: 1 UTM = 72802 CLP, 1 UTA = 873624 CLP. Filing 1 UTM (30 sheets, no supplement), examination 1 UTA, first ten years 3 UTM at grant. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "CL-2",
+    "title": "PCT national phase in Chile, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "cl-2",
+      "label": "PCT national phase in Chile, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "CLP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 72802,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 12000,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 873624,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "maintenance_1_10",
+          "amount": 218406,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "maintenance_11_20",
+          "amount": 291208,
+          "currency": "CLP"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "CLP": 1468040
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (CL), Annex CL.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 72802 + nat_publication_fee 12000 + exam_fee 873624 + maintenance_1_10 218406 + maintenance_11_20 291208 = 1468040 CLP. December 2026 values: 1 UTM = 72802 CLP, 1 UTA = 873624 CLP. Filing 1 UTM (30 sheets, no supplement), examination 1 UTA, first ten years 3 UTM at grant, second ten years 4 UTM ten years after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "CL-3",
+    "title": "Direct filing in Chile, no priority, US company, 20 years",
+    "scenario": {
+      "id": "cl-3",
+      "label": "Direct filing in Chile, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "CL",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "CL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "CLP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 72802,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 12000,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 873624,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "maintenance_1_10",
+          "amount": 218406,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "maintenance_11_20",
+          "amount": 291208,
+          "currency": "CLP"
+        }
+      ],
+      "total_by_currency": {
+        "CLP": 1468040
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (CL), Annex CL.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 72802 + publication_fee 12000 + exam_fee 873624 + maintenance_1_10 218406 + maintenance_11_20 291208 = 1468040 CLP. December 2026 values: 1 UTM = 72802 CLP, 1 UTA = 873624 CLP. Filing 1 UTM (30 sheets, no supplement), examination 1 UTA, first ten years 3 UTM at grant, second ten years 4 UTM ten years after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "CL-4",
+    "title": "Direct filing in Chile, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "cl-4",
+      "label": "Direct filing in Chile, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "CL",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "CL"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "CLP",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 72802,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 12000,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 873624,
+          "currency": "CLP"
+        },
+        {
+          "fee_id": "maintenance_1_10",
+          "amount": 218406,
+          "currency": "CLP"
+        }
+      ],
+      "total_by_currency": {
+        "CLP": 1176832
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (CL), Annex CL.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 72802 + publication_fee 12000 + exam_fee 873624 + maintenance_1_10 218406 = 1176832 CLP. December 2026 values: 1 UTM = 72802 CLP, 1 UTA = 873624 CLP. Filing 1 UTM (30 sheets, no supplement), examination 1 UTA, first ten years 3 UTM at grant. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

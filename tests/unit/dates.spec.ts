@@ -219,6 +219,14 @@ test.describe("due dates", () => {
     expect(ep(4)).toEqual(["2029-01-31"]);
   });
 
+  test("day year_start moves the computed date to 1 January of its year, so a 20-year budget holds 20 annual fees", () => {
+    const annual = (year: number) =>
+      dueDates(record({ renewal_year: year + 1, base: "filing", catch_up: "none", day: "year_start" }), { priority: "2026-06-01", filing: "2026-06-01" }, { ...s, years_budgeted: 20 });
+    expect(annual(1)).toEqual(["2027-01-01"]);
+    expect(annual(20)).toEqual(["2046-01-01"]);
+    expect(annual(21)).toEqual([]);
+  });
+
   test("day month_end moves the computed date to its month's last day; same keeps it", () => {
     expect(dueDates(record({ renewal_year: 3, base: "filing", catch_up: "none", day: "month_end" }), d, s)).toEqual([
       "2029-01-31",

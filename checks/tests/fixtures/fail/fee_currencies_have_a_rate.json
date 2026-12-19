@@ -1,0 +1,24 @@
+{
+ "_fixture": "hand-made",
+ "about": "Fees in euros and pounds, rates only for the dollar.",
+ "expect": "no exchange rate for",
+ "patch": [
+  {
+   "op": "set",
+   "file": "rates.json",
+   "value": {
+    "source": "x",
+    "date": "2026-12-01",
+    "per_eur": {
+     "USD": 1.05
+    }
+   }
+  },
+  {
+   "op": "set",
+   "file": "fees/XA.json",
+   "path": "fees.0.versions.0.currency",
+   "value": "GBP"
+  }
+ ]
+}

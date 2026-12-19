@@ -10,7 +10,7 @@ office: https://lina-here.github.io/patent-fee-calculator/
 
 It covers the United States, the European Patent Office (with the Unitary Patent and 31 countries where a European
 patent can be validated), Japan, South Korea, China, Australia, Canada, India, Brazil, Mexico, Singapore, Israel,
-New Zealand, South Africa, Thailand, Malaysia, Indonesia, the Philippines, Costa Rica, Ecuador, Kenya and Uganda, plus the PCT international fees. Japan, South Korea and China also have utility models.
+New Zealand, South Africa, Thailand, Malaysia, Indonesia, the Philippines, Costa Rica, Ecuador, Kenya, Uganda, Saudi Arabia, the United Arab Emirates, Vietnam, Peru and Chile, plus the PCT international fees. Japan, South Korea and China also have utility models.
 
 Every official fee keeps its published name and links to its source: the PCT Applicant's Guide, a fee schedule or the
 office's own pages. Attorney and agent fees are ranges of published prices and are missing for many offices.

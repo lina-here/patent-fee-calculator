@@ -65,4 +65,4 @@ jobs:
               -f content="$(base64 -w0 "$path")"
           done
           gh pr create --base "$BASE" --head "$branch" --title "Exchange rates of $rate_date" \
-            --body "ECB euro reference rates of $rate_date (scripts/fetch_rates.py), copied to site/data. Close and reopen this pull request to run CI."
+            --body "ECB euro reference rates of $rate_date and the European Commission's monthly rates for other currencies (scripts/fetch_rates.py), copied to site/data. Close and reopen this pull request to run CI."

@@ -1,0 +1,894 @@
+[
+  {
+    "id": "VN-1",
+    "title": "PCT national phase in Vietnam, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "vn-1",
+      "label": "PCT national phase in Vietnam, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "VN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "VND",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 150000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_formality_fee",
+          "amount": 180000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_formality_sheets",
+          "amount": 192000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 120000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_publication_pages",
+          "amount": 240000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 720000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_sheets",
+          "amount": 768000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 660000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 600000,
+          "currency": "VND"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "VND": 9830000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (VN), Annex VN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 150000 + nat_formality_fee 180000 + nat_formality_sheets 192000 + nat_priority_fee 600000 + nat_publication_fee 120000 + nat_publication_pages 240000 + search_fee 600000 + exam_fee 720000 + exam_sheets 768000 + grant_fee 660000 + renewal_1 800000 + renewal_claims_1 400000 + renewal_2 800000 + renewal_claims_2 400000 + renewal_3 1000000 + renewal_claims_3 600000 + renewal_4 1000000 + renewal_claims_4 600000 = 9830000 VND. Annual fees are the Guide's amounts plus the 50,000 VND per independent claim of the expired reduction. They count from grant (2032-02-01): those due before 2035-06-01 are years 1-4, for 2 independent claims. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "VN-2",
+    "title": "PCT national phase in Vietnam, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "vn-2",
+      "label": "PCT national phase in Vietnam, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "VN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "VND",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 150000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_formality_fee",
+          "amount": 180000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_formality_sheets",
+          "amount": 192000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 120000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "nat_publication_pages",
+          "amount": 240000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 720000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_sheets",
+          "amount": 768000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 660000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1700000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1700000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 1900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 1900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 3000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_11",
+          "amount": 2600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 3000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_12",
+          "amount": 2600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 3000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_13",
+          "amount": 2600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 3800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_14",
+          "amount": 3400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 3800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_15",
+          "amount": 3400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 3800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_16",
+          "amount": 3400000,
+          "currency": "VND"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "VND": 67030000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (VN), Annex VN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 150000 + nat_formality_fee 180000 + nat_formality_sheets 192000 + nat_priority_fee 600000 + nat_publication_fee 120000 + nat_publication_pages 240000 + search_fee 600000 + exam_fee 720000 + exam_sheets 768000 + grant_fee 660000 + renewal_1 800000 + renewal_claims_1 400000 + renewal_2 800000 + renewal_claims_2 400000 + renewal_3 1000000 + renewal_claims_3 600000 + renewal_4 1000000 + renewal_claims_4 600000 + renewal_5 1300000 + renewal_claims_5 900000 + renewal_6 1300000 + renewal_claims_6 900000 + renewal_7 1700000 + renewal_claims_7 1300000 + renewal_8 1700000 + renewal_claims_8 1300000 + renewal_9 2300000 + renewal_claims_9 1900000 + renewal_10 2300000 + renewal_claims_10 1900000 + renewal_11 3000000 + renewal_claims_11 2600000 + renewal_12 3000000 + renewal_claims_12 2600000 + renewal_13 3000000 + renewal_claims_13 2600000 + renewal_14 3800000 + renewal_claims_14 3400000 + renewal_15 3800000 + renewal_claims_15 3400000 + renewal_16 3800000 + renewal_claims_16 3400000 = 67030000 VND. Annual fees are the Guide's amounts plus the 50,000 VND per independent claim of the expired reduction. They count from grant (2032-02-01): those due before 2047-06-01 are years 1-16, for 2 independent claims. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "VN-3",
+    "title": "Direct filing in Vietnam, no priority, US company, 20 years",
+    "scenario": {
+      "id": "vn-3",
+      "label": "Direct filing in Vietnam, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "VN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "VN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "VND",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "formality_fee",
+          "amount": 180000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "formality_sheets",
+          "amount": 192000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 120000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 240000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 720000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_sheets",
+          "amount": 768000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 660000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1700000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1700000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_8",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_9",
+          "amount": 1900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_10",
+          "amount": 1900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 3000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_11",
+          "amount": 2600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 3000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_12",
+          "amount": 2600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 3000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_13",
+          "amount": 2600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 3800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_14",
+          "amount": 3400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 3800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_15",
+          "amount": 3400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 3800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_16",
+          "amount": 3400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 4700000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_17",
+          "amount": 4300000,
+          "currency": "VND"
+        }
+      ],
+      "total_by_currency": {
+        "VND": 75430000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (VN), Annex VN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 150000 + formality_fee 180000 + formality_sheets 192000 + publication_fee 120000 + publication_pages 240000 + search_fee 600000 + exam_fee 720000 + exam_sheets 768000 + grant_fee 660000 + renewal_1 800000 + renewal_claims_1 400000 + renewal_2 800000 + renewal_claims_2 400000 + renewal_3 1000000 + renewal_claims_3 600000 + renewal_4 1000000 + renewal_claims_4 600000 + renewal_5 1300000 + renewal_claims_5 900000 + renewal_6 1300000 + renewal_claims_6 900000 + renewal_7 1700000 + renewal_claims_7 1300000 + renewal_8 1700000 + renewal_claims_8 1300000 + renewal_9 2300000 + renewal_claims_9 1900000 + renewal_10 2300000 + renewal_claims_10 1900000 + renewal_11 3000000 + renewal_claims_11 2600000 + renewal_12 3000000 + renewal_claims_12 2600000 + renewal_13 3000000 + renewal_claims_13 2600000 + renewal_14 3800000 + renewal_claims_14 3400000 + renewal_15 3800000 + renewal_claims_15 3400000 + renewal_16 3800000 + renewal_claims_16 3400000 + renewal_17 4700000 + renewal_claims_17 4300000 = 75430000 VND. Annual fees are the Guide's amounts plus the 50,000 VND per independent claim of the expired reduction. They count from grant (2029-08-01): those due before 2046-06-01 are years 1-17, for 2 independent claims. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "VN-4",
+    "title": "Direct filing in Vietnam, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "vn-4",
+      "label": "Direct filing in Vietnam, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "VN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "VN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "VND",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "formality_fee",
+          "amount": 180000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "formality_sheets",
+          "amount": 192000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 120000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "publication_pages",
+          "amount": 240000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 720000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "exam_sheets",
+          "amount": 768000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 660000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_1",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 800000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_2",
+          "amount": 400000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_3",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_4",
+          "amount": 600000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_5",
+          "amount": 900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1300000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_6",
+          "amount": 900000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1700000,
+          "currency": "VND"
+        },
+        {
+          "fee_id": "renewal_claims_7",
+          "amount": 1300000,
+          "currency": "VND"
+        }
+      ],
+      "total_by_currency": {
+        "VND": 16630000
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (VN), Annex VN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 150000 + formality_fee 180000 + formality_sheets 192000 + publication_fee 120000 + publication_pages 240000 + search_fee 600000 + exam_fee 720000 + exam_sheets 768000 + grant_fee 660000 + renewal_1 800000 + renewal_claims_1 400000 + renewal_2 800000 + renewal_claims_2 400000 + renewal_3 1000000 + renewal_claims_3 600000 + renewal_4 1000000 + renewal_claims_4 600000 + renewal_5 1300000 + renewal_claims_5 900000 + renewal_6 1300000 + renewal_claims_6 900000 + renewal_7 1700000 + renewal_claims_7 1300000 = 16630000 VND. Annual fees are the Guide's amounts plus the 50,000 VND per independent claim of the expired reduction. They count from grant (2029-08-01): those due before 2036-06-01 are years 1-7, for 2 independent claims. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

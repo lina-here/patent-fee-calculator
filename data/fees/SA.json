@@ -40,7 +40,7 @@
         {
           "amount": 800,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -69,7 +69,7 @@
         {
           "amount": 800,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -98,7 +98,7 @@
         {
           "amount": 1000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -123,13 +123,14 @@
         {
           "amount": 500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 2,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -139,7 +140,7 @@
           "amount": 500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_2",
@@ -149,13 +150,14 @@
         {
           "amount": 1000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 3,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -165,7 +167,7 @@
           "amount": 1000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_3",
@@ -175,13 +177,14 @@
         {
           "amount": 1500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 4,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -191,7 +194,7 @@
           "amount": 1500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_4",
@@ -201,13 +204,14 @@
         {
           "amount": 2000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 5,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -217,7 +221,7 @@
           "amount": 2000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_5",
@@ -227,13 +231,14 @@
         {
           "amount": 2500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 6,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -243,7 +248,7 @@
           "amount": 2500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_6",
@@ -253,13 +258,14 @@
         {
           "amount": 3000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 7,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -269,7 +275,7 @@
           "amount": 3000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_7",
@@ -279,13 +285,14 @@
         {
           "amount": 3500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 8,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -295,7 +302,7 @@
           "amount": 3500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_8",
@@ -305,13 +312,14 @@
         {
           "amount": 4000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 9,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -321,7 +329,7 @@
           "amount": 4000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_9",
@@ -331,13 +339,14 @@
         {
           "amount": 4500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 10,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -347,7 +356,7 @@
           "amount": 4500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_10",
@@ -357,13 +366,14 @@
         {
           "amount": 5000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 11,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -373,7 +383,7 @@
           "amount": 5000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_11",
@@ -383,13 +393,14 @@
         {
           "amount": 5500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 12,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -399,7 +410,7 @@
           "amount": 5500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_12",
@@ -409,13 +420,14 @@
         {
           "amount": 6000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 13,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -425,7 +437,7 @@
           "amount": 6000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_13",
@@ -435,13 +447,14 @@
         {
           "amount": 6500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 14,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -451,7 +464,7 @@
           "amount": 6500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_14",
@@ -461,13 +474,14 @@
         {
           "amount": 7000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 15,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -477,7 +491,7 @@
           "amount": 7000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_15",
@@ -487,13 +501,14 @@
         {
           "amount": 7500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 16,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -503,7 +518,7 @@
           "amount": 7500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_16",
@@ -513,13 +528,14 @@
         {
           "amount": 8000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 17,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -529,7 +545,7 @@
           "amount": 8000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_17",
@@ -539,13 +555,14 @@
         {
           "amount": 8500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 18,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -555,7 +572,7 @@
           "amount": 8500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_18",
@@ -565,13 +582,14 @@
         {
           "amount": 9000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 19,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -581,7 +599,7 @@
           "amount": 9000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_19",
@@ -591,13 +609,14 @@
         {
           "amount": 9500,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 20,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -607,7 +626,7 @@
           "amount": 9500
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_20",
@@ -617,13 +636,14 @@
         {
           "amount": 10000,
           "currency": "SAR",
-          "valid_from": "2026-02-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
         "renewal_year": 21,
         "base": "filing",
-        "catch_up": "entry"
+        "catch_up": "entry",
+        "day": "year_start"
       },
       "sources": [
         {
@@ -633,7 +653,7 @@
           "amount": 10000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     }
   ],
   "reductions": [
@@ -689,9 +709,9 @@
   ],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex SA.I, in the version valid from 1 February 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Not listed in the Guide, so not in the total: the examination fee (the Guide refers applicants to the Office).",
-    "Annual fees are due at the beginning of each year, starting with the year after the filing date; the calculator takes the anniversary of filing.",
+    "Amounts: PCT Applicant's Guide, Annex SA.I, in the version valid from 1 February 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
+    "Not in the total: the examination fee. The Office sets it for each application and publishes no fixed amount; the Guide refers applicants to the Office.",
+    "Annual fees are due at the beginning of each year, starting with the year after the filing date (Guide, SA.06); the calculator takes 1 January.",
     "Grant assumed 22 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 22.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

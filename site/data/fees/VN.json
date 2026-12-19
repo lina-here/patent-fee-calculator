@@ -42,7 +42,7 @@
         {
           "amount": 150000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -71,7 +71,7 @@
         {
           "amount": 150000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -100,7 +100,7 @@
         {
           "amount": 180000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -129,7 +129,7 @@
         {
           "amount": 180000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -158,7 +158,7 @@
         {
           "amount": 8000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -191,7 +191,7 @@
         {
           "amount": 8000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -224,7 +224,7 @@
         {
           "amount": 600000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -257,7 +257,7 @@
         {
           "amount": 600000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -290,7 +290,7 @@
         {
           "amount": 120000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -319,7 +319,7 @@
         {
           "amount": 120000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -348,7 +348,7 @@
         {
           "amount": 10000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -381,7 +381,7 @@
         {
           "amount": 10000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -414,7 +414,7 @@
         {
           "amount": 600000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -439,7 +439,7 @@
         {
           "amount": 720000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -464,7 +464,7 @@
         {
           "amount": 32000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -493,7 +493,7 @@
         {
           "amount": 660000,
           "currency": "VND",
-          "valid_from": "2026-05-28"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -523,8 +523,8 @@
       ],
       "due": {
         "renewal_year": 1,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -534,7 +534,7 @@
           "amount": 800000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_1",
@@ -553,8 +553,8 @@
       },
       "due": {
         "renewal_year": 1,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -564,7 +564,7 @@
           "amount": 400000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_2",
@@ -579,8 +579,8 @@
       ],
       "due": {
         "renewal_year": 2,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -590,7 +590,7 @@
           "amount": 800000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_2",
@@ -609,8 +609,8 @@
       },
       "due": {
         "renewal_year": 2,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -620,7 +620,7 @@
           "amount": 400000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_3",
@@ -635,8 +635,8 @@
       ],
       "due": {
         "renewal_year": 3,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -646,7 +646,7 @@
           "amount": 1000000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_3",
@@ -665,8 +665,8 @@
       },
       "due": {
         "renewal_year": 3,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -676,7 +676,7 @@
           "amount": 600000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_4",
@@ -691,8 +691,8 @@
       ],
       "due": {
         "renewal_year": 4,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -702,7 +702,7 @@
           "amount": 1000000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_4",
@@ -721,8 +721,8 @@
       },
       "due": {
         "renewal_year": 4,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -732,7 +732,7 @@
           "amount": 600000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_5",
@@ -747,8 +747,8 @@
       ],
       "due": {
         "renewal_year": 5,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -758,7 +758,7 @@
           "amount": 1300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_5",
@@ -777,8 +777,8 @@
       },
       "due": {
         "renewal_year": 5,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -788,7 +788,7 @@
           "amount": 900000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_6",
@@ -803,8 +803,8 @@
       ],
       "due": {
         "renewal_year": 6,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -814,7 +814,7 @@
           "amount": 1300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_6",
@@ -833,8 +833,8 @@
       },
       "due": {
         "renewal_year": 6,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -844,7 +844,7 @@
           "amount": 900000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_7",
@@ -859,8 +859,8 @@
       ],
       "due": {
         "renewal_year": 7,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -870,7 +870,7 @@
           "amount": 1700000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_7",
@@ -889,8 +889,8 @@
       },
       "due": {
         "renewal_year": 7,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -900,7 +900,7 @@
           "amount": 1300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_8",
@@ -915,8 +915,8 @@
       ],
       "due": {
         "renewal_year": 8,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -926,7 +926,7 @@
           "amount": 1700000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_8",
@@ -945,8 +945,8 @@
       },
       "due": {
         "renewal_year": 8,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -956,7 +956,7 @@
           "amount": 1300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_9",
@@ -971,8 +971,8 @@
       ],
       "due": {
         "renewal_year": 9,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -982,7 +982,7 @@
           "amount": 2300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_9",
@@ -1001,8 +1001,8 @@
       },
       "due": {
         "renewal_year": 9,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1012,7 +1012,7 @@
           "amount": 1900000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_10",
@@ -1027,8 +1027,8 @@
       ],
       "due": {
         "renewal_year": 10,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1038,7 +1038,7 @@
           "amount": 2300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_10",
@@ -1057,8 +1057,8 @@
       },
       "due": {
         "renewal_year": 10,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1068,7 +1068,7 @@
           "amount": 1900000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_11",
@@ -1083,8 +1083,8 @@
       ],
       "due": {
         "renewal_year": 11,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1094,7 +1094,7 @@
           "amount": 3000000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_11",
@@ -1113,8 +1113,8 @@
       },
       "due": {
         "renewal_year": 11,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1124,7 +1124,7 @@
           "amount": 2600000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_12",
@@ -1139,8 +1139,8 @@
       ],
       "due": {
         "renewal_year": 12,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1150,7 +1150,7 @@
           "amount": 3000000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_12",
@@ -1169,8 +1169,8 @@
       },
       "due": {
         "renewal_year": 12,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1180,7 +1180,7 @@
           "amount": 2600000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_13",
@@ -1195,8 +1195,8 @@
       ],
       "due": {
         "renewal_year": 13,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1206,7 +1206,7 @@
           "amount": 3000000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_13",
@@ -1225,8 +1225,8 @@
       },
       "due": {
         "renewal_year": 13,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1236,7 +1236,7 @@
           "amount": 2600000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_14",
@@ -1251,8 +1251,8 @@
       ],
       "due": {
         "renewal_year": 14,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1262,7 +1262,7 @@
           "amount": 3800000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_14",
@@ -1281,8 +1281,8 @@
       },
       "due": {
         "renewal_year": 14,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1292,7 +1292,7 @@
           "amount": 3400000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_15",
@@ -1307,8 +1307,8 @@
       ],
       "due": {
         "renewal_year": 15,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1318,7 +1318,7 @@
           "amount": 3800000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_15",
@@ -1337,8 +1337,8 @@
       },
       "due": {
         "renewal_year": 15,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1348,7 +1348,7 @@
           "amount": 3400000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_16",
@@ -1363,8 +1363,8 @@
       ],
       "due": {
         "renewal_year": 16,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1374,7 +1374,7 @@
           "amount": 3800000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_16",
@@ -1393,8 +1393,8 @@
       },
       "due": {
         "renewal_year": 16,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1404,7 +1404,7 @@
           "amount": 3400000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_17",
@@ -1419,8 +1419,8 @@
       ],
       "due": {
         "renewal_year": 17,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1430,7 +1430,7 @@
           "amount": 4700000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_17",
@@ -1449,8 +1449,8 @@
       },
       "due": {
         "renewal_year": 17,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1460,7 +1460,7 @@
           "amount": 4300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_18",
@@ -1475,8 +1475,8 @@
       ],
       "due": {
         "renewal_year": 18,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1486,7 +1486,7 @@
           "amount": 4700000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_18",
@@ -1505,8 +1505,8 @@
       },
       "due": {
         "renewal_year": 18,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1516,7 +1516,7 @@
           "amount": 4300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_19",
@@ -1531,8 +1531,8 @@
       ],
       "due": {
         "renewal_year": 19,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1542,7 +1542,7 @@
           "amount": 4700000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_19",
@@ -1561,8 +1561,8 @@
       },
       "due": {
         "renewal_year": 19,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1572,7 +1572,7 @@
           "amount": 4300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_20",
@@ -1587,8 +1587,8 @@
       ],
       "due": {
         "renewal_year": 20,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1598,7 +1598,7 @@
           "amount": 4700000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     },
     {
       "id": "renewal_claims_20",
@@ -1617,8 +1617,8 @@
       },
       "due": {
         "renewal_year": 20,
-        "base": "filing",
-        "catch_up": "grant"
+        "base": "grant",
+        "catch_up": "none"
       },
       "sources": [
         {
@@ -1628,15 +1628,16 @@
           "amount": 4300000
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-19"
     }
   ],
   "reductions": [],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex VN.I, in the version valid from 28 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex VN.I, in the version valid from 28 May 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "Not listed in the Guide, so not in the total: fees per drawing (60,000 VND each over one, for publication and for grant) and per additional object, as the calculator counts drawing sheets, not drawings or objects.",
-    "Annual fees are the full rates of Circular No. 263/2016/TT-BTC. The Guide prints the same amounts less 50,000 VND per independent claim, a temporary reduction for 2021; temporary reductions of this kind have been renewed since and are not applied.",
+    "Annual fees are the full rates of Circular No. 263/2016/TT-BTC. The Guide prints the same amounts less 50,000 VND per independent claim, a temporary reduction. Vietnam has temporarily halved several charges until 31 December 2026; the calculator uses the full rates.",
+    "Annual fees are counted from the date of grant: the first is paid on grant and the others follow each year (Guide, VN.08).",
     "Grant assumed 38 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 37.1 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

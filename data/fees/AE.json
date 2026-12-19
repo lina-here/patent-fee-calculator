@@ -35,7 +35,7 @@
         {
           "amount": 2000,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -64,7 +64,7 @@
         {
           "amount": 2000,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -86,6 +86,89 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "exam_fee",
+      "stage": "examination",
+      "name": "1st round search and first examination (the first group 1-10 claims)",
+      "versions": [
+        {
+          "amount": 7000,
+          "currency": "AED",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2",
+          "part": "Ministry of Economy and Tourism, Registering a Patent, Service Fees, 1st round search and first examination (the first group 1-10 claims): AED 7,000 for natural persons and legal persons",
+          "page_updated": "2026-12-16",
+          "amount": 7000
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "exam_claims_11_30",
+      "stage": "examination",
+      "name": "1st round search and first examination, addition for the second group 11-30 claims",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "AED",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10,
+        "upto": 11
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2",
+          "part": "Ministry of Economy and Tourism, Registering a Patent, Service Fees, 1st round search and first examination (the second group 11-30 claims): AED 8,000 for natural persons and legal persons; 8,000 - 7,000 = 1,000",
+          "page_updated": "2026-12-16"
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
+      "id": "exam_claims_31_50",
+      "stage": "examination",
+      "name": "1st round search and first examination, addition for the third group 31-50 claims",
+      "versions": [
+        {
+          "amount": 1000,
+          "currency": "AED",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "quantity": {
+        "measure": "claims_total",
+        "over": 30,
+        "upto": 31
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2",
+          "part": "Ministry of Economy and Tourism, Registering a Patent, Service Fees, 1st round search and first examination (the third group 31-50 claims): AED 9,000 for natural persons and legal persons; 9,000 - 8,000 = 1,000",
+          "page_updated": "2026-12-16"
+        }
+      ],
+      "checked_on": "2026-12-19"
+    },
+    {
       "id": "publication_fee",
       "stage": "grant",
       "name": "Publication fee",
@@ -93,7 +176,7 @@
         {
           "amount": 800,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -118,7 +201,7 @@
         {
           "amount": 800,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -144,7 +227,7 @@
         {
           "amount": 840,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -170,7 +253,7 @@
         {
           "amount": 880,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -196,7 +279,7 @@
         {
           "amount": 920,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -222,7 +305,7 @@
         {
           "amount": 960,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -248,7 +331,7 @@
         {
           "amount": 1000,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -274,7 +357,7 @@
         {
           "amount": 1040,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -300,7 +383,7 @@
         {
           "amount": 1080,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -326,7 +409,7 @@
         {
           "amount": 1120,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -352,7 +435,7 @@
         {
           "amount": 1160,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -378,7 +461,7 @@
         {
           "amount": 1200,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -404,7 +487,7 @@
         {
           "amount": 1240,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -430,7 +513,7 @@
         {
           "amount": 1280,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -456,7 +539,7 @@
         {
           "amount": 1320,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -482,7 +565,7 @@
         {
           "amount": 1360,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -508,7 +591,7 @@
         {
           "amount": 1400,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -534,7 +617,7 @@
         {
           "amount": 1440,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -560,7 +643,7 @@
         {
           "amount": 1480,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -586,7 +669,7 @@
         {
           "amount": 1520,
           "currency": "AED",
-          "valid_from": "2026-05-07"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -657,8 +740,9 @@
   ],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex AE.I, in the version valid from 7 May 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Not listed in the Guide, so not in the total: any examination fee: the Office examines applications as to substance (Guide, AE.03) but the fee annex names no examination fee.",
+    "Amounts: PCT Applicant's Guide, Annex AE.I, in the version valid from 7 May 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
+    "The search and examination fee is not in the Guide; it comes from the Ministry of Economy and Tourism's service page, updated 16 December 2026. The page gives no start date, so the amounts are used for the whole of 2026. One round is counted; a re-examination costs 5,000 AED more.",
+    "The Office accepts at most 50 claims. Individuals pay the full search and examination fee.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

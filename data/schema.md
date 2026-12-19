@@ -14,7 +14,8 @@ patent_term_years, compare_max, settings_sources, applicant_discounts?}`
 - `default_years`: default `years_budgeted`; at most `patent_term_years`.
 - `stale_days`, `within_bucket_months`, `priority_restoration_months`: whole numbers >= 0; `default_years`,
   `priority_months`, `patent_term_years`: whole numbers >= 1 (date arithmetic; load error otherwise).
-- `rates_source`: exchange-rate source for display conversion.
+- `rates_source`: exchange-rate source for display conversion (`rates.json` `per_eur`). `rates.json` `other` `{source, name, date, per_eur}`:
+  second source, only currencies the first lacks; `name` shown to visitors. Every fee currency needs a rate (`fee_currencies_have_a_rate`).
 - `priority_months`: priority period (source: Paris Convention Art. 4C(1)); PCT default international filing date and
   direct-route later filings = priority + this.
 - `priority_restoration_months`: restoration window after the priority period (source: PCT Rule 26bis.3(a)); PCT
@@ -119,7 +120,7 @@ no other keys. `id` unique in its file.
   `priority|filing|intl_filing|entry|grant|examination_request`. Renewal year N due at base + N-1 years; `catch_up`:
   a date before entry/grant moves to it (`none`: no move); `payable` splits renewal years by year start (grant year
   = before_grant office, EPC Art. 86(2)). `day`: `same` (default) or `month_end` = last day of the
-  computed date's month (EP renewal: end of the anniversary month). `months` whole, >= 0; `renewal_year` whole, >= 1.
+  computed date's month (EP renewal: end of the anniversary month); `year_start` = 1 January of the computed date's year (SA). `months` whole, >= 0; `renewal_year` whole, >= 1.
 - Fee due from `entry` -> `when` names the route (`entry_fees_name_their_route`): a direct filing has no entry, so split into a `pct` and a `direct` fee.
 - `payable`: `before_grant|after_grant|grant_year_and_after|grant_calendar_year_and_after|always`; months dues: before_grant = due < grant,
   after_grant = due >= grant; renewal years: by year start (start <= grant = before_grant).

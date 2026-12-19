@@ -1,0 +1,594 @@
+[
+  {
+    "id": "SA-1",
+    "title": "PCT national phase in Saudi Arabia, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "sa-1",
+      "label": "PCT national phase in Saudi Arabia, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "SAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 800,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 2000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 2500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 3500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SAR": 19800
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (SA), Annex SA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 800 + grant_fee 1000 + renewal_1 500 + renewal_2 1000 + renewal_3 1500 + renewal_4 2000 + renewal_5 2500 + renewal_6 3000 + renewal_7 3500 + renewal_8 4000 = 19800 SAR. Annual fee N is due on 1 January of the Nth year after the filing year: years 1-8. The examination fee has no published amount. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "SA-2",
+    "title": "PCT national phase in Saudi Arabia, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "sa-2",
+      "label": "PCT national phase in Saudi Arabia, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "SAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 800,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 2000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 2500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 3500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 4500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 5000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 5500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 6000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 6500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 7000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 7500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 8000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 8500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 9000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 9500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 10000,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SAR": 106800
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (SA), Annex SA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 800 + grant_fee 1000 + renewal_1 500 + renewal_2 1000 + renewal_3 1500 + renewal_4 2000 + renewal_5 2500 + renewal_6 3000 + renewal_7 3500 + renewal_8 4000 + renewal_9 4500 + renewal_10 5000 + renewal_11 5500 + renewal_12 6000 + renewal_13 6500 + renewal_14 7000 + renewal_15 7500 + renewal_16 8000 + renewal_17 8500 + renewal_18 9000 + renewal_19 9500 + renewal_20 10000 = 106800 SAR. Annual fee N is due on 1 January of the Nth year after the filing year: years 1-20. The examination fee has no published amount. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "SA-3",
+    "title": "Direct filing in Saudi Arabia, no priority, US company, 20 years",
+    "scenario": {
+      "id": "sa-3",
+      "label": "Direct filing in Saudi Arabia, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "SA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "SA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "SAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 800,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 2000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 2500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 3000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 3500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 4500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 5000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 5500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 6000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 6500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 7000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 7500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 8000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 8500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 9000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 9500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 10000,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "SAR": 106800
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (SA), Annex SA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 800 + grant_fee 1000 + renewal_1 500 + renewal_2 1000 + renewal_3 1500 + renewal_4 2000 + renewal_5 2500 + renewal_6 3000 + renewal_7 3500 + renewal_8 4000 + renewal_9 4500 + renewal_10 5000 + renewal_11 5500 + renewal_12 6000 + renewal_13 6500 + renewal_14 7000 + renewal_15 7500 + renewal_16 8000 + renewal_17 8500 + renewal_18 9000 + renewal_19 9500 + renewal_20 10000 = 106800 SAR. Annual fee N is due on 1 January of the Nth year after the filing year: years 1-20. The examination fee has no published amount. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "SA-4",
+    "title": "Direct filing in Saudi Arabia, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "sa-4",
+      "label": "Direct filing in Saudi Arabia, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "SA",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "SA"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "SAR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 400,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 250,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 750,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1250,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1500,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1750,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 2000,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 2250,
+          "currency": "SAR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 2500,
+          "currency": "SAR"
+        }
+      ],
+      "total_by_currency": {
+        "SAR": 14650
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (SA), Annex SA.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SA&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 400 + grant_fee 500 + renewal_1 250 + renewal_2 500 + renewal_3 750 + renewal_4 1000 + renewal_5 1250 + renewal_6 1500 + renewal_7 1750 + renewal_8 2000 + renewal_9 2250 + renewal_10 2500 = 14650 SAR. Annual fee N is due on 1 January of the Nth year after the filing year: years 1-10. The examination fee has no published amount. An individual pays half of each fee. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

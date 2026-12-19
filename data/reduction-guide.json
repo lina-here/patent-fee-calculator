@@ -246,5 +246,35 @@
     }
   ],
   "KE": [],
-  "UG": []
+  "UG": [],
+  "CL": [],
+  "PE": [],
+  "VN": [],
+  "SA": [
+    {
+      "saving": "50% off every fee in the total",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    }
+  ],
+  "AE": [
+    {
+      "saving": "50% off the filing, publication and annual fees",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    },
+    {
+      "saving": "50% off the filing, search and examination, and registration fees",
+      "who": "Small and medium-sized companies and academic institutions.",
+      "source": {
+        "url": "https://www.moet.gov.ae/en/w/renew-registration-of-industrial-property-agent-2",
+        "part": "Ministry of Economy and Tourism, Registering a Patent, Service Fees",
+        "checked_on": "2026-12-19"
+      }
+    }
+  ]
 }

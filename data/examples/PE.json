@@ -1,0 +1,604 @@
+[
+  {
+    "id": "PE-1",
+    "title": "PCT national phase in Peru, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "pe-1",
+      "label": "PCT national phase in Peru, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "PE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "PEN",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 720,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 234.3,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 134.49,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 549.13,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_2",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_3",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_4",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_5",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_6",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_7",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_8",
+          "amount": 274.93,
+          "currency": "PEN"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "PEN": 3022.71
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (PE), Annex PE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter), not from the calculator. 20 claims, 30 pages. nat_filing_fee 720 + nat_claims_fee 234.3 + nat_priority_fee 134.49 + exam_fee 549.13 + annual_pending_2 140 + annual_pending_3 140 + annual_pending_4 140 + annual_pending_5 140 + annual_6 274.93 + annual_7 274.93 + annual_8 274.93 = 3022.71 PEN. Annual fees fall on each anniversary of filing: 140 PEN up to grant (2032-03-01, years 2-5), then 274.93 PEN up to year 10 and 405.95 PEN from year 11. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PE-2",
+    "title": "PCT national phase in Peru, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "pe-2",
+      "label": "PCT national phase in Peru, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "PE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PEN",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 720,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 117.15,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "nat_priority_fee",
+          "amount": 134.49,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 549.13,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_2",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_3",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_4",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_5",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_6",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_7",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_8",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_9",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_10",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_11",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_12",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_13",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_14",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_15",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_16",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_17",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_18",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_19",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_20",
+          "amount": 405.95,
+          "currency": "PEN"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "PEN": 7514.92
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (PE), Annex PE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. nat_filing_fee 720 + nat_claims_fee 117.15 + nat_priority_fee 134.49 + exam_fee 549.13 + annual_pending_2 140 + annual_pending_3 140 + annual_pending_4 140 + annual_pending_5 140 + annual_6 274.93 + annual_7 274.93 + annual_8 274.93 + annual_9 274.93 + annual_10 274.93 + annual_11 405.95 + annual_12 405.95 + annual_13 405.95 + annual_14 405.95 + annual_15 405.95 + annual_16 405.95 + annual_17 405.95 + annual_18 405.95 + annual_19 405.95 + annual_20 405.95 = 7514.92 PEN. Annual fees fall on each anniversary of filing: 140 PEN up to grant (2032-03-01, years 2-5), then 274.93 PEN up to year 10 and 405.95 PEN from year 11. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PE-3",
+    "title": "Direct filing in Peru, no priority, US company, 20 years",
+    "scenario": {
+      "id": "pe-3",
+      "label": "Direct filing in Peru, no priority, US company, 20 years",
+      "route": "direct",
+      "ro": "PE",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PEN",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 720,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 117.15,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 549.13,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_2",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_3",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_4",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_5",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_6",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_7",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_8",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_9",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_10",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_11",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_12",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_13",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_14",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_15",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_16",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_17",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_18",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_19",
+          "amount": 405.95,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_20",
+          "amount": 405.95,
+          "currency": "PEN"
+        }
+      ],
+      "total_by_currency": {
+        "PEN": 7515.36
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (PE), Annex PE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 720 + claims_fee 117.15 + exam_fee 549.13 + annual_pending_2 140 + annual_pending_3 140 + annual_pending_4 140 + annual_5 274.93 + annual_6 274.93 + annual_7 274.93 + annual_8 274.93 + annual_9 274.93 + annual_10 274.93 + annual_11 405.95 + annual_12 405.95 + annual_13 405.95 + annual_14 405.95 + annual_15 405.95 + annual_16 405.95 + annual_17 405.95 + annual_18 405.95 + annual_19 405.95 + annual_20 405.95 = 7515.36 PEN. Annual fees fall on each anniversary of filing: 140 PEN up to grant (2029-09-01, years 2-4), then 274.93 PEN up to year 10 and 405.95 PEN from year 11. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "id": "PE-4",
+    "title": "Direct filing in Peru, no priority, US natural person, 10 years",
+    "scenario": {
+      "id": "pe-4",
+      "label": "Direct filing in Peru, no priority, US natural person, 10 years",
+      "route": "direct",
+      "ro": "PE",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PE"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "PEN",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 720,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 117.15,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 549.13,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_2",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_3",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_pending_4",
+          "amount": 140,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_5",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_6",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_7",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_8",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_9",
+          "amount": 274.93,
+          "currency": "PEN"
+        },
+        {
+          "fee_id": "annual_10",
+          "amount": 274.93,
+          "currency": "PEN"
+        }
+      ],
+      "total_by_currency": {
+        "PEN": 3455.86
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (PE), Annex PE.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PE&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 720 + claims_fee 117.15 + exam_fee 549.13 + annual_pending_2 140 + annual_pending_3 140 + annual_pending_4 140 + annual_5 274.93 + annual_6 274.93 + annual_7 274.93 + annual_8 274.93 + annual_9 274.93 + annual_10 274.93 = 3455.86 PEN. Annual fees fall on each anniversary of filing: 140 PEN up to grant (2029-09-01, years 2-4), then 274.93 PEN up to year 10 and 405.95 PEN from year 11. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -36,7 +36,7 @@ ROLES = {"RO", "ISA", "IPEA", "SISA", "DO"}
 STAGES = {"international", "filing", "entry", "search", "examination", "grant", "renewal", "validation", "extension", "other"}
 BASES = {"priority", "filing", "intl_filing", "entry", "grant", "examination_request"}
 CATCH_UP = {"entry", "grant", "none"}
-DUE_DAYS = {"same", "month_end"}
+DUE_DAYS = {"same", "month_end", "year_start"}
 PAYABLE = {"before_grant", "after_grant", "grant_year_and_after", "grant_calendar_year_and_after", "always"}
 MEASURES = {
     "claims_total", "claims_independent", "claims_multiple_dependent", "pages_total", "pages_description", "sheets",
@@ -138,6 +138,7 @@ def load_dataset(data_dir: Path = DATA_DIR) -> dict:
         "recheck": read_json(data_dir / "recheck.json") if (data_dir / "recheck.json").exists() else None,
         "files": files,
         "attorney": {path.stem: read_json(path) for path in sorted((data_dir / "attorney").glob("*.json"))},
+        "rates": read_json(data_dir / "rates.json") if (data_dir / "rates.json").exists() else None,
         "reduction_guide": read_json(data_dir / "reduction-guide.json") if (data_dir / "reduction-guide.json").exists() else None,
         "examples": {path.stem: read_json(path) for path in sorted((data_dir / "examples").glob("*.json"))},
     }
@@ -1062,6 +1063,22 @@ def attorney_prices_valid(dataset) -> list[str]:
     return problems
 
 
+def fee_currencies_have_a_rate(dataset) -> list[str]:
+    """rates.json present -> every fee currency converts (first source or `other`): else a total shows as partial."""
+    rates = dataset.get("rates")
+    if rates is None:
+        return []
+    known = {"EUR", *as_dict(rates.get("per_eur")), *as_dict(as_dict(rates.get("other")).get("per_eur"))}
+    return [
+        f"{code}: no exchange rate for {currency}"
+        for code, office_file in dataset["files"].items()
+        for currency in sorted({
+            str(as_dict(version).get("currency"))
+            for fee in map(as_dict, as_list(as_dict(office_file).get("fees"))) for version in as_list(fee.get("versions"))
+        } - known)
+    ]
+
+
 def entry_fees_name_their_route(dataset) -> list[str]:
     """A fee due from national-phase entry says when it applies by route: without that, a direct filing (which has no
     entry date) would lose it silently. Renewal years may catch up at entry."""
@@ -1120,6 +1137,7 @@ DATA_CHECKS = {
     for check in (
         attorney_prices_valid,
         entry_fees_name_their_route,
+        fee_currencies_have_a_rate,
         reduction_guide_matches_fees,
         every_amount_has_source_and_checked_on,
         sources_on_allowed_hosts,

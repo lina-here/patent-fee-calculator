@@ -16,6 +16,13 @@ export interface Dates {
 
 type PriorityPeriods = Pick<Settings, "priority_months" | "priority_restoration_months">;
 
+// day: month_end -> last day of the date's month; year_start -> 1 January of its year (SA Law Art. 18)
+function onDay(iso: string, day: FeeRecord["due"]["day"]): string {
+  if (day === "month_end") return monthEnd(iso);
+  if (day === "year_start") return `${iso.slice(0, "yyyy".length)}-01-01`; // format
+  return iso;
+}
+
 function addYears(iso: string, years: number): string {
   return addMonths(iso, years * MONTHS_PER_YEAR);
 }
@@ -84,12 +91,12 @@ export function scenarioDates(s: Scenario, office: string, timing: Timing | unde
 }
 
 // Due date of a fee: [] when it does not fall due within the budget, else one date.
-// Months due: base + months; day "month_end" -> last day of that month. payable: before_grant keeps due < grant,
+// Months due: base + months; then day (onDay). payable: before_grant keeps due < grant,
 //   after_grant keeps due >= grant.
 // Renewal year N: starts base + (N-1) years. payable splits by that start (EPC Art. 86(2): the grant year is the
 //   office's): before_grant keeps start <= grant, after_grant keeps start > grant. grant_year_and_after (CN: the
 //   grant year's fee is paid at registration) also keeps the year containing grant (start <= grant < next start),
-//   due at grant; years ending on or before grant dropped. Reported date: the start, then day "month_end", then
+//   due at grant; years ending on or before grant dropped. Reported date: the start, then day (onDay), then
 //   catch_up moves a date before entry/grant to that date ("none": no move). grant_calendar_year_and_after (MX):
 //   year N = calendar year of base + N - 1; years before grant's calendar year dropped, that year due at grant,
 //   later years at their start. Months dues: grant_year_and_after =
@@ -116,13 +123,12 @@ export function dueDates(r: FeeRecord, d: Dates, s: Scenario): string[] {
     } else if (grantYearRule && grant !== undefined && yearStart <= grant) {
       due = grant; // the year containing grant: paid at grant
     } else {
-      due = r.due.day === "month_end" ? monthEnd(yearStart) : yearStart;
+      due = onDay(yearStart, r.due.day);
       const catchUp = r.due.catch_up === "none" ? undefined : d[r.due.catch_up];
       if (catchUp !== undefined && due < catchUp) due = catchUp;
     }
   } else {
-    due = addMonths(base, r.due.months);
-    if (r.due.day === "month_end") due = monthEnd(due);
+    due = onDay(addMonths(base, r.due.months), r.due.day);
     if (r.payable === "before_grant" && (grant === undefined || due >= grant)) return [];
     if (
       (r.payable === "after_grant" || r.payable === "grant_year_and_after" || r.payable === "grant_calendar_year_and_after") &&

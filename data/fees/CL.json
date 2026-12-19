@@ -35,7 +35,7 @@
         {
           "amount": 72802,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -69,7 +69,7 @@
         {
           "amount": 72802,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -108,7 +108,7 @@
         {
           "amount": 72802,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -142,7 +142,7 @@
         {
           "amount": 72802,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "quantity": {
@@ -181,7 +181,7 @@
         {
           "amount": 12000,
           "currency": "CLP",
-          "valid_from": "2026-08-19"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -210,7 +210,7 @@
         {
           "amount": 12000,
           "currency": "CLP",
-          "valid_from": "2026-08-19"
+          "valid_from": "2026-01-01"
         }
       ],
       "when": {
@@ -239,7 +239,7 @@
         {
           "amount": 873624,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -269,7 +269,7 @@
         {
           "amount": 218406,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -299,7 +299,7 @@
         {
           "amount": 291208,
           "currency": "CLP",
-          "valid_from": "2026-12-01"
+          "valid_from": "2026-01-01"
         }
       ],
       "due": {
@@ -325,7 +325,7 @@
   "reductions": [],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex CL.I, in the version valid from 19 August 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
+    "Amounts: PCT Applicant's Guide, Annex CL.I, in the version valid from 19 August 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "Chilean fees are set in monthly (UTM) or yearly (UTA) tax units, whose value in pesos changes every month. Amounts use December 2026: 1 UTM = 72,802 CLP, 1 UTA = 873,624 CLP.",
     "Maintenance is budgeted as the two ten-year payments; yearly payments of 0.4 UTM are possible instead.",
     "Not applied: half the examination fee where the Chilean Office was the international authority and all claims meet Article 118.",

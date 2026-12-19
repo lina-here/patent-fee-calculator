@@ -1,3 +1,4 @@
+import { ratesText } from "../engine/currency";
 import { modeRow } from "./modes";
 import type { Result } from "../engine/calculate";
 import { add, exact, type Fraction, subtract, toNumber } from "../engine/rounding";
@@ -134,7 +135,7 @@ function estimateRows(outcomes: (Result | null)[], data: Dataset): Row[] {
     return {
       key: "estimate",
       currency,
-      label: rateDate ? `Estimate in ${currency} at ${data.settings.rates_source} rates of ${rateDate}` : `Estimate in ${currency} (no rate date)`,
+      label: rateDate ? `Estimate in ${currency} at ${ratesText(data, rateDate, outcomes.flatMap((result) => (result ? currencyCodes(result) : [])))}` : `Estimate in ${currency} (no rate date)`,
       values: shown.map((display) => (display ? estimateTotal(display) : null)),
       empty: NO_ESTIMATE,
       notes: shown.map((display) => (display?.partial ? `Partial: leaves out ${display.missing.join(", ")}` : null)),

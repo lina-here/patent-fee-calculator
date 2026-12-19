@@ -42,10 +42,10 @@ export interface Quantity {
   whole_blocks?: boolean;
 }
 
-// day: "same" (default) | "month_end" = last day of the computed date's month
+// day: "same" (default) | "month_end" = last day of the computed date's month | "year_start" = 1 January of its year
 export type Due =
-  | { base: DateBase; months: number; day?: "same" | "month_end" }
-  | { renewal_year: number; base: DateBase; catch_up: "entry" | "grant" | "none"; day?: "same" | "month_end" };
+  | { base: DateBase; months: number; day?: "same" | "month_end" | "year_start" }
+  | { renewal_year: number; base: DateBase; catch_up: "entry" | "grant" | "none"; day?: "same" | "month_end" | "year_start" };
 
 export type Condition =
   | { all: Condition[] }
@@ -318,7 +318,10 @@ export interface Dataset {
   settings: Settings;
   offices: Office[];
   files: Record<string, OfficeFile>; // by office code
-  rates: { source: string; date: IsoDate; per_eur: Record<string, number> } | null; // shape settled by the rates task
+  rates: {
+    source: string; date: IsoDate; per_eur: Record<string, number>;
+    other?: { source: string; name: string; date: IsoDate; per_eur: Record<string, number> }; // currencies the first source lacks
+  } | null;
   examples: Record<string, Example[]>; // by office code
   attorney?: Record<string, AttorneyFile>; // by office code
   reduction_guide?: Record<string, ReductionRule[]>; // by office code; empty list = the office has none

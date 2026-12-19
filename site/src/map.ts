@@ -3,7 +3,7 @@ import { geoEqualEarth, geoPath } from "d3-geo";
 import type { FeatureCollection, Geometry } from "geojson";
 import { feature } from "topojson-client";
 import type { GeometryCollection, Topology } from "topojson-specification";
-import { convert } from "./engine/currency";
+import { convert, ratesText } from "./engine/currency";
 import { loadDataset } from "./engine/load";
 import { bandOf, COST_PARTS, type CostPart, countryCost, type CountryCost, sumParts } from "./engine/mapCosts";
 import { standardFees } from "./engine/protection";
@@ -288,7 +288,7 @@ async function startMap(root: HTMLElement): Promise<void> {
     "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
     "Some offices charge one fee for several stages, or nothing at a stage. Those countries are pale yellow when you show that stage alone.",
-    ...(data.rates ? [`Converted at ${data.settings.rates_source} rates of ${data.rates.date}.`] : []),
+    ...(data.rates ? [`Converted at ${ratesText(data, data.rates.date, codes.flatMap((code) => (data.files[code]?.fees ?? []).map((fee) => fee.versions[0].currency)))}.`] : []),
     CREDIT,
   ];
   price();
