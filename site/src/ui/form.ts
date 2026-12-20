@@ -967,7 +967,12 @@ function officeAssumptions(s: Scenario, office: Office, context: FormContext, up
 function officeAssumptionsFold(s: Scenario, context: FormContext, update: Update): HTMLElement[] {
   const offices = s.offices.map((code) => context.data.offices.find((office) => office.code === code)).filter((o): o is Office => !!o);
   const changed = Object.keys(s.overrides).length > 0 || Object.keys(s.entry_extended).length > 0;
-  return offices.length ? [optionFold("size-by-office", "Different size or timing at one office", changed, offices.map((office) => officeAssumptions(s, office, context, update)))] : [];
+  if (!offices.length) return [];
+  const national = s.route === "pct"; // a direct filing has no national phase
+  const hint = element("p", { className: "hint", textContent: national
+    ? "Change this only if the application will differ in one country, for example if you remove claims before entering its national phase. You can also change the expected timing there."
+    : "Change this only if the application will differ in one country, for example with fewer claims. You can also change the expected timing there." });
+  return [optionFold("size-by-office", national ? "National phase application size" : "Application size by office", changed, [hint, ...offices.map((office) => officeAssumptions(s, office, context, update))])];
 }
 
 function protectionChoice(s: Scenario, data: Dataset, update: Update): HTMLElement {
