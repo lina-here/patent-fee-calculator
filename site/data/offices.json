@@ -6626,6 +6626,23 @@
     }
   },
   {
+    "code": "NAT-CY",
+    "name": "Department of Registrar of Companies and Intellectual Property (Cyprus)",
+    "kind": "national",
+    "roles": [
+      "DO"
+    ],
+    "direct_only": true,
+    "pct_note": "PCT applications reach this country through the European Patent Office",
+    "guide_url": "https://www.intellectualproperty.gov.cy/assets/modules/wgp/articles/201909/491/docs/32_2013_2013.pdf",
+    "schedule_url": "https://www.intellectualproperty.gov.cy/assets/modules/wgp/articles/201909/491/docs/32_2013_2013.pdf",
+    "gate": {
+      "approved_on": "2026-12-20",
+      "approved_by": "Lina",
+      "sheet": "gates/NAT-CY.md"
+    }
+  },
+  {
     "code": "NAT-IS",
     "name": "Icelandic Intellectual Property Office (Iceland)",
     "kind": "national",

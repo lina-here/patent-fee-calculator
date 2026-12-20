@@ -856,5 +856,23 @@
       ]
     }
   ],
-  "NAT-MT": []
+  "NAT-MT": [],
+  "NAT-CY": [
+    {
+      "saving": "Search report at 494 EUR instead of 2,468 EUR",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_search"
+      ]
+    },
+    {
+      "saving": "Search report at 494 EUR instead of 2,468 EUR",
+      "who": "Small and medium-sized companies, research centres and universities.",
+      "source": {
+        "url": "https://www.intellectualproperty.gov.cy/en/knowledgebase/news/amendment-of-payable-fees-for-patent-search-report",
+        "part": "Fee reductions",
+        "checked_on": "2026-12-20"
+      }
+    }
+  ]
 }
