@@ -3,7 +3,7 @@ import { isRose } from "./preview";
 import { KIND_TEXT } from "./summary";
 export { KIND_TEXT };
 import { codesFor } from "../engine/calculate";
-import { forProtection, supportsModel, utilityYears } from "../engine/protection";
+import { forProtection, supportsModel, utilityTerm } from "../engine/protection";
 import type { Applicant, Counts, Dataset, Office, Scenario } from "../engine/types";
 import {
   applicantFieldsAsked,
@@ -806,14 +806,17 @@ function officesFieldset(s: Scenario, context: FormContext, update: Update): HTM
   const model = s.protection === "utility_model";
   if (versionOf(s) === ADVANCED) children.push(protectionChoice(s, data, update)); // Basic: patents only
   if (model) children.push(element("p", { className: "hint",
-    textContent: "Utility models are available here for Japan, South Korea and China. The US and EPO accept patents only in this calculator." }));
+    textContent: `Choose from ${officesOfKind(data, ["national", "regional"]).filter((office) => covered(office) && supportsModel(office.code)).length} countries with utility model fees here. Some use another name, such as petty patent or short-term patent. The United States, the United Kingdom, Canada, India and the EPO do not grant them.` }));
   for (const office of officesOfKind(data, ["national", "regional"])) {
     if (model && !supportsModel(office.code)) continue;
     const available = covered(office);
     const id = `office-${office.code}`;
     const row = checkbox(id, office.name, available && s.offices.includes(office.code), update,
       (target, on) => {
+        const fullTerm = model && target.years_budgeted === utilityTerm(target.offices);
         toggle(target.offices, office.code, on);
+        // a budget for the whole term stays one when a longer-lived utility model is added
+        if (fullTerm) target.years_budgeted = utilityTerm(target.offices);
         // on by default when the EPO is chosen; normalise drops it where the Unitary Patent is not covered
         if (office.code === EP_CODE) target.up_requested = on;
       }, !available || (s.route === "pct" && directOnly(data, office.code)));
@@ -985,7 +988,7 @@ function protectionChoice(s: Scenario, data: Dataset, update: Update): HTMLEleme
       if (current) return;
       update((target) => {
         target.protection = value;
-        if (value === "patent" && target.years_budgeted === utilityYears) target.years_budgeted = data.settings.default_years;
+        if (value === "patent" && target.years_budgeted === utilityTerm(target.offices)) target.years_budgeted = data.settings.default_years;
         // A patent's examination or grant delay is not an estimate for a utility model.
         clearTimingOverrides(target);
       }, true);

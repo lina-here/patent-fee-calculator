@@ -143,6 +143,7 @@ def load_dataset(data_dir: Path = DATA_DIR) -> dict:
         "attorney": {path.stem: read_json(path) for path in sorted((data_dir / "attorney").glob("*.json"))},
         "rates": read_json(data_dir / "rates.json") if (data_dir / "rates.json").exists() else None,
         "reduction_guide": read_json(data_dir / "reduction-guide.json") if (data_dir / "reduction-guide.json").exists() else None,
+        "utility_schedules": read_json(data_dir / "utility-schedules.json") if (data_dir / "utility-schedules.json").exists() else None,
         "searching_authorities": read_json(data_dir / "searching-authorities.json") if (data_dir / "searching-authorities.json").exists() else None,
         "examples": {path.stem: read_json(path) for path in sorted((data_dir / "examples").glob("*.json"))},
     }
@@ -1179,6 +1180,56 @@ def searching_authorities_valid(dataset) -> list[str]:
     return problems
 
 
+UTILITY_STAGES = {"filing", "search", "examination", "grant", "renewal"}
+
+
+def utility_schedules_valid(dataset) -> list[str]:
+    """utility-schedules.json: offices with a fee file; known words, currencies and hosts; renewal years within the term."""
+    schedules = dataset.get("utility_schedules")
+    if schedules is None:
+        return []
+    problems = keys_problems("utility-schedules", schedules, {"checked", "from", "countries"})
+    for code, country in as_dict(as_dict(schedules).get("countries")).items():
+        where = f"utility-schedules/{code}"
+        problems += keys_problems(where, country, {"approved_on", "currency", "termYears", "grantMonths", "catchUp", "sources", "fees", "notes"},
+                                  {"day", "patentTiming"})
+        country = as_dict(country)
+        rounding = as_dict(as_dict(dataset["files"].get(code)).get("rounding"))
+        if code not in dataset["files"]:
+            problems.append(f"{where}: no fee file")
+        if country.get("approved_on") is not None and not is_date(country["approved_on"]):
+            problems.append(f"{where}: approved_on a date or null")
+        if country.get("catchUp") not in {"grant", "start", "filing", "none"} or country.get("day", "month_end") != "month_end":
+            problems.append(f"{where}: catchUp or day not known")
+        if not as_list(country.get("sources")):
+            problems.append(f"{where}: sources must be a non-empty list")
+        for source in map(as_dict, as_list(country.get("sources"))):
+            if not host_allowed(source.get("url"), dataset["hosts"]) or not is_text(source.get("part")):
+                problems.append(f"{where}: source {source.get('url')!r} not https on an allowed host, or no part")
+        ids = [as_dict(fee).get("id") for fee in as_list(country.get("fees"))]
+        if not ids or len(ids) != len(set(ids)):
+            problems.append(f"{where}: fees missing or an id used twice")
+        for fee in map(as_dict, as_list(country.get("fees"))):
+            at = f"{where}/{fee.get('id')}"
+            problems += keys_problems(at, fee, {"id", "stage", "name", "amount"}, {"currency", "route", "per", "year", "base", "catch", "payable", "due"})
+            amounts = fee.get("amount") if isinstance(fee.get("amount"), list) else [{"amount": fee.get("amount")}]
+            if not amounts or not all(is_number(as_dict(row).get("amount")) and row["amount"] > 0 for row in amounts):
+                problems.append(f"{at}: amount missing or not above 0")
+            if fee.get("stage") not in UTILITY_STAGES or fee.get("route", "pct") not in {"pct", "direct"} or fee.get("payable", "always") not in PAYABLE:
+                problems.append(f"{at}: stage, route or payable not known")
+            if fee.get("currency", country.get("currency")) not in rounding:
+                problems.append(f"{at}: currency not in the fee file's rounding")
+            if "per" in fee and as_dict(fee["per"]).get("measure") not in MEASURES:
+                problems.append(f"{at}: measure not known")
+            if fee.get("stage") == "renewal" and "due" not in fee and not (
+                is_whole(fee.get("year"), 1) and is_whole(country.get("termYears"), 1) and fee["year"] <= country["termYears"]
+            ):
+                problems.append(f"{at}: renewal year not within the term")
+            if "due" in fee:
+                problems += due_problems(at, fee["due"])
+    return problems
+
+
 DATA_CHECKS = {
     check.__name__: check
     for check in (
@@ -1187,6 +1238,7 @@ DATA_CHECKS = {
         fee_currencies_have_a_rate,
         reduction_guide_matches_fees,
         searching_authorities_valid,
+        utility_schedules_valid,
         every_amount_has_source_and_checked_on,
         sources_on_allowed_hosts,
         conditions_use_known_facts,

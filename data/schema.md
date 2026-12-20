@@ -233,6 +233,15 @@ Per `ISA-` entry (key = its code without `ISA-`), what visitors read when choosi
 `earlier_search` (refund), `lower_fees`, `later` (savings in the national phase the fee files hold), `other`, `limits`
 ({receiving Office or `*`: text}), `sources`, `checked_on`. Source: PCT Applicant's Guide, Annex D.
 
+## utility-schedules.json
+
+Utility model fees by office code (Japan, South Korea, China: `utility-models.json`). `checked`, `from` (valid_from of plain
+amounts), `countries`: `approved_on` (null = not offered), `currency`, `termYears`, `grantMonths` (assumed registration),
+`catchUp` (renewal years before this date fall due then: `grant`, `start` = national entry or filing, `filing`, `none`),
+`day`, `patentTiming` (true = the patent file's examination and grant dates), `sources`, `notes`, `fees`: `id`, `stage`,
+`name`, `amount` (number, or versions), optional `currency`, `route`, `per` (a Quantity), `year`, `base`, `catch`,
+`payable`, `due`.
+
 ## recheck.json
 
 `{reminders: [{month?, text}], watch: [{url, why}]}`; read by `scripts/recheck.py` (monthly,

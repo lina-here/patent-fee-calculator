@@ -1,5 +1,5 @@
 import { convert } from "../engine/currency";
-import { supportsModel, utilityYears } from "../engine/protection";
+import { supportsModel, utilityTerm } from "../engine/protection";
 import { evaluate } from "../engine/conditions";
 import { forProtection } from "../engine/protection";
 import { codesFor } from "../engine/calculate";
@@ -112,7 +112,6 @@ export function normalise(input: Scenario, data: Dataset): Scenario {
   // Basic version: patents only (the protection type is an Advanced choice)
   if (s.version !== "advanced") delete s.protection;
   const model = s.protection === "utility_model";
-  if (model) s.years_budgeted = Math.min(s.years_budgeted, utilityYears);
   // timing fields are hidden while renewals are off: a saved link holding both never applies a value no one can see
   if (s.include_renewals === false) {
     for (const [code, override] of Object.entries(s.overrides)) {
@@ -123,6 +122,7 @@ export function normalise(input: Scenario, data: Dataset): Scenario {
   }
   const selectable = new Set(selectableOffices(data).filter((office) => !model || supportsModel(office.code)).map((office) => office.code));
   s.offices = unique(s.offices).filter((code) => selectable.has(code) && !(s.route === "pct" && directOnly(data, code)));
+  if (model) s.years_budgeted = Math.min(s.years_budgeted, utilityTerm(s.offices));
   if (s.route === "pct") {
     const ros = authorities(data, "RO");
     if (!has(ros, s.ro)) setOptional(s, "ro", firstChoice(ros));

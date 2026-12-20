@@ -1,4 +1,4 @@
-import { forProtection, utilityYears } from "./protection";
+import { forProtection, utilityTerm } from "./protection";
 import { evaluate } from "./conditions";
 import { convert } from "./currency";
 import { addMonths } from "./calendar";
@@ -176,7 +176,7 @@ function capCredits(lines: Line[], file: OfficeFile, code: string): void {
 export function calculate(s: Scenario, data: Dataset, today: string): Result {
   if (s.protection === "utility_model") {
     data = forProtection(s, data);
-    s = { ...s, years_budgeted: Math.min(utilityYears, s.years_budgeted) };
+    s = { ...s, years_budgeted: Math.min(utilityTerm(s.offices), s.years_budgeted) };
   }
   const settings = data.settings;
   const lines: Line[] = [];

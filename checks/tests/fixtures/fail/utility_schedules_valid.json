@@ -1,0 +1,40 @@
+{
+ "_fixture": "hand-made",
+ "about": "A yearly fee after the utility model has ended.",
+ "expect": "renewal year not within the term",
+ "patch": [
+  {
+   "op": "set",
+   "file": "utility-schedules.json",
+   "value": {
+    "checked": "2026-12-01",
+    "from": "2026-01-01",
+    "countries": {
+     "XA": {
+      "approved_on": null,
+      "currency": "EUR",
+      "termYears": 10,
+      "grantMonths": 12,
+      "catchUp": "grant",
+      "sources": [
+       {
+        "url": "https://www.wipo.int/guide",
+        "part": "Annex I"
+       }
+      ],
+      "notes": [],
+      "fees": [
+       {
+        "id": "renewal_11",
+        "stage": "renewal",
+        "name": "Annual fee, 11th year",
+        "amount": 100,
+        "year": 11
+       }
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

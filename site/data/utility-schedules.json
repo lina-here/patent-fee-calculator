@@ -1,0 +1,3304 @@
+{
+ "checked": "2026-12-20",
+ "from": "2026-01-01",
+ "countries": {
+  "NAT-DE": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://www.gesetze-im-internet.de/patkostg/anlage.html",
+     "part": "Patentkostengesetz, Annex, Part A, II. Utility models"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (DE), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, filed electronically",
+     "amount": 30,
+     "route": "direct"
+    },
+    {
+     "id": "nat_filing",
+     "stage": "filing",
+     "name": "Fee for an international application",
+     "amount": 40,
+     "route": "pct"
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th to 6th year",
+     "amount": 210,
+     "year": 4
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th and 8th year",
+     "amount": 350,
+     "year": 7
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th and 10th year",
+     "amount": 530,
+     "year": 9
+    }
+   ],
+   "notes": [
+    "The search by the Office (250 EUR) is optional and not in the total."
+   ]
+  },
+  "NAT-AT": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://www.patentamt.at/schutz-anmelden/anmeldegebuehren",
+     "part": "Anmelde- und Veröffentlichungsgebühren: Gebrauchsmuster; PCT"
+    },
+    {
+     "url": "https://www.patentamt.at/rechte-verwalten-wahren/erfindungen/jahresgebuehr",
+     "part": "Jahresgebühren: Gebrauchsmuster"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AT&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (AT), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "nat_entry",
+     "stage": "filing",
+     "name": "Fee for starting the national phase",
+     "amount": 52,
+     "route": "pct"
+    },
+    {
+     "id": "search",
+     "stage": "filing",
+     "name": "Search fee, filed online, ten claims and document fee included",
+     "amount": 210
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "Claims fee, for each ten claims over ten",
+     "amount": 104,
+     "per": {
+      "measure": "claims_total",
+      "over": 10,
+      "block": 10
+     }
+    },
+    {
+     "id": "publication",
+     "stage": "grant",
+     "name": "Publication fee",
+     "amount": 135
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": 52,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 104,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 261,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 313,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 365,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 417,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 470,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Not applied: one payment for years 4 to 6 (376 EUR) or years 7 to 10 (1,410 EUR), which costs less than the yearly fees."
+   ]
+  },
+  "NAT-ES": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "Patentes y modelos de utilidad; anualidades"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (ES), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee, filed online",
+     "amount": 87.03
+    },
+    {
+     "id": "priority",
+     "stage": "filing",
+     "name": "Priority claim, each",
+     "amount": 17.04,
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     },
+     "route": "direct"
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, 3rd year",
+     "amount": 18.85,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": 23.52,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 45,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 66.41,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 109.63,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 136.47,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 171.26,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 220.4,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Not included: the optional state of the art report (593.65 EUR)."
+   ]
+  },
+  "NAT-IT": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IT&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (IT), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee, filed online",
+     "amount": 50
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th to 10th year",
+     "amount": 500,
+     "year": 6
+    }
+   ],
+   "notes": []
+  },
+  "NAT-PL": {
+   "approved_on": "2026-12-20",
+   "currency": "PLN",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://uprp.gov.pl/pl/przedmioty-ochrony/wynalazki-i-wzory-uzytkowe/wynalazki-i-wzory-uzytkowe-procedura-krajowa/oplaty-zgloszeniowe",
+     "part": "Opłaty zgłoszeniowe; opłaty za ochronę: wzory użytkowe"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PL&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (PL), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, filed online",
+     "amount": 500,
+     "route": "direct"
+    },
+    {
+     "id": "nat_filing",
+     "stage": "filing",
+     "name": "Application fee, no international preliminary examination",
+     "amount": 550,
+     "route": "pct"
+    },
+    {
+     "id": "pages",
+     "stage": "filing",
+     "name": "For each page over 20",
+     "amount": 25,
+     "per": {
+      "measure": "pages_total",
+      "over": 20
+     }
+    },
+    {
+     "id": "priority",
+     "stage": "filing",
+     "name": "Priority claim, each",
+     "amount": 100,
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     }
+    },
+    {
+     "id": "publication",
+     "stage": "grant",
+     "name": "Publication of the utility model specification",
+     "amount": 90
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Protection fee, 1st to 3rd year",
+     "amount": 250,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Protection fee, 4th and 5th year",
+     "amount": 300,
+     "year": 4
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Protection fee, 6th to 8th year",
+     "amount": 900,
+     "year": 6
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Protection fee, 9th and 10th year",
+     "amount": 1100,
+     "year": 9
+    }
+   ],
+   "notes": [
+    "Protection fees are charged once for each period, as on the Polish Office's own list. The PCT Guide prints the later ones as yearly amounts.",
+    "Not applied: a lower national phase fee (350 PLN) after an international preliminary examination."
+   ]
+  },
+  "NAT-CZ": {
+   "approved_on": "2026-12-20",
+   "currency": "CZK",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
+     "part": "Administrative fees, utility models: items 131 and 134"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CZ&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (CZ), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee",
+     "amount": 1000
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "First extension, 5th to 7th year",
+     "amount": 6000,
+     "year": 5
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Second extension, 8th to 10th year",
+     "amount": 6000,
+     "year": 8
+    }
+   ],
+   "notes": [
+    "Not applied: half the application fee when the inventor is the only applicant."
+   ]
+  },
+  "NAT-SK": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, filed online",
+     "amount": 70
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "First extension, 5th to 7th year",
+     "amount": 200,
+     "year": 5
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Second extension, 8th to 10th year",
+     "amount": 400,
+     "year": 8
+    }
+   ],
+   "notes": [
+    "Filing costs 120 EUR; filing online takes 50 EUR off. Not applied: a lower fee when the applicant is the inventor."
+   ]
+  },
+  "NAT-HU": {
+   "approved_on": "2026-12-20",
+   "currency": "HUF",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://sztnh.gov.hu/sw/static/file/19_2005_gkm_fees_2025.04.13.pdf",
+     "part": "Decree 19/2005 (IV. 12.) GKM, Section 8"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, up to ten claims",
+     "amount": 22500,
+     "route": "direct"
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "For each claim over ten",
+     "amount": 1400,
+     "per": {
+      "measure": "claims_total",
+      "over": 10
+     },
+     "route": "direct"
+    },
+    {
+     "id": "nat_filing",
+     "stage": "filing",
+     "name": "National fee, up to ten claims",
+     "amount": 25000,
+     "route": "pct"
+    },
+    {
+     "id": "nat_claims",
+     "stage": "filing",
+     "name": "For each claim over ten",
+     "amount": 1500,
+     "per": {
+      "measure": "claims_total",
+      "over": 10
+     },
+     "route": "pct"
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Maintenance fee, 1st year",
+     "amount": 28500,
+     "year": 1
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Maintenance fee, 2nd year",
+     "amount": 28500,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Maintenance fee, 3rd year",
+     "amount": 28500,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th year",
+     "amount": 28500,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Maintenance fee, 5th year",
+     "amount": 28500,
+     "year": 5
+    },
+    {
+     "id": "first_year_pages",
+     "stage": "renewal",
+     "name": "Maintenance fee, 1st year, for each page over six",
+     "amount": 4500,
+     "year": 1,
+     "per": {
+      "measure": "pages_total",
+      "over": 6
+     }
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th year",
+     "amount": 43000,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th year",
+     "amount": 43000,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Maintenance fee, 8th year",
+     "amount": 43000,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th year",
+     "amount": 43000,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Maintenance fee, 10th year",
+     "amount": 43000,
+     "year": 10
+    }
+   ],
+   "notes": []
+  },
+  "NAT-GR": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 7,
+   "grantMonths": 12,
+   "catchUp": "filing",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://www.obi.gr/en/fees/utility-model-certificate-fees/",
+     "part": "Utility Model Certificate Fees"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 50
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Grant fee",
+     "amount": 100
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual protection fee, 3rd year",
+     "amount": 20,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual protection fee, 4th year",
+     "amount": 50,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual protection fee, 5th year",
+     "amount": 80,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual protection fee, 6th year",
+     "amount": 90,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual protection fee, 7th year",
+     "amount": 100,
+     "year": 7
+    }
+   ],
+   "notes": [
+    "A Greek utility model certificate lasts 7 years. The first two years are free."
+   ]
+  },
+  "NAT-PT": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PT&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (PT), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee, filed online, publication and examination included",
+     "amount": 224.75
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 38.52,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 38.52,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 38.52,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 44.92,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 44.92,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 44.92,
+     "year": 10
+    }
+   ],
+   "notes": []
+  },
+  "NAT-BG": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Tariff of fees, paragraph 3: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 20.45
+    },
+    {
+     "id": "check",
+     "stage": "filing",
+     "name": "Examination of the application",
+     "amount": 92.03
+    },
+    {
+     "id": "priority",
+     "stage": "filing",
+     "name": "Priority claim, each",
+     "amount": 10.23,
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     }
+    },
+    {
+     "id": "registration",
+     "stage": "grant",
+     "name": "Registration fee",
+     "amount": 40.9
+    },
+    {
+     "id": "certificate",
+     "stage": "grant",
+     "name": "Issue of the certificate",
+     "amount": 23.01
+    },
+    {
+     "id": "specification",
+     "stage": "grant",
+     "name": "Entry of the specification in the register, up to ten pages",
+     "amount": 40.9
+    },
+    {
+     "id": "specification_pages",
+     "stage": "grant",
+     "name": "Entry of the specification, for each page over ten",
+     "amount": 5.11,
+     "per": {
+      "measure": "pages_total",
+      "over": 10
+     }
+    },
+    {
+     "id": "publication",
+     "stage": "grant",
+     "name": "Publication of the independent claims",
+     "amount": 25.56
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Extension, 5th to 7th year",
+     "amount": 153.39,
+     "year": 5
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Extension, 8th to 10th year",
+     "amount": 204.52,
+     "year": 8
+    }
+   ],
+   "notes": [
+    "Not applied: half the filing fee for inventors, micro and small companies, schools and public research bodies. A search or a further examination on request (92.03 EUR each) is not in the total."
+   ]
+  },
+  "NAT-RO": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://osim.ro/images/Ordine_Dispozitii/ordin_79_01.10.2025.pdf",
+     "part": "Order 79/2025, Annex 2: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, filed online",
+     "amount": 20
+    },
+    {
+     "id": "search",
+     "stage": "search",
+     "name": "Search report",
+     "amount": 100
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Publication, certificate and first six years of protection",
+     "amount": 400
+    },
+    {
+     "id": "grant_pages",
+     "stage": "grant",
+     "name": "Publication, for each page over 20",
+     "amount": 5,
+     "per": {
+      "measure": "pages_total",
+      "over": 20
+     }
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Renewal, 7th and 8th year",
+     "amount": 200,
+     "year": 7
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Renewal, 9th and 10th year",
+     "amount": 300,
+     "year": 9
+    }
+   ],
+   "notes": [
+    "The Office sets each fee in lei and in euro; the euro amounts are used."
+   ]
+  },
+  "NAT-EE": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (EE), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 105
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "First renewal, 5th to 8th year",
+     "amount": 195,
+     "year": 5
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Second renewal, 9th and 10th year",
+     "amount": 260,
+     "year": 9
+    }
+   ],
+   "notes": [
+    "Not applied: a filing fee of 26 EUR when all applicants are individuals."
+   ]
+  },
+  "NAT-FI": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=FI&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (FI), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Registration fee, filed online",
+     "amount": 250
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "For each claim over five",
+     "amount": 30,
+     "per": {
+      "measure": "claims_total",
+      "over": 5
+     }
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Renewal, 5th to 8th year",
+     "amount": 330,
+     "year": 5
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Renewal, 9th and 10th year",
+     "amount": 280,
+     "year": 9
+    }
+   ],
+   "notes": []
+  },
+  "NAT-DK": {
+   "approved_on": "2026-12-20",
+   "currency": "DKK",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://www.dkpto.org/about-ip-rights/prices-and-fees",
+     "part": "Utility Model"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (DK), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee",
+     "amount": 2400
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Renewal for the 1st period, 4th to 6th year",
+     "amount": 2400,
+     "year": 4
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Renewal for the 2nd period, 7th to 10th year",
+     "amount": 3600,
+     "year": 7
+    }
+   ],
+   "notes": [
+    "Not included: examination (4,800 DKK), which is done only on request."
+   ]
+  },
+  "NAT-HR": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HR&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HR), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee, up to 30 sheets and ten claims",
+     "amount": 100.87
+    },
+    {
+     "id": "grant_publication",
+     "stage": "grant",
+     "name": "Publication of the registration",
+     "amount": 21.24
+    },
+    {
+     "id": "specification",
+     "stage": "grant",
+     "name": "Utility model specification",
+     "amount": 39.82
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Maintenance fee, 3rd year",
+     "amount": 34.51,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th year",
+     "amount": 42.47,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Maintenance fee, 5th year",
+     "amount": 58.4,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th year",
+     "amount": 74.32,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th year",
+     "amount": 84.94,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Maintenance fee, 8th year",
+     "amount": 108.83,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th year",
+     "amount": 124.76,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Maintenance fee, 10th year",
+     "amount": 159.27,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Not applied: the Office's 50% discount for online filing."
+   ]
+  },
+  "NAT-RS": {
+   "approved_on": "2026-12-20",
+   "currency": "RSD",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://www.zis.gov.rs/en/rights/fees/",
+     "part": "Petty patent: application, tariff number 112, publication and printing"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RS&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (RS), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Petty patent application fee",
+     "amount": 10660
+    },
+    {
+     "id": "grant_publication",
+     "stage": "grant",
+     "name": "Publication of the grant",
+     "amount": 520
+    },
+    {
+     "id": "printing",
+     "stage": "grant",
+     "name": "Printing of the petty patent document, each page",
+     "amount": 280,
+     "per": {
+      "measure": "pages_total",
+      "over": 0
+     }
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Maintenance fee, 3rd year",
+     "amount": 14950,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th year",
+     "amount": 18150,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Maintenance fee, 5th year",
+     "amount": 21390,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th year",
+     "amount": 25620,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th year",
+     "amount": 29860,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Maintenance fee, 8th year",
+     "amount": 29860,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th year",
+     "amount": 29860,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Maintenance fee, 10th year",
+     "amount": 29860,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Serbia calls this right a petty patent. It may have one independent claim and up to four dependent claims.",
+    "Not applied: half price for individuals."
+   ]
+  },
+  "NAT-TR": {
+   "approved_on": "2026-12-20",
+   "currency": "TRY",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "sources": [
+    {
+     "url": "https://www.turkpatent.gov.tr/en/faydali-model-islem-ucreti",
+     "part": "Utility fees, codes 01.02.01 to 01.02.35"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TR&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (TR), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Utility model application fee",
+     "amount": 620,
+     "route": "direct"
+    },
+    {
+     "id": "priority",
+     "stage": "filing",
+     "name": "Priority claim, each",
+     "amount": 1000,
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     },
+     "route": "direct"
+    },
+    {
+     "id": "search",
+     "stage": "search",
+     "name": "Search report fee",
+     "amount": 5180,
+     "route": "direct"
+    },
+    {
+     "id": "nat_filing",
+     "stage": "filing",
+     "name": "National phase entry fee as a utility model under the PCT",
+     "amount": 10560,
+     "route": "pct"
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Renewal fee, 2nd year",
+     "amount": 3190,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Renewal fee, 3rd year",
+     "amount": 3250,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Renewal fee, 4th year",
+     "amount": 3630,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Renewal fee, 5th year",
+     "amount": 4660,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Renewal fee, 6th year",
+     "amount": 5640,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Renewal fee, 7th year",
+     "amount": 6190,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Renewal fee, 8th year",
+     "amount": 6660,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Renewal fee, 9th year",
+     "amount": 7200,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Renewal fee, 10th year",
+     "amount": 7820,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "All amounts are those the Office charges in 2026. The certificate (3,800 TRY) is issued on request and is not in the total.",
+    "A search by the Office is counted for a direct filing only."
+   ]
+  },
+  "BR": {
+   "approved_on": "2026-12-20",
+   "currency": "BRL",
+   "termYears": 15,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "patentTiming": true,
+   "sources": [
+    {
+     "url": "https://www.gov.br/inpi/pt-br/servicos/custos-e-pagamento/TabeladeRetribuiesINPI_Portaria_English_20_dez.pdf",
+     "part": "INPI schedule of fees, patent services: utility model"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BR&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (BR), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, filed online",
+     "amount": 260
+    },
+    {
+     "id": "exam",
+     "stage": "examination",
+     "name": "Request for examination",
+     "amount": 560
+    },
+    {
+     "id": "renewal_3_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 3rd year",
+     "amount": 240,
+     "year": 3,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 3rd year",
+     "amount": 600,
+     "year": 3,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_4_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 4th year",
+     "amount": 240,
+     "year": 4,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 4th year",
+     "amount": 600,
+     "year": 4,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_5_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 5th year",
+     "amount": 240,
+     "year": 5,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 5th year",
+     "amount": 600,
+     "year": 5,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_6_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 6th year",
+     "amount": 240,
+     "year": 6,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 6th year",
+     "amount": 600,
+     "year": 6,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_7_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 7th year",
+     "amount": 240,
+     "year": 7,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 7th year",
+     "amount": 960,
+     "year": 7,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_8_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 8th year",
+     "amount": 240,
+     "year": 8,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 8th year",
+     "amount": 960,
+     "year": 8,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_9_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 9th year",
+     "amount": 240,
+     "year": 9,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 9th year",
+     "amount": 960,
+     "year": 9,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_10_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 10th year",
+     "amount": 240,
+     "year": 10,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 10th year",
+     "amount": 960,
+     "year": 10,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_11_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 11th year",
+     "amount": 240,
+     "year": 11,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_11",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 11th year",
+     "amount": 1320,
+     "year": 11,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_12_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 12th year",
+     "amount": 240,
+     "year": 12,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_12",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 12th year",
+     "amount": 1320,
+     "year": 12,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_13_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 13th year",
+     "amount": 240,
+     "year": 13,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_13",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 13th year",
+     "amount": 1320,
+     "year": 13,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_14_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 14th year",
+     "amount": 240,
+     "year": 14,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_14",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 14th year",
+     "amount": 1320,
+     "year": 14,
+     "payable": "after_grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_15_pending",
+     "stage": "renewal",
+     "name": "Annual fee, pending application, 15th year",
+     "amount": 240,
+     "year": 15,
+     "payable": "before_grant"
+    },
+    {
+     "id": "renewal_15",
+     "stage": "renewal",
+     "name": "Annual fee, granted utility model, 15th year",
+     "amount": 1320,
+     "year": 15,
+     "payable": "after_grant",
+     "catch": "none"
+    }
+   ],
+   "notes": [
+    "A Brazilian utility model lasts 15 years. The examination fee is 370 BRL when the Brazilian Office was the international authority; that is not applied. Yearly fees are lower while the application is pending.",
+    "The time to grant is the one used for patents: no separate average was found."
+   ]
+  },
+  "MX": {
+   "approved_on": "2026-12-20",
+   "currency": "MXN",
+   "termYears": 15,
+   "grantMonths": 12,
+   "catchUp": "none",
+   "patentTiming": true,
+   "sources": [
+    {
+     "url": "https://www.gob.mx/cms/uploads/attachment/file/959396/1._Acuerdo.Tarifa_15.03.24.pdf",
+     "part": "IMPI tariff, Articles 9, 10 and 28, 16% VAT added"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MX&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (MX), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee, up to 30 sheets",
+     "amount": 2320,
+     "route": "direct"
+    },
+    {
+     "id": "nat_filing",
+     "stage": "filing",
+     "name": "National phase fee, Chapter I, up to 30 sheets",
+     "amount": 2320,
+     "route": "pct"
+    },
+    {
+     "id": "sheets",
+     "stage": "filing",
+     "name": "For each sheet over 30",
+     "amount": 70.76,
+     "per": {
+      "measure": "pages_total",
+      "over": 30
+     }
+    },
+    {
+     "id": "priority",
+     "stage": "filing",
+     "name": "Priority claim, each",
+     "amount": 1236.76,
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     }
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Issue of the registration title",
+     "amount": 767.68
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Annual fee, 1st year",
+     "amount": 1275.29,
+     "year": 1,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual fee, 2nd year",
+     "amount": 1275.29,
+     "year": 2,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, 3rd year",
+     "amount": 1275.29,
+     "year": 3,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": 1302.48,
+     "year": 4,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 1302.48,
+     "year": 5,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 1302.48,
+     "year": 6,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 1496.82,
+     "year": 7,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 1496.82,
+     "year": 8,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 1496.82,
+     "year": 9,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 1496.82,
+     "year": 10,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_11",
+     "stage": "renewal",
+     "name": "Annual fee, 11th year",
+     "amount": 1496.82,
+     "year": 11,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_12",
+     "stage": "renewal",
+     "name": "Annual fee, 12th year",
+     "amount": 1496.82,
+     "year": 12,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_13",
+     "stage": "renewal",
+     "name": "Annual fee, 13th year",
+     "amount": 1496.82,
+     "year": 13,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_14",
+     "stage": "renewal",
+     "name": "Annual fee, 14th year",
+     "amount": 1496.82,
+     "year": 14,
+     "payable": "grant_calendar_year_and_after"
+    },
+    {
+     "id": "renewal_15",
+     "stage": "renewal",
+     "name": "Annual fee, 15th year",
+     "amount": 1496.82,
+     "year": 15,
+     "payable": "grant_calendar_year_and_after"
+    }
+   ],
+   "notes": [
+    "A Mexican utility model lasts 15 years. All amounts include 16% VAT.",
+    "Not applied: a lower national phase fee (1,566 MXN) after an international preliminary examination.",
+    "No yearly fee is due for the calendar years before registration. The time to registration is the one used for patents: no separate average was found."
+   ]
+  },
+  "AR": {
+   "approved_on": "2026-12-20",
+   "currency": "ARS",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+     "part": "INPI, Aranceles (annex to Resolution 75/2026): modelos de utilidad, in UMAPI"
+    },
+    {
+     "url": "https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles",
+     "part": "Aranceles Vigentes: 1 UMAPI = $429,68; $436,13 from 1 January 2027"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Utility model application, up to ten claims",
+     "amount": [
+      {
+       "amount": 57147.44,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 58005.29,
+       "valid_from": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "Application, for each claim over ten",
+     "amount": [
+      {
+       "amount": 3867.12,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 3925.17,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "per": {
+      "measure": "claims_total",
+      "over": 10
+     }
+    },
+    {
+     "id": "exam",
+     "stage": "examination",
+     "name": "Substantive examination, up to ten claims",
+     "amount": [
+      {
+       "amount": 95388.96,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 96820.86,
+       "valid_from": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "id": "exam_claims",
+     "stage": "examination",
+     "name": "Substantive examination, for each claim over ten",
+     "amount": [
+      {
+       "amount": 3867.12,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 3925.17,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "per": {
+      "measure": "claims_total",
+      "over": 10
+     }
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annuity, 3rd year",
+     "amount": [
+      {
+       "amount": 28358.88,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 28784.58,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annuity, 4th year",
+     "amount": [
+      {
+       "amount": 47694.48,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 48410.43,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annuity, 5th year",
+     "amount": [
+      {
+       "amount": 47694.48,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 48410.43,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annuity, 6th year",
+     "amount": [
+      {
+       "amount": 47694.48,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 48410.43,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annuity, 7th year",
+     "amount": [
+      {
+       "amount": 114294.88,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 116010.58,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annuity, 8th year",
+     "amount": [
+      {
+       "amount": 114294.88,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 116010.58,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annuity, 9th year",
+     "amount": [
+      {
+       "amount": 114294.88,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 116010.58,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annuity, 10th year",
+     "amount": [
+      {
+       "amount": 114294.88,
+       "valid_from": "2026-01-01",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 116010.58,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Argentine fees are set in UMAPI units, whose value in pesos rises. The calculator uses the December 2026 value for 2026 and the announced January 2027 value after that.",
+    "Annuities are counted as for patents: from the third year, and only after grant."
+   ]
+  },
+  "CL": {
+   "approved_on": "2026-12-20",
+   "currency": "CLP",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CL&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (CL), Annex I: utility models"
+    },
+    {
+     "url": "https://www.sii.cl/valores_y_fechas/utm/utm2026.htm",
+     "part": "UTM and UTA values, December 2026: 72,802 and 873,624 CLP"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee, up to 80 sheets",
+     "amount": 72802
+    },
+    {
+     "id": "sheets",
+     "stage": "filing",
+     "name": "For each 20 sheets over 80",
+     "amount": 72802,
+     "per": {
+      "measure": "pages_total",
+      "over": 80,
+      "block": 20
+     }
+    },
+    {
+     "id": "publication",
+     "stage": "filing",
+     "name": "Publication fee (estimated cost)",
+     "amount": 12000
+    },
+    {
+     "id": "exam",
+     "stage": "examination",
+     "name": "Examination fee",
+     "amount": 655218
+    },
+    {
+     "id": "maintenance_1",
+     "stage": "renewal",
+     "name": "Maintenance fee, 1st to 5th year",
+     "amount": 72802,
+     "due": {
+      "base": "grant",
+      "months": 0
+     }
+    },
+    {
+     "id": "maintenance_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th to 10th year",
+     "amount": 145604,
+     "due": {
+      "base": "filing",
+      "months": 60
+     }
+    }
+   ],
+   "notes": [
+    "Chilean fees are set in tax units whose value changes every month. Amounts use December 2026 values.",
+    "Not applied: half the examination fee where the Chilean Office was the international authority and all claims meet Article 118."
+   ]
+  },
+  "EC": {
+   "approved_on": "2026-12-20",
+   "currency": "USD",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EC&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (EC), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 136
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Maintenance fee, 1st year",
+     "amount": 12,
+     "year": 1
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Maintenance fee, 2nd year",
+     "amount": 12,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Maintenance fee, 3rd year",
+     "amount": 12,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th year",
+     "amount": 12,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Maintenance fee, 5th year",
+     "amount": 12,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th year",
+     "amount": 16,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th year",
+     "amount": 16,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Maintenance fee, 8th year",
+     "amount": 16,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th year",
+     "amount": 16,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Maintenance fee, 10th year",
+     "amount": 16,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Not included: searches by the Office (46 or 48 USD). The Guide lists no examination fee for utility models.",
+    "Not applied: up to 50% off for small companies, universities and some other applicants."
+   ]
+  },
+  "RU": {
+   "approved_on": "2026-12-20",
+   "currency": "RUB",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=RU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (RU), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 2000
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "For each claim over ten",
+     "amount": 1000,
+     "per": {
+      "measure": "claims_total",
+      "over": 10
+     }
+    },
+    {
+     "id": "exam",
+     "stage": "examination",
+     "name": "Examination fee",
+     "amount": 3000
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Grant fee, for a patent in the form of an electronic document",
+     "amount": 10000
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 3000,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 4000,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 4000,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 6000,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 6000,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Annual fees start in the 6th year."
+   ]
+  },
+  "UA": {
+   "approved_on": "2026-12-20",
+   "currency": "UAH",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=UA&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (UA), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee, on paper",
+     "amount": 2400
+    },
+    {
+     "id": "sheets",
+     "stage": "filing",
+     "name": "For each 50 sheets over 150, on paper",
+     "amount": 1200,
+     "per": {
+      "measure": "pages_total",
+      "over": 150,
+      "block": 50
+     }
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "For each claim over three",
+     "amount": 240,
+     "per": {
+      "measure": "claims_total",
+      "over": 3
+     }
+    },
+    {
+     "id": "publication",
+     "stage": "grant",
+     "name": "Publication fee",
+     "amount": 600
+    },
+    {
+     "id": "publication_pages",
+     "stage": "grant",
+     "name": "Publication, for each page over 15",
+     "amount": 30,
+     "per": {
+      "measure": "pages_total",
+      "over": 15
+     }
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Grant fee",
+     "amount": 100,
+     "currency": "USD"
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Renewal fee, 1st year",
+     "amount": 900,
+     "year": 1
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Renewal fee, 2nd year",
+     "amount": 900,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Renewal fee, 3rd year",
+     "amount": 1200,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Renewal fee, 4th year",
+     "amount": 1500,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Renewal fee, 5th year",
+     "amount": 1800,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Renewal fee, 6th year",
+     "amount": 2100,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Renewal fee, 7th year",
+     "amount": 2400,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Renewal fee, 8th year",
+     "amount": 2700,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Renewal fee, 9th year",
+     "amount": 6300,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Renewal fee, 10th year",
+     "amount": 6300,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Filing on paper assumed, as for patents; online filing costs less. The grant fee is set in US dollars.",
+    "Not applied: 80% off for inventors and 60% off for non-profit bodies."
+   ]
+  },
+  "BY": {
+   "approved_on": "2026-12-20",
+   "currency": "BYN",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BY&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (BY), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 220.5
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "For each independent claim over one",
+     "amount": 110.25,
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Fee for grant",
+     "amount": 220.5
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Maintenance fee, 1st year",
+     "amount": 94.5,
+     "year": 1
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Maintenance fee, 2nd year",
+     "amount": 94.5,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Maintenance fee, 3rd year",
+     "amount": 94.5,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th year",
+     "amount": 126,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Maintenance fee, 5th year",
+     "amount": 126,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th year",
+     "amount": 126,
+     "year": 6
+    },
+    {
+     "id": "extension",
+     "stage": "renewal",
+     "name": "Renewal fee, extension after five years",
+     "amount": 425.25,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th year",
+     "amount": 243,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Maintenance fee, 8th year",
+     "amount": 243,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th year",
+     "amount": 243,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Maintenance fee, 10th year",
+     "amount": 243,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "A Belarusian utility model lasts five years and can be extended once by up to five years."
+   ]
+  },
+  "KZ": {
+   "approved_on": "2026-12-20",
+   "currency": "KZT",
+   "termYears": 8,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KZ&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (KZ), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 17038.08
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Preparation of the grant documents and publication",
+     "amount": 34441.56
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Annual fee, 1st year",
+     "amount": 17038.08,
+     "year": 1
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual fee, 2nd year",
+     "amount": 17038.08,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, 3rd year",
+     "amount": 17038.08,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": 49564.48,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 49564.48,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 49564.48,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 49564.48,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 49564.48,
+     "year": 8
+    }
+   ],
+   "notes": [
+    "A Kazakh utility model lasts five years and can be extended by up to three. No substantive examination is carried out."
+   ]
+  },
+  "MD": {
+   "approved_on": "2026-12-20",
+   "currency": "EUR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://www.agepi.gov.md/en/inventions/fees",
+     "part": "Short-term patent for invention, items 11 to 16"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Short-term patent application, formal examination and publication included",
+     "amount": 100
+    },
+    {
+     "id": "claims",
+     "stage": "filing",
+     "name": "For each claim over five",
+     "amount": 20,
+     "per": {
+      "measure": "claims_total",
+      "over": 5
+     }
+    },
+    {
+     "id": "exam",
+     "stage": "examination",
+     "name": "Examination of the application",
+     "amount": 200
+    },
+    {
+     "id": "exam_independent",
+     "stage": "examination",
+     "name": "Examination, for each independent claim over one",
+     "amount": 100,
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "exam_dependent",
+     "stage": "examination",
+     "name": "Examination, for each dependent claim over five",
+     "amount": 10,
+     "per": {
+      "measure": "claims_dependent",
+      "over": 5
+     }
+    },
+    {
+     "id": "exam_pages",
+     "stage": "examination",
+     "name": "Examination, for each page over 15",
+     "amount": 10,
+     "per": {
+      "measure": "pages_total",
+      "over": 15
+     }
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Maintenance fee, 1st year",
+     "amount": 100,
+     "year": 1
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Maintenance fee, 2nd year",
+     "amount": 100,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Maintenance fee, 3rd year",
+     "amount": 100,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Maintenance fee, 4th year",
+     "amount": 100,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Maintenance fee, 5th year",
+     "amount": 100,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Maintenance fee, 6th year",
+     "amount": 100,
+     "year": 6
+    },
+    {
+     "id": "extension",
+     "stage": "renewal",
+     "name": "Request to extend the term, search included",
+     "amount": 300,
+     "year": 7
+    },
+    {
+     "id": "extension_publication",
+     "stage": "renewal",
+     "name": "Publication and issue of the extended patent",
+     "amount": 20,
+     "year": 7
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Maintenance fee, 7th year",
+     "amount": 200,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Maintenance fee, 8th year",
+     "amount": 200,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Maintenance fee, 9th year",
+     "amount": 200,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Maintenance fee, 10th year",
+     "amount": 200,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Moldova calls this right a short-term patent: six years, extendable by four."
+   ]
+  },
+  "KE": {
+   "approved_on": "2026-12-20",
+   "currency": "USD",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KE&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (KE), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "National processing fee",
+     "amount": 50
+    },
+    {
+     "id": "publication",
+     "stage": "grant",
+     "name": "Fee for publication",
+     "amount": 150
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual fee, 2nd year",
+     "amount": 75,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, 3rd year",
+     "amount": 100,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": 125,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 150,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 175,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 200,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 225,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 250,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 275,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Amounts in US dollars, as charged to applicants from abroad; residents pay less, in local currency."
+   ]
+  },
+  "OM": {
+   "approved_on": "2026-12-20",
+   "currency": "OMR",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OM&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (OM), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 300
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Fee for issuance of the utility model",
+     "amount": 500
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual fee, 2nd year",
+     "amount": 200,
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, 3rd year",
+     "amount": 300,
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": 400,
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 500,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 600,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, 7th year",
+     "amount": 700,
+     "year": 7
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, 8th year",
+     "amount": 800,
+     "year": 8
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, 9th year",
+     "amount": 900,
+     "year": 9
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, 10th year",
+     "amount": 1000,
+     "year": 10
+    }
+   ],
+   "notes": [
+    "Not applied: lower amounts for individuals."
+   ]
+  },
+  "TH": {
+   "approved_on": "2026-12-20",
+   "currency": "THB",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TH&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (TH), Annex I: utility models"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 250
+    },
+    {
+     "id": "registration",
+     "stage": "grant",
+     "name": "Publication and registration fee",
+     "amount": 500
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": 750,
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": 1500,
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "First extension, 7th and 8th year",
+     "amount": 6000,
+     "year": 7
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Second extension, 9th and 10th year",
+     "amount": 9000,
+     "year": 9
+    }
+   ],
+   "notes": [
+    "Thailand calls this right a petty patent. Examination (250 THB) can be requested within a year of grant and is not in the total.",
+    "Years are counted from the filing date, as for patents."
+   ]
+  },
+  "VN": {
+   "approved_on": "2026-12-20",
+   "currency": "VND",
+   "termYears": 10,
+   "grantMonths": 12,
+   "catchUp": "grant",
+   "patentTiming": true,
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=VN&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (VN), Annex I: utility models"
+    },
+    {
+     "url": "https://www.wipo.int/wipolex/en/text/446473",
+     "part": "Circular No. 263/2016/TT-BTC"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Filing fee",
+     "amount": 150000
+    },
+    {
+     "id": "formality",
+     "stage": "filing",
+     "name": "Formality examination",
+     "amount": 180000
+    },
+    {
+     "id": "formality_sheets",
+     "stage": "filing",
+     "name": "Formality examination, for each sheet over six",
+     "amount": 8000,
+     "per": {
+      "measure": "pages_total",
+      "over": 6
+     }
+    },
+    {
+     "id": "priority",
+     "stage": "filing",
+     "name": "Priority claim, each",
+     "amount": 600000,
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     }
+    },
+    {
+     "id": "publication",
+     "stage": "filing",
+     "name": "Fee for publication",
+     "amount": 120000
+    },
+    {
+     "id": "publication_pages",
+     "stage": "filing",
+     "name": "Publication, for each page over six",
+     "amount": 10000,
+     "per": {
+      "measure": "pages_total",
+      "over": 6
+     }
+    },
+    {
+     "id": "search",
+     "stage": "search",
+     "name": "Search fee",
+     "amount": 600000
+    },
+    {
+     "id": "exam",
+     "stage": "examination",
+     "name": "Substantive examination",
+     "amount": 720000
+    },
+    {
+     "id": "exam_sheets",
+     "stage": "examination",
+     "name": "Substantive examination, for each sheet over six",
+     "amount": 32000,
+     "per": {
+      "measure": "pages_total",
+      "over": 6
+     }
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Fee for grant",
+     "amount": 660000
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 1st year",
+     "amount": 800000,
+     "year": 1,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_1",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 1st year",
+     "amount": 400000,
+     "year": 1,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 2nd year",
+     "amount": 800000,
+     "year": 2,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_2",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 2nd year",
+     "amount": 400000,
+     "year": 2,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 3rd year",
+     "amount": 1000000,
+     "year": 3,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_3",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 3rd year",
+     "amount": 600000,
+     "year": 3,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 4th year",
+     "amount": 1000000,
+     "year": 4,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_4",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 4th year",
+     "amount": 600000,
+     "year": 4,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 5th year",
+     "amount": 1300000,
+     "year": 5,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_5",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 5th year",
+     "amount": 900000,
+     "year": 5,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 6th year",
+     "amount": 1300000,
+     "year": 6,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_6",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 6th year",
+     "amount": 900000,
+     "year": 6,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 7th year",
+     "amount": 1700000,
+     "year": 7,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_7",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 7th year",
+     "amount": 1300000,
+     "year": 7,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_8",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 8th year",
+     "amount": 1700000,
+     "year": 8,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_8",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 8th year",
+     "amount": 1300000,
+     "year": 8,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_9",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 9th year",
+     "amount": 2300000,
+     "year": 9,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_9",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 9th year",
+     "amount": 1900000,
+     "year": 9,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    },
+    {
+     "id": "renewal_10",
+     "stage": "renewal",
+     "name": "Annual fee, first independent claim, 10th year",
+     "amount": 2300000,
+     "year": 10,
+     "base": "grant",
+     "catch": "none"
+    },
+    {
+     "id": "renewal_claims_10",
+     "stage": "renewal",
+     "name": "Annual fee, each further independent claim, 10th year",
+     "amount": 1900000,
+     "year": 10,
+     "base": "grant",
+     "catch": "none",
+     "per": {
+      "measure": "claims_independent",
+      "over": 1
+     }
+    }
+   ],
+   "notes": [
+    "Vietnam calls this right a patent for utility solution. Filing, examination and grant cost the same as for a patent.",
+    "Annual fees are counted from grant, at the full rates of Circular 263/2016. Fees per drawing are not included."
+   ]
+  }
+ }
+}
