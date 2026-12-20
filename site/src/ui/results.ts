@@ -10,7 +10,7 @@ import type { Refusal } from "../engine/reductions";
 import { europeanPatentCovered, takesEuropeanDates } from "../engine/states";
 import type { Dataset, FeeRecord, Office, Scenario } from "../engine/types";
 import type { FactDefinitions } from "./state";
-import { listText, scenarioSummary } from "./summary";
+import { CALCULATION_DETAILS, listText, scenarioSummary } from "./summary";
 import { ADVANCED, readsApplicant, versionOf } from "./version";
 
 // Results view: totals, offices not covered, one section per office (fee lines by stage, renewal summary, notes,
@@ -986,7 +986,7 @@ export function renderResults(result: Result, data: Dataset, scenario: Scenario,
     (sameVersion ? section.querySelector<HTMLDetailsElement>(selector)?.open : undefined) ?? (isRose() && basic);
   const expanded = isOpen(".scenario-details");
   children.push(element("details", { className: "scenario-details", open: expanded }, [
-    element("summary", { textContent: "Calculation details" }),
+    element("summary", { textContent: CALCULATION_DETAILS }),
     element("p", { className: "scenario-summary", textContent: scenarioSummary(scenario, data) }),
   ]));
   const totals = totalsBox(result, data, scenario, facts, full);

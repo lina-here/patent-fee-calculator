@@ -117,6 +117,7 @@ test.describe("exports", () => {
     expect(header).toEqual(HEADER);
     for (const row of rows) expect(row).toHaveLength(HEADER.length);
     const of = (label: string) => rows.filter((row) => row[column("Scenario")] === label);
+    const isDetail = (row: string[]) => row[column("Stage")] === "Calculation details";
     const isNote = (row: string[]) => row[column("Office")] === "" && row[column("Fee")] === ""; // scenario notes
     const isTotal = (row: string[]) => row[column("Office")] === "" && !isNote(row);
     const isLine = (row: string[]) => !isTotal(row) && row[column("Amount")] !== "";
@@ -159,18 +160,19 @@ test.describe("exports", () => {
       [rateText, await estimate(0), "EUR"],
     ]);
     expect(first.at(-3)![column("Checked on")]).toBe("2026-12-01");
-    expect(first.filter(isNote).map((row) => row[column("Notes")])).toEqual([
+    expect(first.filter((row) => isNote(row) && !isDetail(row)).map((row) => row[column("Notes")])).toEqual([
       "Version: Advanced",
       "Official fees only. Not included: attorney and agent fees, translation costs, late fees, office action costs, bank and payment charges, currency conversion costs.",
       LATER_YEARS,
     ]);
-    expect(first.length).toBe(firstAmounts.length + firstHeld + 5);
+    expect(first.filter(isDetail).length).toBeGreaterThan(1);
+    expect(first.length).toBe(firstAmounts.length + firstHeld + first.filter(isDetail).length + 5);
     expect(totals(second)).toEqual([
       ["Total", "300", "GBP"],
       ["Total", "1750", "USD"],
       [`${rateText} (partial: leaves out GBP)`, await estimate(1), "EUR"],
     ]);
-    expect(second.length).toBe(secondAmounts.length + second.filter(isLeftOut).length + 6);
+    expect(second.length).toBe(secondAmounts.length + second.filter(isLeftOut).length + second.filter(isDetail).length + 6);
   });
 
   test("CSV: an office not covered gets one row without an amount", async ({ page }) => {

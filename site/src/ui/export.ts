@@ -36,6 +36,7 @@ import {
   translationNotes,
 } from "./results";
 import { attorneyRows } from "./attorney";
+import { CALCULATION_DETAILS, summarySentences } from "./summary";
 import { COUNT_FIELDS, type FactDefinitions } from "./state";
 import { VERSION_TEXT, versionOf } from "./version";
 
@@ -110,7 +111,7 @@ const versionNote = (s: Scenario): string => `Version: ${VERSION_TEXT[versionOf(
 // amounts kept; reductions refused in Notes) and one row per fee left out of the totals (held, no amount); one row per
 // office not covered and per PCT role with no covered authority; one total per currency; the display-currency
 // estimate; what the totals leave out; later years at today's fees. No due dates. UTF-8 BOM, CRLF line ends. Each
-// scenario opens with a notes row naming its version. scenarios: as calculated (ui/version.ts); dataset: one for all,
+// scenario opens with a notes row naming its version, then the page's calculation details, one sentence per row. scenarios: as calculated (ui/version.ts); dataset: one for all,
 // or one per scenario (the data it calculated with).
 export function buildCsv(scenarios: Scenario[], results: (Result | null)[], dataset: Dataset | Dataset[], facts: FactDefinitions): string {
   const rows: string[] = [KEYS.map((key) => csvField(COLUMNS[key])).join(",")];
@@ -123,6 +124,7 @@ export function buildCsv(scenarios: Scenario[], results: (Result | null)[], data
       rows.push(csvRow({ scenario: label, fee: NOT_CALCULATED }));
       return;
     }
+    rows.push(...summarySentences(scenario, data).map((text) => csvRow({ scenario: label, stage: CALCULATION_DETAILS, notes: text })));
     const codes = internationalCodes(data.offices);
     const lineRow = (line: Line) =>
       csvRow({

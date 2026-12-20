@@ -2,6 +2,7 @@ import { expect, test } from "@playwright/test";
 import type { Result } from "../../site/src/engine/calculate";
 import type { Dataset, Scenario } from "../../site/src/engine/types";
 import { buildCsv, guardFormula } from "../../site/src/ui/export";
+import { scenarioSummary } from "../../site/src/ui/summary";
 
 test("guardFormula: = + - @ (after spaces), tab and CR lead to an apostrophe; other text unchanged", () => {
   for (const value of ["=1+1", "+cmd", "-2+3", "@SUM(A1)", "\tx", "\rx", "  =x"]) expect(guardFormula(value)).toBe(`'${value}`);
@@ -39,6 +40,8 @@ test.describe("buildCsv: notes rows, refusals, missing authorities, rounded esti
     ep_states: [],
     ext_states: [],
     up_requested: false,
+    counts: { claims_total: 15, pages_total: 30 },
+    years_budgeted: 10,
   } as unknown as Scenario;
   const line = {
     office: "XA",
@@ -79,6 +82,13 @@ test.describe("buildCsv: notes rows, refusals, missing authorities, rounded esti
   test("a line's refusals go in its notes", () => {
     const filing = rows().find((row) => row[column("Fee")] === "Filing fee")!;
     expect(filing[column("Notes")]).toContain("Not applied: answer 'nationality' for applicant 1");
+  });
+
+  test("calculation details: the page's summary, one sentence per row, before the fees", () => {
+    const details = rows().filter((row) => row[column("Stage")] === "Calculation details");
+    expect(details.map((row) => row[column("Notes")]).join(" ")).toBe(scenarioSummary(scenario, data));
+    expect(details.length).toBeGreaterThan(1);
+    expect(rows().findIndex((row) => row[column("Fee")] === "Filing fee")).toBe(2 + details.length + 1); // header, version, details, priority note
   });
 
   test("priority lost: one scenario row", () => {

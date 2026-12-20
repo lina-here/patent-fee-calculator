@@ -5,6 +5,8 @@ import { SIZE_LABELS } from "../engine/size";
 import type { Dataset, Scenario } from "../engine/types";
 import { ADVANCED, versionOf } from "./version";
 
+export const CALCULATION_DETAILS = "Calculation details"; // heading on screen, Stage cell in the CSV
+
 export const KIND_TEXT: Record<string, string> = {
   natural_person: "Natural person",
   company: "Company",
@@ -23,7 +25,8 @@ export function listText(items: string[]): string {
 
 const plural = (count: number, word: string): string => `${count} ${word}${count === 1 ? "" : "s"}`;
 
-export function scenarioSummary(s: Scenario, data: Pick<Dataset, "offices" | "settings">): string {
+// One entry per sentence: the CSV gives each its own row.
+export function summarySentences(s: Scenario, data: Pick<Dataset, "offices" | "settings">): string[] {
   const name = (code: string) => nameOf(data, code);
   const kind = s.protection === "utility_model" ? "A utility model" : "A patent";
   const advanced = versionOf(s) === ADVANCED;
@@ -67,6 +70,8 @@ export function scenarioSummary(s: Scenario, data: Pick<Dataset, "offices" | "se
   const fees = offices.length > 0 || s.route === "pct"
     ? `Fees shown: official fees for filing, search, examination and grant, ${renewals}.`
     : "No fees shown until an office is chosen.";
-  sentences.push(`Application size: ${advanced ? `${size}.` : "the office defaults."} ${fees}`);
-  return sentences.join(" ");
+  sentences.push(`Application size: ${advanced ? `${size}.` : "the office defaults."}`, fees);
+  return sentences;
 }
+
+export const scenarioSummary = (s: Scenario, data: Pick<Dataset, "offices" | "settings">): string => summarySentences(s, data).join(" ");
