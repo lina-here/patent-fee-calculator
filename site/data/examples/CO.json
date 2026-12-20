@@ -1,0 +1,280 @@
+[
+  {
+    "id": "CO-1",
+    "title": "Colombia DIRECT, 10 claims, 1 year budget",
+    "scenario": {
+      "id": "co-1",
+      "label": "Colombia DIRECT, 10 claims, 1 year budget",
+      "route": "direct",
+      "ro": "CO",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "es",
+      "priority_date": "2026-12-20",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 10,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 1,
+      "include_renewals": true,
+      "display_currency": "COP",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 118000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "direct_exam_fee",
+          "amount": 1830000,
+          "currency": "COP"
+        }
+      ],
+      "total_by_currency": {
+        "COP": 1948000
+      }
+    },
+    "worked": "SIC 6167 online items 1.1.1.1.1 and 1.1.1.1.10. Ten claims, no priority. 118000 + 1830000 = 1948000 COP.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "CO-2",
+    "title": "Colombia DIRECT, 11 claims, 8 year budget",
+    "scenario": {
+      "id": "co-2",
+      "label": "Colombia DIRECT, 11 claims, 8 year budget",
+      "route": "direct",
+      "ro": "CO",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "es",
+      "priority_date": "2027-01-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 11,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "COP",
+      "overrides": {
+        "CO": {
+          "counts": {
+            "priority_claims": 1
+          }
+        }
+      }
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 126000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "priority_claim_fee",
+          "amount": 325000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "extra_claim_fee",
+          "amount": 63000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "direct_exam_fee",
+          "amount": 1957000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 645500,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 645500,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 645500,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 645500,
+          "currency": "COP"
+        }
+      ],
+      "total_by_currency": {
+        "COP": 5053000
+      }
+    },
+    "worked": "SIC 75972 direct, one priority explicitly requested, one excess claim, years 5–8 after grant. 126000 + 325000 + 63000 + 1957000 + 645500 + 645500 + 645500 + 645500 = 5053000 COP.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "CO-3",
+    "title": "Colombia PCT, 20 claims, 8 year budget",
+    "scenario": {
+      "id": "co-3",
+      "label": "Colombia PCT, 20 claims, 8 year budget",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "CO"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "COP",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 126000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "nat_extra_claim_fee",
+          "amount": 630000,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 1710500,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 645500,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 645500,
+          "currency": "COP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 645500,
+          "currency": "COP"
+        }
+      ],
+      "total_by_currency": {
+        "COP": 4403000,
+        "USD": 4101
+      }
+    },
+    "worked": "International phase per CL-1, USD 285 + 1416 + 2400 = 4101. SIC 75972 national phase, ten excess claims at 63000, ISR, years 6–8 after grant. 126000 + 630000 + 1710500 + 645500 + 645500 + 645500 = 4403000 COP.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

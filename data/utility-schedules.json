@@ -3299,6 +3299,307 @@
     "Vietnam calls this right a patent for utility solution. Filing, examination and grant cost the same as for a patent.",
     "Annual fees are counted from grant, at the full rates of Circular 263/2016. Fees per drawing are not included."
    ]
+  },
+  "CO": {
+   "approved_on": "2026-12-20",
+   "currency": "COP",
+   "termYears": 10,
+   "grantMonths": 36,
+   "catchUp": "none",
+   "day": "month_end",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
+     "part": "CO.09, CO.12 and Annex CO.I, utility models"
+    },
+    {
+     "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+     "part": "SIC Resolution 6167 of 2026, online utility models, sections 1.1.1.1, 1.1.1.2.2 and 1.1.1.3.2.16"
+    },
+    {
+     "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+     "part": "SIC Resolution 75972 of 2026, online utility models, sections 1.1.1.1, 1.1.1.2.2 and 1.1.1.3.2.16"
+    }
+   ],
+   "fees": [
+    {
+     "id": "model_filing",
+     "stage": "filing",
+     "name": "Utility model filing fee",
+     "amount": [
+      {
+       "amount": 104500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 111500,
+       "valid_from": "2027-01-01"
+      }
+     ]
+    },
+    {
+     "id": "model_extra_claim",
+     "stage": "filing",
+     "name": "Each claim above ten",
+     "amount": [
+      {
+       "amount": 32500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 34500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "per": {
+      "measure": "claims_total",
+      "over": 10
+     }
+    },
+    {
+     "id": "priority_claim_fee",
+     "stage": "filing",
+     "name": "Priority request per priority",
+     "amount": [
+      {
+       "amount": 304000,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 325000,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "route": "direct",
+     "per": {
+      "measure": "priority_claims",
+      "over": 0
+     }
+    },
+    {
+     "id": "model_exam",
+     "stage": "examination",
+     "name": "Utility model examination",
+     "amount": [
+      {
+       "amount": 1034000,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 1105500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "route": "direct"
+    },
+    {
+     "id": "model_exam_pct",
+     "stage": "examination",
+     "name": "Utility model examination with international search report",
+     "amount": [
+      {
+       "amount": 842500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 901000,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "route": "pct"
+    },
+    {
+     "id": "model_year_1",
+     "stage": "renewal",
+     "name": "Utility model year 1",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 1,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_2",
+     "stage": "renewal",
+     "name": "Utility model year 2",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 2,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_3",
+     "stage": "renewal",
+     "name": "Utility model year 3",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 3,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_4",
+     "stage": "renewal",
+     "name": "Utility model year 4",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 4,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_5",
+     "stage": "renewal",
+     "name": "Utility model year 5",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 5,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_6",
+     "stage": "renewal",
+     "name": "Utility model year 6",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 6,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_7",
+     "stage": "renewal",
+     "name": "Utility model year 7",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 7,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_8",
+     "stage": "renewal",
+     "name": "Utility model year 8",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 8,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_9",
+     "stage": "renewal",
+     "name": "Utility model year 9",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 9,
+     "payable": "after_grant"
+    },
+    {
+     "id": "model_year_10",
+     "stage": "renewal",
+     "name": "Utility model year 10",
+     "amount": [
+      {
+       "amount": 360500,
+       "valid_from": "2026-09-10",
+       "valid_to": "2026-12-31"
+      },
+      {
+       "amount": 385500,
+       "valid_from": "2027-01-01"
+      }
+     ],
+     "year": 10,
+     "payable": "after_grant"
+    }
+   ],
+   "notes": [
+    "Online filing in Spanish includes ten claims. PCT entry assumes an international search report and covers Colombian fees only.",
+    "Examination is budgeted at filing or entry. The request is due within three months after publication by the Office. A later payment may change the rate.",
+    "The ten-year term starts at filing. Annual fees are budgeted after grant at the end of the anniversary month. The estimate uses the patent grant assumption of 36 months from filing or entry unless changed.",
+    "Rates are available from 10 September 2026. Years after 2027 use the published 2027 tariff as an estimate."
+   ]
   }
  }
 }

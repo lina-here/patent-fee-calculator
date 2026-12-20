@@ -40,7 +40,13 @@
         {
           "amount": 118000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 126000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "when": {
@@ -56,10 +62,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Filing fee Online 118,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 118000
+          "amount": 118000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.2.2.1",
+          "page_updated": "2026-01-30",
+          "amount": 118000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.2.2.1",
+          "page_updated": "2026-09-23",
+          "amount": 126000,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "filing_fee",
@@ -69,7 +90,13 @@
         {
           "amount": 118000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 126000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "when": {
@@ -82,13 +109,21 @@
       },
       "sources": [
         {
-          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Filing fee Online 118,000 COP",
-          "page_updated": "2026-09-10",
-          "amount": 118000
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.1.1",
+          "page_updated": "2026-01-30",
+          "amount": 118000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.1.1",
+          "page_updated": "2026-09-23",
+          "amount": 126000,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "exam_fee",
@@ -98,7 +133,13 @@
         {
           "amount": 1599500,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1710500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "when": {
@@ -114,10 +155,209 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Fee for requesting examination, where an international search report has been established Online 1,599,500 COP",
           "page_updated": "2026-09-10",
-          "amount": 1599500
+          "amount": 1599500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.2.2.5",
+          "page_updated": "2026-01-30",
+          "amount": 1599500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.2.2.5",
+          "page_updated": "2026-09-23",
+          "amount": 1710500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "direct_exam_fee",
+      "stage": "examination",
+      "name": "Examination, direct filing",
+      "versions": [
+        {
+          "amount": 1830000,
+          "currency": "COP",
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1957000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "examination_request",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.1.10",
+          "page_updated": "2026-01-30",
+          "amount": 1830000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.1.10",
+          "page_updated": "2026-09-23",
+          "amount": 1957000,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-20"
+    },
+    {
+      "id": "priority_claim_fee",
+      "stage": "filing",
+      "name": "Priority request, per priority",
+      "versions": [
+        {
+          "amount": 304000,
+          "currency": "COP",
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 325000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.1.9",
+          "page_updated": "2026-01-30",
+          "amount": 304000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.1.9",
+          "page_updated": "2026-09-23",
+          "amount": 325000,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-20",
+      "quantity": {
+        "measure": "priority_claims",
+        "over": 0
+      }
+    },
+    {
+      "id": "extra_claim_fee",
+      "stage": "filing",
+      "name": "Each claim above ten",
+      "versions": [
+        {
+          "amount": 59000,
+          "currency": "COP",
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 63000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "direct"
+      },
+      "due": {
+        "base": "filing",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.1.3",
+          "page_updated": "2026-01-30",
+          "amount": 59000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.1.3",
+          "page_updated": "2026-09-23",
+          "amount": 63000,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-20",
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      }
+    },
+    {
+      "id": "nat_extra_claim_fee",
+      "stage": "entry",
+      "name": "Each claim above ten at entry",
+      "versions": [
+        {
+          "amount": 59000,
+          "currency": "COP",
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 63000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "when": {
+        "fact": "route",
+        "eq": "pct"
+      },
+      "due": {
+        "base": "entry",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.2.2.3",
+          "page_updated": "2026-01-30",
+          "amount": 59000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.2.2.3",
+          "page_updated": "2026-09-23",
+          "amount": 63000,
+          "valid_from": "2027-01-01"
+        }
+      ],
+      "checked_on": "2026-12-20",
+      "quantity": {
+        "measure": "claims_total",
+        "over": 10
+      }
     },
     {
       "id": "renewal_1",
@@ -127,7 +367,13 @@
         {
           "amount": 388000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 415000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -142,10 +388,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 388000
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-01-30",
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-09-23",
+          "amount": 415000,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_2",
@@ -155,7 +416,13 @@
         {
           "amount": 388000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 415000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -170,10 +437,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 388000
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-01-30",
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-09-23",
+          "amount": 415000,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_3",
@@ -183,7 +465,13 @@
         {
           "amount": 388000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 415000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -198,10 +486,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 388000
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-01-30",
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-09-23",
+          "amount": 415000,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_4",
@@ -211,7 +514,13 @@
         {
           "amount": 388000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 415000,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -226,10 +535,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 1st to the 4th year, per year Online 388,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 388000
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-01-30",
+          "amount": 388000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.6",
+          "page_updated": "2026-09-23",
+          "amount": 415000,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_5",
@@ -239,7 +563,13 @@
         {
           "amount": 603500,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 645500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -254,10 +584,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
           "page_updated": "2026-09-10",
-          "amount": 603500
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-01-30",
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-09-23",
+          "amount": 645500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_6",
@@ -267,7 +612,13 @@
         {
           "amount": 603500,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 645500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -282,10 +633,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
           "page_updated": "2026-09-10",
-          "amount": 603500
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-01-30",
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-09-23",
+          "amount": 645500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_7",
@@ -295,7 +661,13 @@
         {
           "amount": 603500,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 645500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -310,10 +682,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
           "page_updated": "2026-09-10",
-          "amount": 603500
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-01-30",
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-09-23",
+          "amount": 645500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_8",
@@ -323,7 +710,13 @@
         {
           "amount": 603500,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 645500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -338,10 +731,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 5th to the 8th year, per year Online 603,500 COP",
           "page_updated": "2026-09-10",
-          "amount": 603500
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-01-30",
+          "amount": 603500,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.7",
+          "page_updated": "2026-09-23",
+          "amount": 645500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_9",
@@ -351,7 +759,13 @@
         {
           "amount": 904000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 966500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -366,10 +780,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 904000
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-01-30",
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-09-23",
+          "amount": 966500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_10",
@@ -379,7 +808,13 @@
         {
           "amount": 904000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 966500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -394,10 +829,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 904000
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-01-30",
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-09-23",
+          "amount": 966500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_11",
@@ -407,7 +857,13 @@
         {
           "amount": 904000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 966500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -422,10 +878,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 904000
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-01-30",
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-09-23",
+          "amount": 966500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_12",
@@ -435,7 +906,13 @@
         {
           "amount": 904000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 966500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -450,10 +927,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 9th to the 12th year, per year Online 904,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 904000
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-01-30",
+          "amount": 904000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.8",
+          "page_updated": "2026-09-23",
+          "amount": 966500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_13",
@@ -463,7 +955,13 @@
         {
           "amount": 1404000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1501500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -478,10 +976,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1404000
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-01-30",
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-09-23",
+          "amount": 1501500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_14",
@@ -491,7 +1004,13 @@
         {
           "amount": 1404000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1501500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -506,10 +1025,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1404000
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-01-30",
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-09-23",
+          "amount": 1501500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_15",
@@ -519,7 +1053,13 @@
         {
           "amount": 1404000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1501500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -534,10 +1074,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1404000
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-01-30",
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-09-23",
+          "amount": 1501500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_16",
@@ -547,7 +1102,13 @@
         {
           "amount": 1404000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1501500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -562,10 +1123,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 13th to the 16th year, per year Online 1,404,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1404000
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-01-30",
+          "amount": 1404000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.9",
+          "page_updated": "2026-09-23",
+          "amount": 1501500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_17",
@@ -575,7 +1151,13 @@
         {
           "amount": 1866000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1995500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -590,10 +1172,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1866000
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-01-30",
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-09-23",
+          "amount": 1995500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_18",
@@ -603,7 +1200,13 @@
         {
           "amount": 1866000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1995500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -618,10 +1221,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1866000
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-01-30",
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-09-23",
+          "amount": 1995500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_19",
@@ -631,7 +1249,13 @@
         {
           "amount": 1866000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1995500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -646,10 +1270,25 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1866000
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-01-30",
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-09-23",
+          "amount": 1995500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     },
     {
       "id": "renewal_20",
@@ -659,7 +1298,13 @@
         {
           "amount": 1866000,
           "currency": "COP",
-          "valid_from": "2026-09-10"
+          "valid_from": "2026-09-10",
+          "valid_to": "2026-12-31"
+        },
+        {
+          "amount": 1995500,
+          "currency": "COP",
+          "valid_from": "2027-01-01"
         }
       ],
       "due": {
@@ -674,18 +1319,32 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CO&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (CO), Annex CO.I, Fees: Annual fees: for the 17th to the 20th year, per year Online 1,866,000 COP",
           "page_updated": "2026-09-10",
-          "amount": 1866000
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://tramites1.suit.gov.co/registro-web/suit_descargar_archivo?A=139692",
+          "part": "SIC Resolution 6167 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-01-30",
+          "amount": 1866000,
+          "valid_from": "2026-09-10"
+        },
+        {
+          "url": "https://www.cerlatam.com/wp-content/uploads/2026/09/Resolucion-No.-75972-de-2026.pdf",
+          "part": "SIC Resolution 75972 of 2026, online tariff 1.1.1.3.2.10",
+          "page_updated": "2026-09-23",
+          "amount": 1995500,
+          "valid_from": "2027-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-20"
     }
   ],
   "reductions": [],
   "assumptions": [
-    "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
-    "Amounts: PCT Applicant's Guide, Annex CO.I, in the version valid from 10 September 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
-    "Not listed in the Guide, so not in the total: the examination fee for a direct filing (only the fee with an international search report is given).",
-    "Online amounts (paper filing costs more).",
+    "Online invention patent in Spanish. Ten claims included. Each additional claim is charged separately. Direct filings include a fee per priority invoked.",
+    "PCT entry assumes an international search report. The examination request is budgeted at filing or entry. Its legal deadline runs from publication.",
+    "Rates covered from 10 September 2026. SIC Resolution 75972 applies from January 2027. Later years use 2027 amounts as estimates.",
     "Annual fees are payable only once the patent is granted (Guide, CO.09): years begun before grant are left out.",
     "The Office re-calculates its fees every year for inflation.",
     "Grant assumed 36 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 35.9 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
