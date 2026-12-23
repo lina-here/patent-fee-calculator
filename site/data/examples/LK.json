@@ -1,0 +1,434 @@
+[
+  {
+    "id": "LK-1",
+    "title": "PCT national phase in Sri Lanka, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "lk-1",
+      "label": "PCT national phase in Sri Lanka, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "LK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "LKR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 6900,
+          "currency": "LKR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "LKR": 6900
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (LK), Annex LK.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 6900 = 6900 LKR. Grant 75 months after filing; the first annual fee is for the third year from grant. Amounts without VAT. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LK-2",
+    "title": "PCT national phase in Sri Lanka, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "lk-2",
+      "label": "PCT national phase in Sri Lanka, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "LK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "LKR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 6900,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 4600,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5750,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 8050,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 9200,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 11500,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 13800,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 16100,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 18400,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 20700,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 23000,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 25300,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 26450,
+          "currency": "LKR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "LKR": 189750
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (LK), Annex LK.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 6900 + renewal_1 4600 + renewal_2 5750 + renewal_3 8050 + renewal_4 9200 + renewal_5 11500 + renewal_6 13800 + renewal_7 16100 + renewal_8 18400 + renewal_9 20700 + renewal_10 23000 + renewal_11 25300 + renewal_12 26450 = 189750 LKR. Grant 75 months after filing; the first annual fee is for the third year from grant. Amounts without VAT. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LK-3",
+    "title": "Direct filing in Sri Lanka, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "lk-3",
+      "label": "Direct filing in Sri Lanka, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "LK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "LK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "LKR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 6900,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 4600,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5750,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 8050,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 9200,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 11500,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 13800,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 16100,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 18400,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 20700,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 23000,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 25300,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 26450,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 28750,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 40250,
+          "currency": "LKR"
+        }
+      ],
+      "total_by_currency": {
+        "LKR": 258750
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (LK), Annex LK.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 6900 + renewal_1 4600 + renewal_2 5750 + renewal_3 8050 + renewal_4 9200 + renewal_5 11500 + renewal_6 13800 + renewal_7 16100 + renewal_8 18400 + renewal_9 20700 + renewal_10 23000 + renewal_11 25300 + renewal_12 26450 + renewal_13 28750 + renewal_14 40250 = 258750 LKR. Grant 57 months after filing; the first annual fee is for the third year from grant. Amounts without VAT. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LK-4",
+    "title": "Direct filing in Sri Lanka, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "lk-4",
+      "label": "Direct filing in Sri Lanka, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "LK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "LK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "LKR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2875,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 4600,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5750,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 8050,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 9200,
+          "currency": "LKR"
+        }
+      ],
+      "total_by_currency": {
+        "LKR": 30475
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (LK), Annex LK.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 2875 + renewal_1 4600 + renewal_2 5750 + renewal_3 8050 + renewal_4 9200 = 30475 LKR. Grant 57 months after filing; the first annual fee is for the third year from grant. Amounts without VAT. Application fee for a natural person. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

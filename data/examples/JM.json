@@ -1,0 +1,514 @@
+[
+  {
+    "id": "JM-1",
+    "title": "PCT national phase in Jamaica, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "jm-1",
+      "label": "PCT national phase in Jamaica, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "JM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "JMD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 30000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 6500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 9500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 13000,
+          "currency": "JMD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "JMD": 70000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (JM), Annex JM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 30000 + renewal_4 6500 + renewal_5 9500 + renewal_6 11000 + renewal_7 13000 = 70000 JMD. Annual fees only after grant, 36 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "JM-2",
+    "title": "PCT national phase in Jamaica, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "jm-2",
+      "label": "PCT national phase in Jamaica, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "JM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "JMD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 30000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 6500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 9500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 13000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 16000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 19000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 24000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 25000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 26000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 27000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 31000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 37000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 42000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 65800,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 75000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 100000,
+          "currency": "JMD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "JMD": 557800
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (JM), Annex JM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 30000 + renewal_4 6500 + renewal_5 9500 + renewal_6 11000 + renewal_7 13000 + renewal_8 16000 + renewal_9 19000 + renewal_10 24000 + renewal_11 25000 + renewal_12 26000 + renewal_13 27000 + renewal_14 31000 + renewal_15 37000 + renewal_16 42000 + renewal_17 65800 + renewal_18 75000 + renewal_19 100000 = 557800 JMD. Annual fees only after grant, 36 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "JM-3",
+    "title": "Direct filing in Jamaica, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "jm-3",
+      "label": "Direct filing in Jamaica, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "JM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "JM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "JMD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 30000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 4500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 6500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 9500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 13000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 16000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 19000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 24000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 25000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 26000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 27000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 31000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 37000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 42000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 65800,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 75000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 100000,
+          "currency": "JMD"
+        }
+      ],
+      "total_by_currency": {
+        "JMD": 567300
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (JM), Annex JM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 30000 + renewal_2 4500 + renewal_3 5000 + renewal_4 6500 + renewal_5 9500 + renewal_6 11000 + renewal_7 13000 + renewal_8 16000 + renewal_9 19000 + renewal_10 24000 + renewal_11 25000 + renewal_12 26000 + renewal_13 27000 + renewal_14 31000 + renewal_15 37000 + renewal_16 42000 + renewal_17 65800 + renewal_18 75000 + renewal_19 100000 = 567300 JMD. Annual fees only after grant, 18 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "JM-4",
+    "title": "Direct filing in Jamaica, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "jm-4",
+      "label": "Direct filing in Jamaica, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "JM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "JM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "JMD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 30000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 4500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 6500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 9500,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 11000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 13000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 16000,
+          "currency": "JMD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 19000,
+          "currency": "JMD"
+        }
+      ],
+      "total_by_currency": {
+        "JMD": 114500
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (JM), Annex JM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=JM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 30000 + renewal_2 4500 + renewal_3 5000 + renewal_4 6500 + renewal_5 9500 + renewal_6 11000 + renewal_7 13000 + renewal_8 16000 + renewal_9 19000 = 114500 JMD. Annual fees only after grant, 18 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

@@ -1,0 +1,554 @@
+[
+  {
+    "id": "IR-1",
+    "title": "PCT national phase in Iran, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ir-1",
+      "label": "PCT national phase in Iran, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "IRR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2500000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 5000000,
+          "currency": "IRR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "IRR": 37500000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (IR), Annex IR.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 2500000 + grant_fee 5000000 + renewal_3 5000000 + renewal_4 5000000 + renewal_5 5000000 + renewal_6 5000000 + renewal_7 5000000 + renewal_8 5000000 = 37500000 IRR. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "IR-2",
+    "title": "PCT national phase in Iran, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ir-2",
+      "label": "PCT national phase in Iran, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "IR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "IRR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 2500000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 5000000,
+          "currency": "IRR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "IRR": 97500000
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (IR), Annex IR.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 2500000 + grant_fee 5000000 + renewal_3 5000000 + renewal_4 5000000 + renewal_5 5000000 + renewal_6 5000000 + renewal_7 5000000 + renewal_8 5000000 + renewal_9 5000000 + renewal_10 5000000 + renewal_11 5000000 + renewal_12 5000000 + renewal_13 5000000 + renewal_14 5000000 + renewal_15 5000000 + renewal_16 5000000 + renewal_17 5000000 + renewal_18 5000000 + renewal_19 5000000 + renewal_20 5000000 = 97500000 IRR. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "IR-3",
+    "title": "Direct filing in Iran, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ir-3",
+      "label": "Direct filing in Iran, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "IR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "IR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "IRR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 2500000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 5000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 5000000,
+          "currency": "IRR"
+        }
+      ],
+      "total_by_currency": {
+        "IRR": 97500000
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (IR), Annex IR.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 2500000 + grant_fee 5000000 + renewal_3 5000000 + renewal_4 5000000 + renewal_5 5000000 + renewal_6 5000000 + renewal_7 5000000 + renewal_8 5000000 + renewal_9 5000000 + renewal_10 5000000 + renewal_11 5000000 + renewal_12 5000000 + renewal_13 5000000 + renewal_14 5000000 + renewal_15 5000000 + renewal_16 5000000 + renewal_17 5000000 + renewal_18 5000000 + renewal_19 5000000 + renewal_20 5000000 = 97500000 IRR. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "IR-4",
+    "title": "Direct filing in Iran, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "ir-4",
+      "label": "Direct filing in Iran, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "IR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "IR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "IRR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 500000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 1000000,
+          "currency": "IRR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1000000,
+          "currency": "IRR"
+        }
+      ],
+      "total_by_currency": {
+        "IRR": 9500000
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (IR), Annex IR.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IR&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 500000 + grant_fee 1000000 + renewal_3 1000000 + renewal_4 1000000 + renewal_5 1000000 + renewal_6 1000000 + renewal_7 1000000 + renewal_8 1000000 + renewal_9 1000000 + renewal_10 1000000 = 9500000 IRR. Amounts for a natural person. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

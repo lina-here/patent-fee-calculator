@@ -875,5 +875,112 @@
       }
     }
   ],
-  "CO": []
+  "CO": [],
+  "BB": [],
+  "BZ": [],
+  "DJ": [],
+  "GM": [],
+  "IR": [
+    {
+      "saving": "80% off",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "natural_persons"
+      ]
+    }
+  ],
+  "BW": [
+    {
+      "saving": "50% off",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "individuals_half"
+      ]
+    },
+    {
+      "saving": "50% off",
+      "who": "Small entities with at most 100 employees.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees",
+        "checked_on": "2026-12-20"
+      }
+    }
+  ],
+  "LS": [
+    {
+      "saving": "Lower fees, between 31% and 75% off most fees",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "nat_filing_fee_individual",
+        "filing_fee_individual",
+        "grant_fee_individual",
+        "renewal_2_individual",
+        "renewal_3_individual",
+        "renewal_5_individual",
+        "renewal_6_individual",
+        "renewal_7_individual",
+        "renewal_8_individual",
+        "renewal_9_individual",
+        "renewal_10_individual",
+        "renewal_11_individual",
+        "renewal_12_individual",
+        "renewal_13_individual",
+        "renewal_14_individual",
+        "renewal_15_individual"
+      ]
+    },
+    {
+      "saving": "The same lower fees",
+      "who": "Companies with at most 500 employees, recognised as a small entity by the Registrar.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I, Fees",
+        "checked_on": "2026-12-20"
+      }
+    }
+  ],
+  "MG": [
+    {
+      "saving": "20% off",
+      "who": "Every applicant lives or has its head office in one of the countries listed in Order No. 12285/2013.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=MG&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (MG), Annex MG.I, Fees",
+        "checked_on": "2026-12-20"
+      }
+    }
+  ],
+  "TM": [
+    {
+      "saving": "90% off",
+      "who": "Every applicant is an individual living in Turkmenistan.",
+      "counts": [
+        "residents"
+      ]
+    }
+  ],
+  "WS": [],
+  "PG": [],
+  "LK": [
+    {
+      "saving": "Lower application fee: 2,875 instead of 6,900 LKR",
+      "who": "Every applicant is an individual.",
+      "counts": [
+        "nat_filing_fee_individual",
+        "filing_fee_individual"
+      ]
+    },
+    {
+      "saving": "Application fee of 1,150 LKR",
+      "who": "Students.",
+      "source": {
+        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter",
+        "part": "PCT Applicant's Guide, National Chapter (LK), Annex LK.I, Fees",
+        "checked_on": "2026-12-20"
+      }
+    }
+  ],
+  "SC": [],
+  "JM": []
 }

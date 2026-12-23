@@ -74,7 +74,8 @@ const PRIORITY_RESTORED =
 // (extension fees are EP-file records; a state file is optional).
 export function codesFor(s: Scenario, data: Dataset): string[] {
   const codes: string[] = [];
-  if (s.route === "pct") {
+  // utility model: national phase fees only, as the form says
+  if (s.route === "pct" && s.protection !== "utility_model") {
     if (s.ro) codes.push(`RO-${s.ro}`);
     if (s.isa) codes.push(`ISA-${s.isa}`);
     if (s.sis) codes.push(`SISA-${s.sis}`);

@@ -1,0 +1,504 @@
+[
+  {
+    "id": "SC-1",
+    "title": "PCT national phase in Seychelles, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "sc-1",
+      "label": "PCT national phase in Seychelles, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SC"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "SCR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1500,
+          "currency": "SCR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SCR": 7500
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (SC), Annex SC.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 3000 + renewal_2 1000 + renewal_3 1000 + renewal_4 1000 + renewal_5 1500 = 7500 SCR. Annual fees counted from grant, 43 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "SC-2",
+    "title": "PCT national phase in Seychelles, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "sc-2",
+      "label": "PCT national phase in Seychelles, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "SC"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "SCR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1500,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 2000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 5000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 10000,
+          "currency": "SCR"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "SCR": 101500
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (SC), Annex SC.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 3000 + renewal_2 1000 + renewal_3 1000 + renewal_4 1000 + renewal_5 1500 + renewal_6 2000 + renewal_7 3000 + renewal_8 4000 + renewal_9 5000 + renewal_10 10000 + renewal_11 10000 + renewal_12 10000 + renewal_13 10000 + renewal_14 10000 + renewal_15 10000 + renewal_16 10000 + renewal_17 10000 = 101500 SCR. Annual fees counted from grant, 43 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "SC-3",
+    "title": "Direct filing in Seychelles, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "sc-3",
+      "label": "Direct filing in Seychelles, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "SC",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "SC"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "SCR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1500,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 2000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 5000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 10000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 10000,
+          "currency": "SCR"
+        }
+      ],
+      "total_by_currency": {
+        "SCR": 111500
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (SC), Annex SC.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 3000 + renewal_2 1000 + renewal_3 1000 + renewal_4 1000 + renewal_5 1500 + renewal_6 2000 + renewal_7 3000 + renewal_8 4000 + renewal_9 5000 + renewal_10 10000 + renewal_11 10000 + renewal_12 10000 + renewal_13 10000 + renewal_14 10000 + renewal_15 10000 + renewal_16 10000 + renewal_17 10000 + renewal_18 10000 = 111500 SCR. Annual fees counted from grant, 24 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "SC-4",
+    "title": "Direct filing in Seychelles, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "sc-4",
+      "label": "Direct filing in Seychelles, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "SC",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "SC"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "SCR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 1000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 1500,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 2000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 3000,
+          "currency": "SCR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 4000,
+          "currency": "SCR"
+        }
+      ],
+      "total_by_currency": {
+        "SCR": 16500
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (SC), Annex SC.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SC&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 3000 + renewal_2 1000 + renewal_3 1000 + renewal_4 1000 + renewal_5 1500 + renewal_6 2000 + renewal_7 3000 + renewal_8 4000 = 16500 SCR. Annual fees counted from grant, 24 months after filing. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

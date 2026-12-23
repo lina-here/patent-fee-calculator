@@ -1,0 +1,349 @@
+[
+  {
+    "id": "WS-1",
+    "title": "PCT national phase in Samoa, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ws-1",
+      "label": "PCT national phase in Samoa, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "WS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "WST",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 500,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "nat_search_fee",
+          "amount": 30,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 400,
+          "currency": "WST"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "WST": 930
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (WS), Annex WS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 500 + nat_search_fee 30 + maintenance_5 400 = 930 WST. One maintenance fee every five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "WS-2",
+    "title": "PCT national phase in Samoa, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ws-2",
+      "label": "PCT national phase in Samoa, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "WS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "WST",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 500,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "nat_search_fee",
+          "amount": 30,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 400,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_10",
+          "amount": 400,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_15",
+          "amount": 400,
+          "currency": "WST"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "WST": 1730
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (WS), Annex WS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 500 + nat_search_fee 30 + maintenance_5 400 + maintenance_10 400 + maintenance_15 400 = 1730 WST. One maintenance fee every five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "WS-3",
+    "title": "Direct filing in Samoa, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ws-3",
+      "label": "Direct filing in Samoa, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "WS",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "WS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "WST",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 500,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 30,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 400,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_10",
+          "amount": 400,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_15",
+          "amount": 400,
+          "currency": "WST"
+        }
+      ],
+      "total_by_currency": {
+        "WST": 1730
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (WS), Annex WS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 500 + search_fee 30 + maintenance_5 400 + maintenance_10 400 + maintenance_15 400 = 1730 WST. One maintenance fee every five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "WS-4",
+    "title": "Direct filing in Samoa, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "ws-4",
+      "label": "Direct filing in Samoa, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "WS",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "WS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "WST",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 500,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 30,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_5",
+          "amount": 400,
+          "currency": "WST"
+        },
+        {
+          "fee_id": "maintenance_10",
+          "amount": 400,
+          "currency": "WST"
+        }
+      ],
+      "total_by_currency": {
+        "WST": 1330
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (WS), Annex WS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=WS&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 500 + search_fee 30 + maintenance_5 400 + maintenance_10 400 = 1330 WST. One maintenance fee every five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

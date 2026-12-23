@@ -1,0 +1,324 @@
+[
+  {
+    "id": "DJ-1",
+    "title": "PCT national phase in Djibouti, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "dj-1",
+      "label": "PCT national phase in Djibouti, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "DJ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "DJF",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 172500,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 75000,
+          "currency": "DJF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "DJF": 247500
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (DJ), Annex DJ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 172500 + maintenance_6 75000 = 247500 DJF. The filing fee covers examination, grant, publication and the first five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "DJ-2",
+    "title": "PCT national phase in Djibouti, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "dj-2",
+      "label": "PCT national phase in Djibouti, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "DJ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "DJF",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 172500,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 75000,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_11",
+          "amount": 100000,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_16",
+          "amount": 125000,
+          "currency": "DJF"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "DJF": 472500
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (DJ), Annex DJ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 172500 + maintenance_6 75000 + maintenance_11 100000 + maintenance_16 125000 = 472500 DJF. The filing fee covers examination, grant, publication and the first five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "DJ-3",
+    "title": "Direct filing in Djibouti, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "dj-3",
+      "label": "Direct filing in Djibouti, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "DJ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "DJ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "DJF",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 172500,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 75000,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_11",
+          "amount": 100000,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_16",
+          "amount": 125000,
+          "currency": "DJF"
+        }
+      ],
+      "total_by_currency": {
+        "DJF": 472500
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (DJ), Annex DJ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 172500 + maintenance_6 75000 + maintenance_11 100000 + maintenance_16 125000 = 472500 DJF. The filing fee covers examination, grant, publication and the first five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "DJ-4",
+    "title": "Direct filing in Djibouti, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "dj-4",
+      "label": "Direct filing in Djibouti, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "DJ",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "DJ"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "DJF",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 172500,
+          "currency": "DJF"
+        },
+        {
+          "fee_id": "maintenance_6",
+          "amount": 75000,
+          "currency": "DJF"
+        }
+      ],
+      "total_by_currency": {
+        "DJF": 247500
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (DJ), Annex DJ.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DJ&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 172500 + maintenance_6 75000 = 247500 DJF. The filing fee covers examination, grant, publication and the first five years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

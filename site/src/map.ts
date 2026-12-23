@@ -12,6 +12,7 @@ import { covered, unitaryOffice } from "./ui/choices";
 import { barList, type BarPart, PART_TEXT } from "./ui/countryBars";
 import { cannotJoin, chosenCountries, withCountry } from "./ui/mapChoice";
 import { modeRow } from "./ui/modes";
+import { listText } from "./ui/summary";
 import { element, formatAmount } from "./ui/results";
 import { type Comparison, decodeComparison, defaultScenario, encodeComparison, type FactDefinitions, RATE_BASE_CURRENCY, todayIso } from "./ui/state";
 import { ADVANCED, simpleFees, type Version, versionOf } from "./ui/version";
@@ -289,10 +290,12 @@ async function startMap(root: HTMLElement): Promise<void> {
     price();
     draw();
   });
+  // ARIPO members with fees of their own here are drawn with their national patent
+  const ownPatent = (data.offices.find((office) => office.code === "AP")?.member_states ?? []).filter((code) => codes.includes(code));
   const notes = [
     `One patent filed directly at each country's own office, with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
     ...(codes.includes("OA") ? ["One OAPI patent covers all its member countries in Africa, so the total is for all of them together."] : []),
-    ...(codes.includes("AP") ? ["In the countries of ARIPO, the African regional office, the cost is an ARIPO patent kept in that one country. Kenya and Uganda show their own national patent."] : []),
+    ...(codes.includes("AP") ? [`In the countries of ARIPO, the African regional office, the cost is an ARIPO patent kept in that one country. ${listText(ownPatent.map((code) => countryOf(code) ?? code))} show their own national patent.`] : []),
     "Each European country in colour shows a national patent, filed and renewed at that country's own office. Not every office examines it fully: some, such as the Netherlands and Lithuania, grant it without checking that the invention is new. Montenegro is not included yet. A European patent from the European Patent Office is a separate route: choose that office in the calculator to price it. The Unitary Patent is in the bar chart and the table, as it covers several countries at once.",
     "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",

@@ -1,0 +1,652 @@
+[
+  {
+    "id": "TM-1",
+    "title": "PCT national phase in Turkmenistan, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "tm-1",
+      "label": "PCT national phase in Turkmenistan, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "TM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 30,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "suspension_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 120,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 75,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 125,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 175,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 225,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 5901
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (TM), Annex TM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 100 + nat_claims_fee 30 + suspension_fee 50 + exam_fee 120 + grant_fee 400 + renewal_1 50 + renewal_2 75 + renewal_3 100 + renewal_4 125 + renewal_5 150 + renewal_6 175 + renewal_7 200 + renewal_8 225 = 1800 USD. Annual fees of the years before grant are paid at grant. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "TM-2",
+    "title": "PCT national phase in Turkmenistan, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "tm-2",
+      "label": "PCT national phase in Turkmenistan, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "TM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 30,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "suspension_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 120,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 75,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 125,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 175,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 225,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 275,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 300,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 325,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 350,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 375,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 450,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 550,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 600,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 650,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 10926
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (TM), Annex TM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 100 + nat_claims_fee 30 + suspension_fee 50 + exam_fee 120 + grant_fee 400 + renewal_1 50 + renewal_2 75 + renewal_3 100 + renewal_4 125 + renewal_5 150 + renewal_6 175 + renewal_7 200 + renewal_8 225 + renewal_9 250 + renewal_10 275 + renewal_11 300 + renewal_12 325 + renewal_13 350 + renewal_14 375 + renewal_15 400 + renewal_16 450 + renewal_17 500 + renewal_18 550 + renewal_19 600 + renewal_20 650 = 6825 USD. Annual fees of the years before grant are paid at grant. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "TM-3",
+    "title": "Direct filing in Turkmenistan, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "tm-3",
+      "label": "Direct filing in Turkmenistan, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "TM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "TM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 30,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "suspension_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 120,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 75,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 125,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 175,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 225,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 275,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 300,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 325,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 350,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 375,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 450,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 500,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 550,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 600,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 650,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 6825
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (TM), Annex TM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 100 + claims_fee 30 + suspension_fee 50 + exam_fee 120 + grant_fee 400 + renewal_1 50 + renewal_2 75 + renewal_3 100 + renewal_4 125 + renewal_5 150 + renewal_6 175 + renewal_7 200 + renewal_8 225 + renewal_9 250 + renewal_10 275 + renewal_11 300 + renewal_12 325 + renewal_13 350 + renewal_14 375 + renewal_15 400 + renewal_16 450 + renewal_17 500 + renewal_18 550 + renewal_19 600 + renewal_20 650 = 6825 USD. Annual fees of the years before grant are paid at grant. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "TM-4",
+    "title": "Direct filing in Turkmenistan, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "tm-4",
+      "label": "Direct filing in Turkmenistan, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "TM",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "TM"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 30,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "suspension_fee",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 120,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 50,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 75,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 125,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 175,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 200,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 225,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 250,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 275,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 2325
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (TM), Annex TM.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 100 + claims_fee 30 + suspension_fee 50 + exam_fee 120 + grant_fee 400 + renewal_1 50 + renewal_2 75 + renewal_3 100 + renewal_4 125 + renewal_5 150 + renewal_6 175 + renewal_7 200 + renewal_8 225 + renewal_9 250 + renewal_10 275 = 2325 USD. Annual fees of the years before grant are paid at grant. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

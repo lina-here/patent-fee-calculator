@@ -1,0 +1,524 @@
+[
+  {
+    "id": "LS-1",
+    "title": "PCT national phase in Lesotho, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ls-1",
+      "label": "PCT national phase in Lesotho, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "LS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "LSL",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 250,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 450,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 250,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 290,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 310,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 330,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 350,
+          "currency": "LSL"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "LSL": 2600
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (LS), Annex LS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 250 + grant_fee 450 + renewal_2 100 + renewal_3 250 + renewal_4 270 + renewal_5 290 + renewal_6 310 + renewal_7 330 + renewal_8 350 = 2600 LSL. The patent lasts 15 years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LS-2",
+    "title": "PCT national phase in Lesotho, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ls-2",
+      "label": "PCT national phase in Lesotho, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "LS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "LSL",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 250,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 450,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 250,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 290,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 310,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 330,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 350,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 370,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 390,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 410,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 430,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 450,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 470,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 490,
+          "currency": "LSL"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "LSL": 5610
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (LS), Annex LS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 250 + grant_fee 450 + renewal_2 100 + renewal_3 250 + renewal_4 270 + renewal_5 290 + renewal_6 310 + renewal_7 330 + renewal_8 350 + renewal_9 370 + renewal_10 390 + renewal_11 410 + renewal_12 430 + renewal_13 450 + renewal_14 470 + renewal_15 490 = 5610 LSL. The patent lasts 15 years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LS-3",
+    "title": "Direct filing in Lesotho, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ls-3",
+      "label": "Direct filing in Lesotho, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "LS",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "LS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "LSL",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 250,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 450,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 250,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 290,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 310,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 330,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 350,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 370,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 390,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 410,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 430,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 450,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 470,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 490,
+          "currency": "LSL"
+        }
+      ],
+      "total_by_currency": {
+        "LSL": 5610
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (LS), Annex LS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 250 + grant_fee 450 + renewal_2 100 + renewal_3 250 + renewal_4 270 + renewal_5 290 + renewal_6 310 + renewal_7 330 + renewal_8 350 + renewal_9 370 + renewal_10 390 + renewal_11 410 + renewal_12 430 + renewal_13 450 + renewal_14 470 + renewal_15 490 = 5610 LSL. The patent lasts 15 years. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LS-4",
+    "title": "Direct filing in Lesotho, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "ls-4",
+      "label": "Direct filing in Lesotho, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "LS",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "LS"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "LSL",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 100,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 120,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 25,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 270,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 140,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 160,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 180,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 200,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 220,
+          "currency": "LSL"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 240,
+          "currency": "LSL"
+        }
+      ],
+      "total_by_currency": {
+        "LSL": 1755
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (LS), Annex LS.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 100 + grant_fee 120 + renewal_2 25 + renewal_3 100 + renewal_4 270 + renewal_5 140 + renewal_6 160 + renewal_7 180 + renewal_8 200 + renewal_9 220 + renewal_10 240 = 1755 LSL. The patent lasts 15 years. Amounts in parentheses in the annex, for individuals. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

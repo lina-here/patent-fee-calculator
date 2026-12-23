@@ -1,0 +1,564 @@
+[
+  {
+    "id": "PG-1",
+    "title": "PCT national phase in Papua New Guinea, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "pg-1",
+      "label": "PCT national phase in Papua New Guinea, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "PG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "PGK",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1000,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 170,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 240,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 330,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "PGK"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "PGK": 3170
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (PG), Annex PG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#national_chapter), not from the calculator. 20 claims, 2 independent, 30 pages. nat_filing_fee 1000 + grant_fee 100 + renewal_2 170 + renewal_3 200 + renewal_4 240 + renewal_5 270 + renewal_6 330 + renewal_7 400 + renewal_8 460 = 3170 PGK. The annex lists 0 PGK for year 20. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "PG-2",
+    "title": "PCT national phase in Papua New Guinea, RO/US, ISA US, US large company, 15 claims, 20 years",
+    "scenario": {
+      "id": "pg-2",
+      "label": "PCT national phase in Papua New Guinea, RO/US, ISA US, US large company, 15 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "PG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PGK",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 1000,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 170,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 240,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 330,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 550,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 640,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 700,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 750,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 800,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 900,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1000,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1100,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1200,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1300,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1400,
+          "currency": "PGK"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "PGK": 13510
+      }
+    },
+    "worked": "International phase lines as in ZA-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (PG), Annex PG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. nat_filing_fee 1000 + grant_fee 100 + renewal_2 170 + renewal_3 200 + renewal_4 240 + renewal_5 270 + renewal_6 330 + renewal_7 400 + renewal_8 460 + renewal_9 550 + renewal_10 640 + renewal_11 700 + renewal_12 750 + renewal_13 800 + renewal_14 900 + renewal_15 1000 + renewal_16 1100 + renewal_17 1200 + renewal_18 1300 + renewal_19 1400 = 13510 PGK. The annex lists 0 PGK for year 20. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "PG-3",
+    "title": "Direct filing in Papua New Guinea, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "pg-3",
+      "label": "Direct filing in Papua New Guinea, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "PG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "PGK",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1000,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 170,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 240,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 330,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 550,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 640,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 700,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 750,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 800,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 900,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1000,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1100,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1200,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1300,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1400,
+          "currency": "PGK"
+        }
+      ],
+      "total_by_currency": {
+        "PGK": 13510
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (PG), Annex PG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 1000 + grant_fee 100 + renewal_2 170 + renewal_3 200 + renewal_4 240 + renewal_5 270 + renewal_6 330 + renewal_7 400 + renewal_8 460 + renewal_9 550 + renewal_10 640 + renewal_11 700 + renewal_12 750 + renewal_13 800 + renewal_14 900 + renewal_15 1000 + renewal_16 1100 + renewal_17 1200 + renewal_18 1300 + renewal_19 1400 = 13510 PGK. The annex lists 0 PGK for year 20. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  },
+  {
+    "id": "PG-4",
+    "title": "Direct filing in Papua New Guinea, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "pg-4",
+      "label": "Direct filing in Papua New Guinea, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "PG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "US natural person",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "PG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "PGK",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1000,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 100,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 170,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 200,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 240,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 270,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 330,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 400,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 460,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 550,
+          "currency": "PGK"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 640,
+          "currency": "PGK"
+        }
+      ],
+      "total_by_currency": {
+        "PGK": 4360
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (PG), Annex PG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=PG&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 1000 + grant_fee 100 + renewal_2 170 + renewal_3 200 + renewal_4 240 + renewal_5 270 + renewal_6 330 + renewal_7 400 + renewal_8 460 + renewal_9 550 + renewal_10 640 = 4360 PGK. The annex lists 0 PGK for year 20. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
+  }
+]

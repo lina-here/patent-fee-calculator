@@ -3,8 +3,6 @@
   "timing": {
     "entry_months": 31,
     "grant_after_months": 24,
-    "examination_request_months": 60,
-    "examination_request_base": "filing",
     "sources": [
       {
         "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=TM&doc-lang=en#national_chapter",
@@ -819,6 +817,7 @@
     "Budgeted for a 20-year patent: the applicant suspends the grant of the 10-year limited patent and requests substantive examination (Guide, TM.07).",
     "Annual fees counted from the filing date; those of the years before grant fall due at grant.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
+    "Examination is taken as requested on national phase entry (PCT) or filing (direct), so that it comes before the grant.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]
 }
