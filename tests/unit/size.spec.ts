@@ -2,40 +2,45 @@ import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
-import { SIZE_BANDS, SIZE_EDGES, SIZE_FACTS, sizeFacts, sizeOfNumbers } from "../../site/src/engine/size";
+import { evaluate } from "../../site/src/engine/conditions";
+import { type CompanySize, SIZE_CHOICES, SIZE_EDGES, SIZE_FACTS, SIZE_LABELS, sizeFacts, sizeOfNumbers } from "../../site/src/engine/size";
 import { decodeHash, encodeHash, type FactDefinitions } from "../../site/src/ui/state";
-import type { Scenario } from "../../site/src/engine/types";
+import type { Condition, Facts, Scenario } from "../../site/src/engine/types";
 
 const DATA = fileURLToPath(new URL("../../data", import.meta.url));
 
-test("band labels are the ones shown to visitors", () => {
-  expect(SIZE_BANDS.map((band) => band.label)).toEqual([
-    "Micro: fewer than 10 employees, turnover or balance sheet up to €2 million",
-    "Small or medium: fewer than 250 employees, turnover up to €50 million or balance sheet up to €43 million",
-    "250 to 500 employees",
-    "More than 500 employees",
-  ]);
+const fees = (code: string): { reductions: { id: string; eligibility: Condition }[] } =>
+  JSON.parse(readFileSync(join(DATA, "fees", `${code}.json`), "utf-8"));
+const eligible = (code: string, id: string, size: CompanySize, extra: Facts = {}): boolean => {
+  const reduction = fees(code).reductions.find((entry) => entry.id === id)!;
+  const facts = { "applicant.kind": "company", "applicant.licensed_to_large": false, ...sizeFacts(size), ...extra };
+  return evaluate(reduction.eligibility, facts);
+};
+const sizesEligible = (code: string, id: string, extra: Facts = {}) => SIZE_CHOICES.filter((size) => eligible(code, id, size, extra));
+
+test("the four choices carry no numbers", () => {
+  expect(SIZE_CHOICES.map((size) => SIZE_LABELS[size])).toEqual(["Micro", "Small", "Medium", "Large"]);
 });
 
-test("band facts: exact values", () => {
-  expect(sizeFacts("micro")).toEqual({ "applicant.employees": 9, "applicant.turnover_eur": 2000000, "applicant.balance_sheet_eur": 2000000 });
-  expect(sizeFacts("sme")).toEqual({ "applicant.employees": 249, "applicant.turnover_eur": 50000000, "applicant.balance_sheet_eur": 43000000 });
-  expect(sizeFacts("mid")).toEqual({ "applicant.employees": 500, "applicant.turnover_eur": 50000001, "applicant.balance_sheet_eur": 43000001 });
-  expect(sizeFacts("large")).toEqual({ "applicant.employees": 501, "applicant.turnover_eur": 50000001, "applicant.balance_sheet_eur": 43000001 });
+// What each choice gets, office by office: the seam visitors rely on.
+test("each size gets the reductions its offices' rules give it", () => {
+  expect(sizesEligible("CA", "small_entity_application_fee")).toEqual(["micro", "small"]);
+  expect(sizesEligible("US", "small_entity")).toEqual(["micro", "small", "medium"]);
+  expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 4 })).toEqual(["micro"]);
+  expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 5 })).toEqual([]);
+  expect(sizesEligible("EP", "micro_entity", { "applicant.prior_filings_ep_5y": 4 })).toEqual(["micro"]);
+  expect(sizesEligible("EP", "micro_entity", { "applicant.prior_filings_ep_5y": 5 })).toEqual([]);
 });
 
 test("old numeric answers map to the one band they fall in, else none", () => {
   expect(sizeOfNumbers({ employees: 5, turnover_eur: 1000000, balance_sheet_eur: 1000000 })).toBe("micro");
-  expect(sizeOfNumbers({ employees: 100, turnover_eur: 40000000, balance_sheet_eur: 40000000 })).toBe("sme");
-  expect(sizeOfNumbers({ employees: 100, turnover_eur: 40000000, balance_sheet_eur: 90000000 })).toBeUndefined(); // between bands
-  expect(sizeOfNumbers({ employees: 300 })).toBe("mid");
-  expect(sizeOfNumbers({ employees: 300, turnover_eur: 1000 })).toBe("mid");
+  expect(sizeOfNumbers({ employees: 30, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBe("small");
+  expect(sizeOfNumbers({ employees: 200, turnover_eur: 40000000, balance_sheet_eur: 40000000 })).toBe("medium");
+  expect(sizeOfNumbers({ employees: 60, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBeUndefined(); // CA's 100 splits small/medium
   expect(sizeOfNumbers({ employees: 900 })).toBe("large");
-  expect(sizeOfNumbers({ employees: 5 })).toBeUndefined(); // money unknown below 250 employees
+  expect(sizeOfNumbers({ employees: 300 })).toBeUndefined(); // US's 500 splits large
+  expect(sizeOfNumbers({ employees: 5 })).toBeUndefined(); // money unknown below large
   expect(sizeOfNumbers({ turnover_eur: 1000 })).toBeUndefined();
-  // edge positions differ from every band's (stricter than the band text): the numbers stay on the applicant and
-  // keep deciding (the form shows "Using saved company figures"); the result does not change
-  expect(sizeOfNumbers({ employees: 5, turnover_eur: 1000000, balance_sheet_eur: 100000000 })).toBeUndefined();
   expect(sizeOfNumbers({})).toBeUndefined();
 });
 
@@ -63,16 +68,6 @@ test("every data threshold on the company size facts is a band edge", () => {
   expect(stray, "company size bands no longer match").toEqual([]);
 });
 
-// Each band decides every edge as its text says.
-test("band values sit on the right side of every edge", () => {
-  const passes = (op: string, edge: number, value: number) => (op === "lt" ? value < edge : value <= edge);
-  const expected = { micro: [1, 1, 1, 1, 1, 1, 1], sme: [0, 1, 1, 0, 1, 0, 1], mid: [0, 0, 1, 0, 0, 0, 0], large: [0, 0, 0, 0, 0, 0, 0] };
-  for (const band of SIZE_BANDS) {
-    const seen = SIZE_FACTS.flatMap((fact) => SIZE_EDGES[fact].map((edge) => (passes(edge.op, edge.value, band.facts[fact]) ? 1 : 0)));
-    expect(seen, band.size).toEqual(expected[band.size]);
-  }
-});
-
 const facts = JSON.parse(readFileSync(join(DATA, "facts.json"), "utf-8")) as FactDefinitions;
 const scenario = (applicant: Record<string, unknown>): Scenario =>
   ({
@@ -85,7 +80,7 @@ const scenario = (applicant: Record<string, unknown>): Scenario =>
 
 test("hash round-trips size; an unknown band is refused; old numeric answers still load", () => {
   const limits = { patent_term_years: 20 };
-  const withSize = scenario({ size: "sme" });
+  const withSize = scenario({ size: "small" });
   expect(decodeHash(encodeHash(withSize), facts, limits)).toEqual(withSize);
   expect(decodeHash(encodeHash(scenario({ size: "huge" })), facts, limits)).toBe("invalid");
   const old = scenario({ employees: 5, turnover_eur: 1000000, balance_sheet_eur: 1000000 });

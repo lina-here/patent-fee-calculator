@@ -143,10 +143,10 @@ test("a size band gives the result of its numeric facts", async () => {
   const run = (applicant: Applicant) => calculate(scenario([applicant]), data, "2026-12-11");
   const company: Applicant = { kind: "company", nationality: "CH", residence: "CH", licensed_to_large: false, prior_filings_ep_5y: 0 };
   const numbers = {
-    micro: { employees: 9, turnover_eur: 2000000, balance_sheet_eur: 2000000 },
-    sme: { employees: 249, turnover_eur: 50000000, balance_sheet_eur: 43000000 },
-    mid: { employees: 500, turnover_eur: 50000001, balance_sheet_eur: 43000001 },
-    large: { employees: 501, turnover_eur: 50000001, balance_sheet_eur: 43000001 },
+    micro: { employees: 9, turnover_eur: 2000000, balance_sheet_eur: 2000000, gross_income_usd: 262380 },
+    small: { employees: 49, turnover_eur: 10000000, balance_sheet_eur: 10000000, gross_income_usd: 262381 },
+    medium: { employees: 249, turnover_eur: 50000000, balance_sheet_eur: 43000000, gross_income_usd: 262381 },
+    large: { employees: 501, turnover_eur: 50000001, balance_sheet_eur: 43000001, gross_income_usd: 262381 },
   } as const;
   const totals = new Set<string>();
   for (const [size, facts] of Object.entries(numbers)) {

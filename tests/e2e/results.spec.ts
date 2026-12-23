@@ -313,7 +313,7 @@ test.describe("results", () => {
     );
     await page.emulateMedia({ media: "screen" });
 
-    await page.locator("#applicant-0-size").selectOption({ label: "More than 500 employees" });
+    await page.locator("#applicant-0-size").selectOption({ label: "Large" });
     await expect(note).toBeHidden();
     await expect(feeRow(page, "XA", "filing")).toContainText("Lab does not qualify");
   });

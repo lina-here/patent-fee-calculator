@@ -18,5 +18,6 @@ export function factsFor(s: Scenario, office: string): Facts {
     ext_states: s.ext_states,
     up_requested: s.up_requested,
     years_budgeted: s.years_budgeted,
+    priority_claims: s.counts.priority_claims ?? 0,
   };
 }

@@ -428,7 +428,49 @@
       "checked_on": "2026-12-17"
     }
   ],
-  "reductions": [],
+  "reductions": [
+    {
+      "id": "first_filing_individual",
+      "name": "Reduced filing fee for an application first filed in Israel by an individual",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "pct": 40,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "route",
+            "eq": "direct"
+          },
+          {
+            "fact": "priority_claims",
+            "eq": 0
+          },
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "route",
+        "priority_claims",
+        "applicant.kind"
+      ],
+      "explain": "A direct filing in Israel that claims no earlier priority is taken as first filed in Israel; every applicant is an individual.",
+      "sources": [
+        {
+          "url": "https://www.wipo.int/documents/d/pct-system/docs-en-official-notices-officialnotices.pdf",
+          "part": "Official Notices (PCT Gazette) 8 January 2026, p. 6, Israel: national filing fee ILS 2,402 from 1 January 2026; footnote: 40% reduction for applications first filed in Israel by an individual or a corporate entity with a turnover below ILS 10 million",
+          "page_updated": "2026-01-08"
+        }
+      ],
+      "checked_on": "2026-12-23"
+    }
+  ],
   "assumptions": [
     "Two routes: PCT national phase (filing fee at entry, 30 months from priority) and direct filing (same filing fee at filing). The Guide's Annex IL.I lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
     "Amounts: filing fee 2,402 ILS applicable since 1 January 2026 (Official Notices (PCT Gazette) 8 January 2026). The other amounts are those of the Guide's Annex IL.I (version applicable from 1 August 2026), taken as in force since 1 January 2026, the date of the Office's last notified fee update; the Annex gives no date per fee. No later change was notified in the 2026 Official Notices up to 10 December 2026. Israeli fees are revised from time to time; a 2027 update was not published on the pages read.",
@@ -439,7 +481,7 @@
     "Renewal fees counted from the international filing date (PCT) or the filing date (direct): first fee due three months after grant, covering the period up to six years; then fees before the end of the 6th, 10th and 14th years (four years each) and the 18th year (two years); each is due once, on that anniversary. A period already begun at grant is taken as due at grant: the Guide does not say how it is charged.",
     "Not included: the single renewal fee for the whole life of the patent, payable within three months of grant, as the period fees are budgeted instead.",
     "Grant assumed 41 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 40.3 months (WIPO statistical country profile 2025), rounded up. WIPO does not state the start event; if counted from the international filing date, a PCT grant would come about 18 months sooner. You can change this under the office's assumptions.",
-    "Reduction not applied: a 40% reduction of the filing fee for applications first filed in Israel by an individual applicant or by a small company (PCT Gazette, Official Notices of 8 January 2026, footnote to the national filing fee). The calculator cannot yet tell whether a direct filing claims a foreign priority, so whether it is first filed in Israel, and does not ask a company's turnover in shekels: an individual filing first in Israel pays 40% less on the filing fee than shown here.",
-    "Not included: extension of time, late renewal (six months' grace, Sec. 57), reinstatement, amendment of the specification, restoration, oppositions, appeals, translations into English or Hebrew, attorney fees."
+    "Not included: extension of time, late renewal (six months' grace, Sec. 57), reinstatement, amendment of the specification, restoration, oppositions, appeals, translations into English or Hebrew, attorney fees.",
+    "The 40% filing fee reduction for applications first filed in Israel is applied to a direct filing with no priority claim when every applicant is an individual. Not applied: the same reduction for a company with turnover below ILS 10 million (the calculator does not ask turnover in shekels), and for a PCT application, whose first filing the calculator cannot tell."
   ]
 }

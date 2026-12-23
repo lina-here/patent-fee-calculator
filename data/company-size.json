@@ -7,6 +7,14 @@
       },
       {
         "op": "lt",
+        "value": 50
+      },
+      {
+        "op": "lt",
+        "value": 100
+      },
+      {
+        "op": "lt",
         "value": 250
       },
       {
@@ -21,6 +29,10 @@
       },
       {
         "op": "lte",
+        "value": 10000000
+      },
+      {
+        "op": "lte",
         "value": 50000000
       }
     ],
@@ -31,57 +43,73 @@
       },
       {
         "op": "lte",
+        "value": 10000000
+      },
+      {
+        "op": "lte",
         "value": 43000000
+      }
+    ],
+    "applicant.gross_income_usd": [
+      {
+        "op": "lte",
+        "value": 262380
       }
     ]
   },
   "bands": [
     {
       "size": "micro",
-      "label": "Micro: fewer than 10 employees, turnover or balance sheet up to €2 million",
+      "label": "Micro",
       "facts": {
         "applicant.employees": 9,
         "applicant.turnover_eur": 2000000,
-        "applicant.balance_sheet_eur": 2000000
+        "applicant.balance_sheet_eur": 2000000,
+        "applicant.gross_income_usd": 262380
       }
     },
     {
-      "size": "sme",
-      "label": "Small or medium: fewer than 250 employees, turnover up to €50 million or balance sheet up to €43 million",
+      "size": "small",
+      "label": "Small",
+      "facts": {
+        "applicant.employees": 49,
+        "applicant.turnover_eur": 10000000,
+        "applicant.balance_sheet_eur": 10000000,
+        "applicant.gross_income_usd": 262381
+      }
+    },
+    {
+      "size": "medium",
+      "label": "Medium",
       "facts": {
         "applicant.employees": 249,
         "applicant.turnover_eur": 50000000,
-        "applicant.balance_sheet_eur": 43000000
-      }
-    },
-    {
-      "size": "mid",
-      "label": "250 to 500 employees",
-      "facts": {
-        "applicant.employees": 500,
-        "applicant.turnover_eur": 50000001,
-        "applicant.balance_sheet_eur": 43000001
+        "applicant.balance_sheet_eur": 43000000,
+        "applicant.gross_income_usd": 262381
       }
     },
     {
       "size": "large",
-      "label": "More than 500 employees",
+      "label": "Large",
       "facts": {
         "applicant.employees": 501,
         "applicant.turnover_eur": 50000001,
-        "applicant.balance_sheet_eur": 43000001
+        "applicant.balance_sheet_eur": 43000001,
+        "applicant.gross_income_usd": 262381
       }
     }
   ],
   "labels": {
     "micro": "Micro",
-    "sme": "Small or medium, excluding micro",
-    "mid": "Other companies with up to 500 employees",
-    "large": "More than 500 employees",
+    "small": "Small",
+    "medium": "Medium",
+    "large": "Large",
+    "sme": "Small or medium",
+    "mid": "250 to 500 employees",
     "upTo500": "500 employees or fewer",
-    "nonMicro": "Does not qualify as micro",
-    "nonMicroTo500": "Up to 500 employees, excluding micro",
-    "nonSme": "Does not qualify as small or medium",
-    "allSme": "Small or medium, including micro"
+    "nonMicro": "Not micro",
+    "nonMicroTo500": "Up to 500 employees, not micro",
+    "nonSme": "Not small or medium",
+    "allSme": "Micro, small or medium"
   }
 }

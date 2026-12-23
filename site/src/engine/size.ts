@@ -1,29 +1,33 @@
 import sizes from "../../../data/company-size.json" with { type: "json" };
 import type { Applicant, Facts } from "./types";
 
-// Company size bands: the UI asks one question, the engine keeps numeric facts. Edges = every threshold the data
-// reads on these facts (EP micro, UP SME, US small entity); tests/unit/size.spec.ts fails when data thresholds
-// no longer match, so a band never falls across a threshold.
-export type CompanySize = "micro" | "sme" | "mid" | "large";
+// Company size: four plain choices, no numbers asked (Lina 2026-12-23). Each band stands for representative values
+// of the numeric facts the data reads; an office threshold inside a band is decided by the band's values, and the
+// office's own criteria are shown beside the choice (ui/form.ts). tests/unit/size.spec.ts pins each office's outcome.
+export type CompanySize = "micro" | "small" | "medium" | "large";
 
-export const SIZE_FACTS = ["applicant.employees", "applicant.turnover_eur", "applicant.balance_sheet_eur"] as const;
+// gross_income_usd: US micro entity income limit, read from the band, never asked.
+export const SIZE_FACTS = ["applicant.employees", "applicant.turnover_eur", "applicant.balance_sheet_eur", "applicant.gross_income_usd"] as const;
 export type SizeFact = (typeof SIZE_FACTS)[number];
+// Never asked of any applicant (no income or revenue questions): a company's size choice supplies it.
+export const NEVER_ASKED: readonly string[] = ["applicant.gross_income_usd"];
 
 export interface Edge {
   op: "lt" | "lte";
   value: number;
 }
-// Thresholds per fact: operator and value exactly as in the data.
+// Band boundaries per fact: operator and value.
 export const SIZE_EDGES = sizes.edges as Record<SizeFact, Edge[]>;
 export const SIZE_BANDS = sizes.bands as { size: CompanySize; label: string; facts: Record<SizeFact, number> }[];
 export const SIZE_LABELS: Record<SizeAnswer, string> = sizes.labels;
+export const SIZE_CHOICES: CompanySize[] = ["micro", "small", "medium", "large"];
 
-// An office may only distinguish two groups. Keep the range the user actually answered.
+// Answers: the four choices, and wider answers saved by older links (each the bands it covered).
 export type SizeAnswer = NonNullable<Applicant["size"]>;
 export const SIZE_GROUPS: Record<SizeAnswer, CompanySize[]> = {
-  micro: ["micro"], sme: ["sme"], mid: ["mid"], large: ["large"],
-  upTo500: ["micro", "sme", "mid"], nonMicro: ["sme", "mid", "large"],
-  nonMicroTo500: ["sme", "mid"], nonSme: ["mid", "large"], allSme: ["micro", "sme"],
+  micro: ["micro"], small: ["small"], medium: ["medium"], large: ["large"],
+  sme: ["small", "medium"], mid: ["large"], upTo500: ["micro", "small", "medium"], nonMicro: ["small", "medium", "large"],
+  nonMicroTo500: ["small", "medium"], nonSme: ["large"], allSme: ["micro", "small", "medium"],
 };
 export const isCompanySize = (value: unknown): value is SizeAnswer =>
   typeof value === "string" && Object.prototype.hasOwnProperty.call(SIZE_GROUPS, value);
@@ -36,13 +40,12 @@ export function sizeFacts(size: CompanySize): Facts {
 const passes = (edge: Edge, value: number): boolean => (edge.op === "lt" ? value < edge.value : value <= edge.value);
 const position = (fact: SizeFact, value: number): boolean[] => SIZE_EDGES[fact].map((edge) => passes(edge, value));
 
-// Band of numeric answers saved before the size question: the one band deciding every edge as the answers do;
-// none, or several, or not enough answers (below 250 employees turnover and balance sheet are needed) -> undefined.
+// Band of numeric answers saved by older links: the one band on the same side of every boundary; none, several, or
+// not enough answers (below large, turnover and balance sheet are needed) -> undefined.
 export function sizeOfNumbers(applicant: Pick<Applicant, "employees" | "turnover_eur" | "balance_sheet_eur">): CompanySize | undefined {
   const employees = applicant.employees;
   if (typeof employees !== "number") return undefined;
-  // from 250 employees up, turnover and balance sheet decide nothing (every data condition on them needs fewer)
-  const needsMoney = employees < SIZE_EDGES["applicant.employees"][1].value;
+  const needsMoney = employees <= (sizeFacts("medium")["applicant.employees"] as number);
   const answers: [SizeFact, number | undefined][] = [
     ["applicant.employees", employees],
     ["applicant.turnover_eur", needsMoney ? applicant.turnover_eur : undefined],

@@ -5,7 +5,7 @@ import { forProtection } from "../engine/protection";
 import { codesFor } from "../engine/calculate";
 import { gateOffice } from "../engine/states";
 import { factsFor } from "../engine/facts";
-import { SIZE_EDGES, SIZE_FACTS, SIZE_GROUPS, sizeFacts, sizeOfNumbers, type SizeAnswer } from "../engine/size";
+import { type CompanySize, SIZE_CHOICES, SIZE_FACTS, SIZE_GROUPS, sizeFacts, sizeOfNumbers, type SizeAnswer } from "../engine/size";
 import type { Applicant, Condition, Dataset, Facts, Office, Scenario } from "../engine/types";
 
 // What the form may offer, from offices.json: authorities by role and competence, selectable offices, EP extras.
@@ -299,10 +299,22 @@ function* selectedFiles(s: Scenario, data: Dataset) {
   }
 }
 
+// A reduction reading the priority claim count (a first filing): the count is asked while the reduction's
+// scenario conditions (route, authorities) hold; its applicant conditions are left to the applicant questions.
+const PRIORITY_CLAIMS = "priority_claims";
+function readsPriorityClaims(file: Dataset["files"][string], facts: Facts): boolean {
+  return (file.reductions ?? []).some((reduction) => {
+    if (!reduction.facts_needed?.includes(PRIORITY_CLAIMS)) return false;
+    const parts = "all" in reduction.eligibility ? reduction.eligibility.all : [reduction.eligibility];
+    return parts.every((part) => !("fact" in part) || part.fact === PRIORITY_CLAIMS || part.fact.startsWith(APPLICANT_FACT) || evaluate(part, facts));
+  });
+}
+
 export function measuresAsked(s: Scenario, data: Dataset, office?: string, atGrant = false): Set<string> {
   const measures = new Set<string>();
-  for (const { code, fees } of selectedFiles(s, data)) {
+  for (const { code, file, fees } of selectedFiles(s, data)) {
     if (office && office !== code) continue;
+    if (!office && !atGrant && readsPriorityClaims(file, factsFor(s, code))) measures.add(PRIORITY_CLAIMS); // asked once, for the whole application
     for (const fee of fees) {
       if (!fee.quantity || (atGrant && fee.stage !== "grant")) continue;
       for (const measure of [fee.quantity.measure].flat()) {
@@ -359,29 +371,34 @@ export function applicantFieldsAsked(s: Scenario, data: Dataset, kind: string, s
 export const sizeAsked = (asked: Set<string>, kind: string): boolean =>
   kind === "company" && SIZE_FACTS.some((fact) => asked.has(fact.slice(APPLICANT_FACT.length)));
 
-// Only split bands at thresholds used by this selection of offices.
-export function sizeChoices(s: Scenario, data: Dataset): SizeAnswer[] {
-  const edges = new Set<number>();
-  function visit(c: Simplified): void {
-    if (typeof c === "boolean") return;
-    if ("all" in c) c.all.forEach(visit);
-    else if ("any" in c) c.any.forEach(visit);
-    else if ("not" in c) visit(c.not);
-    else if (c.fact === "applicant.employees") {
-      if ("lt" in c) edges.add(c.lt);
-      if ("lte" in c) edges.add(c.lte);
-    }
-  }
-  for (const condition of eligibilityConditions(s, data)) visit(simplify(condition, "company", knownLanguage(s)));
-  const [small, medium, large] = SIZE_EDGES["applicant.employees"].map(({ value }) => edges.has(value));
-  if (medium) return [...(small ? ["micro", "sme"] as const : ["allSme"] as const),
-    ...(large ? ["mid", "large"] as const : ["nonSme"] as const)];
-  if (small) return large ? ["micro", "nonMicroTo500", "large"] : ["micro", "nonMicro"];
-  return large ? ["upTo500", "large"] : ["micro", "sme", "mid", "large"];
+// The four plain choices, whatever the offices (Lina 2026-12-23): no numbers asked.
+export function sizeChoices(): CompanySize[] {
+  return SIZE_CHOICES;
 }
 
-export function selectedSize(value: SizeAnswer, choices: SizeAnswer[]): SizeAnswer | undefined {
-  return choices.find((choice) => SIZE_GROUPS[value].every((band) => SIZE_GROUPS[choice].includes(band)));
+// Per chosen office: its reduction-guide lines a company of this size can get, by that office's own definition
+// (scenario facts known, other applicant answers left open). Shown beside the size choice.
+export interface SizeCriterion { office: string; saving: string; who: string }
+export function sizeCriteria(s: Scenario, data: Dataset, size: CompanySize): SizeCriterion[] {
+  const criteria: SizeCriterion[] = [];
+  for (const { code, file } of selectedFiles(s, data)) {
+    const office = data.offices.find((entry) => entry.code === code);
+    for (const rule of data.reduction_guide?.[code] ?? []) {
+      const ids = new Set(rule.counts ?? []);
+      const reductions = (file.reductions ?? []).filter((reduction) => ids.has(reduction.id));
+      const readsSize = reductions.some((reduction) => reduction.facts_needed?.some((fact) => (SIZE_FACTS as readonly string[]).includes(fact)));
+      if (!readsSize) continue;
+      const known = { ...factsFor(s, code), ...sizeFacts(size) };
+      if (reductions.some((reduction) => simplify(reduction.eligibility, "company", known) !== false)) {
+        criteria.push({ office: office?.name ?? code, saving: rule.saving, who: rule.who });
+      }
+    }
+  }
+  return criteria;
+}
+
+export function selectedSize(value: SizeAnswer, choices: CompanySize[]): CompanySize | undefined {
+  return choices.find((choice) => SIZE_GROUPS[value].every((band) => band === choice));
 }
 
 // Answers hidden for the applicant's kind are dropped, so none lingers after a kind change. Numbers saved before the

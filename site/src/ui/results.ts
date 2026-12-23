@@ -5,7 +5,7 @@ import { isRose, simplifyResults } from "./preview";
 import { codesFor, type Flag, type Line, type Result } from "../engine/calculate";
 import { convert, ratesText } from "../engine/currency";
 import { add, exact, type Fraction, subtract, toNumber } from "../engine/rounding";
-import { SIZE_FACTS } from "../engine/size";
+import { NEVER_ASKED, SIZE_FACTS } from "../engine/size";
 import type { Refusal } from "../engine/reductions";
 import { europeanPatentCovered, takesEuropeanDates } from "../engine/states";
 import type { Dataset, FeeRecord, Office, Scenario } from "../engine/types";
@@ -262,6 +262,7 @@ export function applicantQuestions(
 ): string[] {
   const labels = new Set<string>();
   for (const refusal of lines.flatMap((line) => line.refused).filter(isApplicantQuestion)) {
+    if (NEVER_ASKED.includes(refusal.fact ?? "")) continue; // not a question here: the office's rule is listed instead
     const label = factLabel(refusal.fact, facts);
     const index = refusal.applicant;
     const who = index === undefined ? undefined : (scenario.applicants[index]?.name ?? `applicant ${index + 1}`);
@@ -595,6 +596,7 @@ function reductionsBox(items: ReductionItem[], hasCredit: boolean): HTMLElement[
       .map((item) => {
         const row = element("li", { textContent: `${item.name}: ${item.text}` });
         row.dataset.state = item.state;
+        row.dataset.key = `${item.office}\n${item.name}`;
         if (item.amount !== undefined && item.currency) {
           row.dataset.currency = item.currency;
           row.dataset.amount = String(item.amount);
@@ -1007,7 +1009,12 @@ export function renderResults(result: Result, data: Dataset, scenario: Scenario,
   if (isRose()) {
     const next = document.createElement("div");
     next.append(...children);
-    simplifyResults(next, (key) => isOpen(`details[data-panel="${key}"]`), basic, leftOutNote(scenario, attorneyCoverage(result, data, scenario)));
+    // Advanced: an answer that makes a reduction apply opens Fee reductions (not on first render or a version change)
+    const appliedKeys = (root: Element) => new Set([...root.querySelectorAll<HTMLElement>('.fee-reductions li[data-state="applied"]')].map((row) => row.dataset.key));
+    const before = sameVersion && section.dataset.version !== undefined ? appliedKeys(section) : undefined;
+    const newlyApplied = before !== undefined && [...appliedKeys(next)].some((key) => !before.has(key));
+    const panelOpen = (key: string) => (key === "reductions" && newlyApplied) || isOpen(`details[data-panel="${key}"]`);
+    simplifyResults(next, panelOpen, basic, leftOutNote(scenario, attorneyCoverage(result, data, scenario)));
     section.dataset.version = versionOf(scenario);
     section.replaceChildren(...next.childNodes);
   } else section.replaceChildren(...children);

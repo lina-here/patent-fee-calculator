@@ -78,7 +78,7 @@
   "CA": [
     {
       "saving": "About half off or more on most fees",
-      "who": "Small entity: a university or a company with fewer than 10 employees. The invention must not be licensed to a larger company.",
+      "who": "Small entity: a university or a company with fewer than 100 employees. The invention must not be licensed to a larger company.",
       "counts": [
         "small_entity_nat_basic_fee",
         "small_entity_application_fee",
@@ -192,7 +192,14 @@
   "IL": [
     {
       "saving": "40% off the filing fee",
-      "who": "The application is first filed in Israel by an individual, or by a company with turnover under ILS 10 million in the last calendar year.",
+      "who": "A direct filing first made in Israel (no priority claimed) by individuals only.",
+      "counts": [
+        "first_filing_individual"
+      ]
+    },
+    {
+      "saving": "40% off the filing fee",
+      "who": "The application is first filed in Israel by a company with turnover under ILS 10 million in the last calendar year.",
       "source": {
         "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=IL&doc-lang=en#national_chapter",
         "part": "PCT Applicant's Guide, National Chapter (IL), Summary, National fees, footnote to the filing fee",

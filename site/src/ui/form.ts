@@ -11,6 +11,8 @@ import {
   measuresAsked,
   routeFieldsAsked,
   sizeChoices,
+  sizeCriteria,
+  type SizeCriterion,
   selectedSize,
   authorities,
   authorityCode,
@@ -30,7 +32,7 @@ import {
   usFavourableAsked,
 } from "./choices";
 import { feeText, offerFacts, plainName, searchOffers } from "./searchingAuthorities";
-import { isCompanySize, SIZE_LABELS, SIZE_BANDS, SIZE_FACTS, type SizeAnswer } from "../engine/size";
+import { type CompanySize, isCompanySize, NEVER_ASKED, SIZE_CHOICES, SIZE_LABELS, SIZE_FACTS } from "../engine/size";
 import { announce } from "./live";
 import { ADVANCED, versionOf } from "./version";
 import { COUNT_FIELDS, DEFAULT_LANGUAGE, type FactDefinitions, isRealDate, isYearsInRange, RATE_BASE_CURRENCY, todayIso } from "./state";
@@ -445,8 +447,14 @@ function applicantField(s: Scenario, index: number, fact: string, context: FormC
   return textField(id, label, String(record[fact] ?? NOTHING), update, (target, v) => write(target, v || undefined));
 }
 
-// Company size: one select replaces the employees, turnover and balance sheet inputs (engine/size.ts bands).
-function sizeField(index: number, applicant: Applicant, choices: SizeAnswer[], update: Update): HTMLElement {
+// Company size: four plain choices, no numbers (engine/size.ts). Under it, and over each choice, the chosen
+// offices' own criteria for that size: the visitor checks whether they qualify.
+const criteriaText = (criteria: SizeCriterion[]): string =>
+  criteria.map((item) => `${item.office}: ${item.saving}. ${item.who}`).join("\n");
+const NO_SIZE_REDUCTION = "None of the chosen offices has a reduction for this size.";
+
+function sizeField(index: number, applicant: Applicant, s: Scenario, data: Dataset, update: Update): HTMLElement {
+  const choices = sizeChoices();
   const options: Option[] = [{ value: NOTHING, text: ANSWER_TEXT.unanswered }, ...choices.map((value) => ({ value, text: SIZE_LABELS[value] }))];
   const saved = applicant.size && selectedSize(applicant.size, choices);
   const legacy = applicant.employees !== undefined || applicant.turnover_eur !== undefined || applicant.balance_sheet_eur !== undefined;
@@ -459,13 +467,24 @@ function sizeField(index: number, applicant: Applicant, choices: SizeAnswer[], u
     delete current.employees;
     delete current.turnover_eur;
     delete current.balance_sheet_eur;
+    delete current.gross_income_usd;
     if (isCompanySize(v)) current.size = v;
     else delete current.size;
   });
-  const hints = SIZE_BANDS.filter(({ size }) => choices.includes(size) && (size === "micro" || size === "sme")
-    || (size === "sme" && choices.includes("allSme"))).map((band) => band.label);
-  if (hints.length) {
-    wrapper.append(element("p", { className: "hint", id: id + "-hint", textContent: hints.join(". ") + "." }));
+  for (const option of wrapper.querySelectorAll("option")) {
+    if (!(SIZE_CHOICES as string[]).includes(option.value)) continue;
+    const criteria = sizeCriteria(s, data, option.value as CompanySize);
+    option.title = criteria.length ? criteriaText(criteria) : NO_SIZE_REDUCTION; // shown on mouse-over
+  }
+  if (saved) {
+    const criteria = sizeCriteria(s, data, saved);
+    const list = criteria.length
+      ? element("ul", { className: "size-criteria" }, criteria.map((item) =>
+        element("li", {}, [element("strong", { textContent: `${item.office}: ` }), `${item.saving}. ${item.who}`])))
+      : element("p", { className: "size-criteria", textContent: NO_SIZE_REDUCTION });
+    const note = element("div", { className: "hint", id: id + "-hint" }, [
+      element("p", { textContent: `${SIZE_LABELS[saved]} company: check the offices' own rules.` }), list]);
+    wrapper.append(note);
     describedBy(wrapper, id + "-hint");
   }
   return wrapper;
@@ -482,7 +501,7 @@ function applicantsFieldset(s: Scenario, context: FormContext, update: Update): 
     const extra = Object.keys(context.facts)
       .filter((name) => name.startsWith("applicant.") && asked.has(name.slice("applicant.".length)))
       .map((name) => name.slice("applicant.".length))
-      .filter((fact) => fact !== "nationality" && fact !== "residence")
+      .filter((fact) => fact !== "nationality" && fact !== "residence" && !NEVER_ASKED.includes(`applicant.${fact}`))
       .filter((fact) => applicant.kind !== "company" || !(SIZE_FACTS as readonly string[]).includes(`applicant.${fact}`));
     const children: Child[] = [
       ...(s.applicants.length > 1 || applicant.name ? [textField(`applicant-${index}-name`, "Name (optional)", applicant.name ?? NOTHING, update, (target, v) => {
@@ -503,7 +522,7 @@ function applicantsFieldset(s: Scenario, context: FormContext, update: Update): 
           applicant[key], context.countries, update, (target, v) => (target.applicants[index][key] = v),
         ), COUNTRY_HINT_ID),
       ),
-      ...(sizeAsked(asked, applicant.kind) ? [sizeField(index, applicant, sizeChoices(s, context.data), update)] : []),
+      ...(sizeAsked(asked, applicant.kind) ? [sizeField(index, applicant, s, context.data, update)] : []),
       ...extra.map((fact) => applicantField(s, index, fact, context, update)),
     ];
     if (s.applicants.length > 1) {
