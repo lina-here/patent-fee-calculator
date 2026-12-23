@@ -1110,7 +1110,10 @@ function calculationFieldset(s: Scenario, context: FormContext, update: Update):
       currencies.map((currency) => ({ value: currency, text: currency })),
       s.display_currency,
       update,
-      (target, v) => (target.display_currency = v),
+      (target, v) => {
+        target.display_currency = v;
+        delete target.display_currency_auto; // the visitor's pick stays
+      },
     ),
   ]);
 }

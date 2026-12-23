@@ -267,6 +267,7 @@ export interface Scenario {
   years_budgeted: number;
   include_renewals?: boolean; // absent = true; false -> no renewal-stage lines (totals, flags, credit targets)
   display_currency: string;
+  display_currency_auto?: boolean; // true: the app picks it (one fee currency -> that, else EUR); a visitor's pick clears it
   overrides: Record<
     string,
     {

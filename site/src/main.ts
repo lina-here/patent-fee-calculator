@@ -19,6 +19,7 @@ import {
   encodeComparison,
   type FactDefinitions,
   HASH_PREFIX,
+  RATE_BASE_CURRENCY,
   todayIso,
 } from "./ui/state";
 import { ADVANCED, effectiveScenario, simpleFees, VERSION_TEXT, versionData } from "./ui/version";
@@ -152,9 +153,21 @@ async function startCalculator(): Promise<void> {
         () => window.print(),
         disabledReason,
       );
-    scenarios.forEach((scenario, index) => {
+    let pickedCurrency = false; // an automatic display currency changed: the form's menu is redrawn
+    scenarios.forEach((first, index) => {
       try {
-        const result = calculate(scenario, datasets[index], calculatedOn);
+        let scenario = first;
+        let result = calculate(scenario, datasets[index], calculatedOn);
+        // Automatic display currency: every fee in one currency -> that currency, no conversion; else the rate base.
+        const stored = comparison.scenarios[index];
+        const feeCurrencies = Object.keys(result.totals.by_currency);
+        const wanted = feeCurrencies.length === 1 ? feeCurrencies[0] : RATE_BASE_CURRENCY;
+        if (stored.display_currency_auto && wanted !== scenario.display_currency) {
+          stored.display_currency = wanted;
+          scenario = scenarios[index] = { ...scenario, display_currency: wanted };
+          result = calculate(scenario, datasets[index], calculatedOn);
+          pickedCurrency = true;
+        }
         outcomes.push(result);
         if (index !== comparison.active) return;
         const shownData = forProtection(scenario, datasets[index]);
@@ -168,6 +181,7 @@ async function startCalculator(): Promise<void> {
         renderProblem(line, exportButtons(EXPORTS_UNAVAILABLE));
       }
     });
+    if (pickedCurrency) render();
     if (mode === "replace" || !shownResult) lastChanges = null;
     else if (mode === "edit" && earlier) lastChanges = diffResults(earlier.result, shownResult.result, earlier.rows, shownResult.rows);
     if (shownResult && lastChanges) {

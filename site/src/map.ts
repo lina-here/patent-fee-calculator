@@ -7,7 +7,7 @@ import { convert, ratesText } from "./engine/currency";
 import { loadDataset } from "./engine/load";
 import { bandOf, COST_PARTS, type CostPart, countryCost, type CountryCost } from "./engine/mapCosts";
 import { standardFees } from "./engine/protection";
-import type { Dataset } from "./engine/types";
+import type { Dataset, Scenario } from "./engine/types";
 import { covered, unitaryOffice } from "./ui/choices";
 import { barList, type BarPart, PART_TEXT } from "./ui/countryBars";
 import { cannotJoin, chosenCountries, withCountry } from "./ui/mapChoice";
@@ -78,8 +78,13 @@ async function startMap(root: HTMLElement): Promise<void> {
   let layer: Layer = LAYERS.find((name) => name === new URLSearchParams(location.search).get("layer")) ?? "all";
   let withAgents = new URLSearchParams(location.search).get("agents") === "1"; // off unless asked
   const chosen = chosenCountries(active(), loaded);
+  // The map's currency goes with the link as the visitor's pick, so the calculator shows the map's figure.
+  const picked = (scenario: Scenario): Scenario => {
+    const { display_currency_auto: _, ...rest } = scenario;
+    return { ...rest, display_currency: currency };
+  };
   const calculatorLink = (scenario = active()) =>
-    `./${encodeComparison({ ...comparison, scenarios: comparison.scenarios.map((s, index) => (index === comparison.active ? scenario : s)) })}`;
+    `./${encodeComparison({ ...comparison, scenarios: comparison.scenarios.map((s, index) => (index === comparison.active ? picked(scenario) : s)) })}`;
   const inVersion = (version: Version) => {
     const { version: _, ...rest } = active();
     return calculatorLink(version === ADVANCED ? { ...rest, version: ADVANCED } : rest);

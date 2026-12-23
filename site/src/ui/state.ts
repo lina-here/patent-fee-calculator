@@ -48,7 +48,7 @@ const REQUIRED = [
   "overrides",
 ];
 const OPTIONAL_CODES = ["ro", "isa", "ipea", "sis"];
-const OPTIONAL_FLAGS = ["iper_favourable", "include_renewals"];
+const OPTIONAL_FLAGS = ["iper_favourable", "include_renewals", "display_currency_auto"];
 const OVERRIDE_MONTHS = ["grant_after_months", "examination_request_months"];
 const OVERRIDE_COUNTS = ["counts", "grant_counts"];
 const ISO_DATE = /^(\d{4})-(\d{2})-(\d{2})$/; // format
@@ -110,6 +110,7 @@ export function defaultScenario(data: Dataset, facts: FactDefinitions, today: st
       years_budgeted: data.settings.default_years,
       include_renewals: true,
       display_currency: RATE_BASE_CURRENCY,
+      display_currency_auto: true,
       overrides: {},
     },
     data,

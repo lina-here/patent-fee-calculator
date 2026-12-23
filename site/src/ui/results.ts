@@ -419,6 +419,8 @@ export function internationalCodes(offices: Pick<Office, "code" | "kind">[] = []
 export const isInternationalLine = (line: Line, codes: Set<string>): boolean => line.stage === "international" || codes.has(line.office);
 export const totalsStage = (line: Line, codes: Set<string>): FeeRecord["stage"] => (isInternationalLine(line, codes) ? "international" : line.stage);
 
+const SAME_CURRENCY_NOTE = "in official amounts, no currency conversion.";
+
 const DETAIL_NOTE = "Every fee, with its official name and source, is listed by office below and in the CSV download, which opens in Excel.";
 
 export const INTERNATIONAL_PHASE = "International phase";
@@ -628,7 +630,9 @@ export function totalsBox(result: Result, data: Dataset, scenario: Scenario, fac
   }
   const display = result.totals.display;
   const convertible = totals.filter(([currency]) => !display?.missing.includes(currency));
-  const showEstimate = display !== null && convertible.length > 0;
+  // every fee already in the display currency: no estimate column, no rate wording
+  const unconverted = display !== null && totals.length === 1 && totals[0][0] === display.currency;
+  const showEstimate = display !== null && convertible.length > 0 && !unconverted;
   // Office | Total (a line per currency) | estimate; the amount columns right-aligned
   const headers = ["Office", "Total", ...(showEstimate ? [`About ${display.currency}`] : [])];
   const amountColumns = headers.map((_, index) => index).slice(1);
@@ -667,9 +671,9 @@ export function totalsBox(result: Result, data: Dataset, scenario: Scenario, fac
   } else if (display) {
     const amount = formatAmount(estimateTotal(display), display.currency);
     const rate = rateNote(display, data, currencyCodes(result));
-    const estimate = element("p", { className: "estimate" }, [
-      "About ", element("strong", { textContent: amount }), ` ${rate}.`,
-    ]);
+    const estimate = element("p", { className: "estimate" }, unconverted
+      ? ["Total ", element("strong", { textContent: amount }), ` ${SAME_CURRENCY_NOTE}`]
+      : ["About ", element("strong", { textContent: amount }), ` ${rate}.`]);
     estimate.dataset.amount = String(estimateTotal(display));
     box.append(estimate);
     const withAttorney = attorneyHeadline(result, data, scenario);
