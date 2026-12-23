@@ -647,7 +647,7 @@
   "NAT-FR": [
     {
       "saving": "50% off most fees, 25% off the 6th and 7th annual fees",
-      "who": "Every applicant is an individual or a company with fewer than 250 employees, at most 25% of whose capital is held by a larger company.",
+      "who": "Every applicant is an individual, a university, a public research body, or a company with fewer than 250 employees, at most 25% of whose capital is held by a larger company.",
       "counts": [
         "individuals_half",
         "reduced_6_7"
@@ -655,7 +655,7 @@
     },
     {
       "saving": "The same reduction",
-      "who": "Non-profit bodies in education or research.",
+      "who": "Other non-profit bodies in education or research.",
       "source": {
         "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
         "part": "Fee reductions",
@@ -859,14 +859,14 @@
   "NAT-CY": [
     {
       "saving": "Search report at 494 EUR instead of 2,468 EUR",
-      "who": "Every applicant is an individual.",
+      "who": "Every applicant is an individual, a university or a research centre.",
       "counts": [
         "individuals_search"
       ]
     },
     {
       "saving": "Search report at 494 EUR instead of 2,468 EUR",
-      "who": "Small and medium-sized companies, research centres and universities.",
+      "who": "Small and medium-sized companies.",
       "source": {
         "url": "https://www.intellectualproperty.gov.cy/en/knowledgebase/news/amendment-of-payable-fees-for-patent-search-report",
         "part": "Fee reductions",

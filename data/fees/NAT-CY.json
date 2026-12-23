@@ -681,7 +681,7 @@
  "reductions": [
   {
    "id": "individuals_search",
-   "name": "Lower search fee for individuals",
+   "name": "Lower search fee for individuals, universities and research centres",
    "applies_to": [
     "search_fee"
    ],
@@ -693,8 +693,19 @@
     }
    ],
    "eligibility": {
-    "fact": "applicant.kind",
-    "eq": "natural_person"
+    "any": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.kind",
+      "in": [
+       "university",
+       "public_research"
+      ]
+     }
+    ]
    },
    "join": "all",
    "order": 1,
@@ -702,16 +713,16 @@
    "facts_needed": [
     "applicant.kind"
    ],
-   "explain": "Every applicant is a natural person.",
+   "explain": "Every applicant is a natural person, a university or a research centre.",
    "sources": [
     {
      "url": "https://www.intellectualproperty.gov.cy/en/knowledgebase/news/amendment-of-payable-fees-for-patent-search-report",
-     "part": "Intellectual Property Section, search report fees from 1 January 2024 to 31 December 2026: 494 EUR for natural persons",
+     "part": "Intellectual Property Section, search report fees from 1 January 2024 to 31 December 2026: 494 EUR for small and medium enterprises, natural persons, research centers and universities",
      "page_updated": "2024-09-20",
      "amount": 494
     }
    ],
-   "checked_on": "2026-12-20"
+   "checked_on": "2026-12-23"
   }
  ],
  "assumptions": [
@@ -719,7 +730,7 @@
   "Direct filing only: an international (PCT) application can reach Cyprus only through the European Patent Office.",
   "The applicant must supply a search report within 16 months of filing. The total uses the search by the European Patent Office, ordered through the Cyprus Office.",
   "The search fee is announced until the end of 2026 and is used for later dates too. An older page of the Office shows 2,488 EUR.",
-  "Not applied: the lower search fee (494 EUR) for small and medium-sized companies, research centres and universities.",
+  "The lower search fee (494 EUR) applies to individuals, research centres and universities (a public research body is taken as a research centre). Not applied: the same fee for small and medium-sized companies, which the Office does not define.",
   "The Office checks the form of the application and publishes the search report, but does not examine whether the invention is new.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",

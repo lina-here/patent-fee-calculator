@@ -875,7 +875,7 @@
  "reductions": [
   {
    "id": "individuals_half",
-   "name": "50% reduction for individuals and small and medium-sized companies",
+   "name": "50% reduction for individuals, small and medium-sized companies, universities and research bodies",
    "applies_to": [
     "filing_fee",
     "claims_fee",
@@ -908,6 +908,13 @@
         "eq": false
        }
       ]
+     },
+     {
+      "fact": "applicant.kind",
+      "in": [
+       "university",
+       "public_research"
+      ]
      }
     ]
    },
@@ -919,7 +926,7 @@
     "applicant.employees",
     "applicant.owned_by_larger"
    ],
-   "explain": "Every applicant is a natural person or a company with fewer than 250 employees, at most 25% of whose capital is held by a company that does not meet the same condition.",
+   "explain": "Every applicant is a natural person, a university or public research body, or a company with fewer than 250 employees, at most 25% of whose capital is held by a company that does not meet the same condition.",
    "sources": [
     {
      "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
@@ -931,7 +938,7 @@
   },
   {
    "id": "reduced_6_7",
-   "name": "25% reduction on the 6th and 7th annual fees for individuals and small and medium-sized companies",
+   "name": "25% reduction on the 6th and 7th annual fees for individuals, small and medium-sized companies, universities and research bodies",
    "applies_to": [
     "renewal_6",
     "renewal_7"
@@ -958,6 +965,13 @@
         "eq": false
        }
       ]
+     },
+     {
+      "fact": "applicant.kind",
+      "in": [
+       "university",
+       "public_research"
+      ]
      }
     ]
    },
@@ -969,7 +983,7 @@
     "applicant.employees",
     "applicant.owned_by_larger"
    ],
-   "explain": "Every applicant is a natural person or a company with fewer than 250 employees, at most 25% of whose capital is held by a company that does not meet the same condition.",
+   "explain": "Every applicant is a natural person, a university or public research body, or a company with fewer than 250 employees, at most 25% of whose capital is held by a company that does not meet the same condition.",
    "sources": [
     {
      "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
@@ -984,7 +998,7 @@
   "This is a national patent, filed at the national office in France. It does not go through the European Patent Office.",
   "Direct filing only: an international (PCT) application can reach France only through the European Patent Office.",
   "The search fee is 156 EUR instead of 520 EUR when a foreign priority comes with a recognised search report. Not applied.",
-  "Reduced rate (50% off; 25% off the 6th and 7th annual fees) applied to individuals and to companies chosen as micro, small or medium that are not owned or controlled by a larger company. Non-profit bodies in education or research also qualify but get the full fee here.",
+  "Reduced rate (50% off; 25% off the 6th and 7th annual fees) applied to individuals, universities, public research bodies and companies chosen as micro, small or medium that are not owned or controlled by a larger company. Universities and public research bodies are taken as non-profit bodies in education or research; other non-profit bodies get the full fee here.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
   "Fee names are translated or shortened.",
