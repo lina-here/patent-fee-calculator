@@ -143,7 +143,7 @@
     {
       "id": "exam_report_excess_claims",
       "stage": "examination",
-      "name": "Request for Examination Report: S$80 for each claim over 15 claims",
+      "name": "Request for Examination Report: for each claim over 15",
       "versions": [
         {
           "amount": 80,
@@ -211,7 +211,7 @@
     {
       "id": "search_exam_report_excess_claims",
       "stage": "examination",
-      "name": "Request for Search and Examination Report: S$80 for each claim over 15 claims",
+      "name": "Request for Search and Examination Report: for each claim over 15",
       "versions": [
         {
           "amount": 80,
@@ -974,7 +974,7 @@
     {
       "id": "entry_extension_fee",
       "stage": "entry",
-      "name": "Request for Extension of Time or Period (18 months, S$200 per month or part of a month)",
+      "name": "Request for Extension of Time or Period (18 months)",
       "versions": [
         {
           "amount": 3600,
