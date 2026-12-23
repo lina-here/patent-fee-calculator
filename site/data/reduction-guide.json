@@ -78,7 +78,7 @@
   "CA": [
     {
       "saving": "About half off or more on most fees",
-      "who": "Small entity: a university or a company with fewer than 100 employees. The invention must not be licensed to a larger company.",
+      "who": "Small entity: a university or a company with fewer than 100 employees, not controlled by a larger company. The invention must not be licensed to a larger company.",
       "counts": [
         "small_entity_nat_basic_fee",
         "small_entity_application_fee",
@@ -646,19 +646,20 @@
   "NAT-DE": [],
   "NAT-FR": [
     {
-      "saving": "50% off most fees",
-      "who": "Every applicant is an individual.",
+      "saving": "50% off most fees, 25% off the 6th and 7th annual fees",
+      "who": "Every applicant is an individual or a company with fewer than 250 employees, at most 25% of whose capital is held by a larger company.",
       "counts": [
-        "individuals_half"
+        "individuals_half",
+        "reduced_6_7"
       ]
     },
     {
-      "saving": "50% off most fees, 25% off the 6th and 7th annual fees",
-      "who": "Companies with fewer than 250 employees, and non-profit bodies in education or research, on request.",
+      "saving": "The same reduction",
+      "who": "Non-profit bodies in education or research.",
       "source": {
         "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
         "part": "Fee reductions",
-        "checked_on": "2026-12-19"
+        "checked_on": "2026-12-23"
       }
     }
   ],

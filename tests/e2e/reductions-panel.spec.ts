@@ -21,6 +21,7 @@ test("Fee reductions opens when an answer makes a reduction apply", async ({ pag
   await show("application-size", "#count-priority_claims");
   await page.locator("#count-priority_claims").fill("1");
   await page.locator("#count-priority_claims").press("Tab");
+  await expect(panel.locator('li[data-state="applied"]')).toHaveCount(0);
   await isOpen().toBe(false);
   await page.locator("#count-priority_claims").fill("0");
   await page.locator("#count-priority_claims").press("Tab");

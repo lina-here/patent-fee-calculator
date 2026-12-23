@@ -875,7 +875,7 @@
  "reductions": [
   {
    "id": "individuals_half",
-   "name": "50% reduction for individuals",
+   "name": "50% reduction for individuals and small and medium-sized companies",
    "applies_to": [
     "filing_fee",
     "claims_fee",
@@ -888,16 +888,38 @@
    ],
    "pct": 50,
    "eligibility": {
-    "fact": "applicant.kind",
-    "eq": "natural_person"
+    "any": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "all": [
+       {
+        "fact": "applicant.kind",
+        "eq": "company"
+       },
+       {
+        "fact": "applicant.employees",
+        "lt": 250
+       },
+       {
+        "fact": "applicant.owned_by_larger",
+        "eq": false
+       }
+      ]
+     }
+    ]
    },
    "join": "all",
    "order": 1,
    "stacks": false,
    "facts_needed": [
-    "applicant.kind"
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.owned_by_larger"
    ],
-   "explain": "Every applicant is a natural person.",
+   "explain": "Every applicant is a natural person or a company with fewer than 250 employees, at most 25% of whose capital is held by a company that does not meet the same condition.",
    "sources": [
     {
      "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
@@ -905,14 +927,64 @@
      "page_updated": "2026-12-19"
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-23"
+  },
+  {
+   "id": "reduced_6_7",
+   "name": "25% reduction on the 6th and 7th annual fees for individuals and small and medium-sized companies",
+   "applies_to": [
+    "renewal_6",
+    "renewal_7"
+   ],
+   "pct": 25,
+   "eligibility": {
+    "any": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "all": [
+       {
+        "fact": "applicant.kind",
+        "eq": "company"
+       },
+       {
+        "fact": "applicant.employees",
+        "lt": 250
+       },
+       {
+        "fact": "applicant.owned_by_larger",
+        "eq": false
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.owned_by_larger"
+   ],
+   "explain": "Every applicant is a natural person or a company with fewer than 250 employees, at most 25% of whose capital is held by a company that does not meet the same condition.",
+   "sources": [
+    {
+     "url": "https://www.inpi.fr/inpi-block/download-document?id=20516",
+     "part": "INPI, Tarifs applicables au 2 juillet 2026",
+     "page_updated": "2026-12-19"
+    }
+   ],
+   "checked_on": "2026-12-23"
   }
  ],
  "assumptions": [
   "This is a national patent, filed at the national office in France. It does not go through the European Patent Office.",
   "Direct filing only: an international (PCT) application can reach France only through the European Patent Office.",
   "The search fee is 156 EUR instead of 520 EUR when a foreign priority comes with a recognised search report. Not applied.",
-  "The same 50% reduction (25% on the 6th and 7th annual fees) for companies with fewer than 250 employees and non-profit bodies in education or research is not applied: it also depends on who owns the company and must be requested.",
+  "Reduced rate (50% off; 25% off the 6th and 7th annual fees) applied to individuals and to companies chosen as micro, small or medium that are not owned or controlled by a larger company. Non-profit bodies in education or research also qualify but get the full fee here.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
   "Fee names are translated or shortened.",

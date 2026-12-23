@@ -13,7 +13,7 @@ const fees = (code: string): { reductions: { id: string; eligibility: Condition 
   JSON.parse(readFileSync(join(DATA, "fees", `${code}.json`), "utf-8"));
 const eligible = (code: string, id: string, size: CompanySize, extra: Facts = {}): boolean => {
   const reduction = fees(code).reductions.find((entry) => entry.id === id)!;
-  const facts = { "applicant.kind": "company", "applicant.licensed_to_large": false, ...sizeFacts(size), ...extra };
+  const facts = { "applicant.kind": "company", "applicant.licensed_to_large": false, "applicant.owned_by_larger": false, ...sizeFacts(size), ...extra };
   return evaluate(reduction.eligibility, facts);
 };
 const sizesEligible = (code: string, id: string, extra: Facts = {}) => SIZE_CHOICES.filter((size) => eligible(code, id, size, extra));
@@ -26,6 +26,9 @@ test("the four choices carry no numbers", () => {
 test("each size gets the reductions its offices' rules give it", () => {
   expect(sizesEligible("CA", "small_entity_application_fee")).toEqual(["micro", "small"]);
   expect(sizesEligible("NAT-NO", "individuals_filing")).toEqual(["micro"]);
+  expect(sizesEligible("NAT-FR", "individuals_half")).toEqual(["micro", "small", "medium"]);
+  expect(sizesEligible("NAT-FR", "reduced_6_7", { "applicant.owned_by_larger": true })).toEqual([]);
+  expect(sizesEligible("CA", "small_entity_application_fee", { "applicant.owned_by_larger": true })).toEqual([]);
   expect(sizesEligible("US", "small_entity")).toEqual(["micro", "small", "medium"]);
   expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 4 })).toEqual(["micro"]);
   expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 5 })).toEqual([]);

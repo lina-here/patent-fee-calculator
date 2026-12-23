@@ -109,7 +109,7 @@ COUNTS_OPTIONAL = {"priority_claims"}  # absent in scenarios saved before it exi
 APPLICANT_REQUIRED = {"kind", "nationality", "residence"}
 APPLICANT_OPTIONAL = {
     "name", "size", "employees", "turnover_eur", "balance_sheet_eur", "gross_income_usd", "prior_filings_ep_5y", "prior_us_applications",
-    "licensed_to_large", "is_inventor", "is_student",
+    "licensed_to_large", "owned_by_larger", "is_inventor", "is_student",
 }
 OVERRIDE_KEYS = {"counts", "grant_counts", "grant_after_months", "examination_request_months"}
 OPEN_END = "9999-12-31"  # stands in for a missing valid_to when comparing periods

@@ -2100,6 +2100,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2113,7 +2117,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 241.24 in 2026, CAD 245.34 from 2027, for basic national fee.",
       "sources": [
@@ -2142,7 +2147,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_fee",
@@ -2184,6 +2189,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2197,7 +2206,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 241.24 in 2026, CAD 245.34 from 2027, for application fee.",
       "sources": [
@@ -2226,7 +2236,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_exam_fee_ca_isa",
@@ -2268,6 +2278,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2281,7 +2295,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 117.94 in 2026, CAD 119.94 from 2027, for request for examination fee - Basic Fee - If the application for a patent has been the subject of an international search by the Commissioner in the Commissioner's capacity as an International Search Authority.",
       "sources": [
@@ -2310,7 +2325,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_exam_fee",
@@ -2352,6 +2367,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2365,7 +2384,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 482.48 in 2026, CAD 490.68 from 2027, for request for examination fee - Basic Fee - In any other case.",
       "sources": [
@@ -2394,7 +2414,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_exam_excess_claims",
@@ -2436,6 +2456,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2449,7 +2473,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 58.97 in 2026, CAD 59.97 from 2027, for fee for each claim in excess of 20 that is included in the application.",
       "sources": [
@@ -2478,7 +2503,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_final_fee",
@@ -2520,6 +2545,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2533,7 +2562,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 181.20 in 2026, CAD 184.28 from 2027, for final fee - Basic Fee.",
       "sources": [
@@ -2562,7 +2592,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_2",
@@ -2604,6 +2634,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2617,7 +2651,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 60.26 in 2026, CAD 61.28 from 2027, for maintenance fee - Fee for maintaining an application in effect, second anniversary of the filing date.",
       "sources": [
@@ -2646,7 +2681,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_3",
@@ -2688,6 +2723,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2701,7 +2740,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 60.26 in 2026, CAD 61.28 from 2027, for maintenance fee - Fee for maintaining an application in effect, third anniversary of the filing date.",
       "sources": [
@@ -2730,7 +2770,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_4",
@@ -2772,6 +2812,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2785,7 +2829,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 60.26 in 2026, CAD 61.28 from 2027, for maintenance fee - Fee for maintaining an application in effect, fourth anniversary of the filing date.",
       "sources": [
@@ -2814,7 +2859,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_5",
@@ -2856,6 +2901,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2869,7 +2918,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining an application in effect, fifth anniversary of the filing date.",
       "sources": [
@@ -2898,7 +2948,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_6",
@@ -2940,6 +2990,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -2953,7 +3007,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining an application in effect, sixth anniversary of the filing date.",
       "sources": [
@@ -2982,7 +3037,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_7",
@@ -3024,6 +3079,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3037,7 +3096,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining an application in effect, seventh anniversary of the filing date.",
       "sources": [
@@ -3066,7 +3126,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_8",
@@ -3108,6 +3168,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3121,7 +3185,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining an application in effect, eighth anniversary of the filing date.",
       "sources": [
@@ -3150,7 +3215,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_9",
@@ -3192,6 +3257,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3205,7 +3274,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining an application in effect, ninth anniversary of the filing date.",
       "sources": [
@@ -3234,7 +3304,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_10",
@@ -3276,6 +3346,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3289,7 +3363,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining an application in effect, 10th anniversary of the filing date.",
       "sources": [
@@ -3318,7 +3393,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_11",
@@ -3360,6 +3435,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3373,7 +3452,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining an application in effect, 11th anniversary of the filing date.",
       "sources": [
@@ -3402,7 +3482,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_12",
@@ -3444,6 +3524,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3457,7 +3541,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining an application in effect, 12th anniversary of the filing date.",
       "sources": [
@@ -3486,7 +3571,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_13",
@@ -3528,6 +3613,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3541,7 +3630,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining an application in effect, 13th anniversary of the filing date.",
       "sources": [
@@ -3570,7 +3660,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_14",
@@ -3612,6 +3702,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3625,7 +3719,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining an application in effect, 14th anniversary of the filing date.",
       "sources": [
@@ -3654,7 +3749,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_15",
@@ -3696,6 +3791,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3709,7 +3808,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining an application in effect, 15th anniversary of the filing date.",
       "sources": [
@@ -3738,7 +3838,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_16",
@@ -3780,6 +3880,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3793,7 +3897,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining an application in effect, 16th anniversary of the filing date.",
       "sources": [
@@ -3822,7 +3927,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_17",
@@ -3864,6 +3969,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3877,7 +3986,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining an application in effect, 17th anniversary of the filing date.",
       "sources": [
@@ -3906,7 +4016,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_18",
@@ -3948,6 +4058,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -3961,7 +4075,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining an application in effect, 18th anniversary of the filing date.",
       "sources": [
@@ -3990,7 +4105,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_application_maintenance_19",
@@ -4032,6 +4147,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4045,7 +4164,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining an application in effect, 19th anniversary of the filing date.",
       "sources": [
@@ -4074,7 +4194,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_2",
@@ -4116,6 +4236,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4129,7 +4253,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 60.26 in 2026, CAD 61.28 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, second anniversary of the filing date.",
       "sources": [
@@ -4158,7 +4283,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_3",
@@ -4200,6 +4325,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4213,7 +4342,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 60.26 in 2026, CAD 61.28 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, third anniversary of the filing date.",
       "sources": [
@@ -4242,7 +4372,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_4",
@@ -4284,6 +4414,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4297,7 +4431,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 60.26 in 2026, CAD 61.28 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, fourth anniversary of the filing date.",
       "sources": [
@@ -4326,7 +4461,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_5",
@@ -4368,6 +4503,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4381,7 +4520,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, fifth anniversary of the filing date.",
       "sources": [
@@ -4410,7 +4550,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_6",
@@ -4452,6 +4592,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4465,7 +4609,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, sixth anniversary of the filing date.",
       "sources": [
@@ -4494,7 +4639,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_7",
@@ -4536,6 +4681,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4549,7 +4698,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, seventh anniversary of the filing date.",
       "sources": [
@@ -4578,7 +4728,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_8",
@@ -4620,6 +4770,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4633,7 +4787,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, eighth anniversary of the filing date.",
       "sources": [
@@ -4662,7 +4817,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_9",
@@ -4704,6 +4859,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4717,7 +4876,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 107.22 in 2026, CAD 109.04 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, ninth anniversary of the filing date.",
       "sources": [
@@ -4746,7 +4906,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_10",
@@ -4788,6 +4948,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4801,7 +4965,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 10th anniversary of the filing date.",
       "sources": [
@@ -4830,7 +4995,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_11",
@@ -4872,6 +5037,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4885,7 +5054,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 11th anniversary of the filing date.",
       "sources": [
@@ -4914,7 +5084,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_12",
@@ -4956,6 +5126,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -4969,7 +5143,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 12th anniversary of the filing date.",
       "sources": [
@@ -4998,7 +5173,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_13",
@@ -5040,6 +5215,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5053,7 +5232,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 13th anniversary of the filing date.",
       "sources": [
@@ -5082,7 +5262,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_14",
@@ -5124,6 +5304,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5137,7 +5321,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 134.02 in 2026, CAD 136.30 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 14th anniversary of the filing date.",
       "sources": [
@@ -5166,7 +5351,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_15",
@@ -5208,6 +5393,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5221,7 +5410,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 15th anniversary of the filing date.",
       "sources": [
@@ -5250,7 +5440,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_16",
@@ -5292,6 +5482,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5305,7 +5499,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 16th anniversary of the filing date.",
       "sources": [
@@ -5334,7 +5529,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_17",
@@ -5376,6 +5571,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5389,7 +5588,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 17th anniversary of the filing date.",
       "sources": [
@@ -5418,7 +5618,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_18",
@@ -5460,6 +5660,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5473,7 +5677,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 18th anniversary of the filing date.",
       "sources": [
@@ -5502,7 +5707,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "small_entity_patent_maintenance_19",
@@ -5544,6 +5749,10 @@
                   {
                     "fact": "applicant.employees",
                     "lt": 100
+                  },
+                  {
+                    "fact": "applicant.owned_by_larger",
+                    "eq": false
                   }
                 ]
               }
@@ -5557,7 +5766,8 @@
       "facts_needed": [
         "applicant.kind",
         "applicant.employees",
-        "applicant.licensed_to_large"
+        "applicant.licensed_to_large",
+        "applicant.owned_by_larger"
       ],
       "explain": "Small entity fee (Patent Rules s. 44): CAD 271.26 in 2026, CAD 275.87 from 2027, for maintenance fee - Fee for maintaining the rights accorded by a patent in effect, 19th anniversary of the filing date.",
       "sources": [
@@ -5586,7 +5796,7 @@
           "page_updated": "2024-10-01"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-23"
     }
   ],
   "assumptions": [
@@ -5600,7 +5810,7 @@
     "Claims: excess claims fee for each claim over 20 paid with the request for examination; claims assumed unchanged, so the final fee part for claims over 20 not paid at the request is 0 and not a record.",
     "Pages: final fee page charge for each page of specification and drawings over 100 (sequence listings filed electronically excluded); the calculator counts all pages entered, abstract included, so the charge may be slightly overstated near 100 pages.",
     "Grant: final fee due at grant (paid in practice within four months of the notice of allowance, before grant).",
-    "Small entity fee (Patent Rules s. 44): for an entity with fewer than 100 employees or a university, not controlled directly or indirectly by a non-university entity with 100 or more employees, and with no transfer or licence of the invention to such an entity. Status is assessed on the filing date (PCT: national phase entry date) and claimed by a small entity declaration filed before or with the payment. Applied here when every applicant is a university or a company chosen as micro or small. A medium company with fewer than 100 employees also qualifies but gets the standard fee here, as do non-profit or public research bodies with fewer than 100 employees. An individual gets the standard fee here: the Rules, the fees page and the Small Entity Declaration Tool page name only entities and universities, and none says an individual qualifies. 'Invention licensed to a large entity' stands for any transfer, licence or obligation to an entity with 100 or more employees; an applicant is assumed not controlled by such an entity.",
+    "Small entity fee (Patent Rules s. 44): for an entity with fewer than 100 employees or a university, not controlled directly or indirectly by a non-university entity with 100 or more employees, and with no transfer or licence of the invention to such an entity. Status is assessed on the filing date (PCT: national phase entry date) and claimed by a small entity declaration filed before or with the payment. Applied here when every applicant is a university or a company chosen as micro or small. A medium company with fewer than 100 employees also qualifies but gets the standard fee here, as do non-profit or public research bodies with fewer than 100 employees. An individual gets the standard fee here: the Rules, the fees page and the Small Entity Declaration Tool page name only entities and universities, and none says an individual qualifies. 'Invention licensed to a large entity' stands for any transfer, licence or obligation to an entity with 100 or more employees. 'Owned or controlled by a larger company' stands for control by such an entity; a university is assumed not controlled.",
     "Electronic filing assumed; no paper surcharge applies at CIPO.",
     "not included: late fees, reinstatement of an abandoned application, extensions of time, advanced examination, continued examination, amendments, re-examination, appeals, translation into English or French, patent agent fees."
   ]

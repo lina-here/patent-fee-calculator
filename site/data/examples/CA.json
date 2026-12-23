@@ -274,7 +274,8 @@
           "employees": 5,
           "gross_income_usd": 2000000,
           "prior_us_applications": 10,
-          "licensed_to_large": false
+          "licensed_to_large": false,
+          "owned_by_larger": false
         }
       ],
       "counts": {
@@ -738,7 +739,8 @@
           "nationality": "CA",
           "residence": "CA",
           "employees": 5,
-          "licensed_to_large": false
+          "licensed_to_large": false,
+          "owned_by_larger": false
         }
       ],
       "counts": {

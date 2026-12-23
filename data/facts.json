@@ -25,6 +25,7 @@
   "applicant.prior_filings_ep_5y": {"scope": "applicant", "type": "number", "label": "European filings in the last five years"},
   "applicant.prior_us_applications": {"scope": "applicant", "type": "number", "label": "earlier US applications", "hint": "Counted: earlier US applications naming the applicant or any inventor, pending, granted or abandoned: non-provisional and reissue applications, PCT applications that entered the US national phase, and Hague applications designating the US. Not counted: provisional applications, applications filed only outside the US, PCT applications for which the US basic national fee was not paid, and applications assigned to a former employer because of that employment (37 CFR 1.29(a)(2) and (b))."},
   "applicant.licensed_to_large": {"scope": "applicant", "type": "boolean", "label": "invention licensed to a large entity"},
+  "applicant.owned_by_larger": {"scope": "applicant", "type": "boolean", "label": "owned or controlled by a larger company", "hint": "Yes when a larger company controls this company or holds more than 25% of its capital. France: more than 25% of the capital held by a company with 250 or more employees. Canada: controlled, directly or indirectly, by an entity other than a university with 100 or more employees."},
   "applicant.is_inventor": {"scope": "applicant", "type": "boolean", "label": "is an inventor"},
   "applicant.is_student": {"scope": "applicant", "type": "boolean", "label": "is a student"}
 }

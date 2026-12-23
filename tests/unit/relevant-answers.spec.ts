@@ -27,8 +27,8 @@ function dataFetch(url: string) {
 }
 
 const KINDS: Applicant["kind"][] = ["natural_person", "company", "university", "public_research", "nonprofit"];
-const LOW = { nationality: "CH", residence: "CH", employees: 1, turnover_eur: 1, balance_sheet_eur: 1, gross_income_usd: 0, prior_filings_ep_5y: 0, prior_us_applications: 0, licensed_to_large: false, is_inventor: true, is_student: true };
-const HIGH = { nationality: "KR", residence: "KR", employees: 99999, turnover_eur: 1e12, balance_sheet_eur: 1e12, gross_income_usd: 1e9, prior_filings_ep_5y: 99, prior_us_applications: 99, licensed_to_large: true, is_inventor: false, is_student: false };
+const LOW = { nationality: "CH", residence: "CH", employees: 1, turnover_eur: 1, balance_sheet_eur: 1, gross_income_usd: 0, prior_filings_ep_5y: 0, prior_us_applications: 0, licensed_to_large: false, owned_by_larger: false, is_inventor: true, is_student: true };
+const HIGH = { nationality: "KR", residence: "KR", employees: 99999, turnover_eur: 1e12, balance_sheet_eur: 1e12, gross_income_usd: 1e9, prior_filings_ep_5y: 99, prior_us_applications: 99, licensed_to_large: true, owned_by_larger: true, is_inventor: false, is_student: false };
 
 const COUNTS = { claims_total: 12, claims_independent: 2, claims_multiple_dependent: 0, pages_total: 30, pages_description: 20, sheets: 35, drawings_sheets: 3, priority_claims: 1 };
 const BASE_SCENARIO: Omit<Scenario, "applicants"> = {

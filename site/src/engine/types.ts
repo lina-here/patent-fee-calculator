@@ -201,6 +201,7 @@ export interface Applicant {
   prior_filings_ep_5y?: number;
   prior_us_applications?: number;
   licensed_to_large?: boolean;
+  owned_by_larger?: boolean;
   is_inventor?: boolean;
   is_student?: boolean;
 }
