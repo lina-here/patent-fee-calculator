@@ -700,7 +700,7 @@
  "reductions": [
   {
    "id": "individuals_filing",
-   "name": "Lower application fee for individuals",
+   "name": "Lower application fee for individuals and small companies",
    "applies_to": [
     "filing_fee"
    ],
@@ -712,16 +712,33 @@
     }
    ],
    "eligibility": {
-    "fact": "applicant.kind",
-    "eq": "natural_person"
+    "any": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "all": [
+       {
+        "fact": "applicant.kind",
+        "eq": "company"
+       },
+       {
+        "fact": "applicant.employees",
+        "lte": 20
+       }
+      ]
+     }
+    ]
    },
    "join": "all",
    "order": 1,
    "stacks": false,
    "facts_needed": [
-    "applicant.kind"
+    "applicant.kind",
+    "applicant.employees"
    ],
-   "explain": "Every applicant is a natural person.",
+   "explain": "Every applicant is a natural person or a company with 20 permanent employees or less.",
    "sources": [
     {
      "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#national_chapter",
@@ -730,11 +747,11 @@
      "amount": 1100
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-23"
   },
   {
    "id": "individuals_filing_nat",
-   "name": "Lower application fee for individuals",
+   "name": "Lower application fee for individuals and small companies",
    "applies_to": [
     "nat_filing_fee"
    ],
@@ -746,16 +763,33 @@
     }
    ],
    "eligibility": {
-    "fact": "applicant.kind",
-    "eq": "natural_person"
+    "any": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "all": [
+       {
+        "fact": "applicant.kind",
+        "eq": "company"
+       },
+       {
+        "fact": "applicant.employees",
+        "lte": 20
+       }
+      ]
+     }
+    ]
    },
    "join": "all",
    "order": 1,
    "stacks": false,
    "facts_needed": [
-    "applicant.kind"
+    "applicant.kind",
+    "applicant.employees"
    ],
-   "explain": "Every applicant is a natural person.",
+   "explain": "Every applicant is a natural person or a company with 20 permanent employees or less.",
    "sources": [
     {
      "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#national_chapter",
@@ -764,13 +798,13 @@
      "amount": 1100
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-23"
   }
  ],
  "assumptions": [
   "This is a national patent, filed at the national office in Norway. It does not go through the European Patent Office.",
   "The fee for each claim over ten is 330 NOK in the PCT Applicant's Guide and 325 NOK in the EPO's 2026 national law tables. The Guide's amount is used.",
-  "The lower application fee also applies to companies with up to 20 full-time staff. Not applied to companies.",
+  "The lower application fee also applies to legal entities with 20 permanent employees or less. Applied here to individuals and to companies chosen as micro. A company with 10 to 20 permanent employees also qualifies but gets the full fee here, as do other legal entities with 20 or fewer.",
   "The annual fees for the first three years are shown as one amount.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 26 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",

@@ -6,6 +6,10 @@
         "value": 10
       },
       {
+        "op": "lte",
+        "value": 20
+      },
+      {
         "op": "lt",
         "value": 50
       },

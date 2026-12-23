@@ -25,6 +25,7 @@ test("the four choices carry no numbers", () => {
 // What each choice gets, office by office: the seam visitors rely on.
 test("each size gets the reductions its offices' rules give it", () => {
   expect(sizesEligible("CA", "small_entity_application_fee")).toEqual(["micro", "small"]);
+  expect(sizesEligible("NAT-NO", "individuals_filing")).toEqual(["micro"]);
   expect(sizesEligible("US", "small_entity")).toEqual(["micro", "small", "medium"]);
   expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 4 })).toEqual(["micro"]);
   expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 5 })).toEqual([]);

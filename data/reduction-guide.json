@@ -695,20 +695,11 @@
   "NAT-NO": [
     {
       "saving": "Application fee of 1,100 NOK instead of 6,050 NOK",
-      "who": "Every applicant is an individual.",
+      "who": "Every applicant is an individual or a company with 20 permanent employees or less.",
       "counts": [
         "individuals_filing",
         "individuals_filing_nat"
       ]
-    },
-    {
-      "saving": "Application fee of 1,100 NOK instead of 6,050 NOK",
-      "who": "Companies with up to 20 full-time staff.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=NO&doc-lang=en#national_chapter",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
     }
   ],
   "NAT-PL": [],
