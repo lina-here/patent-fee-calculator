@@ -3600,6 +3600,241 @@
     "The ten-year term starts at filing. Annual fees are budgeted after grant at the end of the anniversary month. The estimate uses the patent grant assumption of 36 months from filing or entry unless changed.",
     "Rates are available from 10 September 2026. Years after 2027 use the published 2027 tariff as an estimate."
    ]
+  },
+  "BW": {
+   "approved_on": "2026-12-23",
+   "currency": "BWP",
+   "termYears": 7,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I: utility models"
+    },
+    {
+     "url": "https://www.cipa.co.bw/wp-content/uploads/2025/08/Industrial-Property-Act-2010-1-2-1.pdf",
+     "part": "Industrial Property Act 2010, section 43: term of a utility model certificate"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee",
+     "amount": [
+      {
+       "amount": 180,
+       "valid_from": "2026-08-01"
+      }
+     ]
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Grant and publication fee",
+     "amount": [
+      {
+       "amount": 300,
+       "valid_from": "2026-08-01"
+      }
+     ]
+    },
+    {
+     "id": "renewal_1",
+     "stage": "renewal",
+     "name": "Annual fee, 1st year",
+     "amount": [
+      {
+       "amount": 100,
+       "valid_from": "2026-08-01"
+      }
+     ],
+     "year": 2
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual fee, 2nd year",
+     "amount": [
+      {
+       "amount": 120,
+       "valid_from": "2026-08-01"
+      }
+     ],
+     "year": 3
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual fee, 3rd year",
+     "amount": [
+      {
+       "amount": 140,
+       "valid_from": "2026-08-01"
+      }
+     ],
+     "year": 4
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual fee, 4th year",
+     "amount": [
+      {
+       "amount": 160,
+       "valid_from": "2026-08-01"
+      }
+     ],
+     "year": 5
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual fee, 5th year",
+     "amount": [
+      {
+       "amount": 180,
+       "valid_from": "2026-08-01"
+      }
+     ],
+     "year": 6
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual fee, 6th year",
+     "amount": [
+      {
+       "amount": 200,
+       "valid_from": "2026-08-01"
+      }
+     ],
+     "year": 7
+    }
+   ],
+   "notes": [
+    "A Botswana utility model certificate lasts 7 years from filing (Industrial Property Act 2010, section 43).",
+    "Annual fees are due on the eve of each anniversary; the 7th-year fee (220 BWP) falls at the end of the term and is left out.",
+    "Not applied: lower amounts for individuals and small entities with up to 100 employees."
+   ]
+  },
+  "LS": {
+   "approved_on": "2026-12-23",
+   "currency": "LSL",
+   "termYears": 7,
+   "grantMonths": 12,
+   "catchUp": "start",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LS&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (LS), Annex LS.I: utility models"
+    },
+    {
+     "url": "https://www.wipo.int/wipolex/en/legislation/details/5874",
+     "part": "Industrial Property Order 1989, section 18(4): term of a utility model certificate"
+    }
+   ],
+   "fees": [
+    {
+     "id": "filing",
+     "stage": "filing",
+     "name": "Application fee",
+     "amount": [
+      {
+       "amount": 150,
+       "valid_from": "2026-01-05"
+      }
+     ]
+    },
+    {
+     "id": "grant",
+     "stage": "grant",
+     "name": "Grant and publication fee",
+     "amount": [
+      {
+       "amount": 450,
+       "valid_from": "2026-01-05"
+      }
+     ]
+    },
+    {
+     "id": "renewal_2",
+     "stage": "renewal",
+     "name": "Annual maintenance fee, 2nd year",
+     "amount": [
+      {
+       "amount": 60,
+       "valid_from": "2026-01-05"
+      }
+     ],
+     "year": 2
+    },
+    {
+     "id": "renewal_3",
+     "stage": "renewal",
+     "name": "Annual maintenance fee, 3rd year",
+     "amount": [
+      {
+       "amount": 80,
+       "valid_from": "2026-01-05"
+      }
+     ],
+     "year": 3
+    },
+    {
+     "id": "renewal_4",
+     "stage": "renewal",
+     "name": "Annual maintenance fee, 4th year",
+     "amount": [
+      {
+       "amount": 100,
+       "valid_from": "2026-01-05"
+      }
+     ],
+     "year": 4
+    },
+    {
+     "id": "renewal_5",
+     "stage": "renewal",
+     "name": "Annual maintenance fee, 5th year",
+     "amount": [
+      {
+       "amount": 120,
+       "valid_from": "2026-01-05"
+      }
+     ],
+     "year": 5
+    },
+    {
+     "id": "renewal_6",
+     "stage": "renewal",
+     "name": "Annual maintenance fee, 6th year",
+     "amount": [
+      {
+       "amount": 140,
+       "valid_from": "2026-01-05"
+      }
+     ],
+     "year": 6
+    },
+    {
+     "id": "renewal_7",
+     "stage": "renewal",
+     "name": "Annual maintenance fee, 7th year",
+     "amount": [
+      {
+       "amount": 160,
+       "valid_from": "2026-01-05"
+      }
+     ],
+     "year": 7
+    }
+   ],
+   "notes": [
+    "A Lesotho utility model certificate lasts 7 years from filing, with no renewal (Industrial Property Order 1989, section 18(4)).",
+    "Not applied: lower amounts for individuals and small entities."
+   ]
   }
  }
 }
