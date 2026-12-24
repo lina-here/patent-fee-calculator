@@ -1838,7 +1838,7 @@
         "filing_fee_ko",
         "filing_fee_foreign"
       ],
-      "pct": 30,
+      "pct": 70,
       "eligibility": {
         "all": [
           {
@@ -1858,7 +1858,7 @@
         "applicant.kind",
         "applicant.is_inventor"
       ],
-      "explain": "30% off the filing (national) fee when every applicant is a natural person who is also the inventor. KIPO gives 70% to such individuals filing up to 20 applications a year and 30% above that; the yearly count is not asked, so the 30% everyone gets is applied.",
+      "explain": "70% off the filing (national) fee when every applicant is a natural person who is also the inventor. KIPO limits the reduction on filing and examination fees to 10 applications a year; the yearly count is not asked, so the applicant is assumed to be within it.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
@@ -1866,17 +1866,17 @@
           "page_updated": "2026-10-22"
         },
         {
-          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
-          "part": "수수료 감면제도, 세부감면대상자 및 수수료 표: 개인 출원료·심사청구료·설정등록료(최초 3년분) 70% 감면 (연간 20건 초과시 출원료 30%감면); 연차등록료(4년차분 이후) 50% 감면 (4년~존속기간)",
-          "page_updated": "2026-02-03"
-        },
-        {
           "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
           "part": "특허료, 등록료 및 수수료의 감면 안내: 70% 감면대상 1. 개인 (발명자가 출원인·특허권자와 같은 경우에 한함), 연간 20건 초과시 30% 감면; 4~존속기간까지 특허(등록)료 50% 감면대상 1. 개인; 평균감면 제도: 공동출원인 모두 감면대상인 경우만 적용 (특허료 등의 징수규칙 제7조제5항)",
           "page_updated": "2026-07-16"
+        },
+        {
+          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+          "part": "수수료 감면제도 표: 개인 70% 감면 (출원료 및 심사청구료에 한하여 연간 10건까지 감면), 설정등록료(최초 3년분) 70%; 19세 이상 29세 이하·65세 이상 85% 감면 (연간 10건까지); 연차등록료 4년∼존속기간 50% 감면",
+          "page_updated": "2026-12-23"
         }
       ],
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "individual_inventor_exam_registration",
@@ -1910,7 +1910,7 @@
         "applicant.kind",
         "applicant.is_inventor"
       ],
-      "explain": "70% off the examination fee and the registration fee for years 1-3 when every applicant is a natural person who is also the inventor.",
+      "explain": "70% off the examination fee and the registration fee for years 1-3 when every applicant is a natural person who is also the inventor. The examination fee reduction is limited to 10 applications a year; the applicant is assumed to be within it.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KR&doc-lang=en#national_chapter",
@@ -1918,17 +1918,17 @@
           "page_updated": "2026-10-22"
         },
         {
-          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
-          "part": "수수료 감면제도, 세부감면대상자 및 수수료 표: 개인 출원료·심사청구료·설정등록료(최초 3년분) 70% 감면 (연간 20건 초과시 출원료 30%감면); 연차등록료(4년차분 이후) 50% 감면 (4년~존속기간)",
-          "page_updated": "2026-02-03"
-        },
-        {
           "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
           "part": "특허료, 등록료 및 수수료의 감면 안내: 70% 감면대상 1. 개인 (발명자가 출원인·특허권자와 같은 경우에 한함), 연간 20건 초과시 30% 감면; 4~존속기간까지 특허(등록)료 50% 감면대상 1. 개인; 평균감면 제도: 공동출원인 모두 감면대상인 경우만 적용 (특허료 등의 징수규칙 제7조제5항)",
           "page_updated": "2026-07-16"
+        },
+        {
+          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+          "part": "수수료 감면제도 표: 개인 70% 감면 (출원료 및 심사청구료에 한하여 연간 10건까지 감면), 설정등록료(최초 3년분) 70%; 19세 이상 29세 이하·65세 이상 85% 감면 (연간 10건까지); 연차등록료 4년∼존속기간 50% 감면",
+          "page_updated": "2026-12-23"
         }
       ],
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "individual_inventor_annuities",
@@ -1991,17 +1991,17 @@
       "explain": "50% off the annual fees from year 4 to the end of the term when every applicant is a natural person who is also the inventor.",
       "sources": [
         {
-          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
-          "part": "수수료 감면제도, 세부감면대상자 및 수수료 표: 개인 출원료·심사청구료·설정등록료(최초 3년분) 70% 감면 (연간 20건 초과시 출원료 30%감면); 연차등록료(4년차분 이후) 50% 감면 (4년~존속기간)",
-          "page_updated": "2026-02-03"
-        },
-        {
           "url": "https://www.patent.go.kr/smart/jsp/ka/menu/fee/main/FeeMain01.do",
           "part": "특허료, 등록료 및 수수료의 감면 안내: 70% 감면대상 1. 개인 (발명자가 출원인·특허권자와 같은 경우에 한함), 연간 20건 초과시 30% 감면; 4~존속기간까지 특허(등록)료 50% 감면대상 1. 개인; 평균감면 제도: 공동출원인 모두 감면대상인 경우만 적용 (특허료 등의 징수규칙 제7조제5항)",
           "page_updated": "2026-07-16"
+        },
+        {
+          "url": "https://www.kipo.go.kr/ko/kpoContentView.do?menuCd=SCD0200378",
+          "part": "수수료 감면제도 표: 개인 70% 감면 (출원료 및 심사청구료에 한하여 연간 10건까지 감면), 설정등록료(최초 3년분) 70%; 19세 이상 29세 이하·65세 이상 85% 감면 (연간 10건까지); 연차등록료 4년∼존속기간 50% 감면",
+          "page_updated": "2026-12-23"
         }
       ],
-      "checked_on": "2026-12-11"
+      "checked_on": "2026-12-23"
     },
     {
       "id": "kipo_search_or_ipe_exam",
@@ -2101,13 +2101,13 @@
   ],
   "assumptions": [
     "Two routes: PCT national phase (national fee at entry) and direct filing (application fee at filing); examination request, registration and annual fees on both routes.",
-    "Amounts: fee schedule in effect since 1 August 2023 (KIPO English fee page; patent.go.kr fee table '2023.08.01 기준'); no later change published on the pages read on 2026-12-11. A proposed 2026 amendment to the individual reduction limits was reported but not found adopted on an official page read: not modelled.",
+    "Amounts: fee schedule in effect since 1 August 2023 (KIPO English fee page, updated 10 February 2026).",
     "All filings electronic. Paper filing (66,000 KRW; 93,000 KRW foreign language) and the paper-only page fee (1,000 KRW per page over 20) not modelled: the filing format chosen describes the international application, not the national filing.",
     "Direct route: language 'ko' = Korean application (46,000 KRW); any other language = foreign-language application (73,000 KRW; English is the only foreign language accepted), Korean translation filed later; translation cost not included.",
     "Examination budgeted at the deadline, three years from the (international) filing date (Guide KR.07, Patent Act Sec. 59(2)); many applicants request earlier. Examination fee per claim uses the number of claims, assumed unchanged from filing.",
     "Registration fee years 1-3 paid together within three months of receiving the decision to grant (Guide KR.09); the registration date is taken as the grant date. Year N >= 4 due before the anniversary of registration = grant + (N-1) years, the start of year N. Patent term 20 years from filing: years after 20 are not included.",
     "Not included: 10,000 KRW deduction from the registration fee for an electronic certificate; 10% deduction when three or more annual fees are paid at once; late payment surcharges (3%-18%); amendments, re-examination, appeals, translations, attorney fees.",
-    "Reductions modelled: individual inventors only (natural person who is the inventor, every applicant). Not modelled (facts cannot show eligibility): SMEs (70%/50%), public research institutes, technology licensing offices, local governments (50%), mid-sized companies (30%), ages 19-29 and 65+ (85%), exemptions (students, disabled persons, veterans and others), joint SME research (50%). Mixed applicants with different rates use the average rate under KIPO rules; here only identical rates apply.",
+    "Reductions modelled: individual inventors only (natural person who is the inventor, every applicant), assumed to file no more than 10 applications a year, the limit for the filing and examination fee reductions (KIPO 감면 page, 23 December 2026). The 85% rate for people aged 19 to 29 or 65 and over is not applied: age is not asked. Not modelled (facts cannot show eligibility): SMEs (70%/50%), public research institutes, technology licensing offices, local governments (50%), mid-sized companies (30%), ages 19-29 and 65+ (85%), exemptions (students, disabled persons, veterans and others), joint SME research (50%). Mixed applicants with different rates use the average rate under KIPO rules; here only identical rates apply.",
     "PCT: 70% examination fee reduction when the Korean Office was ISA or IPEA (Guide KR Summary). A reduction for search reports by other offices is not stated in the Guide: none applied.",
     "Reductions do not combine (stacks false): an individual inventor whose search was done by the Korean Office gets one 70% reduction on the examination fee.",
     "Rounding: whole won; no rule stated on the pages read; all modelled reduced amounts are whole hundreds of won.",
