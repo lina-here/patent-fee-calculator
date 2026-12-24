@@ -952,11 +952,51 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "inventors_half",
+   "name": "50% reduction for inventors",
+   "applies_to": [
+    "filing_fee",
+    "nat_filing_fee",
+    "preliminary_exam_fee",
+    "exam_fee"
+   ],
+   "pct": 50,
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor"
+   ],
+   "explain": "Every applicant is a natural person who is also the inventor.",
+   "sources": [
+    {
+     "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
+     "part": "Тарифа за таксите (в сила от 01.01.2026, изм. ДВ бр. 95 от 16.10.2026), чл. 1, ал. 4: таксите за заявяване, експертиза и обжалване по заявки за изобретения се заплащат в размер 50 на сто, ако заявителите са изобретатели, микро- и малки предприятия по Закона за малките и средните предприятия, държавни или общински училища, държавни висши училища или академични научноизследователски организации на бюджетна издръжка",
+     "page_updated": "2026-10-19"
+    }
+   ],
+   "checked_on": "2026-12-24"
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Bulgaria. It does not go through the European Patent Office.",
   "One invention is assumed.",
-  "Not applied: 50% off most fees for inventors, small and medium-sized companies, schools and research bodies.",
+  "50% off the filing fee, the preliminary examination fee and the search and examination fee for inventors. Not applied: the same reduction for micro and small enterprises under the Bulgarian Small and Medium-Sized Enterprises Act, state or municipal schools, state higher schools and academic research bodies funded by the state budget.",
   "The annual fees for the first three years are shown as one amount.",
   "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
   "Grant assumed 24 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",

@@ -741,12 +741,19 @@
   "NAT-RO": [],
   "NAT-BG": [
     {
-      "saving": "50% off most fees",
-      "who": "Inventors, small and medium-sized companies, schools and research bodies.",
+      "saving": "50% off the filing and examination fees",
+      "who": "Every applicant is an inventor.",
+      "counts": [
+        "inventors_half"
+      ]
+    },
+    {
+      "saving": "50% off the filing and examination fees",
+      "who": "Micro and small enterprises under the Bulgarian Small and Medium-Sized Enterprises Act, state or municipal schools, state higher schools, and academic research bodies funded by the state budget.",
       "source": {
         "url": "https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf",
         "part": "Fee reductions",
-        "checked_on": "2026-12-19"
+        "checked_on": "2026-12-24"
       }
     }
   ],
