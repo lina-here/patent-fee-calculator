@@ -714,10 +714,48 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "inventors_half",
+   "name": "50% reduction for inventors",
+   "applies_to": [
+    "filing_fee",
+    "nat_filing_fee"
+   ],
+   "pct": 50,
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor"
+   ],
+   "explain": "Every applicant is a natural person who is also the inventor.",
+   "checked_on": "2026-12-24",
+   "sources": [
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CZ&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (CZ), Annex CZ.I, Patents: Filing fee (reduction of 50% where the applicant is also the inventor) 1,200 CZK; Exemptions, reductions or refunds of fees: The filing fee is reduced by 50% where the applicant is also the inventor",
+     "page_updated": "2026-04-30"
+    }
+   ]
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Czechia. It does not go through the European Patent Office.",
-  "Not applied: 50% off the filing fee when the applicant is the inventor.",
+  "An applicant who is also the inventor pays half the filing fee; with several applicants, every one must be an inventor.",
   "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
   "Examination is taken as requested with the filing.",

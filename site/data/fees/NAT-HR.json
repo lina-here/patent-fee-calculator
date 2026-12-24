@@ -795,11 +795,76 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "inventors_half",
+   "name": "50% reduction for inventors",
+   "applies_to": [
+    "filing_fee",
+    "nat_filing_fee",
+    "search_fee",
+    "exam_fee",
+    "grant_publication_fee",
+    "specification_fee",
+    "renewal_3",
+    "renewal_4",
+    "renewal_5",
+    "renewal_6",
+    "renewal_7",
+    "renewal_8",
+    "renewal_9",
+    "renewal_10",
+    "renewal_11",
+    "renewal_12",
+    "renewal_13",
+    "renewal_14",
+    "renewal_15",
+    "renewal_16",
+    "renewal_17",
+    "renewal_18",
+    "renewal_19",
+    "renewal_20"
+   ],
+   "pct": 50,
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor"
+   ],
+   "explain": "Every applicant is a natural person who is also the inventor.",
+   "checked_on": "2026-12-24",
+   "sources": [
+    {
+     "url": "https://www.dziv.hr/files/file/obrasci/patent/Costs-Patents_.pdf",
+     "part": "State Intellectual Property Office, List of basic procedural costs for the grant of patent (July 2022), page 3: * The applicant who is also an inventor shall pay all costs marked with an * in amounts reduced by 50%! (marked: filing a patent application, search report by the Office, written opinion, substantive examination, publication of information on the grant, issue of the patent specification, maintenance years III to XX; not marked: extra pages and claims, patent certificate)",
+     "page_updated": "2022-07-01"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HR&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HR), Annex HR.I, Exemptions, reductions or refunds of fees: Filing fee, examination fee, publication and maintenance fees are reduced by 50% where the applicant is also the inventor",
+     "page_updated": "2026-11-16"
+    }
+   ]
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Croatia. It does not go through the European Patent Office.",
   "The examination fee is 265.45 EUR in the PCT Applicant's Guide and 252.17 EUR in the Office's older list. The Guide's amount is used.",
-  "Not applied: 50% off for inventors, and the Office's 50% discount for online filing.",
+  "An applicant who is also the inventor pays half the filing, search, examination, publication, patent document and annual fees (not the fees for extra pages and claims); with several applicants, every one must be an inventor. Not applied: the Office's 50% discount for online filing.",
   "A search by the European Patent Office instead of the Croatian Office costs far more. Not applied.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 19 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",

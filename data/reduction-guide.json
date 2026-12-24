@@ -710,12 +710,10 @@
   "NAT-CZ": [
     {
       "saving": "50% off the filing fee",
-      "who": "The applicant is the inventor.",
-      "source": {
-        "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
+      "who": "Every applicant is an inventor.",
+      "counts": [
+        "inventors_half"
+      ]
     }
   ],
   "NAT-GR": [],
@@ -760,13 +758,11 @@
   ],
   "NAT-HR": [
     {
-      "saving": "50% off most fees",
-      "who": "The applicant is the inventor.",
-      "source": {
-        "url": "https://www.dziv.hr/files/file/obrasci/patent/Costs-Patents_.pdf",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
+      "saving": "50% off filing, search, examination, publication and annual fees",
+      "who": "Every applicant is an inventor.",
+      "counts": [
+        "inventors_half"
+      ]
     },
     {
       "saving": "50% off the application fee",
