@@ -139,7 +139,7 @@ def test_real_settings_and_facts_vocabulary():
     scenario = "route ro isa ipea sis chapter2 iper_favourable filing_format language entry_office entry_extended"
     scenario += " ep_states ext_states up_requested years_budgeted priority_claims"
     applicant = "kind nationality residence employees turnover_eur balance_sheet_eur gross_income_usd"
-    applicant += " prior_filings_ep_5y prior_us_applications licensed_to_large owned_by_larger is_inventor is_student"
+    applicant += " prior_filings_ep_5y prior_us_applications licensed_to_large owned_by_larger stake_in_same_field_company is_inventor is_student"
     expected = {*scenario.split(), *(f"applicant.{name}" for name in applicant.split())}
     assert set(facts) == expected
     assert {name for name, fact in facts.items() if fact["scope"] == "applicant"} == {

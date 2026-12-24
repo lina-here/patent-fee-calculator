@@ -2288,16 +2288,32 @@
       ],
       "pct": 50,
       "eligibility": {
-        "all": [
+        "any": [
           {
-            "fact": "applicant.residence",
-            "eq": "BR"
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "natural_person"
+              },
+              {
+                "fact": "applicant.stake_in_same_field_company",
+                "eq": false
+              }
+            ]
           },
           {
-            "fact": "applicant.kind",
-            "in": [
-              "nonprofit",
-              "public_research"
+            "all": [
+              {
+                "fact": "applicant.residence",
+                "eq": "BR"
+              },
+              {
+                "fact": "applicant.kind",
+                "in": [
+                  "nonprofit",
+                  "public_research"
+                ]
+              }
             ]
           }
         ]
@@ -2307,9 +2323,10 @@
       "stacks": false,
       "facts_needed": [
         "applicant.kind",
+        "applicant.stake_in_same_field_company",
         "applicant.residence"
       ],
-      "explain": "INPI 50% discount (Portaria INPI/PR nº 10/2025, art. 2º): applied to non-profit bodies and public research bodies resident in Brazil (entidades sem fins lucrativos; órgãos públicos nacionais; ICT under Lei 10.973/2004). With several applicants, every applicant must qualify.",
+      "explain": "INPI 50% discount (Portaria INPI/PR nº 10/2025, art. 2º): applied to natural persons with no stake in a company in the same field that does not itself qualify, and to non-profit bodies and public research bodies resident in Brazil (entidades sem fins lucrativos; órgãos públicos nacionais; ICT under Lei 10.973/2004). With several applicants, every applicant must qualify.",
       "sources": [
         {
           "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
@@ -2327,7 +2344,7 @@
           "page_updated": "2026-10-27"
         }
       ],
-      "checked_on": "2026-12-17"
+      "checked_on": "2026-12-24"
     }
   ],
   "assumptions": [
@@ -2340,8 +2357,7 @@
     "Expedição de carta-patente (code 212) costs BRL 0 since 2025-12-20; the late-term issuance fee (code 213) not included.",
     "Annual fees from the start of the 3rd year counted from the filing date (PCT: international filing date), budgeted at the start of each year (payable in its first 3 months, Lei 9.279 art. 84 §2): pending-application rate (code 220) for each year starting on or before grant, granted-patent rates (codes 222-228) for later years; years 3 to 20 (art. 40, 20-year term). PCT: an annual fee due before national phase entry is budgeted at entry (Guide BR.06: paid within 3 months of entry).",
     "not included: payment of annual fees in the extraordinary (late) term (codes 221, 223-229), restoration (code 208), reinstatement of rights for PCT national phase entry (code 271), early publication (code 202), prioritized examination, PPH, appeals, responses to office actions (codes 206, 207, 281), transfers and other petitions.",
-    "Discount (Portaria INPI/PR nº 10/2025, art. 2º, 50%) applied only to non-profit bodies and public research bodies resident in Brazil, every applicant qualifying: the Portaria names entidades sem fins lucrativos and órgãos públicos nacionais (whether 'nacionais' also limits non-profit bodies is unclear, so foreign non-profit bodies are not given it), and ICTs under Lei 10.973/2004 (Brazilian bodies).",
-    "Discount not applied to natural persons: they qualify only if they hold no stake in a company in the same field that does not itself qualify; the calculator does not ask this. A natural person meeting that condition pays 50% less on every fee here except code 212.",
+    "Discount (Portaria INPI/PR nº 10/2025, art. 2º, 50%) applied to natural persons who hold no stake in a company in the same field that does not itself qualify (asked as a question), and to non-profit bodies and public research bodies resident in Brazil, every applicant qualifying: the Portaria names entidades sem fins lucrativos and órgãos públicos nacionais (whether 'nacionais' also limits non-profit bodies is unclear, so foreign non-profit bodies are not given it), and ICTs under Lei 10.973/2004 (Brazilian bodies). A natural person pays 50% less on every fee here except code 212.",
     "Discount not applied to companies: micro and small enterprises, MEI (Lei Complementar 123/2006, a revenue test in reais with exclusions, e.g. branches of foreign companies) and empresas simples de inovação (LC 167/2019) are Brazilian categories that the calculator's facts (employees, turnover in euros) cannot show. A qualifying company pays 50% less.",
     "Discount not applied to universities: private universities may be for-profit; only public or non-profit Brazilian bodies (ICT, Lei 10.973/2004) qualify, which the calculator does not ask. The full exemption from the filing fee for low-income natural persons and persons with disabilities (Portaria art. 3º) is not modelled.",
     "Amounts valid from 2025-08-07 (Portaria INPI/PR nº 10/2025, art. 5º); code 212 from 2025-12-20 (apostila). No later change announced on the INPI fee page (Custos e pagamento, updated 2025-12-19) on 2026-12-17."

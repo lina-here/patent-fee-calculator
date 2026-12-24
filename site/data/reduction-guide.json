@@ -155,14 +155,14 @@
   "BR": [
     {
       "saving": "50% off most fees",
-      "who": "Non-profit and public research bodies resident in Brazil.",
+      "who": "Individuals with no stake in a company in the same field, and non-profit and public research bodies resident in Brazil.",
       "counts": [
         "desconto_50"
       ]
     },
     {
       "saving": "50% off most fees",
-      "who": "Individuals with no stake in a company in the same field, and micro and small companies under Brazilian law.",
+      "who": "Micro and small companies under Brazilian law.",
       "source": {
         "url": "https://www.gov.br/inpi/pt-br/central-de-conteudo/legislacao/arquivos/documentos/2025pr-10.pdf",
         "part": "Portaria INPI/PR nº 10/2025, art. 2º",
