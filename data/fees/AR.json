@@ -1024,17 +1024,28 @@
   "reductions": [
     {
       "id": "individuals_half",
-      "name": "50% discount for individuals",
+      "name": "50% discount for individuals and non-profit institutions",
       "applies_to": [
         "filing_fee",
         "claims_fee",
         "exam_fee",
-        "exam_claims"
+        "exam_claims",
+        "annuity_3",
+        "annuity_4",
+        "annuity_5",
+        "annuity_6",
+        "annuity_7",
+        "annuity_8",
+        "annuity_9",
+        "annuity_10"
       ],
       "pct": 50,
       "eligibility": {
         "fact": "applicant.kind",
-        "eq": "natural_person"
+        "in": [
+          "natural_person",
+          "nonprofit"
+        ]
       },
       "join": "all",
       "order": 1,
@@ -1042,15 +1053,54 @@
       "facts_needed": [
         "applicant.kind"
       ],
-      "explain": "Every applicant is a natural person.",
+      "explain": "Every applicant is a natural person or a non-profit institution.",
       "sources": [
         {
           "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
-          "part": "INPI, Aranceles (annex to Resolution 75/2026): 309001 PATENTES Y MODELOS DE UTILIDAD - DESCUENTO 50% POR PYME, PARTICULAR, UNIVERSIDAD PÚBLICA O INSTITUCION NO ECONÓMICA; items 311000, 312000, 331000, 332000",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 309001 PATENTES Y MODELOS DE UTILIDAD - DESCUENTO 50% POR PYME, PARTICULAR, UNIVERSIDAD PÚBLICA O INSTITUCION NO ECONÓMICA; items 311000, 312000, 331000, 332000. 309002 DESCUENTO 50% SOBRE ANUALIDAD 3° a 10°, same applicants; items 361000, 362000, 363000",
           "page_updated": "2026-03-20"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-24"
+    },
+    {
+      "id": "later_annuities_60",
+      "name": "60% discount on annuities from the 11th year",
+      "applies_to": [
+        "annuity_11",
+        "annuity_12",
+        "annuity_13",
+        "annuity_14",
+        "annuity_15",
+        "annuity_16",
+        "annuity_17",
+        "annuity_18",
+        "annuity_19",
+        "annuity_20"
+      ],
+      "pct": 60,
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "natural_person",
+          "nonprofit"
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a natural person or a non-profit institution.",
+      "sources": [
+        {
+          "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
+          "part": "INPI, Aranceles (annex to Resolution 75/2026): 309003 PATENTES - DESCUENTO 60% SOBRE ANUALIDAD 11° a 20°, POR PYME, PARTICULAR, UNIVERSIDAD PÚBLICA O INSTITUCION NO ECONÓMICA; items 364000, 365000",
+          "page_updated": "2026-03-20"
+        }
+      ],
+      "checked_on": "2026-12-24"
     }
   ],
   "assumptions": [
@@ -1059,7 +1109,7 @@
     "Fee names are translated from the Spanish schedule.",
     "Grant assumed 24 months after filing: no average time to grant was found for this Office, so this is the calculator's own assumption. You can change it under the office's assumptions.",
     "Annuities count from the filing date and are paid only after grant. The first two years are free, and those from the third year to grant are paid together. The Office's fee list does not say this; it is the description several Argentine patent firms publish.",
-    "Not applied: the same 50% discount for small and medium-sized companies, public universities and non-profit institutions, which the calculator cannot decide from its questions.",
+    "Not applied: the same discounts for small and medium-sized companies and public universities, which the calculator cannot decide from its questions.",
     "Examination is taken as requested with the filing; the fee can be paid up to 18 months after filing.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

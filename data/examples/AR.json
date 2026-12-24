@@ -357,51 +357,51 @@
         },
         {
           "fee_id": "annuity_3",
-          "amount": 58005.29,
+          "amount": 29002.65,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_4",
-          "amount": 96820.86,
+          "amount": 48410.43,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_5",
-          "amount": 96820.86,
+          "amount": 48410.43,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_6",
-          "amount": 96820.86,
+          "amount": 48410.43,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_7",
-          "amount": 232457.29,
+          "amount": 116228.65,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_8",
-          "amount": 232457.29,
+          "amount": 116228.65,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_9",
-          "amount": 232457.29,
+          "amount": 116228.65,
           "currency": "ARS"
         },
         {
           "fee_id": "annuity_10",
-          "amount": 232457.29,
+          "amount": 116228.65,
           "currency": "ARS"
         }
       ],
       "total_by_currency": {
-        "ARS": 1469504.63
+        "ARS": 830356.14
       }
     },
-    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles). 15 claims, 2 independent, 30 pages. filing_fee 57147.44 + claims_fee 19335.6 + exam_fee 95388.96 + exam_claims 19335.6 + annuity_3 58005.29 + annuity_4 96820.86 + annuity_5 96820.86 + annuity_6 96820.86 + annuity_7 232457.29 + annuity_8 232457.29 + annuity_9 232457.29 + annuity_10 232457.29 = 1469504.63 ARS. Filing 266, claim over ten 18, examination 444 UMAPI at 429.68 ARS, half for an individual; annuities 133 (year 3), 222 (4-6), 533 (7-10), 800 (11-15) and 1,200 (16-20) UMAPI at 436.13 ARS. Years 1 and 2 are free. Today's amounts are used for every later year.",
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the Office's fee list (https://portaltramites.inpi.gob.ar/InfoPortal/Aranceles). 15 claims, 2 independent, 30 pages. filing_fee 57147.44 + claims_fee 19335.6 + exam_fee 95388.96 + exam_claims 19335.6 + annuity_3 29002.65 + annuity_4 48410.43 + annuity_5 48410.43 + annuity_6 48410.43 + annuity_7 116228.65 + annuity_8 116228.65 + annuity_9 116228.65 + annuity_10 116228.65 = 830356.14 ARS. Filing 266, claim over ten 18, examination 444 UMAPI at 429.68 ARS, half for an individual; annuities 133 (year 3), 222 (4-6), 533 (7-10), 800 (11-15) and 1,200 (16-20) UMAPI at 436.13 ARS. Years 1 and 2 are free. An individual pays half of the annuities for years 3 to 10 (item 309002), rounded to the centavo. Today's amounts are used for every later year.",
     "author": "independent",
-    "checked_on": "2026-12-19"
+    "checked_on": "2026-12-24"
   }
 ]

@@ -509,19 +509,20 @@
   ],
   "AR": [
     {
-      "saving": "50% off filing and examination",
-      "who": "Every applicant is an individual.",
+      "saving": "50% off filing, examination and annuities for years 3 to 10; 60% off annuities for years 11 to 20",
+      "who": "Every applicant is an individual or a non-profit institution.",
       "counts": [
-        "individuals_half"
+        "individuals_half",
+        "later_annuities_60"
       ]
     },
     {
-      "saving": "50% off filing and examination",
-      "who": "Small and medium-sized companies, public universities and non-profit institutions.",
+      "saving": "50% off filing, examination and annuities for years 3 to 10; 60% off annuities for years 11 to 20",
+      "who": "Small and medium-sized companies and public universities.",
       "source": {
         "url": "https://portaltramites.inpi.gob.ar/Documentos/Aranceles_Anexo.pdf",
-        "part": "INPI, Aranceles (annex to Resolution 75/2026), item 309001",
-        "checked_on": "2026-12-19"
+        "part": "INPI, Aranceles (annex to Resolution 75/2026), items 309001, 309002 and 309003",
+        "checked_on": "2026-12-24"
       }
     }
   ],
