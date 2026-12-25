@@ -15,6 +15,7 @@
   "up_requested": {"scope": "scenario", "type": "boolean", "label": "unitary effect requested"},
   "years_budgeted": {"scope": "scenario", "type": "number", "label": "number of years budgeted"},
   "priority_claims": {"scope": "scenario", "type": "number", "label": "number of priority claims"},
+  "first_filing": {"scope": "scenario", "type": "boolean", "label": "the application claims no earlier priority (first filing)"},
   "applicant.kind": {"scope": "applicant", "type": "enum", "label": "kind of applicant", "values": ["natural_person", "company", "university", "public_research", "nonprofit"]},
   "applicant.nationality": {"scope": "applicant", "type": "string", "label": "nationality"},
   "applicant.residence": {"scope": "applicant", "type": "string", "label": "country of residence"},

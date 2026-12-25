@@ -259,7 +259,7 @@
    "name": "For each claim from 21 to 30",
    "versions": [
     {
-     "amount": 5000,
+     "amount": 5100,
      "currency": "HUF",
      "valid_from": "2026-01-01"
     }
@@ -279,13 +279,13 @@
    },
    "sources": [
     {
-     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
-     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I",
-     "page_updated": "2026-12-19",
-     "amount": 5000
+     "url": "https://sztnh.gov.hu/sw/static/file/19_2005_gkm_fees_2025.04.13.pdf",
+     "part": "Decree 19/2005 (IV. 12.) GKM on fees (consolidated text 13.04.2025), Section 3(1): the patent filing and search fee is increased by HUF 5 100 for each claim from the twenty-first to the thirtieth",
+     "page_updated": "2025-04-13",
+     "amount": 5100
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "nat_claims_21_30",
@@ -1034,14 +1034,72 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "first_filing_half",
+   "name": "Half fees when no foreign priority is claimed",
+   "applies_to": [
+    "filing_fee",
+    "claims_11_20",
+    "claims_21_30",
+    "claims_31",
+    "exam_fee",
+    "grant_fee",
+    "grant_pages",
+    "renewal_3",
+    "renewal_4",
+    "renewal_5",
+    "renewal_6",
+    "renewal_7",
+    "renewal_8",
+    "renewal_9",
+    "renewal_10",
+    "renewal_11",
+    "renewal_12",
+    "renewal_13",
+    "renewal_14",
+    "renewal_15",
+    "renewal_16",
+    "renewal_17",
+    "renewal_18",
+    "renewal_19",
+    "renewal_20"
+   ],
+   "pct": 50,
+   "eligibility": {
+    "fact": "first_filing",
+    "eq": true
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "first_filing"
+   ],
+   "explain": "The application claims no earlier priority, so no foreign priority.",
+   "checked_on": "2026-12-25",
+   "sources": [
+    {
+     "url": "https://sztnh.gov.hu/sw/static/file/Patent_Act_XXXIII_1995_EN_20260101.pdf",
+     "part": "Act XXXIII of 1995 on the protection of inventions by patents (consolidated text as of 01.01.2026), Article 115/O(1a): half of the patent filing and search, examination and grant fees if no priority of a foreign application has been claimed; (2a): half of the renewal fee on the same condition",
+     "page_updated": "2026-01-01"
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (HU), Annex HU.I: half of the patent examination fee, and half of the maintenance (annual) fee, if no priority of a foreign application has been claimed",
+     "page_updated": "2026-11-16"
+    }
+   ]
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Hungary. It does not go through the European Patent Office.",
-  "The filing and search fee, the examination fee and the annual fees are halved when no foreign priority is claimed. Not applied, so the total is high for a first filing in Hungary.",
-  "Not applied: an applicant who is the inventor and claims no foreign priority pays a quarter.",
-  "The Guide's fee for each claim from 21 to 30 is 5,000 HUF; the EPO's 2026 national law tables show 5,100 HUF.",
+  "Fees are halved (filing and search, examination, grant and annual fees) when the application claims no foreign priority. Applied only when no priority is claimed at all: a priority from an earlier Hungarian application also keeps the half fees, but the calculator cannot tell where the earlier application was filed.",
+  "Through the PCT route the national fee is not halved: the Patent Act halves the filing and search fee and lists the national fee separately.",
+  "Each claim from 21 to 30 costs 5,100 HUF in a direct filing (fee decree) and 5,000 HUF in the PCT national fee.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 26 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
+  "Not applied: filing online costs 85% of the filing and search fee and of the national fee (Patent Act, Article 115/O(1b)).",
   "Examination is taken as requested with the filing.",
   "Fee names are translated or shortened.",
   "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",

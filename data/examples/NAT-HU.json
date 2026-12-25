@@ -1,10 +1,10 @@
 [
   {
     "id": "NAT-HU-1",
-    "title": "Direct national filing, 15 claims, 30 pages, 20 years",
+    "title": "Direct first filing in Hungary (no priority claimed), 15 claims, 30 pages, 20 years",
     "scenario": {
       "id": "nat-hu-1",
-      "label": "Direct national filing, 15 claims, 30 pages, 20 years",
+      "label": "Direct first filing in Hungary (no priority claimed), 15 claims, 30 pages, 20 years",
       "route": "direct",
       "ro": "NAT-HU",
       "chapter2": false,
@@ -13,10 +13,10 @@
       "priority_date": "2026-06-01",
       "applicants": [
         {
-          "name": "US company",
+          "name": "Hungarian company",
           "kind": "company",
-          "nationality": "US",
-          "residence": "US",
+          "nationality": "HU",
+          "residence": "HU",
           "employees": 1000
         }
       ],
@@ -47,127 +47,127 @@
       "lines": [
         {
           "fee_id": "filing_fee",
-          "amount": 50000,
+          "amount": 25000,
           "currency": "HUF"
         },
         {
           "fee_id": "claims_11_20",
-          "amount": 12500,
+          "amount": 6250,
           "currency": "HUF"
         },
         {
           "fee_id": "exam_fee",
-          "amount": 86000,
+          "amount": 43000,
           "currency": "HUF"
         },
         {
           "fee_id": "grant_fee",
-          "amount": 47500,
+          "amount": 23750,
           "currency": "HUF"
         },
         {
           "fee_id": "grant_pages",
-          "amount": 112800,
+          "amount": 56400,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_3",
-          "amount": 10000,
+          "amount": 5000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_4",
-          "amount": 75000,
+          "amount": 37500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_5",
-          "amount": 104000,
+          "amount": 52000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_6",
-          "amount": 141000,
+          "amount": 70500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_7",
-          "amount": 141000,
+          "amount": 70500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_8",
-          "amount": 141000,
+          "amount": 70500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_9",
-          "amount": 141000,
+          "amount": 70500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_10",
-          "amount": 141000,
+          "amount": 70500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_11",
-          "amount": 200000,
+          "amount": 100000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_12",
-          "amount": 200000,
+          "amount": 100000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_13",
-          "amount": 208000,
+          "amount": 104000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_14",
-          "amount": 208000,
+          "amount": 104000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_15",
-          "amount": 208000,
+          "amount": 104000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_16",
-          "amount": 208000,
+          "amount": 104000,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_17",
-          "amount": 215000,
+          "amount": 107500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_18",
-          "amount": 215000,
+          "amount": 107500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_19",
-          "amount": 223000,
+          "amount": 111500,
           "currency": "HUF"
         },
         {
           "fee_id": "renewal_20",
-          "amount": 223000,
+          "amount": 111500,
           "currency": "HUF"
         }
       ],
       "total_by_currency": {
-        "HUF": 3310800
+        "HUF": 1655400
       }
     },
-    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 50000 + claims_11_20 12500 + exam_fee 86000 + grant_fee 47500 + grant_pages 112800 + renewal_3 10000 + renewal_4 75000 + renewal_5 104000 + renewal_6 141000 + renewal_7 141000 + renewal_8 141000 + renewal_9 141000 + renewal_10 141000 + renewal_11 200000 + renewal_12 200000 + renewal_13 208000 + renewal_14 208000 + renewal_15 208000 + renewal_16 208000 + renewal_17 215000 + renewal_18 215000 + renewal_19 223000 + renewal_20 223000 HUF.",
+    "worked": "Direct filing on 2026-06-01 claiming no priority. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. Every fee halved (Patent Act, Article 115/O(1a) and (2a): no foreign priority claimed): filing_fee 25000 + claims_11_20 6250 + exam_fee 43000 + grant_fee 23750 + grant_pages 56400 + renewal_3 5000 + renewal_4 37500 + renewal_5 52000 + renewal_6 70500 + renewal_7 70500 + renewal_8 70500 + renewal_9 70500 + renewal_10 70500 + renewal_11 100000 + renewal_12 100000 + renewal_13 104000 + renewal_14 104000 + renewal_15 104000 + renewal_16 104000 + renewal_17 107500 + renewal_18 107500 + renewal_19 111500 + renewal_20 111500 HUF.",
     "author": "independent",
-    "checked_on": "2026-12-19"
+    "checked_on": "2026-12-25"
   },
   {
     "id": "NAT-HU-2",

@@ -212,7 +212,7 @@ export function calculate(s: Scenario, data: Dataset, today: string): Result {
     const dates = european
       ? scenarioDates(s, EUROPEAN_PATENT_OFFICE, data.files[EUROPEAN_PATENT_OFFICE].timing, settings)
       : scenarioDates(s, code, file.timing, settings);
-    const facts = factsFor(s, code);
+    const facts = factsFor(s, code, dates);
     for (const r of file.fees) {
       if (r.stage === "renewal" && s.include_renewals === false) continue;
       const state = usable(r, gate, today, settings);

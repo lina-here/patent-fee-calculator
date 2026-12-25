@@ -719,21 +719,12 @@
   "NAT-GR": [],
   "NAT-HU": [
     {
-      "saving": "50% off filing, search, examination and annual fees",
-      "who": "No foreign priority is claimed.",
+      "saving": "15% off the filing and search fee and the national fee",
+      "who": "The application is filed online.",
       "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
-    },
-    {
-      "saving": "75% off these fees",
-      "who": "The applicant is the inventor and claims no foreign priority.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HU&doc-lang=en#national_chapter",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
+        "url": "https://sztnh.gov.hu/sw/static/file/Patent_Act_XXXIII_1995_EN_20260101.pdf",
+        "part": "Patent Act, Article 115/O(1b)",
+        "checked_on": "2026-12-25"
       }
     }
   ],
