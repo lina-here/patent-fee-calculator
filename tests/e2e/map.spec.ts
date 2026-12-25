@@ -197,14 +197,17 @@ test("regional patents on the one map: in the cards and the table, a row outline
   await expect(azerbaijan).toHaveAttribute("data-band"); // no national patent priced: coloured by the Eurasian patent
   await azerbaijan.click({ force: true });
   await expect(page.locator(".map-tip")).toContainText("No national patent priced here");
-  await expect(page.locator(".map-tip")).toContainText("Eurasian patent (8 countries)");
+  await expect(page.locator(".map-tip")).toContainText("Eurasian patent (8 countries; yearly fees for Russia only)");
   await page.locator('.cost-map [data-country="ES"]').first().click({ force: true });
   await expect(page.locator(".map-tip")).toContainText("National patent");
   await expect(page.locator(".map-tip")).toContainText("European patent in Spain");
   await page.keyboard.press("Escape");
   await page.locator(".map-figures:not(.map-bars) > summary").click();
-  const eurasian = row(page, "Eurasian patent (8 countries)");
+  const eurasian = row(page, "Eurasian patent (8 countries; yearly fees for Russia only)");
   await eurasian.hover();
   await expect(azerbaijan).toHaveClass(/route-member/);
   await expect(page.locator('.cost-map [data-country="US"]')).not.toHaveClass(/route-member/);
+  await expect(page.locator(".cost-table tbody th", { hasText: "OAPI" })).toHaveCount(1); // the OAPI area row is the regional patent
+  await page.locator('.cost-map [data-country="GH"]').first().dispatchEvent("click");
+  await expect(page.locator(".map-tip")).toContainText("ARIPO patent (21 countries)");
 });

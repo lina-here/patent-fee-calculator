@@ -118,8 +118,8 @@ test("regional view: each country in one regional patent, each patent priced; AR
   const routes = regionalRoutes(map, data, base);
   const countries = routes.flatMap((route) => route.countries);
   expect(new Set(countries).size).toBe(countries.length);
-  expect(routes.map((route) => route.key)).toEqual(expect.arrayContaining(["UP", "EA", "AP", "OA", "EP-GB"]));
-  const aripo = routes.find((route) => route.key === "AP")!;
+  expect(routes.map((route) => route.key)).toEqual(expect.arrayContaining(["UP", "EA", "AP-ALL", "OA", "EP-GB"]));
+  const aripo = routes.find((route) => route.key === "AP-ALL")!;
   expect(aripo.scenario.member_states?.AP).toEqual(aripo.countries);
   expect(routes.find((route) => route.key === "EP-GB")!.scenario.ep_states).toEqual(["GB"]);
   for (const route of routes) expect(countryCost(route.office, route.scenario, data, TODAY)?.official, route.key).toBeGreaterThan(0);

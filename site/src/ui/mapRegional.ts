@@ -9,11 +9,12 @@ import type { RouteMap } from "./mapRoutes";
 // state alone; Eurasian patent; ARIPO patent kept in all its members; OAPI patent. Each priced as a direct filing for
 // the full term, like a national patent.
 export interface RegionalRoute {
-  key: string; // UP, EA, AP, OA, EP-<state>
+  key: string; // UP, EA, AP-ALL, OA, EP-<state>: not an area code where it differs from the area's patent (ARIPO area = one country)
   office: string; // office the route is priced at
   name: string; // bars and table heading
   text: string; // card line
-  countries: string[]; // ISO alpha-2 coloured by it
+  countries: string[]; // ISO alpha-2 it covers
+  note?: string; // what the price leaves out, beside the heading
   scenario: Scenario;
 }
 
@@ -44,7 +45,7 @@ export function regionalRoutes(map: RouteMap, data: Dataset, base: Scenario): Re
   const eurasianMembers = map.regional?.EA?.members ?? [];
   if (eurasian && covered(eurasian) && eurasianMembers.length) {
     routes.push({
-      key: "EA", office: "EA", name: "Eurasian patent", countries: eurasianMembers, scenario: withCountry(base, "EA", data),
+      key: "EA", office: "EA", name: "Eurasian patent", countries: eurasianMembers, scenario: withCountry(base, "EA", data), note: "yearly fees for Russia only",
       text: `Eurasian patent: one patent for ${eurasianMembers.length} countries. ${eurasian.fee_note ?? ""}`.trim(),
     });
   }
@@ -53,7 +54,7 @@ export function regionalRoutes(map: RouteMap, data: Dataset, base: Scenario): Re
   if (aripo && covered(aripo) && aripoMembers.length) {
     const scenario = normalise({ ...withCountry(base, "AP", data), member_states: { AP: aripoMembers } }, data);
     routes.push({
-      key: "AP", office: "AP", name: "ARIPO patent", countries: aripoMembers, scenario,
+      key: "AP-ALL", office: "AP", name: "ARIPO patent", countries: aripoMembers, scenario,
       text: `ARIPO patent kept in all ${aripoMembers.length} member countries.`,
     });
   }
