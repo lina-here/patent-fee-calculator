@@ -430,5 +430,86 @@
     "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (LK), Annex LK.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 2875 + renewal_1 4600 + renewal_2 5750 + renewal_3 8050 + renewal_4 9200 = 30475 LKR. Grant 57 months after filing; the first annual fee is for the third year from grant. Amounts without VAT. Application fee for a natural person. Today's amounts are used for every later year.",
     "author": "independent",
     "checked_on": "2026-12-20"
+  },
+  {
+    "id": "LK-5",
+    "title": "Direct filing in Sri Lanka, no priority, student, 15 claims, 10 years",
+    "scenario": {
+      "id": "lk-5",
+      "label": "Direct filing in Sri Lanka, no priority, student, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "LK",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "Student",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US",
+          "is_inventor": true,
+          "is_student": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "LK"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "LKR",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 1150,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 4600,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 5750,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 8050,
+          "currency": "LKR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 9200,
+          "currency": "LKR"
+        }
+      ],
+      "total_by_currency": {
+        "LKR": 28750
+      }
+    },
+    "worked": "As LK-4, the applicant a student: application fee 1,150 LKR (Annex LK.I, students), annual fees unchanged. filing_fee 1150 + renewal_1 4600 + renewal_2 5750 + renewal_3 8050 + renewal_4 9200 = 28750 LKR.",
+    "author": "independent",
+    "checked_on": "2026-12-25"
   }
 ]

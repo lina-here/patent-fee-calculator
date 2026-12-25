@@ -627,6 +627,92 @@
         }
       ],
       "checked_on": "2026-12-18"
+    },
+    {
+      "id": "nat_filing_fee_student",
+      "name": "Reduced fee for students",
+      "applies_to": [
+        "nat_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1150,
+          "currency": "LKR",
+          "valid_from": "2026-06-04"
+        }
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "fact": "applicant.is_student",
+            "eq": true
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.is_student"
+      ],
+      "explain": "Every applicant is a student: at a school, a technical or similar college, or a university undergraduate.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LK), Annex LK.I, National application fee: — Students (School, technical and other similar Colleges and University undergraduates) 1,150 LKR",
+          "page_updated": "2026-06-04",
+          "amount": 1150
+        }
+      ],
+      "checked_on": "2026-12-25"
+    },
+    {
+      "id": "filing_fee_student",
+      "name": "Reduced fee for students",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 1150,
+          "currency": "LKR",
+          "valid_from": "2026-06-04"
+        }
+      ],
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "fact": "applicant.is_student",
+            "eq": true
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.is_student"
+      ],
+      "explain": "Every applicant is a student: at a school, a technical or similar college, or a university undergraduate.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (LK), Annex LK.I, National application fee: — Students (School, technical and other similar Colleges and University undergraduates) 1,150 LKR",
+          "page_updated": "2026-06-04",
+          "amount": 1150
+        }
+      ],
+      "checked_on": "2026-12-25"
     }
   ],
   "assumptions": [
@@ -635,7 +721,6 @@
     "Not listed in the Guide, so not in the total: examination and grant fees (the fee annex names none).",
     "Amounts without the 15% VAT that the Guide says is added.",
     "The first annual fee is for the third year counted from grant and is due before the end of the second (Guide, LK.05).",
-    "Not applied: the lower application fee for students.",
     "Grant assumed 57 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 56.7 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

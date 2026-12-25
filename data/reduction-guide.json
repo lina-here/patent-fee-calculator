@@ -966,13 +966,12 @@
       ]
     },
     {
-      "saving": "Application fee of 1,150 LKR",
-      "who": "Students.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=LK&doc-lang=en#national_chapter",
-        "part": "PCT Applicant's Guide, National Chapter (LK), Annex LK.I, Fees",
-        "checked_on": "2026-12-20"
-      }
+      "saving": "Application fee of 1,150 instead of 6,900 LKR",
+      "who": "Every applicant is a student: at a school, a technical or similar college, or a university undergraduate.",
+      "counts": [
+        "nat_filing_fee_student",
+        "filing_fee_student"
+      ]
     }
   ],
   "SC": [],

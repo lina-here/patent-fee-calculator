@@ -48,13 +48,13 @@
    },
    "sources": [
     {
-     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-     "part": "Industrial Property Office, fees for inventions",
-     "page_updated": "2026-12-19",
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents",
+     "page_updated": "2026-12-25",
      "amount": 1200
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "nat_filing_fee",
@@ -77,13 +77,13 @@
    },
    "sources": [
     {
-     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-     "part": "Industrial Property Office, fees for inventions",
-     "page_updated": "2026-12-19",
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents",
+     "page_updated": "2026-12-25",
      "amount": 1200
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "exam_fee",
@@ -102,13 +102,13 @@
    },
    "sources": [
     {
-     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-     "part": "Industrial Property Office, fees for inventions",
-     "page_updated": "2026-12-19",
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents",
+     "page_updated": "2026-12-25",
      "amount": 3000
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "exam_claims",
@@ -131,13 +131,13 @@
    },
    "sources": [
     {
-     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-     "part": "Industrial Property Office, fees for inventions",
-     "page_updated": "2026-12-19",
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents",
+     "page_updated": "2026-12-25",
      "amount": 500
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "grant_fee",
@@ -156,13 +156,13 @@
    },
    "sources": [
     {
-     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-     "part": "Industrial Property Office, fees for inventions",
-     "page_updated": "2026-12-19",
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents",
+     "page_updated": "2026-12-25",
      "amount": 1600
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "grant_pages",
@@ -185,13 +185,13 @@
    },
    "sources": [
     {
-     "url": "https://upv.gov.cz/en/ip-rights/inventions/fees",
-     "part": "Industrial Property Office, fees for inventions",
-     "page_updated": "2026-12-19",
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents",
+     "page_updated": "2026-12-25",
      "amount": 100
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "renewal_1",
@@ -743,8 +743,13 @@
     "applicant.is_inventor"
    ],
    "explain": "Every applicant is a natural person who is also the inventor.",
-   "checked_on": "2026-12-24",
+   "checked_on": "2026-12-25",
    "sources": [
+    {
+     "url": "https://upv.gov.cz/en/ip-rights/fees#pop_patents",
+     "part": "Industrial Property Office, Fees, Administrative fees – Patents: a) Receipt of a patent application 1,200 CZK; where the author(s) is (are) the only applicant(s) 600 CZK",
+     "page_updated": "2026-12-25"
+    },
     {
      "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CZ&doc-lang=en#national_chapter",
      "part": "PCT Applicant's Guide, National Chapter (CZ), Annex CZ.I, Patents: Filing fee (reduction of 50% where the applicant is also the inventor) 1,200 CZK; Exemptions, reductions or refunds of fees: The filing fee is reduced by 50% where the applicant is also the inventor",
