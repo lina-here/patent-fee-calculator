@@ -104,5 +104,6 @@ test("regional routes: each member country is named on its shape, and the right 
   expect(routes.get("KE")).toEqual(["AP"]);
   expect(routes.get("RU")).toEqual(["EA"]);
   expect(routes.get("SN")).toEqual(["OA"]);
+  expect(routes.get("MD")).toEqual(["EP"]); // member state since 1 June 2026, from map.json
   expect(routes.get("US")).toBeUndefined();
 });

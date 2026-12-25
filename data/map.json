@@ -1,5 +1,5 @@
 {
- "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius. ids: shape id per country (ISO 3166-1 alpha-2) not drawn as its own office: regional members. regional: member countries of regional offices whose list is not in offices.json, with their source.",
+ "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius. ids: shape id per country (ISO 3166-1 alpha-2) not drawn as its own office: regional members. regional: member countries of regional offices not in offices.json (EP: members beyond its validation and extension states), with their source.",
  "areas": {
   "US": [
    "840"
@@ -436,6 +436,17 @@
   "TG": "768"
  },
  "regional": {
+  "EP": {
+   "members": [
+    "MD"
+   ],
+   "source": {
+    "url": "https://www.epo.org/en/about-us/foundation/member-states",
+    "part": "Member states of the European Patent Organisation: MD, Republic of Moldova, since 1 June 2026",
+    "page_updated": "2026-12-25",
+    "checked_on": "2026-12-25"
+   }
+  },
   "EA": {
    "members": [
     "AM",

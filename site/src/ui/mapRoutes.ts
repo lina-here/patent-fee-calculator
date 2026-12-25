@@ -3,7 +3,7 @@ import type { Dataset } from "../engine/types";
 import { covered } from "./choices";
 
 // Regional routes on the world map: which regional offices reach a country, and which country a shape is.
-// Members: EP = its validation and extension states (offices.json), AP = its member_states, others = map.json regional.
+// Members: EP = its validation and extension states (offices.json), AP = its member_states, plus map.json regional.
 export interface RouteMap {
   areas: Record<string, string[]>;
   ids?: Record<string, string>; // country (ISO alpha-2) -> shape id, for countries not drawn as their own office
@@ -33,8 +33,9 @@ export function routesOf(map: RouteMap, data: Dataset): Map<string, string[]> {
   const members: Record<string, string[]> = {
     EP: data.offices.filter((office) => office.kind === "validation_state" || office.kind === "extension_state").map((office) => office.code),
     AP: data.offices.find((office) => office.code === "AP")?.member_states ?? [],
-    ...Object.fromEntries(Object.entries(map.regional ?? {}).map(([code, entry]) => [code, entry.members])),
   };
+  // map.json adds members the offices list lacks (EP: Moldova, a member state without a validation entry yet)
+  for (const [code, entry] of Object.entries(map.regional ?? {})) members[code] = [...new Set([...(members[code] ?? []), ...entry.members])];
   const routes = new Map<string, string[]>();
   for (const code of Object.keys(ROUTE_TEXT)) {
     const office = data.offices.find((entry) => entry.code === code);
