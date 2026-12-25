@@ -767,13 +767,12 @@
   ],
   "NAT-SK": [
     {
-      "saving": "Lower filing fee",
-      "who": "The applicant is the inventor.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
+      "saving": "Filing fee of 25 EUR instead of 50 EUR (online)",
+      "who": "Every applicant is an inventor of the invention.",
+      "counts": [
+        "inventors_filing",
+        "inventors_filing_nat"
+      ]
     }
   ],
   "NAT-SI": [],

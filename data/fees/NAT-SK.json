@@ -633,11 +633,122 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "inventors_filing",
+   "name": "Lower filing fee for inventors",
+   "applies_to": [
+    "filing_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 25,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor"
+   ],
+   "explain": "Every applicant is an inventor of the invention.",
+   "sources": [
+    {
+     "url": "https://www.indprop.gov.sk/patenty/patenty/poplatky",
+     "part": "Industrial Property Office of the Slovak Republic, patent fees: item 216 a) filing of a patent application: 1. by the originator or co-originators 50 EUR; 2. by other applicants 100 EUR",
+     "page_updated": "2026-12-25",
+     "amount": 50
+    },
+    {
+     "url": "https://www.indprop.gov.sk/vseobecne-dokumenty/spravne-poplatky-par-slov-pre-prihlasovatelov",
+     "part": "Industrial Property Office, administrative fees: for an electronic filing the fee is 50% of the fee set in the schedule, reduced by at most 50 EUR (Act No. 145/1995, s. 6). 50% of 50 EUR = 25 EUR",
+     "page_updated": "2026-12-25",
+     "amount": 25
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I: filing fee where the application is filed by an inventor or co-inventors 50 EUR; reduced by 50% where filed by electronic means, by at most 50 EUR",
+     "page_updated": "2026-06-11",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "inventors_filing_nat",
+   "name": "Lower filing fee for inventors",
+   "applies_to": [
+    "nat_filing_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 25,
+     "currency": "EUR",
+     "valid_from": "2026-01-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor"
+   ],
+   "explain": "Every applicant is an inventor of the invention.",
+   "sources": [
+    {
+     "url": "https://www.indprop.gov.sk/patenty/patenty/poplatky",
+     "part": "Industrial Property Office of the Slovak Republic, patent fees: item 216 a) filing of a patent application: 1. by the originator or co-originators 50 EUR; 2. by other applicants 100 EUR",
+     "page_updated": "2026-12-25",
+     "amount": 50
+    },
+    {
+     "url": "https://www.indprop.gov.sk/vseobecne-dokumenty/spravne-poplatky-par-slov-pre-prihlasovatelov",
+     "part": "Industrial Property Office, administrative fees: for an electronic filing the fee is 50% of the fee set in the schedule, reduced by at most 50 EUR (Act No. 145/1995, s. 6). 50% of 50 EUR = 25 EUR",
+     "page_updated": "2026-12-25",
+     "amount": 25
+    },
+    {
+     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=SK&doc-lang=en#national_chapter",
+     "part": "PCT Applicant's Guide, National Chapter (SK), Annex SK.I: filing fee where the application is filed by an inventor or co-inventors 50 EUR; reduced by 50% where filed by electronic means, by at most 50 EUR",
+     "page_updated": "2026-06-11",
+     "amount": 50
+    }
+   ],
+   "checked_on": "2026-12-25"
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Slovakia. It does not go through the European Patent Office.",
-  "Filing costs 100 EUR; filing online takes 50% off.",
-  "Not applied: a lower filing fee when the applicant is the inventor.",
+  "Filing costs 100 EUR, or 50 EUR when the inventors file the application themselves. Filing online takes 50% off, by at most 50 EUR.",
+  "Inventors filing online: 25 EUR, taking the online 50% off their 50 EUR fee. The office pages do not say how the two combine; the fee act takes the 50% off the fee set in the schedule.",
   "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
   "Examination is taken as requested with the filing.",
