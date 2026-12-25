@@ -6,6 +6,7 @@ import { bandOf, countryCost, sumParts } from "../../site/src/engine/mapCosts";
 import type { Dataset, Scenario } from "../../site/src/engine/types";
 import { normalise } from "../../site/src/ui/choices";
 import { chosenCountries, withCountry } from "../../site/src/ui/mapChoice";
+import { countryOfShape, routesOf } from "../../site/src/ui/mapRoutes";
 import { defaultScenario } from "../../site/src/ui/state";
 import { simpleFees } from "../../site/src/ui/version";
 
@@ -87,4 +88,21 @@ test("the Unitary Patent: EPO fees to grant, then its own renewals to year 20, a
   expect(Math.abs(cost.official - Number(totals.display!.within) - Number(totals.display!.projected))).toBeLessThan(0.05);
   expect(lines.some((line) => line.fee_id === "up_renewal_20")).toBe(true);
   expect(cost.parts.filing + cost.parts.examination + cost.parts.grant).toBe(5595); // EUR, worked by hand: 135 + 1,595 + 720 + 2,010 + 1,135
+});
+
+test("regional routes: each member country is named on its shape, and the right offices reach it", async () => {
+  const data = await load();
+  const map = read("map.json");
+  const shapes = countryOfShape(map);
+  const routes = routesOf(map, data);
+  const geometry = JSON.parse(readFileSync("site/geo/countries-110m.json", "utf-8")).objects.countries.geometries as { id?: string }[];
+  const drawn = new Set(geometry.map((shape) => shape.id));
+  for (const id of Object.values(map.ids as Record<string, string>)) expect(drawn.has(id), id).toBe(true);
+  expect(shapes.get("288")).toBe("GH"); // inside the ARIPO area
+  expect(shapes.get("276")).toBe("DE");
+  expect(routes.get("DE")).toEqual(["EP"]);
+  expect(routes.get("KE")).toEqual(["AP"]);
+  expect(routes.get("RU")).toEqual(["EA"]);
+  expect(routes.get("SN")).toEqual(["OA"]);
+  expect(routes.get("US")).toBeUndefined();
 });

@@ -1,5 +1,5 @@
 {
- "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius.",
+ "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius. ids: shape id per country (ISO 3166-1 alpha-2) not drawn as its own office: regional members. regional: member countries of regional offices whose list is not in offices.json, with their source.",
  "areas": {
   "US": [
    "840"
@@ -389,5 +389,97 @@
    10000,
    15000
   ]
+ },
+ "ids": {
+  "AM": "051",
+  "AZ": "031",
+  "BY": "112",
+  "KG": "417",
+  "KZ": "398",
+  "RU": "643",
+  "TJ": "762",
+  "TM": "795",
+  "ME": "499",
+  "BA": "070",
+  "MA": "504",
+  "TN": "788",
+  "GE": "268",
+  "KH": "116",
+  "LA": "418",
+  "GH": "288",
+  "LR": "430",
+  "MW": "454",
+  "MZ": "508",
+  "NA": "516",
+  "RW": "646",
+  "SL": "694",
+  "SD": "729",
+  "TZ": "834",
+  "ZM": "894",
+  "ZW": "716",
+  "SZ": "748",
+  "BF": "854",
+  "BJ": "204",
+  "CF": "140",
+  "CG": "178",
+  "CI": "384",
+  "CM": "120",
+  "GA": "266",
+  "GN": "324",
+  "GQ": "226",
+  "GW": "624",
+  "ML": "466",
+  "MR": "478",
+  "NE": "562",
+  "SN": "686",
+  "TD": "148",
+  "TG": "768"
+ },
+ "regional": {
+  "EA": {
+   "members": [
+    "AM",
+    "AZ",
+    "BY",
+    "KG",
+    "KZ",
+    "RU",
+    "TJ",
+    "TM"
+   ],
+   "source": {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en",
+    "part": "PCT Applicant's Guide, EA, Annex B: competent designated (or elected) Office for AM, AZ, BY, KG, KZ, RU, TJ, TM",
+    "page_updated": "2026-10-27",
+    "checked_on": "2026-12-25"
+   }
+  },
+  "OA": {
+   "members": [
+    "BF",
+    "BJ",
+    "CF",
+    "CG",
+    "CI",
+    "CM",
+    "GA",
+    "GN",
+    "GQ",
+    "GW",
+    "KM",
+    "ML",
+    "MR",
+    "NE",
+    "SN",
+    "TD",
+    "TG"
+   ],
+   "source": {
+    "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en",
+    "part": "PCT Applicant's Guide, OA, Annex B: BF, BJ, CF, CG, CI, CM, GA, GN, GQ, GW, KM, ML, MR, NE, SN, TD, TG; competent designated Office OA",
+    "page_updated": "2026-11-16",
+    "checked_on": "2026-12-25"
+   }
+  }
  }
 }
