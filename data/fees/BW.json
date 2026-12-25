@@ -608,7 +608,7 @@
   "reductions": [
     {
       "id": "individuals_half",
-      "name": "50% reduction for individuals",
+      "name": "50% reduction for individuals and small entities",
       "applies_to": [
         "nat_filing_fee",
         "filing_fee",
@@ -635,16 +635,33 @@
       ],
       "pct": 50,
       "eligibility": {
-        "fact": "applicant.kind",
-        "eq": "natural_person"
+        "any": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "company"
+              },
+              {
+                "fact": "applicant.employees",
+                "lte": 100
+              }
+            ]
+          }
+        ]
       },
       "join": "all",
       "order": 2,
       "stacks": false,
       "facts_needed": [
-        "applicant.kind"
+        "applicant.kind",
+        "applicant.employees"
       ],
-      "explain": "Every applicant is an individual.",
+      "explain": "Every applicant is an individual or a small entity with at most 100 employees.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
@@ -652,7 +669,7 @@
           "page_updated": "2026-08-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-25"
     }
   ],
   "assumptions": [
@@ -660,7 +677,7 @@
     "Amounts: PCT Applicant's Guide, Annex BW.I, in the version valid from 1 August 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
     "Not listed in the Guide, so not in the total: any examination fee (substantive examination is done by ARIPO).",
     "Annual fees are due on the eve of each anniversary (Guide, BW.06); the 20th falls at the end of the term and is left out.",
-    "Not applied: the same reduction for entities with at most 100 employees; the calculator does not ask for that staff number.",
+    "Small entities: the 50% is applied to micro and small companies. A medium-sized company with at most 100 employees also qualifies; the size choice cannot tell, so check before relying on the full fee.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

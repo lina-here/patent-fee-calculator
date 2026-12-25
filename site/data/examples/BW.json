@@ -570,5 +570,165 @@
     "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (BW), Annex BW.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 150 + grant_fee 150 + renewal_1 30 + renewal_2 120 + renewal_3 150 + renewal_4 170 + renewal_5 200 + renewal_6 220 + renewal_7 240 + renewal_8 270 + renewal_9 290 = 1990 BWP. Half of each amount for an individual. Today's amounts are used for every later year.",
     "author": "independent",
     "checked_on": "2026-12-20"
+  },
+  {
+    "id": "BW-5",
+    "title": "Direct filing in Botswana, no priority, small company, 15 claims, 20 years",
+    "scenario": {
+      "id": "bw-5",
+      "label": "Direct filing in Botswana, no priority, small company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "BW",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-12-01",
+      "applicants": [
+        {
+          "name": "Small company",
+          "kind": "company",
+          "nationality": "BW",
+          "residence": "BW",
+          "employees": 40
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "BW"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "BWP",
+      "overrides": {}
+    },
+    "today": "2026-12-20",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 30,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 150,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 120,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 150,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 170,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 200,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 220,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 240,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 270,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 290,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 320,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 340,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 360,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 390,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 410,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 440,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 460,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 480,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 510,
+          "currency": "BWP"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 530,
+          "currency": "BWP"
+        }
+      ],
+      "total_by_currency": {
+        "BWP": 6230
+      }
+    },
+    "worked": "Direct filing on 2026-12-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (BW), Annex BW.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter), not from the calculator. 15 claims, 2 independent, 30 pages. filing_fee 300 + grant_fee 300 + renewal_1 60 + renewal_2 240 + renewal_3 300 + renewal_4 340 + renewal_5 400 + renewal_6 440 + renewal_7 480 + renewal_8 540 + renewal_9 580 + renewal_10 640 + renewal_11 680 + renewal_12 720 + renewal_13 780 + renewal_14 820 + renewal_15 880 + renewal_16 920 + renewal_17 960 + renewal_18 1020 + renewal_19 1060 = 12460 BWP. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-20"
   }
 ]

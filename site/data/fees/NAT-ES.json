@@ -886,10 +886,445 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "sme_filing_fee",
+   "name": "Small and medium-sized companies: half the filing fee",
+   "applies_to": [
+    "filing_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 43.52,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "direct"
+     },
+     {
+      "fact": "applicant.kind",
+      "eq": "company"
+     },
+     {
+      "fact": "applicant.employees",
+      "lt": 250
+     },
+     {
+      "any": [
+       {
+        "fact": "applicant.turnover_eur",
+        "lte": 50000000
+       },
+       {
+        "fact": "applicant.balance_sheet_eur",
+        "lte": 43000000
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "route",
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.turnover_eur",
+    "applicant.balance_sheet_eur"
+   ],
+   "explain": "Every applicant is a small or medium-sized company (fewer than 250 staff, and turnover up to 50 million EUR or balance sheet up to 43 million EUR), filing directly in Spain.",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, table 3: patents applied for from 1.4.17 by applicants who declared to be SMEs or entrepreneur natural persons: YE01 Solicitud de patente, trámite y pago electrónicos 43,52 EUR",
+     "page_updated": "2026-04-01",
+     "amount": 43.52
+    },
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+     "part": "Ley 24/2015 de Patentes, Article 186.1: entrepreneurs that are natural persons or SMEs (Commission Recommendation 2003/361/EC) pay 50% of the application fee, the 3rd, 4th and 5th annual fees and, for national patents, the search report and substantive examination fees, on request with the national patent application",
+     "page_updated": "2018-07-04"
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/Tasas_PYME_Emprendedores.pdf",
+     "part": "OEPM note on the reduction: an entrepreneur is a natural person or SME carrying on a business or professional activity; an SME has fewer than 250 staff, under 50 million EUR turnover and under 43 million EUR balance sheet",
+     "page_updated": "2017-04-04"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "sme_search_fee",
+   "name": "Small and medium-sized companies: half the search report fee",
+   "applies_to": [
+    "search_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 296.83,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "direct"
+     },
+     {
+      "fact": "applicant.kind",
+      "eq": "company"
+     },
+     {
+      "fact": "applicant.employees",
+      "lt": 250
+     },
+     {
+      "any": [
+       {
+        "fact": "applicant.turnover_eur",
+        "lte": 50000000
+       },
+       {
+        "fact": "applicant.balance_sheet_eur",
+        "lte": 43000000
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "route",
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.turnover_eur",
+    "applicant.balance_sheet_eur"
+   ],
+   "explain": "Every applicant is a small or medium-sized company (fewer than 250 staff, and turnover up to 50 million EUR or balance sheet up to 43 million EUR), filing directly in Spain.",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, table 3: patents applied for from 1.4.17 by applicants who declared to be SMEs or entrepreneur natural persons: YE04 Solicitud de informe sobre el estado de la técnica (IET), electrónico 296,83 EUR",
+     "page_updated": "2026-04-01",
+     "amount": 296.83
+    },
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+     "part": "Ley 24/2015 de Patentes, Article 186.1: entrepreneurs that are natural persons or SMEs (Commission Recommendation 2003/361/EC) pay 50% of the application fee, the 3rd, 4th and 5th annual fees and, for national patents, the search report and substantive examination fees, on request with the national patent application",
+     "page_updated": "2018-07-04"
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/Tasas_PYME_Emprendedores.pdf",
+     "part": "OEPM note on the reduction: an entrepreneur is a natural person or SME carrying on a business or professional activity; an SME has fewer than 250 staff, under 50 million EUR turnover and under 43 million EUR balance sheet",
+     "page_updated": "2017-04-04"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "sme_exam_fee",
+   "name": "Small and medium-sized companies: half the examination fee",
+   "applies_to": [
+    "exam_fee"
+   ],
+   "amount_versions": [
+    {
+     "amount": 168.98,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "direct"
+     },
+     {
+      "fact": "applicant.kind",
+      "eq": "company"
+     },
+     {
+      "fact": "applicant.employees",
+      "lt": 250
+     },
+     {
+      "any": [
+       {
+        "fact": "applicant.turnover_eur",
+        "lte": 50000000
+       },
+       {
+        "fact": "applicant.balance_sheet_eur",
+        "lte": 43000000
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "route",
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.turnover_eur",
+    "applicant.balance_sheet_eur"
+   ],
+   "explain": "Every applicant is a small or medium-sized company (fewer than 250 staff, and turnover up to 50 million EUR or balance sheet up to 43 million EUR), filing directly in Spain.",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, table 3: patents applied for from 1.4.17 by applicants who declared to be SMEs or entrepreneur natural persons: YE22 Solicitud de examen sustantivo, electrónico 168,98 EUR",
+     "page_updated": "2026-04-01",
+     "amount": 168.98
+    },
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+     "part": "Ley 24/2015 de Patentes, Article 186.1: entrepreneurs that are natural persons or SMEs (Commission Recommendation 2003/361/EC) pay 50% of the application fee, the 3rd, 4th and 5th annual fees and, for national patents, the search report and substantive examination fees, on request with the national patent application",
+     "page_updated": "2018-07-04"
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/Tasas_PYME_Emprendedores.pdf",
+     "part": "OEPM note on the reduction: an entrepreneur is a natural person or SME carrying on a business or professional activity; an SME has fewer than 250 staff, under 50 million EUR turnover and under 43 million EUR balance sheet",
+     "page_updated": "2017-04-04"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "sme_renewal_3",
+   "name": "Small and medium-sized companies: half the 3rd annual fee",
+   "applies_to": [
+    "renewal_3"
+   ],
+   "amount_versions": [
+    {
+     "amount": 9.42,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "direct"
+     },
+     {
+      "fact": "applicant.kind",
+      "eq": "company"
+     },
+     {
+      "fact": "applicant.employees",
+      "lt": 250
+     },
+     {
+      "any": [
+       {
+        "fact": "applicant.turnover_eur",
+        "lte": 50000000
+       },
+       {
+        "fact": "applicant.balance_sheet_eur",
+        "lte": 43000000
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "route",
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.turnover_eur",
+    "applicant.balance_sheet_eur"
+   ],
+   "explain": "Every applicant is a small or medium-sized company (fewer than 250 staff, and turnover up to 50 million EUR or balance sheet up to 43 million EUR), filing directly in Spain.",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, table 3: patents applied for from 1.4.17 by applicants who declared to be SMEs or entrepreneur natural persons: YP03 3rd annual fee 9,42 EUR",
+     "page_updated": "2026-04-01",
+     "amount": 9.42
+    },
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+     "part": "Ley 24/2015 de Patentes, Article 186.1: entrepreneurs that are natural persons or SMEs (Commission Recommendation 2003/361/EC) pay 50% of the application fee, the 3rd, 4th and 5th annual fees and, for national patents, the search report and substantive examination fees, on request with the national patent application",
+     "page_updated": "2018-07-04"
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/Tasas_PYME_Emprendedores.pdf",
+     "part": "OEPM note on the reduction: an entrepreneur is a natural person or SME carrying on a business or professional activity; an SME has fewer than 250 staff, under 50 million EUR turnover and under 43 million EUR balance sheet",
+     "page_updated": "2017-04-04"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "sme_renewal_4",
+   "name": "Small and medium-sized companies: half the 4th annual fee",
+   "applies_to": [
+    "renewal_4"
+   ],
+   "amount_versions": [
+    {
+     "amount": 11.77,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "direct"
+     },
+     {
+      "fact": "applicant.kind",
+      "eq": "company"
+     },
+     {
+      "fact": "applicant.employees",
+      "lt": 250
+     },
+     {
+      "any": [
+       {
+        "fact": "applicant.turnover_eur",
+        "lte": 50000000
+       },
+       {
+        "fact": "applicant.balance_sheet_eur",
+        "lte": 43000000
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "route",
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.turnover_eur",
+    "applicant.balance_sheet_eur"
+   ],
+   "explain": "Every applicant is a small or medium-sized company (fewer than 250 staff, and turnover up to 50 million EUR or balance sheet up to 43 million EUR), filing directly in Spain.",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, table 3: patents applied for from 1.4.17 by applicants who declared to be SMEs or entrepreneur natural persons: YP04 4th annual fee 11,77 EUR",
+     "page_updated": "2026-04-01",
+     "amount": 11.77
+    },
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+     "part": "Ley 24/2015 de Patentes, Article 186.1: entrepreneurs that are natural persons or SMEs (Commission Recommendation 2003/361/EC) pay 50% of the application fee, the 3rd, 4th and 5th annual fees and, for national patents, the search report and substantive examination fees, on request with the national patent application",
+     "page_updated": "2018-07-04"
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/Tasas_PYME_Emprendedores.pdf",
+     "part": "OEPM note on the reduction: an entrepreneur is a natural person or SME carrying on a business or professional activity; an SME has fewer than 250 staff, under 50 million EUR turnover and under 43 million EUR balance sheet",
+     "page_updated": "2017-04-04"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "sme_renewal_5",
+   "name": "Small and medium-sized companies: half the 5th annual fee",
+   "applies_to": [
+    "renewal_5"
+   ],
+   "amount_versions": [
+    {
+     "amount": 22.5,
+     "currency": "EUR",
+     "valid_from": "2026-04-01"
+    }
+   ],
+   "eligibility": {
+    "all": [
+     {
+      "fact": "route",
+      "eq": "direct"
+     },
+     {
+      "fact": "applicant.kind",
+      "eq": "company"
+     },
+     {
+      "fact": "applicant.employees",
+      "lt": 250
+     },
+     {
+      "any": [
+       {
+        "fact": "applicant.turnover_eur",
+        "lte": 50000000
+       },
+       {
+        "fact": "applicant.balance_sheet_eur",
+        "lte": 43000000
+       }
+      ]
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "route",
+    "applicant.kind",
+    "applicant.employees",
+    "applicant.turnover_eur",
+    "applicant.balance_sheet_eur"
+   ],
+   "explain": "Every applicant is a small or medium-sized company (fewer than 250 staff, and turnover up to 50 million EUR or balance sheet up to 43 million EUR), filing directly in Spain.",
+   "sources": [
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/TASAS_y_PRECIOS_PUBLICOS.pdf",
+     "part": "OEPM, Tasas y precios públicos desde el 1 de abril de 2026, table 3: patents applied for from 1.4.17 by applicants who declared to be SMEs or entrepreneur natural persons: YP05 5th annual fee 22,50 EUR",
+     "page_updated": "2026-04-01",
+     "amount": 22.5
+    },
+    {
+     "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-8328",
+     "part": "Ley 24/2015 de Patentes, Article 186.1: entrepreneurs that are natural persons or SMEs (Commission Recommendation 2003/361/EC) pay 50% of the application fee, the 3rd, 4th and 5th annual fees and, for national patents, the search report and substantive examination fees, on request with the national patent application",
+     "page_updated": "2018-07-04"
+    },
+    {
+     "url": "https://www.oepm.es/export/sites/portal/comun/documentos_relacionados/PDF/Tasas_PYME_Emprendedores.pdf",
+     "part": "OEPM note on the reduction: an entrepreneur is a natural person or SME carrying on a business or professional activity; an SME has fewer than 250 staff, under 50 million EUR turnover and under 43 million EUR balance sheet",
+     "page_updated": "2017-04-04"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Spain. It does not go through the European Patent Office.",
-  "Not applied: 50% off the filing, search and examination fees for entrepreneurs and small and medium-sized companies, on request and with proof. Part of the search and examination fees can be refunded when an international report is used.",
+  "Small and medium-sized companies pay half the filing, search report and examination fees and the annual fees for years 3 to 5, when they ask for it with the application (Patent Act 24/2015, Article 186.1). Applied to direct filings only: the law names national patent applications.",
+  "Not applied: the same reduction for individuals who carry on a business or profession; the calculator does not ask about that.",
+  "Part of the search and examination fees can be refunded when an international report is used.",
   "Annual fees count from the filing date. Those for the years before grant are paid together at grant.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
   "Examination is taken as requested with the filing.",

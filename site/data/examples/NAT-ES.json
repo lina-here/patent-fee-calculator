@@ -339,5 +339,167 @@
     "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 87.03 + nat_search_fee 593.65 + exam_fee 337.96 + renewal_3 18.85 + renewal_4 23.52 + renewal_5 45 + renewal_6 66.41 + renewal_7 109.63 + renewal_8 136.47 + renewal_9 171.26 + renewal_10 220.4 + renewal_11 276.27 + renewal_12 324.37 + renewal_13 372.39 + renewal_14 420.86 + renewal_15 449.45 + renewal_16 468.07 + renewal_17 499.85 + renewal_18 499.85 + renewal_19 499.85 + renewal_20 499.85 EUR.",
     "author": "independent",
     "checked_on": "2026-12-19"
+  },
+  {
+    "id": "NAT-ES-3",
+    "title": "Direct national filing by a small company, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-es-3",
+      "label": "Direct national filing by a small company, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-ES",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Spanish small company",
+          "kind": "company",
+          "nationality": "ES",
+          "residence": "ES",
+          "employees": 40,
+          "turnover_eur": 5000000,
+          "balance_sheet_eur": 4000000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-ES"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 43.52,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "search_fee",
+          "amount": 296.83,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 168.98,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 9.42,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 11.77,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 22.5,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 66.41,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 109.63,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 136.47,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 171.26,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 220.4,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 276.27,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 324.37,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 372.39,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 420.86,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 449.45,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 468.07,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 499.85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 499.85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 499.85,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 499.85,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 5568.0
+      }
+    },
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 87.03 + search_fee 593.65 + exam_fee 337.96 + renewal_3 18.85 + renewal_4 23.52 + renewal_5 45 + renewal_6 66.41 + renewal_7 109.63 + renewal_8 136.47 + renewal_9 171.26 + renewal_10 220.4 + renewal_11 276.27 + renewal_12 324.37 + renewal_13 372.39 + renewal_14 420.86 + renewal_15 449.45 + renewal_16 468.07 + renewal_17 499.85 + renewal_18 499.85 + renewal_19 499.85 + renewal_20 499.85 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-19"
   }
 ]

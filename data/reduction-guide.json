@@ -669,13 +669,16 @@
   "NAT-IT": [],
   "NAT-ES": [
     {
-      "saving": "50% off filing, search and examination",
-      "who": "Entrepreneurs and small and medium-sized companies, on request and with proof.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=ES&doc-lang=en#national_chapter",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
+      "saving": "Half the filing, search, examination and 3rd to 5th annual fees",
+      "who": "Every applicant is a small or medium-sized company, filing directly.",
+      "counts": [
+        "sme_filing_fee",
+        "sme_search_fee",
+        "sme_exam_fee",
+        "sme_renewal_3",
+        "sme_renewal_4",
+        "sme_renewal_5"
+      ]
     }
   ],
   "NAT-AT": [],
@@ -872,19 +875,10 @@
   "BW": [
     {
       "saving": "50% off",
-      "who": "Every applicant is an individual.",
+      "who": "Every applicant is an individual or a small entity with at most 100 employees.",
       "counts": [
         "individuals_half"
       ]
-    },
-    {
-      "saving": "50% off",
-      "who": "Small entities with at most 100 employees.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=BW&doc-lang=en#national_chapter",
-        "part": "PCT Applicant's Guide, National Chapter (BW), Annex BW.I, Fees",
-        "checked_on": "2026-12-20"
-      }
     }
   ],
   "LS": [
