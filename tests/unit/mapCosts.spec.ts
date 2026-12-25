@@ -6,6 +6,7 @@ import { bandOf, countryCost, sumParts } from "../../site/src/engine/mapCosts";
 import type { Dataset, Scenario } from "../../site/src/engine/types";
 import { normalise } from "../../site/src/ui/choices";
 import { chosenCountries, withCountry } from "../../site/src/ui/mapChoice";
+import { regionalRoutes } from "../../site/src/ui/mapRegional";
 import { countryOfShape, routesOf } from "../../site/src/ui/mapRoutes";
 import { defaultScenario } from "../../site/src/ui/state";
 import { simpleFees } from "../../site/src/ui/version";
@@ -106,4 +107,20 @@ test("regional routes: each member country is named on its shape, and the right 
   expect(routes.get("SN")).toEqual(["OA"]);
   expect(routes.get("MD")).toEqual(["EP"]); // member state since 1 June 2026, from map.json
   expect(routes.get("US")).toBeUndefined();
+  expect(shapes.get("304")).toBe("GL"); // Greenland, drawn with Denmark
+  expect(routes.get("GL")).toBeUndefined(); // a European patent does not cover it
+});
+
+test("regional view: each country in one regional patent, each patent priced; ARIPO kept in all its members", async () => {
+  const data = await load();
+  const map = read("map.json");
+  const base = { ...defaultScenario(data, read("facts.json"), TODAY), display_currency: "EUR" };
+  const routes = regionalRoutes(map, data, base);
+  const countries = routes.flatMap((route) => route.countries);
+  expect(new Set(countries).size).toBe(countries.length);
+  expect(routes.map((route) => route.key)).toEqual(expect.arrayContaining(["UP", "EA", "AP", "OA", "EP-GB"]));
+  const aripo = routes.find((route) => route.key === "AP")!;
+  expect(aripo.scenario.member_states?.AP).toEqual(aripo.countries);
+  expect(routes.find((route) => route.key === "EP-GB")!.scenario.ep_states).toEqual(["GB"]);
+  for (const route of routes) expect(countryCost(route.office, route.scenario, data, TODAY)?.official, route.key).toBeGreaterThan(0);
 });

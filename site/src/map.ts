@@ -8,9 +8,10 @@ import { loadDataset } from "./engine/load";
 import { bandOf, COST_PARTS, type CostPart, countryCost, type CountryCost } from "./engine/mapCosts";
 import { standardFees } from "./engine/protection";
 import type { Dataset, Scenario } from "./engine/types";
-import { covered, unitaryOffice } from "./ui/choices";
+import { covered, EP_CODE, unitaryOffice } from "./ui/choices";
 import { barList, type BarPart, PART_TEXT } from "./ui/countryBars";
 import { cannotJoin, chosenCountries, withCountry } from "./ui/mapChoice";
+import { type RegionalRoute, regionalRoutes } from "./ui/mapRegional";
 import { countryOfShape, ROUTE_TEXT, type RouteMap, routesOf } from "./ui/mapRoutes";
 import { modeRow } from "./ui/modes";
 import { listText } from "./ui/summary";
@@ -33,6 +34,9 @@ const LAYER_TITLE: Record<Layer, string> = {
   grant: "Grant and publication fees", renewal: "Renewal fees",
 };
 const UNITARY_TEXT = "The Unitary Patent is one patent filed at the European Patent Office, granted with unitary effect and renewed for the full term. It covers all the participating EU countries together.";
+const NO_NATIONAL = "No national patent priced here: the colour shows the regional patent.";
+const REGIONAL_TITLE = "Regional patents covering it";
+const REGIONAL_HINT = "Regional patents are listed too: point at one to outline the countries it covers.";
 const CANNOT_JOIN = "Direct filing only: it cannot be added to your PCT calculation";
 const NO_FEE = "No separate fee counted";
 const ARIPO_AREA = "National fees are not in the calculator yet: the cost shown is an ARIPO patent kept in this country.";
@@ -67,12 +71,6 @@ async function startMap(root: HTMLElement): Promise<void> {
 
   const shapeCountry = countryOfShape(map);
   const routes = routesOf(map, data);
-  const routeLine = (country: string | undefined, shownAs: string | undefined, known: boolean) => {
-    const others = (country ? routes.get(country) ?? [] : []).filter((route) => route !== shownAs);
-    if (others.length === 0) return [];
-    const ways = listText(others.map((route) => ROUTE_TEXT[route]));
-    return [element("span", { className: "tip-route", textContent: known ? `Also reachable through ${ways}.` : `Can be reached through ${ways}.` })];
-  };
   const unitary = unitaryOffice(data);
   const unitaryCode = unitary && covered(unitary) ? unitary.code : undefined; // bars and table only: the map shows countries
   const listed = unitaryCode ? [...codes, unitaryCode] : codes;
@@ -102,12 +100,38 @@ async function startMap(root: HTMLElement): Promise<void> {
   };
 
   let costs = new Map<string, CountryCost>();
+  let regional: RegionalRoute[] = [];
+  let routeCosts = new Map<string, CountryCost>(); // by route key
+  const routesOfCountry = new Map<string, RegionalRoute[]>(); // priced routes only
   const price = () => {
+    const base = { ...blank, display_currency: currency };
     costs = new Map(listed.flatMap((code) => {
-      const cost = countryCost(code, withCountry({ ...blank, display_currency: currency }, code, data), data, today);
+      const cost = countryCost(code, withCountry(base, code, data), data, today);
       return cost ? [[code, cost] as const] : [];
     }));
+    regional = regionalRoutes(map, data, base);
+    routeCosts = new Map(regional.flatMap((route) => {
+      const cost = countryCost(route.office, route.scenario, data, today);
+      return cost ? [[route.key, cost] as const] : [];
+    }));
+    routesOfCountry.clear();
+    for (const route of regional) {
+      if (!routeCosts.has(route.key)) continue;
+      for (const country of route.countries) routesOfCountry.set(country, [...(routesOfCountry.get(country) ?? []), route]);
+    }
   };
+  // Links keep the visitor's own settings (version, applicant, dates): routes rebuilt on the active scenario, per draw.
+  let linkRoutes = new Map<string, Scenario>();
+  const routeLink = (key: string) => {
+    const scenario = linkRoutes.get(key);
+    return scenario && chosen.size === 0 ? calculatorLink(scenario) : undefined;
+  };
+  const routesFor = (country: string | undefined) => (country ? routesOfCountry.get(country) ?? [] : []);
+  const fallbackCost = (country: string | undefined) => { // a place with no national patent priced: its first regional patent
+    const route = routesFor(country)[0];
+    return route ? routeCosts.get(route.key) : undefined;
+  };
+  const routeHeading = (route: RegionalRoute) => (route.countries.length > 1 ? `${route.name} (${route.countries.length} countries)` : route.name);
   const amount = (value: number) => formatAmount(Math.round(value), currency);
   const officialOf = (cost: CountryCost) => (layer === "all" ? cost.official : cost.parts[layer]); // in the layer shown
   const agentsShown = () => withAgents && layer === "all"; // agent prices are not split by these stages
@@ -124,6 +148,7 @@ async function startMap(root: HTMLElement): Promise<void> {
   const officeOfArea = new Map(Object.entries(map.areas).flatMap(([code, ids]) => ids.map((id) => [id, code] as const)));
   const drawing = svg("svg", { viewBox: `0 0 ${WIDTH} ${Math.ceil(path.bounds(shown)[1][1])}`, class: "cost-map", "aria-hidden": "true" });
   const marks: [string, SVGElement][] = [];
+  const placed: [string | undefined, SVGElement][] = []; // every shape and dot, by country: regional fallback colour and outlines
   const tip = element("div", { className: "map-tip", hidden: true });
   let pinned = false; // by a click or tap: stays, and its link can be followed
   const hide = () => {
@@ -143,20 +168,47 @@ async function startMap(root: HTMLElement): Promise<void> {
   const calculateText = (code: string) => (chosen.has(code) ? "Open your calculation" : chosen.size > 0 ? "Add to your calculation" : "Calculate for this country");
   const calculateHref = (code: string) => calculatorLink(chosen.has(code) ? active() : withCountry(active(), code, loaded));
   // country: the place pointed at (ISO alpha-2), when known; an ARIPO or OAPI area is named by it, not by the office.
+  const costLines = (cost: CountryCost): HTMLElement[] => [
+    ...(layer === "all" ? [] : [line(`${LAYER_TITLE[layer]}: ${officialOf(cost) > 0 ? amount(officialOf(cost)) : NO_FEE.toLowerCase()}`)]),
+    line(`${layer === "all" ? "Official fees" : "All official fees"}: ${amount(cost.official)}`),
+    ...(layer === "all" ? COST_PARTS.filter((part) => cost.parts[part] > 0).map((part) => element("span", { className: "tip-part", textContent: `${PART_TEXT[part]}: ${amount(cost.parts[part])}` })) : []),
+  ];
+  // Regional patents covering the place, with their cost in the layer shown; a link only while nothing is chosen (it would replace the calculation).
+  const regionalLines = (country: string | undefined, areaOffice: string | undefined): HTMLElement[] => {
+    const found = routesFor(country).filter((route) => route.key !== areaOffice); // an OAPI area already shows the OAPI patent
+    if (found.length === 0) return [];
+    return [
+      element("span", { className: "tip-heading", textContent: REGIONAL_TITLE }),
+      ...found.map((route) => {
+        const text = `${routeHeading(route)}: ${amount(officialOf(routeCosts.get(route.key)!))}`;
+        const href = pinned ? routeLink(route.key) : undefined;
+        return href ? element("a", { className: "tip-part", href, textContent: text, title: "Calculate this patent" }) : element("span", { className: "tip-part", textContent: text });
+      }),
+    ];
+  };
+  // Offices that reach the place but are not priced as a regional patent here (e.g. Moldova through the European Patent Office).
+  const unpricedRoutes = (country: string | undefined, shownAs: string | undefined) => {
+    const priced = new Set(routesFor(country).map((route) => (route.key === "UP" ? EP_CODE : route.office)));
+    const others = (country ? routes.get(country) ?? [] : []).filter((route) => route !== shownAs && !priced.has(route));
+    return others.length ? [element("span", { className: "tip-route", textContent: `Also reachable through ${listText(others.map((route) => ROUTE_TEXT[route]))}.` })] : [];
+  };
   const card = (name: string, code?: string, country?: string): HTMLElement[] => {
     const cost = code ? costs.get(code) : undefined;
     const place = country ? countryOf(country) ?? name : name;
-    if (!code || !cost) return [element("strong", { textContent: place }), line("Not on this map yet"), ...routeLine(country, undefined, false)];
+    const territory = country ? map.territories?.[country] : undefined; // e.g. Greenland in Denmark's area
+    const regionalPart = [...regionalLines(country, code), ...unpricedRoutes(country, code)];
+    if (!code || !cost) {
+      return [element("strong", { textContent: place }), line(fallbackCost(country) ? NO_NATIONAL : "Not on this map yet"), ...(territory ? [line(territory.note)] : []), ...regionalPart];
+    }
     const regionalArea = code === "AP" || code === "OA";
     return [
-      element("strong", { textContent: regionalArea ? place : countryName(code) }),
-      ...(code === "AP" ? [line(ARIPO_AREA)] : code === "OA" ? [line(OAPI_AREA)] : []),
-      ...(layer === "all" ? [] : [line(`${LAYER_TITLE[layer]}: ${officialOf(cost) > 0 ? amount(officialOf(cost)) : NO_FEE.toLowerCase()}`)]),
-      line(`${layer === "all" ? "Official fees" : "All official fees"}: ${amount(cost.official)}`),
-      ...(layer === "all" ? COST_PARTS.filter((part) => cost.parts[part] > 0).map((part) => element("span", { className: "tip-part", textContent: `${PART_TEXT[part]}: ${amount(cost.parts[part])}` })) : []),
+      element("strong", { textContent: territory ? `${place} (${countryName(code)})` : regionalArea ? place : countryName(code) }),
+      ...(code === "AP" ? [line(ARIPO_AREA)] : code === "OA" ? [line(OAPI_AREA)] : territory ? [line(territory.note)] : []),
+      ...(regionalArea ? [] : [element("span", { className: "tip-heading", textContent: "National patent" })]),
+      ...costLines(cost),
       ...(agentsShown() ? [line(`Agent fees: ${agentText(cost)}`), ...(cost.agent !== null ? [line(`Together: about ${amount(shownOf(cost))}`)] : [])] : []),
-      ...routeLine(country, code, true),
       ...(!pinned ? [] : cannotJoin(active(), code, loaded) ? [line(CANNOT_JOIN)] : [element("a", { href: calculateHref(code), textContent: calculateText(code) })]),
+      ...regionalPart,
     ];
   };
   const listen = (mark: SVGElement, name: string, code?: string, country?: string) => {
@@ -179,6 +231,7 @@ async function startMap(root: HTMLElement): Promise<void> {
     const mark = svg("path", { d: path(shape) ?? "", class: known ? "area" : "area area-none", ...(known ? { "data-office": known } : {}), ...(country ? { "data-country": country } : {}) });
     listen(mark, code ? countryName(code) : shape.properties.name, known, country);
     if (known) marks.push([known, mark]);
+    placed.push([country, mark]);
     drawing.append(mark);
   }
   for (const [code, [longitude, latitude, radius = DOT_RADIUS]] of Object.entries(map.dots)) {
@@ -187,6 +240,7 @@ async function startMap(root: HTMLElement): Promise<void> {
     const mark = svg("circle", { cx: at[0].toFixed(PATH_DIGITS), cy: at[1].toFixed(PATH_DIGITS), r: radius, class: "area area-dot", "data-office": code });
     listen(mark, "", code, countryCode(code));
     marks.push([code, mark]);
+    placed.push([countryCode(code), mark]);
     drawing.append(mark);
   }
   const frame = element("div", { className: "map-frame" });
@@ -229,58 +283,95 @@ async function startMap(root: HTMLElement): Promise<void> {
       return element("li", {}, [swatch, text]);
     };
     legend.replaceChildren(
-      ...(codes.some((code) => costs.has(code) && officialOf(costs.get(code)!) === 0) ? [entry("zero", NO_FEE)] : []),
+      ...(shownCosts().some((cost) => officialOf(cost) === 0) ? [entry("zero", NO_FEE)] : []),
       ...bandText.map((text, band) => entry(String(band), text)),
       element("li", {}, [element("span", { className: "swatch swatch-none" }), "Not on this map yet"]),
       ...(codes.some((code) => chosen.has(code)) ? [element("li", {}, [element("span", { className: "swatch swatch-chosen" }), "Outlined: in your calculation"])] : []),
     );
   }
 
-  const ordered = () => listed.flatMap((code) => costs.get(code) ?? []).sort((a, b) => shownOf(b) - shownOf(a) || b.official - a.official);
+  // Rows: countries, then regional patents (the Unitary Patent is already a row). href: where the name leads, if anywhere; countries: outlined on the map.
+  interface Row { key: string; heading: string; cost: CountryCost; href?: string; title?: string; countries?: string[] }
+  const rows = (): Row[] => [
+    ...listed.flatMap((code) => {
+      const cost = costs.get(code);
+      if (!cost) return [];
+      const members = code === unitaryCode ? regional.find((route) => route.key === "UP")?.countries : undefined;
+      return [{ key: code, heading: nameOf(code), cost, ...(members ? { countries: members } : {}), ...(cannotJoin(active(), code, loaded) ? { title: CANNOT_JOIN } : { href: calculateHref(code), title: calculateText(code) }) }];
+    }),
+    ...regional.filter((route) => route.key !== "UP").flatMap((route) => {
+      const cost = routeCosts.get(route.key);
+      const href = routeLink(route.key);
+      // agent prices are not known per regional patent: official fees only
+      return cost ? [{ key: route.key, heading: routeHeading(route), cost: { ...cost, agent: null, agentDetail: null }, countries: route.countries, ...(href ? { href, title: "Calculate this patent" } : {}) }] : [];
+    }),
+  ];
+  function shownCosts(): CountryCost[] {
+    return [...codes.flatMap((code) => costs.get(code) ?? []), ...routeCosts.values()];
+  }
+  const ordered = () => rows().sort((a, b) => shownOf(b.cost) - shownOf(a.cost) || b.cost.official - a.cost.official);
+  const europeHint = "European countries show a national patent, filed at the country's own office." + (unitaryCode ? ` ${UNITARY_TEXT}` : "");
+  // Pointing at a regional patent's row outlines its countries on the map.
+  const outline = (countries: string[]) => {
+    const set = new Set(countries);
+    for (const [country, mark] of placed) mark.classList.toggle("route-member", country !== undefined && set.has(country));
+    drawing.classList.toggle("outlining", set.size > 0); // the other countries fade
+  };
+  const outlineOn = (node: HTMLElement, countries: string[] | undefined) => {
+    if (!countries) return;
+    node.addEventListener("pointerenter", () => outline(countries));
+    node.addEventListener("pointerleave", () => outline([]));
+    node.addEventListener("focusin", () => outline(countries));
+    node.addEventListener("focusout", () => outline([]));
+  };
 
   // All countries on one scale, for the layer shown.
   function drawBars(): void {
     const parts: BarPart[] = layer !== "all" ? [layer] : agentsShown() ? [...COST_PARTS, "agent"] : COST_PARTS;
-    const rows = ordered().map((cost) => ({
-      code: cost.office, heading: nameOf(cost.office), figure: shownOf(cost),
+    const shownRows = ordered();
+    const list = shownRows.map(({ key, heading, cost }) => ({
+      code: key, heading, figure: shownOf(cost),
       parts: { ...cost.parts, ...(agentsShown() && cost.agent !== null ? { agent: cost.agent } : {}) },
       ...(officialOf(cost) === 0 ? { note: `${NO_FEE} at this stage.` } : agentsShown() && cost.agent === null ? { note: "Official fees only." } : {}),
     }));
     bars.replaceChildren(
-      element("summary", { textContent: "Compare all countries in a bar chart" }),
-      element("p", { className: "hint", textContent: "European countries show a national patent, filed at the country's own office." + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }),
-      ...barList(rows, parts, amount),
+      element("summary", { textContent: "Compare all countries and regional patents in a bar chart" }),
+      element("p", { className: "hint", textContent: `${europeHint} ${REGIONAL_HINT}` }),
+      ...barList(list, parts, amount),
     );
+    const membersOf = new Map(shownRows.map((entry) => [entry.key, entry.countries]));
+    for (const item of bars.querySelectorAll<HTMLElement>("li[data-office]")) outlineOn(item, membersOf.get(item.dataset.office ?? ""));
   }
 
   // Every figure as text: countries too small to tap, and visitors who cannot use the drawing. Order follows the layer.
   function drawTable(): void {
     const list = ordered();
-    const header = ["Country", ...COST_PARTS.map((part) => PART_TEXT[part]), "Official fees", ...(agentsShown() ? ["Agent fees", "Together"] : [])];
+    const header = ["Country or regional patent", ...COST_PARTS.map((part) => PART_TEXT[part]), "Official fees", ...(agentsShown() ? ["Agent fees", "Together"] : [])];
     const table = element("table", { className: "cost-table" }, [
-      element("caption", { className: "visually-hidden", textContent: "Fees by country" }),
+      element("caption", { className: "visually-hidden", textContent: "Fees by country and regional patent" }),
       element("thead", {}, [element("tr", {}, header.map((textContent) => element("th", { scope: "col", textContent })))]),
-      element("tbody", {}, list.map((cost) => {
-        const link = cannotJoin(active(), cost.office, loaded) ? element("span", { textContent: nameOf(cost.office), title: CANNOT_JOIN })
-          : element("a", { href: calculateHref(cost.office), textContent: nameOf(cost.office), title: calculateText(cost.office) });
+      element("tbody", {}, list.map(({ key, heading, cost, href, title, countries }) => {
+        const link = href ? element("a", { href, textContent: heading, ...(title ? { title } : {}) }) : element("span", { textContent: heading, ...(title ? { title } : {}) });
         const row = element("tr", {}, [
           element("th", { scope: "row" }, [link]),
           ...[...COST_PARTS.map((part) => amount(cost.parts[part])), amount(cost.official), ...(agentsShown() ? [agentText(cost), cost.agent === null ? "Official fees only" : amount(shownOf(cost))] : [])].map((textContent) => element("td", { textContent })),
         ]);
-        row.dataset.office = cost.office;
+        row.dataset.office = key;
+        outlineOn(row, countries);
         return row;
       })),
     ]);
     const scroll = element("div", { className: "table-scroll", tabIndex: 0 }, [table]);
     scroll.setAttribute("role", "region");
-    scroll.setAttribute("aria-label", "Fees by country");
+    scroll.setAttribute("aria-label", "Fees by country and regional patent");
     figures.replaceChildren(
       element("summary", { textContent: "All figures as a table" }),
-      element("p", { className: "hint", textContent: "Follow a country to calculate its fees." + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }), scroll,
+      element("p", { className: "hint", textContent: `Follow a name to calculate its fees. ${REGIONAL_HINT}` + (unitaryCode ? ` ${UNITARY_TEXT}` : "") }), scroll,
     );
   }
 
   function draw(): void {
+    linkRoutes = new Map(regionalRoutes(map, loaded, { ...active(), display_currency: currency }).map((route) => [route.key, route.scenario]));
     mapTitle.textContent = agentsShown() ? "The cost of a patent, agent fees included" : LAYER_TITLE[layer];
     agentsField.hidden = layer !== "all";
     const priced = codes.filter((code) => costs.get(code)?.agent != null).map(countryName);
@@ -288,18 +379,30 @@ async function startMap(root: HTMLElement): Promise<void> {
       ? `Agent fees are added for ${new Intl.ListFormat("en").format(priced)}. The other countries show official fees only: no full price range is published.` : "";
     hide();
     drawLegend();
-    for (const [code, mark] of marks) {
-      const cost = costs.get(code);
+    const band = (cost: CountryCost | undefined) => {
       const euros = cost ? convert(shownOf(cost), currency, RATE_BASE_CURRENCY, data.rates) : null;
-      if (euros !== null) mark.setAttribute("data-band", euros === 0 ? "zero" : String(bandOf(euros, map.bands_eur[layer])));
-      mark.classList.toggle("chosen", chosen.has(code));
+      return euros === null ? undefined : euros === 0 ? "zero" : String(bandOf(euros, map.bands_eur[layer]));
+    };
+    const office = new Map(marks.map(([code, mark]) => [mark, code]));
+    for (const [country, mark] of placed) {
+      const code = office.get(mark);
+      const national = code ? costs.get(code) : undefined;
+      const found = band(national ?? (code ? undefined : fallbackCost(country))); // regional colour only where no national patent is priced
+      if (found === undefined) mark.removeAttribute("data-band");
+      else mark.setAttribute("data-band", found);
+      mark.classList.toggle("area-none", found === undefined);
+      mark.classList.toggle("chosen", code !== undefined && chosen.has(code));
     }
     drawBars();
     drawTable();
     const hint = element("p", { className: "hint", id: "version-hint", textContent: "Official fees, country by country." });
     const tabs = element("div", { className: "version-choice" }, [modeRow("map", { map: calculatorLink().replace("./", "map.html"), simple: inVersion("simple"), advanced: inVersion(ADVANCED) }), hint]);
     document.getElementById("map-tabs")?.replaceChildren(tabs);
-    const query = layer !== "all" ? `?layer=${layer}` : withAgents ? "?agents=1" : "";
+    const params = new URLSearchParams();
+    if (layer !== "all") params.set("layer", layer);
+    else if (withAgents) params.set("agents", "1");
+    const text = params.toString();
+    const query = text ? `?${text}` : "";
     history.replaceState(null, "", `${location.pathname}${query}${encodeComparison(comparison)}`);
   }
   agents.addEventListener("change", () => {
@@ -315,11 +418,12 @@ async function startMap(root: HTMLElement): Promise<void> {
   // ARIPO members with fees of their own here are drawn with their national patent
   const ownPatent = (data.offices.find((office) => office.code === "AP")?.member_states ?? []).filter((code) => codes.includes(code));
   const notes = [
-    `One patent filed directly at each country's own office, with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
+    `Each country shows one patent filed directly at each country's own office, with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
     ...(codes.includes("OA") ? ["One OAPI patent covers all its member countries in Africa, so the total is for all of them together."] : []),
     ...(codes.includes("AP") ? [`In the countries of ARIPO, the African regional office, the cost is an ARIPO patent kept in that one country. ${listText(ownPatent.map((code) => countryOf(code) ?? code))} show their own national patent.`] : []),
-    "Pointing at a country also tells you when a regional office reaches it: the European Patent Office, the Eurasian Patent Office or ARIPO. Choose that office in the calculator to price the regional route.",
-    "Each European country in colour shows a national patent, filed and renewed at that country's own office. Not every office examines it fully: some, such as the Netherlands and Lithuania, grant it without checking that the invention is new. Montenegro is not included yet. A European patent from the European Patent Office is a separate route: choose that office in the calculator to price it. The Unitary Patent is in the bar chart and the table, as it covers several countries at once.",
+    "Regional patents are in each country's card, the bar chart and the table: the Unitary Patent covers the EU countries taking part; the Eurasian patent counts yearly fees for Russia only; the ARIPO patent is kept in all its member countries; other European countries show a European patent taking effect in that country alone. A regional patent covers several countries, so its total is for all of them together. Where no national patent is priced, the country is coloured by its regional patent. Cabo Verde, Comoros, Mauritius and Sao Tome and Principe are too small to draw: see the table.",
+    "Each European country in colour shows a national patent, filed and renewed at that country's own office. Not every office examines it fully: some, such as the Netherlands and Lithuania, grant it without checking that the invention is new. Montenegro is not included yet.",
+    "Agent fees are known for national patents only: regional patents show official fees.",
     "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
     "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
     "Some offices charge one fee for several stages, or nothing at a stage. Those countries are pale yellow when you show that stage alone.",

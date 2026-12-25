@@ -19,7 +19,7 @@
 [data-band="3"] { fill: var(--band-3); background: var(--band-3); }
 [data-band="4"] { fill: var(--band-4); background: var(--band-4); }
 [data-band="5"] { fill: var(--band-5); background: var(--band-5); }
-.area[data-office]:hover { filter: brightness(.92); }
+.area[data-office]:hover, .area[data-band]:hover { filter: brightness(.92); }
 .area.chosen { stroke: #1d1a20; stroke-width: 1.8; paint-order: stroke; }
 .map-tip { position: absolute; pointer-events: none; background: #38343c; color: white; padding: .5rem .7rem; border-radius: .5rem; font-size: .82rem; max-width: 16rem; z-index: 1; }
 .map-tip[hidden] { display: none; }
@@ -49,3 +49,7 @@
 .map-figures summary { font-weight: 600; cursor: pointer; }
 .cost-table th a { color: var(--color-link); }
 .map-controls .field[hidden], #map-agents-note:empty { display: none; }
+.map-tip .tip-heading { margin-top: .35rem; font-weight: 650; }
+.map-tip a.tip-part { margin-top: 0; padding: .1rem 0 .1rem .8rem; opacity: 1; }
+.area.route-member { stroke: #1d1a20; stroke-width: 1.2; paint-order: stroke; }
+.cost-map.outlining .area:not(.route-member) { opacity: .25; }

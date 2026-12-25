@@ -1,5 +1,5 @@
 {
- "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius. ids: shape id per country (ISO 3166-1 alpha-2) not drawn as its own office: regional members. regional: member countries of regional offices not in offices.json (EP: members beyond its validation and extension states), with their source.",
+ "_comment": "ISO 3166-1 numeric ids of site/geo/countries-110m.json per national office. dots: longitude, latitude and, where the country is tiny inside Europe, a smaller radius. ids: shape id per country (ISO 3166-1 alpha-2) not drawn as its own office: regional members. regional: member countries of regional offices not in offices.json (EP: members beyond its validation and extension states), with their source. territories: a country drawn with another country's office (shape in that office's area), with the note its card shows and the source.",
  "areas": {
   "US": [
    "840"
@@ -72,7 +72,8 @@
    "528"
   ],
   "NAT-DK": [
-   "208"
+   "208",
+   "304"
   ],
   "NAT-FI": [
    "246"
@@ -433,7 +434,9 @@
   "NE": "562",
   "SN": "686",
   "TD": "148",
-  "TG": "768"
+  "TG": "768",
+  "DK": "208",
+  "GL": "304"
  },
  "regional": {
   "EP": {
@@ -489,6 +492,18 @@
     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=OA&doc-lang=en",
     "part": "PCT Applicant's Guide, OA, Annex B: BF, BJ, CF, CG, CI, CM, GA, GN, GQ, GW, KM, ML, MR, NE, SN, TD, TG; competent designated Office OA",
     "page_updated": "2026-11-16",
+    "checked_on": "2026-12-25"
+   }
+  }
+ },
+ "territories": {
+  "GL": {
+   "office": "NAT-DK",
+   "note": "Part of the Kingdom of Denmark: a Danish patent from the Danish office can cover Greenland. A European patent does not.",
+   "source": {
+    "url": "https://www.dkpto.dk/media/6517/anordningomikraefttraedenforgroenlandafenraekkeloveomaendringafpatentloven.pdf",
+    "part": "Royal Decree No. 658 of 11 June 2010 (Lovtidende A): the Patent Act applies to Greenland from 1 July 2010; sections 75 to 88 (European patents) not put into force for Greenland",
+    "page_updated": "2010-06-16",
     "checked_on": "2026-12-25"
    }
   }

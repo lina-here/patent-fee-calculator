@@ -8,6 +8,7 @@ export interface RouteMap {
   areas: Record<string, string[]>;
   ids?: Record<string, string>; // country (ISO alpha-2) -> shape id, for countries not drawn as their own office
   regional?: Record<string, { members: string[] }>;
+  territories?: Record<string, { office: string; note: string }>; // country drawn in another country's office area
 }
 
 export const ROUTE_TEXT: Record<string, string> = {

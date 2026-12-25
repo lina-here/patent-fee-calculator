@@ -189,3 +189,22 @@ test("all countries in a bar chart: folded at first, follows the layer and the a
   const figures = (await bars.locator(".bar-head strong").allTextContents()).map(number);
   expect(figures).toEqual([...figures].sort((a, b) => b - a));
 });
+
+test("regional patents on the one map: in the cards and the table, a row outlines its countries", async ({ page }) => {
+  await ready(page);
+  await expect(page.getByLabel("Regional patents")).toHaveCount(0);
+  const azerbaijan = page.locator('.cost-map [data-country="AZ"]');
+  await expect(azerbaijan).toHaveAttribute("data-band"); // no national patent priced: coloured by the Eurasian patent
+  await azerbaijan.click({ force: true });
+  await expect(page.locator(".map-tip")).toContainText("No national patent priced here");
+  await expect(page.locator(".map-tip")).toContainText("Eurasian patent (8 countries)");
+  await page.locator('.cost-map [data-country="ES"]').first().click({ force: true });
+  await expect(page.locator(".map-tip")).toContainText("National patent");
+  await expect(page.locator(".map-tip")).toContainText("European patent in Spain");
+  await page.keyboard.press("Escape");
+  await page.locator(".map-figures:not(.map-bars) > summary").click();
+  const eurasian = row(page, "Eurasian patent (8 countries)");
+  await eurasian.hover();
+  await expect(azerbaijan).toHaveClass(/route-member/);
+  await expect(page.locator('.cost-map [data-country="US"]')).not.toHaveClass(/route-member/);
+});
