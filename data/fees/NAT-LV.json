@@ -43,13 +43,13 @@
    },
    "sources": [
     {
-     "url": "https://www.wipo.int/wipolex/en/text/510688",
-     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
-     "page_updated": "2026-12-19",
+     "url": "https://likumi.lv/ta/id/367417",
+     "part": "Ministry of Justice decision No. 1-4.1/26 of 30.03.2026, Patent Office price list (in force 01.04.2026), annex chapter I, item 1, patent application 120,00 EUR",
+     "page_updated": "2026-03-31",
      "amount": 120
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "claims_fee",
@@ -72,13 +72,13 @@
    },
    "sources": [
     {
-     "url": "https://www.wipo.int/wipolex/en/text/510688",
-     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
-     "page_updated": "2026-12-19",
+     "url": "https://likumi.lv/ta/id/367417",
+     "part": "Ministry of Justice decision No. 1-4.1/26 of 30.03.2026, Patent Office price list (in force 01.04.2026), annex chapter I, item 2, each claim after the tenth 20,00 EUR",
+     "page_updated": "2026-03-31",
      "amount": 20
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "grant_fee",
@@ -97,13 +97,13 @@
    },
    "sources": [
     {
-     "url": "https://www.wipo.int/wipolex/en/text/510688",
-     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
-     "page_updated": "2026-12-19",
+     "url": "https://likumi.lv/ta/id/367417",
+     "part": "Ministry of Justice decision No. 1-4.1/26 of 30.03.2026, Patent Office price list (in force 01.04.2026), annex chapter I, item 3, grant and publication 90,00 EUR",
+     "page_updated": "2026-03-31",
      "amount": 90
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "grant_pages",
@@ -126,13 +126,13 @@
    },
    "sources": [
     {
-     "url": "https://www.wipo.int/wipolex/en/text/510688",
-     "part": "Cabinet Regulation No. 723, price list of the Patent Office",
-     "page_updated": "2026-12-19",
+     "url": "https://likumi.lv/ta/id/367417",
+     "part": "Ministry of Justice decision No. 1-4.1/26 of 30.03.2026, Patent Office price list (in force 01.04.2026), annex chapter I, item 4, each page after the tenth 5,00 EUR",
+     "page_updated": "2026-03-31",
      "amount": 5
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-25"
   },
   {
    "id": "renewal_3",
@@ -621,13 +621,132 @@
    "checked_on": "2026-12-19"
   }
  ],
- "reductions": [],
+ "reductions": [
+  {
+   "id": "inventors_40",
+   "name": "Inventors pay 40%",
+   "applies_to": [
+    "filing_fee",
+    "claims_fee",
+    "grant_fee",
+    "grant_pages",
+    "renewal_3",
+    "renewal_4",
+    "renewal_5",
+    "renewal_6",
+    "renewal_7",
+    "renewal_8",
+    "renewal_9",
+    "renewal_10",
+    "renewal_11",
+    "renewal_12",
+    "renewal_13",
+    "renewal_14",
+    "renewal_15",
+    "renewal_16",
+    "renewal_17",
+    "renewal_18",
+    "renewal_19",
+    "renewal_20"
+   ],
+   "pct": 60,
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor"
+   ],
+   "explain": "Every applicant is an inventor of the invention.",
+   "sources": [
+    {
+     "url": "https://likumi.lv/ta/id/367417",
+     "part": "Ministry of Justice decision No. 1-4.1/26 of 30.03.2026 (in force 01.04.2026), point 5.1: for the services in annex chapter I (patents), an inventor who created the invention pays 40% of the fee; point 5.3: with several applicants, every one must qualify",
+     "page_updated": "2026-03-31"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  },
+  {
+   "id": "students_20",
+   "name": "Pupils and full-time students pay 20%",
+   "applies_to": [
+    "filing_fee",
+    "claims_fee",
+    "grant_fee",
+    "grant_pages",
+    "renewal_3",
+    "renewal_4",
+    "renewal_5",
+    "renewal_6",
+    "renewal_7",
+    "renewal_8",
+    "renewal_9",
+    "renewal_10",
+    "renewal_11",
+    "renewal_12",
+    "renewal_13",
+    "renewal_14",
+    "renewal_15",
+    "renewal_16",
+    "renewal_17",
+    "renewal_18",
+    "renewal_19",
+    "renewal_20"
+   ],
+   "pct": 80,
+   "eligibility": {
+    "all": [
+     {
+      "fact": "applicant.kind",
+      "eq": "natural_person"
+     },
+     {
+      "fact": "applicant.is_inventor",
+      "eq": true
+     },
+     {
+      "fact": "applicant.is_student",
+      "eq": true
+     }
+    ]
+   },
+   "join": "all",
+   "order": 1,
+   "stacks": false,
+   "facts_needed": [
+    "applicant.kind",
+    "applicant.is_inventor",
+    "applicant.is_student"
+   ],
+   "explain": "Every applicant is a pupil or full-time student who created the invention.",
+   "sources": [
+    {
+     "url": "https://likumi.lv/ta/id/367417",
+     "part": "Ministry of Justice decision No. 1-4.1/26 of 30.03.2026 (in force 01.04.2026), point 5.1: for the services in annex chapter I (patents), a pupil or full-time student who created the invention pays 20% of the fee; point 5.3: with several applicants, every one must qualify",
+     "page_updated": "2026-03-31"
+    }
+   ],
+   "checked_on": "2026-12-25"
+  }
+ ],
  "assumptions": [
   "This is a national patent, filed at the national office in Latvia. It does not go through the European Patent Office.",
   "Direct filing only: an international (PCT) application can reach Latvia only through the European Patent Office.",
   "The Office does not search or examine for novelty.",
-  "Not applied: 10% off when the Office's online form is used for filing and payment.",
-  "Not applied: inventors pay 40% of most fees, pupils and students 20%.",
+  "Amounts: the Patent Office price list approved by the Ministry of Justice (decision No. 1-4.1/26, in force 1 April 2026), which replaced Cabinet Regulation No. 723.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 24 months after filing: no average time to grant was found, so this is the calculator's own assumption. You can change it under the office's assumptions.",
   "Fee names are translated or shortened.",

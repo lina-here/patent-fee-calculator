@@ -789,31 +789,18 @@
   ],
   "NAT-LV": [
     {
-      "saving": "60% off most fees",
-      "who": "The applicant is the inventor.",
-      "source": {
-        "url": "https://www.wipo.int/wipolex/en/text/510688",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
+      "saving": "60% off every patent fee",
+      "who": "Every applicant is an inventor of the invention.",
+      "counts": [
+        "inventors_40"
+      ]
     },
     {
-      "saving": "80% off most fees",
-      "who": "Pupils and students.",
-      "source": {
-        "url": "https://www.wipo.int/wipolex/en/text/510688",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
-    },
-    {
-      "saving": "10% off",
-      "who": "Filing and paying with the Office's online form.",
-      "source": {
-        "url": "https://www.wipo.int/wipolex/en/text/510688",
-        "part": "Fee reductions",
-        "checked_on": "2026-12-19"
-      }
+      "saving": "80% off every patent fee",
+      "who": "Every applicant is a pupil or full-time student who created the invention.",
+      "counts": [
+        "students_20"
+      ]
     }
   ],
   "NAT-LT": [

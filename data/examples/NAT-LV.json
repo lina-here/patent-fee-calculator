@@ -163,5 +163,170 @@
     "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 120 + claims_fee 100 + grant_fee 90 + grant_pages 100 + renewal_3 90 + renewal_4 120 + renewal_5 140 + renewal_6 160 + renewal_7 180 + renewal_8 220 + renewal_9 270 + renewal_10 320 + renewal_11 320 + renewal_12 320 + renewal_13 320 + renewal_14 320 + renewal_15 320 + renewal_16 420 + renewal_17 420 + renewal_18 420 + renewal_19 420 + renewal_20 420 EUR.",
     "author": "independent",
     "checked_on": "2026-12-19"
+  },
+  {
+    "id": "NAT-LV-2",
+    "title": "Direct national filing by an inventor, 15 claims, 30 pages, 20 years",
+    "scenario": {
+      "id": "nat-lv-2",
+      "label": "Direct national filing by an inventor, 15 claims, 30 pages, 20 years",
+      "route": "direct",
+      "ro": "NAT-LV",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Latvian inventor",
+          "kind": "natural_person",
+          "nationality": "LV",
+          "residence": "LV",
+          "is_inventor": true
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "NAT-LV"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "EUR",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 48.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "claims_fee",
+          "amount": 40.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 36.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "grant_pages",
+          "amount": 40.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 36.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 48.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 56.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 64.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 72.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 88.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 108.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 128.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 128.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 128.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 128.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 128.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 128.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 168.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 168.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 168.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 168.0,
+          "currency": "EUR"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 168.0,
+          "currency": "EUR"
+        }
+      ],
+      "total_by_currency": {
+        "EUR": 2244.0
+      }
+    },
+    "worked": "As NAT-LV-1, the applicant an inventor: every fee at 40% (Ministry of Justice decision 1-4.1/26, point 5.1.1). filing_fee 48 + claims_fee 40 + grant_fee 36 + grant_pages 40 + renewal_3 36 + renewal_4 48 + renewal_5 56 + renewal_6 64 + renewal_7 72 + renewal_8 88 + renewal_9 108 + renewal_10 128 + renewal_11 128 + renewal_12 128 + renewal_13 128 + renewal_14 128 + renewal_15 128 + renewal_16 168 + renewal_17 168 + renewal_18 168 + renewal_19 168 + renewal_20 168 = 2244 EUR.",
+    "author": "independent",
+    "checked_on": "2026-12-25"
   }
 ]
