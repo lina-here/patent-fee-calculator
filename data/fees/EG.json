@@ -658,7 +658,7 @@
     },
     {
       "id": "small_annual",
-      "name": "Reduced annual fee for individuals",
+      "name": "Reduced annual fee for individuals and small establishments",
       "applies_to": [
         "renewal_2",
         "renewal_3",
@@ -682,16 +682,33 @@
       ],
       "pct": 50,
       "eligibility": {
-        "fact": "applicant.kind",
-        "eq": "natural_person"
+        "any": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "company"
+              },
+              {
+                "fact": "applicant.employees",
+                "lte": 10
+              }
+            ]
+          }
+        ]
       },
       "join": "all",
       "order": 2,
       "stacks": false,
       "facts_needed": [
-        "applicant.kind"
+        "applicant.kind",
+        "applicant.employees"
       ],
-      "explain": "Every applicant is an individual.",
+      "explain": "Every applicant is an individual or an establishment with at most 10 staff.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter",
@@ -699,7 +716,7 @@
           "page_updated": "2026-09-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-26"
     },
     {
       "id": "students_filing",
@@ -734,7 +751,7 @@
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
     "Amounts: PCT Applicant's Guide, Annex EG.I, in the version valid from 1 September 2026. The Annex gives no start date per fee, so each amount is also used for dates earlier in 2026.",
     "Not in the total: the Office's service charges, such as 200 EGP for reviewing an application (Decree No. 138 of 2025). The Guide does not list them.",
-    "Not applied: the same reduction for establishments with at most 10 staff; the calculator does not ask for that staff number.",
+    "Small establishments: the 50% is applied to micro companies (fewer than 10 employees). A small company with exactly 10 staff also qualifies; the size choice cannot tell, so check before relying on the full fee.",
     "Grant assumed 27 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 27.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

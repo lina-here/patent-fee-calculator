@@ -563,6 +563,18 @@ test.describe("scenario form: answers, errors, accessibility", () => {
     await expect(page.locator("#hash-notice")).toBeVisible();
   });
 
+  test("a link opened while a recalculation rewrites the address is still read: its hash, not the rewritten one", async ({ page }) => {
+    await open(page, encode(FULL_SCENARIO));
+    const refused = encode({ ...FULL_SCENARIO, intl_filing_date: "2026-03-01" });
+    // the pending recalculation's replaceState lands before the hashchange event is handled
+    await page.evaluate((hash) => {
+      const current = location.hash;
+      location.hash = hash;
+      history.replaceState(null, "", current);
+    }, refused);
+    await expect(page.locator("#hash-notice")).toBeVisible();
+  });
+
   test("applicant numbers keep fractions; a negative number is marked invalid and left unanswered", async ({ page }) => {
     await open(page, encode({ ...FULL_SCENARIO, offices: ["XA"], ep_states: [], up_requested: false }));
     await useAdvanced(page);

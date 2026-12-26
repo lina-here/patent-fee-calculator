@@ -77,8 +77,8 @@ async function startCalculator(): Promise<void> {
   const today = todayIso();
   // A link's scenarios made consistent with today's data; whatever that changed is named in the link notice (the URL
   // is then rewritten with the changed scenarios).
-  const fromHash = (): Comparison => {
-    const read = decodeComparison(location.hash, context.facts, context.data.settings);
+  const fromHash = (hash: string): Comparison => {
+    const read = decodeComparison(hash, context.facts, context.data.settings);
     if (hashNotice) hashNotice.hidden = read !== "invalid";
     const scenarios = typeof read === "string" ? [] : read.scenarios.map((s) => normalise(s, context.data));
     if (linkNotice) {
@@ -109,7 +109,7 @@ async function startCalculator(): Promise<void> {
     navigation.append(button);
   }
   form.before(navigation);
-  let comparison = fromHash();
+  let comparison = fromHash(location.hash);
   let pending = false;
   let readSummary = false;
   // What the next refresh shows: "edit" = a form edit (compare with the calculation before it and mark what changed),
@@ -266,9 +266,11 @@ async function startCalculator(): Promise<void> {
     schedule();
   });
   // Another kind of hash (an in-page anchor) leaves the scenarios as they are.
-  window.addEventListener("hashchange", () => {
-    if (!location.hash.startsWith(HASH_PREFIX) && !location.hash.startsWith(COMPARE_PREFIX)) return;
-    comparison = fromHash();
+  // The event's own URL: a recalculation pending from an earlier edit may already have rewritten location.hash.
+  window.addEventListener("hashchange", (event) => {
+    const hash = new URL(event.newURL).hash;
+    if (!hash.startsWith(HASH_PREFIX) && !hash.startsWith(COMPARE_PREFIX)) return;
+    comparison = fromHash(hash);
     mode = "replace";
     render();
     refresh();

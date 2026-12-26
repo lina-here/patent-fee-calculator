@@ -295,19 +295,10 @@
     },
     {
       "saving": "50% off the annual fees",
-      "who": "Every applicant is an individual.",
+      "who": "Every applicant is an individual or an establishment with at most 10 staff.",
       "counts": [
         "small_annual"
       ]
-    },
-    {
-      "saving": "50% off the annual fees",
-      "who": "Establishments with at most 10 staff.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EG&doc-lang=en#national_chapter",
-        "part": "PCT Applicant's Guide, National Chapter (EG), Annex EG.I, annual fees",
-        "checked_on": "2026-12-19"
-      }
     }
   ],
   "QA": [
