@@ -47,12 +47,12 @@
       "lines": [
         {
           "fee_id": "filing_fee",
-          "amount": 25000,
+          "amount": 21250,
           "currency": "HUF"
         },
         {
           "fee_id": "claims_11_20",
-          "amount": 6250,
+          "amount": 5312.5,
           "currency": "HUF"
         },
         {
@@ -162,12 +162,12 @@
         }
       ],
       "total_by_currency": {
-        "HUF": 1655400
+        "HUF": 1650712.5
       }
     },
-    "worked": "Direct filing on 2026-06-01 claiming no priority. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. Every fee halved (Patent Act, Article 115/O(1a) and (2a): no foreign priority claimed): filing_fee 25000 + claims_11_20 6250 + exam_fee 43000 + grant_fee 23750 + grant_pages 56400 + renewal_3 5000 + renewal_4 37500 + renewal_5 52000 + renewal_6 70500 + renewal_7 70500 + renewal_8 70500 + renewal_9 70500 + renewal_10 70500 + renewal_11 100000 + renewal_12 100000 + renewal_13 104000 + renewal_14 104000 + renewal_15 104000 + renewal_16 104000 + renewal_17 107500 + renewal_18 107500 + renewal_19 111500 + renewal_20 111500 HUF.",
+    "worked": "Direct filing on 2026-06-01 claiming no priority. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. Every fee halved (Patent Act, Article 115/O(1a) and (2a): no foreign priority claimed): filing_fee 25000 + claims_11_20 6250 + exam_fee 43000 + grant_fee 23750 + grant_pages 56400 + renewal_3 5000 + renewal_4 37500 + renewal_5 52000 + renewal_6 70500 + renewal_7 70500 + renewal_8 70500 + renewal_9 70500 + renewal_10 70500 + renewal_11 100000 + renewal_12 100000 + renewal_13 104000 + renewal_14 104000 + renewal_15 104000 + renewal_16 104000 + renewal_17 107500 + renewal_18 107500 + renewal_19 111500 + renewal_20 111500 HUF. Reconciled 2026-12-26: filed electronically, 85% of the filing and search fee, also after halving (Patent Act Art. 115/O(1b)(a), (1c)): filing_fee 25000 x 0.85 = 21250; claims_11_20 6250 x 0.85 = 5312.5; total 1655400 - 3750 - 937.5 = 1650712.5 HUF.",
     "author": "independent",
-    "checked_on": "2026-12-25"
+    "checked_on": "2026-12-26"
   },
   {
     "id": "NAT-HU-2",
@@ -237,12 +237,12 @@
         },
         {
           "fee_id": "nat_filing_fee",
-          "amount": 50000,
+          "amount": 42500,
           "currency": "HUF"
         },
         {
           "fee_id": "nat_claims_11_20",
-          "amount": 12500,
+          "amount": 10625,
           "currency": "HUF"
         },
         {
@@ -353,11 +353,11 @@
       ],
       "total_by_currency": {
         "USD": 4101,
-        "HUF": 3310800
+        "HUF": 3301425
       }
     },
-    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 50000 + nat_claims_11_20 12500 + exam_fee 86000 + grant_fee 47500 + grant_pages 112800 + renewal_3 10000 + renewal_4 75000 + renewal_5 104000 + renewal_6 141000 + renewal_7 141000 + renewal_8 141000 + renewal_9 141000 + renewal_10 141000 + renewal_11 200000 + renewal_12 200000 + renewal_13 208000 + renewal_14 208000 + renewal_15 208000 + renewal_16 208000 + renewal_17 215000 + renewal_18 215000 + renewal_19 223000 + renewal_20 223000 HUF.",
+    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 50000 + nat_claims_11_20 12500 + exam_fee 86000 + grant_fee 47500 + grant_pages 112800 + renewal_3 10000 + renewal_4 75000 + renewal_5 104000 + renewal_6 141000 + renewal_7 141000 + renewal_8 141000 + renewal_9 141000 + renewal_10 141000 + renewal_11 200000 + renewal_12 200000 + renewal_13 208000 + renewal_14 208000 + renewal_15 208000 + renewal_16 208000 + renewal_17 215000 + renewal_18 215000 + renewal_19 223000 + renewal_20 223000 HUF. Reconciled 2026-12-26: filed electronically, 85% of the PCT national fee (Patent Act Art. 115/O(1b)(c)): nat_filing_fee 50000 x 0.85 = 42500; nat_claims_11_20 12500 x 0.85 = 10625; HUF total 3310800 - 7500 - 1875 = 3301425.",
     "author": "independent",
-    "checked_on": "2026-12-19"
+    "checked_on": "2026-12-26"
   }
 ]

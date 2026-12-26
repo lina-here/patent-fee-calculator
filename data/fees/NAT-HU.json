@@ -1090,6 +1090,52 @@
      "page_updated": "2026-11-16"
     }
    ]
+  },
+  {
+   "id": "online_85",
+   "name": "Filed electronically: 85% of the fee",
+   "applies_to": [
+    "filing_fee",
+    "nat_filing_fee",
+    "nat_filing_fee_chapter2",
+    "claims_11_20",
+    "nat_claims_11_20",
+    "nat_claims_11_20_chapter2",
+    "claims_21_30",
+    "nat_claims_21_30",
+    "nat_claims_21_30_chapter2",
+    "claims_31",
+    "nat_claims_31",
+    "nat_claims_31_chapter2"
+   ],
+   "pct": 15,
+   "eligibility": {
+    "fact": "route",
+    "in": [
+     "direct",
+     "pct"
+    ]
+   },
+   "join": "all",
+   "order": 2,
+   "stacks": true,
+   "facts_needed": [
+    "route"
+   ],
+   "explain": "The calculator assumes the application is filed electronically.",
+   "checked_on": "2026-12-26",
+   "sources": [
+    {
+     "url": "https://sztnh.gov.hu/sw/static/file/Patent_Act_XXXIII_1995_EN_20260101.pdf",
+     "part": "Act XXXIII of 1995 on the protection of inventions by patents (consolidated text as of 01.01.2026), Article 115/O(1b): in case of submission by electronic means, 85% of (a) the patent filing and search fees and (c) the national fees in the case of international patent applications shall be paid; (1c): also in the case of reduced fees under (1a)",
+     "page_updated": "2026-01-01"
+    },
+    {
+     "url": "https://sztnh.gov.hu/sw/static/file/19_2005_gkm_fees_2025.04.13.pdf",
+     "part": "Decree 19/2005 on fees, Section 3(1): the patent filing and search fee is HUF 50 000, increased for each claim from the eleventh",
+     "page_updated": "2025-04-13"
+    }
+   ]
   }
  ],
  "assumptions": [
@@ -1099,7 +1145,7 @@
   "Each claim from 21 to 30 costs 5,100 HUF in a direct filing (fee decree) and 5,000 HUF in the PCT national fee.",
   "Annual fees count from the filing date and are also due while the application is pending.",
   "Grant assumed 26 months after filing: the Office's average delay (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
-  "Not applied: filing online costs 85% of the filing and search fee and of the national fee (Patent Act, Article 115/O(1b)).",
+  "Filed electronically: 85% of the filing and search fee (claim fees included) and of the PCT national fee, also after the half-fee reduction (Patent Act, Article 115/O(1b) and (1c)). Filing on paper costs the full amount. The law does not say how a result in fractions of a forint is rounded; it is shown with two decimals (e.g. 5,312.50 HUF).",
   "Examination is taken as requested with the filing.",
   "Fee names are translated or shortened.",
   "Amounts are those seen on 19 December 2026, also used for earlier dates in 2026.",
