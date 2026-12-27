@@ -652,7 +652,7 @@
   "reductions": [
     {
       "id": "natural_persons",
-      "name": "70% reduction for natural persons",
+      "name": "70% reduction for natural persons and public research institutes",
       "applies_to": [
         "nat_filing_fee",
         "filing_fee",
@@ -680,7 +680,10 @@
       "pct": 70,
       "eligibility": {
         "fact": "applicant.kind",
-        "eq": "natural_person"
+        "in": [
+          "natural_person",
+          "public_research"
+        ]
       },
       "join": "all",
       "order": 2,
@@ -688,22 +691,22 @@
       "facts_needed": [
         "applicant.kind"
       ],
-      "explain": "Every applicant is a natural person filing as an individual.",
+      "explain": "Every applicant is a natural person or a public institute for scientific or technological research.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter",
-          "part": "PCT Applicant's Guide, National Chapter (CR), Annex CR.I, Fees: This fee is reduced by 70% where the international application has been filed by natural persons",
-          "page_updated": "2026-01-01"
+          "part": "PCT Applicant's Guide, National Chapter (CR), Annex CR.I, Fees: This fee is reduced by 70% where the international application has been filed by natural persons, micro or small enterprises, as defined in Law No. 8262 of Costa Rica, public institutions of higher education or public institutes for scientific or technology research.",
+          "page_updated": "2026-11-16"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-27"
     }
   ],
   "assumptions": [
     "Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.",
     "Amounts: PCT Applicant's Guide, Annex CR.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
     "The registration fee covers the first annual fee; annual fees for the years before grant fall due at grant (Guide, CR.05).",
-    "Not applied: the same 70% reduction for micro and small enterprises and public institutes, whose conditions are set by Costa Rican law.",
+    "Not applied: the same 70% reduction for micro and small enterprises (defined in Law No. 8262, which the calculator's size choice does not match) and for public universities (the calculator does not ask whether a university is public). The reduction is claimed with a sworn statement and a copy of the identity or corporation card.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

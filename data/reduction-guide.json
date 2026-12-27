@@ -226,18 +226,18 @@
   "CR": [
     {
       "saving": "70% off every fee except examination",
-      "who": "Every applicant is an individual, with proof.",
+      "who": "Every applicant is an individual or a public research institute, with proof.",
       "counts": [
         "natural_persons"
       ]
     },
     {
       "saving": "70% off every fee except examination",
-      "who": "Micro and small companies under Costa Rican law, and public universities and research institutes, with proof.",
+      "who": "Micro and small companies under Costa Rican law, and public universities, with proof.",
       "source": {
         "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter",
         "part": "PCT Applicant's Guide, National Chapter (CR), Annex CR.I, Fees",
-        "checked_on": "2026-12-19"
+        "checked_on": "2026-12-27"
       }
     }
   ],

@@ -588,5 +588,169 @@
     "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (CR), Annex CR.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. filing_fee 150 + exam_fee 525 + registration_fee 150 + renewal_2 150 + renewal_3 150 + renewal_4 150 + renewal_5 150 + renewal_6 150 + renewal_7 150 + renewal_8 150 + renewal_9 150 + renewal_10 150 = 2175 USD. Annual fees for years 2-10, counted from the filing date. A natural person pays 30% of every fee except the examination fee (Annex CR.I). Today's amounts are used for every later year.",
     "author": "independent",
     "checked_on": "2026-12-19"
+  },
+  {
+    "id": "CR-5",
+    "title": "Direct filing in Costa Rica, no priority, public research institute, 20 years",
+    "scenario": {
+      "id": "cr-5",
+      "label": "Direct filing in Costa Rica, no priority, public research institute, 20 years",
+      "route": "direct",
+      "ro": "CR",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "Public research institute",
+          "kind": "public_research",
+          "nationality": "CR",
+          "residence": "CR"
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "CR"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-19",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "exam_fee",
+          "amount": 525,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "registration_fee",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 150,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 150,
+          "currency": "USD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 3675
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (CR), Annex CR.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=CR&doc-lang=en#national_chapter), not from the calculator. 15 claims, 30 pages. The applicant is a public institute for scientific or technology research: the filing fee, registration fee and annual fees are reduced by 70% (500 x 0.30 = 150 each); the examination fee is not reduced. filing_fee 150 + exam_fee 525 + registration_fee 150 + renewal_2 150 + renewal_3 150 + renewal_4 150 + renewal_5 150 + renewal_6 150 + renewal_7 150 + renewal_8 150 + renewal_9 150 + renewal_10 150 + renewal_11 150 + renewal_12 150 + renewal_13 150 + renewal_14 150 + renewal_15 150 + renewal_16 150 + renewal_17 150 + renewal_18 150 + renewal_19 150 + renewal_20 150 = 3675 USD. Annual fees for years 2-20, counted from the filing date. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-27"
   }
 ]
