@@ -555,12 +555,45 @@
       ]
     },
     {
-      "saving": "Lower fees, up to 80% off",
-      "who": "Start-ups, universities and research centers.",
+      "saving": "Lower fees, between 20% and 64% off",
+      "who": "Every applicant is a university or a public research centre.",
+      "counts": [
+        "nat_filing_fee_university",
+        "filing_fee_university",
+        "nat_priority_fee_university",
+        "priority_fee_university",
+        "nat_publication_fee_university",
+        "publication_fee_university",
+        "nat_publication_pages_university",
+        "publication_pages_university",
+        "renewal_2_university",
+        "renewal_3_university",
+        "renewal_4_university",
+        "renewal_5_university",
+        "renewal_6_university",
+        "renewal_7_university",
+        "renewal_8_university",
+        "renewal_9_university",
+        "renewal_10_university",
+        "renewal_11_university",
+        "renewal_12_university",
+        "renewal_13_university",
+        "renewal_14_university",
+        "renewal_15_university",
+        "renewal_16_university",
+        "renewal_17_university",
+        "renewal_18_university",
+        "renewal_19_university",
+        "renewal_20_university"
+      ]
+    },
+    {
+      "saving": "Lower fees, between 40% and 80% off",
+      "who": "Start-ups.",
       "source": {
         "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
         "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees",
-        "checked_on": "2026-12-19"
+        "checked_on": "2026-12-27"
       }
     }
   ],

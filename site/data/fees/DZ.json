@@ -1695,6 +1695,1005 @@
         }
       ],
       "checked_on": "2026-12-19"
+    },
+    {
+      "id": "nat_filing_fee_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "nat_filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Filing fee and 1st annual fee: — Company 15,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,500 DZD. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "filing_fee_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "filing_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Filing fee and 1st annual fee: — Company 15,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,500 DZD. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "nat_priority_fee_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "nat_priority_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 5950,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Fee for priority claims: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 2,000 DZD. Computed with 19% VAT: 5,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 5950
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "priority_fee_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "priority_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 5950,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Fee for priority claims: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 2,000 DZD. Computed with 19% VAT: 5,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 5950
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "nat_publication_fee_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "nat_publication_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 5950,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 2,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD. Computed with 19% VAT: 5,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 5950
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "publication_fee_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "publication_fee"
+      ],
+      "amount_versions": [
+        {
+          "amount": 5950,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee: — Company 10,000 DZD — University, research centers 5,000 DZD — Start-ups and natural persons 3,000 DZD. Computed with 19% VAT: 5,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 5950
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "nat_publication_pages_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "nat_publication_pages"
+      ],
+      "amount_versions": [
+        {
+          "amount": 2380,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 3,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee for each 5 pages in addition to the 10 first pages: — Company 5,000 DZD — University, research centers 2,000 DZD — Start-ups and natural persons 1,200 DZD. Computed with 19% VAT: 2,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 2380
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "publication_pages_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "publication_pages"
+      ],
+      "amount_versions": [
+        {
+          "amount": 2380,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Publication fee for each 5 pages in addition to the 10 first pages: — Company 5,000 DZD — University, research centers 2,000 DZD — Start-ups and natural persons 1,200 DZD. Computed with 19% VAT: 2,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 2380
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_2_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_2"
+      ],
+      "amount_versions": [
+        {
+          "amount": 4760,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000. Computed with 19% VAT: 4,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 4760
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_3_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_3"
+      ],
+      "amount_versions": [
+        {
+          "amount": 4760,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000. Computed with 19% VAT: 4,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 4760
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_4_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_4"
+      ],
+      "amount_versions": [
+        {
+          "amount": 4760,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000. Computed with 19% VAT: 4,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 4760
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_5_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_5"
+      ],
+      "amount_versions": [
+        {
+          "amount": 4760,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 2nd to the 5th years, per year: — Company 5,000 DZD — University, research centers 4,000 DZD — Start-ups and natural persons 3,000. Computed with 19% VAT: 4,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 4760
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_6_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_6"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_7_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_7"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_8_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_8"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_9_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_9"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_10_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_10"
+      ],
+      "amount_versions": [
+        {
+          "amount": 8330,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 6th to the 10th years, per year: — Company 10,000 DZD — University, research centers 7,000 DZD — Start-ups and natural persons 6,000. Computed with 19% VAT: 7,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 8330
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_11_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_11"
+      ],
+      "amount_versions": [
+        {
+          "amount": 11900,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000. Computed with 19% VAT: 10,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 11900
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_12_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_12"
+      ],
+      "amount_versions": [
+        {
+          "amount": 11900,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000. Computed with 19% VAT: 10,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 11900
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_13_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_13"
+      ],
+      "amount_versions": [
+        {
+          "amount": 11900,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000. Computed with 19% VAT: 10,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 11900
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_14_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_14"
+      ],
+      "amount_versions": [
+        {
+          "amount": 11900,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000. Computed with 19% VAT: 10,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 11900
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_15_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_15"
+      ],
+      "amount_versions": [
+        {
+          "amount": 11900,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 11th to the 15th years, per year: — Company 20,000 DZD — University, research centers 10,000 DZD — Start-ups and natural persons 8,000. Computed with 19% VAT: 10,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 11900
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_16_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_16"
+      ],
+      "amount_versions": [
+        {
+          "amount": 21420,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000. Computed with 19% VAT: 18,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 21420
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_17_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_17"
+      ],
+      "amount_versions": [
+        {
+          "amount": 21420,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000. Computed with 19% VAT: 18,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 21420
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_18_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_18"
+      ],
+      "amount_versions": [
+        {
+          "amount": 21420,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000. Computed with 19% VAT: 18,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 21420
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_19_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_19"
+      ],
+      "amount_versions": [
+        {
+          "amount": 21420,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000. Computed with 19% VAT: 18,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 21420
+        }
+      ],
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "renewal_20_university",
+      "name": "Reduced fee for universities and research centres",
+      "applies_to": [
+        "renewal_20"
+      ],
+      "amount_versions": [
+        {
+          "amount": 21420,
+          "currency": "DZD",
+          "valid_from": "2026-01-01"
+        }
+      ],
+      "eligibility": {
+        "fact": "applicant.kind",
+        "in": [
+          "university",
+          "public_research"
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind"
+      ],
+      "explain": "Every applicant is a university or a public research centre.",
+      "sources": [
+        {
+          "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=DZ&doc-lang=en#national_chapter",
+          "part": "PCT Applicant's Guide, National Chapter (DZ), Annex DZ.I, Fees: Annual fees: for the 16th to the 20th years, per year: — Company 50,000 DZD — University, research centers 18,000 DZD — Start-ups and natural persons 16,000. Computed with 19% VAT: 18,000 x 1.19",
+          "page_updated": "2026-01-01",
+          "amount": 21420
+        }
+      ],
+      "checked_on": "2026-12-27"
     }
   ],
   "assumptions": [
@@ -1702,7 +2701,7 @@
     "Amounts: PCT Applicant's Guide, Annex DZ.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.",
     "Not in the total: the publication charge for drawings, 5,000 DZD plus VAT for each small-format drawing over three. The calculator counts drawing sheets, not drawings.",
     "All amounts include the 19% VAT that the Guide says must be added.",
-    "Not applied: the lower amounts for universities, research centres and start-ups.",
+    "Universities and research centres: the lower amounts are applied to universities and public research bodies; the Guide does not say whether a private research centre qualifies. Not applied: the lower amounts for start-ups; the calculator does not ask whether the applicant is a start-up.",
     "Grant assumed 12 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 12.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]
