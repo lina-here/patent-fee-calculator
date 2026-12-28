@@ -397,6 +397,35 @@
       "checked_on": "2026-12-18"
     },
     {
+      "id": "publication_sheets",
+      "stage": "grant",
+      "name": "Additional fee for publication of a Eurasian patent, for the 36th and each further sheet",
+      "versions": [
+        {
+          "amount": 500,
+          "currency": "RUB",
+          "valid_from": "2026-02-01"
+        }
+      ],
+      "quantity": {
+        "measure": "pages_total",
+        "over": 35
+      },
+      "due": {
+        "base": "grant",
+        "months": 0
+      },
+      "sources": [
+        {
+          "url": "https://www.eapo.org/en/document/statute-on-fees-of-the-eurasian-patent-organization-for-legally-significant-and-other-actions-performed-in-relation-to-applications-for-the-grant-of-eurasian-patents-for-inventions-and-eurasian-patent/file/1/",
+          "part": "Statute on Fees of the Eurasian Patent Organization (inventions), item 5(2): where the materials to be published (claims, description, drawings and other materials, and the abstract) contain more than 35 sheets, an additional publication fee of 500 rubles for the 36th and each further sheet (Patent Regulations Rule 50(4)); in force from 1 February 2026",
+          "page_updated": "2026-02-01",
+          "amount": 500
+        }
+      ],
+      "checked_on": "2026-12-28"
+    },
+    {
       "id": "renewal_6",
       "stage": "renewal",
       "name": "Maintenance fee for the Russian Federation, 6th year",
@@ -908,7 +937,8 @@
         "exam_fee",
         "exam_second_claim",
         "exam_more_claims",
-        "grant_fee"
+        "grant_fee",
+        "publication_sheets"
       ],
       "pct": 90,
       "eligibility": {
@@ -987,7 +1017,8 @@
         "exam_fee",
         "exam_second_claim",
         "exam_more_claims",
-        "grant_fee"
+        "grant_fee",
+        "publication_sheets"
       ],
       "pct": 10,
       "eligibility": {
@@ -1042,9 +1073,10 @@
     "Amounts: PCT Applicant's Guide, Annex EA.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is taken as in force from 1 January 2026; some may have been set later in the year.",
     "Maintenance is budgeted for ONE member state, the Russian Federation (no fee for years 1 to 5). Each member state in which the patent is kept in force adds its own yearly fee, set by that state and paid to the Eurasian Office: Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.",
     "Maintenance fees are paid yearly after grant, on the anniversary of filing. Their amounts are those shown by the Office on 18 December 2026.",
-    "Reduced tariffs (Statute on Fees in force from 1 February 2026): 90% off for individuals who are citizens or permanent residents of a member state (Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, the Russian Federation, Tajikistan, Turkmenistan), 10% off for companies and non-profit organizations with their principal place of business in a member state, on the unitary procedural, claim, examination and grant fees, when every applicant qualifies. Not applied: the reduced tariffs for universities and public research organizations of member states (70% off for state-run ones, 10% off for the others; the calculator does not ask which), 50% off for individuals from the countries on the Office's list, and any reduced tariff when the applicants fall into different groups (the Regulations apply the tariff of the person entitled to the least, which the calculator does not decide).",
+    "Reduced tariffs (Statute on Fees in force from 1 February 2026): 90% off for individuals who are citizens or permanent residents of a member state (Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, the Russian Federation, Tajikistan, Turkmenistan), 10% off for companies and non-profit organizations with their principal place of business in a member state, on the unitary procedural, claim, examination, grant and publication fees, when every applicant qualifies. Not applied: the reduced tariffs for universities and public research organizations of member states (70% off for state-run ones, 10% off for the others; the calculator does not ask which), 50% off for individuals from the countries on the Office's list, and any reduced tariff when the applicants fall into different groups (the Regulations apply the tariff of the person entitled to the least, which the calculator does not decide).",
     "Search report reduction (25%, or 40% when the Eurasian Office searched) taken off the unitary procedural fee and every claim fee, assuming the international search covered all claims. With a reduced tariff, the calculator also assumes the two combine: the search report reduction is taken off the reduced amount.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
-    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees, and the additional publication fee of 500 RUB for each sheet beyond 35."
+    "Publication fee per sheet counted on the pages in total entered (description, claims, abstract and drawings). The Office publishes the Russian text, whose page count can differ from that of an application in another language; amendments before grant can also change the count.",
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]
 }

@@ -373,6 +373,11 @@
           "currency": "RUB"
         },
         {
+          "fee_id": "publication_sheets",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
           "fee_id": "renewal_6",
           "amount": 3750,
           "currency": "RUB"
@@ -449,12 +454,12 @@
         }
       ],
       "total_by_currency": {
-        "RUB": 583750
+        "RUB": 588750
       }
     },
-    "worked": "Direct filing on 2026-06-01. PCT Applicant's Guide, National Chapter (EA), Annex EA.I: procedural fee 70,000; 7,000 a claim from claim 6, 7,500 from claim 21; examination 70,000, second independent claim 40,000; grant 45,000. Yearly fees of the Russian Federation from year 6. 25 claims, 3 independent. procedural_fee 70000 + claims_6_20 105000 + claims_21_50 37500 + exam_fee 70000 + exam_second_claim 40000 + exam_more_claims 25000 + grant_fee 45000 + renewal_6 3750 + renewal_7 5000 + renewal_8 5000 + renewal_9 7500 + renewal_10 7500 + renewal_11 10000 + renewal_12 10000 + renewal_13 13750 + renewal_14 13750 + renewal_15 17500 + renewal_16 17500 + renewal_17 17500 + renewal_18 17500 + renewal_19 22500 + renewal_20 22500 RUB.",
+    "worked": "Direct filing on 2026-06-01. PCT Applicant's Guide, National Chapter (EA), Annex EA.I: procedural fee 70,000; 7,000 a claim from claim 6, 7,500 from claim 21; examination 70,000, second independent claim 40,000; grant 45,000. Yearly fees of the Russian Federation from year 6. 25 claims, 3 independent. procedural_fee 70000 + claims_6_20 105000 + claims_21_50 37500 + exam_fee 70000 + exam_second_claim 40000 + exam_more_claims 25000 + grant_fee 45000 + renewal_6 3750 + renewal_7 5000 + renewal_8 5000 + renewal_9 7500 + renewal_10 7500 + renewal_11 10000 + renewal_12 10000 + renewal_13 13750 + renewal_14 13750 + renewal_15 17500 + renewal_16 17500 + renewal_17 17500 + renewal_18 17500 + renewal_19 22500 + renewal_20 22500 RUB; publication_sheets 5000 (45 pages: 10 sheets over 35 x 500, Statute on Fees item 5(2)).",
     "author": "independent",
-    "checked_on": "2026-12-19"
+    "checked_on": "2026-12-28"
   },
   {
     "id": "EA-4",
@@ -710,6 +715,11 @@
           "currency": "RUB"
         },
         {
+          "fee_id": "publication_sheets",
+          "amount": 500,
+          "currency": "RUB"
+        },
+        {
           "fee_id": "renewal_6",
           "amount": 3750,
           "currency": "RUB"
@@ -786,10 +796,10 @@
         }
       ],
       "total_by_currency": {
-        "RUB": 230500
+        "RUB": 231000
       }
     },
-    "worked": "As EA-3, with the reduced tariff for an individual from a member state: 10% of the fees (Statute on Fees, item 1(5)(i); Patent Regulations Rule 40(4)). procedural_fee 7000 + claims_6_20 10500 + claims_21_50 3750 + exam_fee 7000 + exam_second_claim 4000 + exam_more_claims 2500 + grant_fee 4500 RUB; yearly fees of the Russian Federation unchanged.",
+    "worked": "As EA-3, with the reduced tariff for an individual from a member state: 10% of the fees (Statute on Fees, item 1(5)(i); Patent Regulations Rule 40(4)). procedural_fee 7000 + claims_6_20 10500 + claims_21_50 3750 + exam_fee 7000 + exam_second_claim 4000 + exam_more_claims 2500 + grant_fee 4500 RUB; yearly fees of the Russian Federation unchanged; publication_sheets 500 (10 sheets over 35 x 500 x 0.1).",
     "author": "independent",
     "checked_on": "2026-12-28"
   },
@@ -875,6 +885,11 @@
           "currency": "RUB"
         },
         {
+          "fee_id": "publication_sheets",
+          "amount": 4500,
+          "currency": "RUB"
+        },
+        {
           "fee_id": "renewal_6",
           "amount": 3750,
           "currency": "RUB"
@@ -951,10 +966,10 @@
         }
       ],
       "total_by_currency": {
-        "RUB": 544500
+        "RUB": 549000
       }
     },
-    "worked": "As EA-3, with the reduced tariff for a legal entity from a member state: 90% of the fees (Statute on Fees, item 1(5)(iii)). procedural_fee 63000 + claims_6_20 94500 + claims_21_50 33750 + exam_fee 63000 + exam_second_claim 36000 + exam_more_claims 22500 + grant_fee 40500 RUB; yearly fees of the Russian Federation unchanged.",
+    "worked": "As EA-3, with the reduced tariff for a legal entity from a member state: 90% of the fees (Statute on Fees, item 1(5)(iii)). procedural_fee 63000 + claims_6_20 94500 + claims_21_50 33750 + exam_fee 63000 + exam_second_claim 36000 + exam_more_claims 22500 + grant_fee 40500 RUB; yearly fees of the Russian Federation unchanged; publication_sheets 4500 (10 sheets over 35 x 500 x 0.9).",
     "author": "independent",
     "checked_on": "2026-12-28"
   },
@@ -1213,6 +1228,11 @@
           "currency": "RUB"
         },
         {
+          "fee_id": "publication_sheets",
+          "amount": 5000,
+          "currency": "RUB"
+        },
+        {
           "fee_id": "renewal_6",
           "amount": 3750,
           "currency": "RUB"
@@ -1289,10 +1309,10 @@
         }
       ],
       "total_by_currency": {
-        "RUB": 583750
+        "RUB": 588750
       }
     },
-    "worked": "As EA-3, full fees: a legal entity gets the reduced tariff only with its principal place of business in a member state (Patent Regulations Rule 40(4): entitlement on the state of permanent residence), and this company's is in the United States.",
+    "worked": "As EA-3, full fees: a legal entity gets the reduced tariff only with its principal place of business in a member state (Patent Regulations Rule 40(4): entitlement on the state of permanent residence), and this company's is in the United States; publication_sheets 5000 (10 sheets over 35 x 500).",
     "author": "independent",
     "checked_on": "2026-12-28"
   }
