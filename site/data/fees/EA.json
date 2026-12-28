@@ -807,7 +807,10 @@
       "id": "own_search_report",
       "name": "Reduction for an established international search report",
       "applies_to": [
-        "nat_procedural_fee"
+        "nat_procedural_fee",
+        "nat_claims_6_20",
+        "nat_claims_21_50",
+        "nat_claims_51"
       ],
       "pct": 40,
       "eligibility": {
@@ -823,8 +826,8 @@
         ]
       },
       "join": "all",
-      "order": 1,
-      "stacks": false,
+      "order": 2,
+      "stacks": true,
       "facts_needed": [
         "isa",
         "route"
@@ -835,15 +838,23 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: 40% where an international search report has been established by the EAPO",
           "page_updated": "2026-11-01"
+        },
+        {
+          "url": "https://www.eapo.org/en/document/statute-on-fees-of-the-eurasian-patent-organization-for-legally-significant-and-other-actions-performed-in-relation-to-applications-for-the-grant-of-eurasian-patents-for-inventions-and-eurasian-patent/file/1/",
+          "part": "Statute on Fees of the Eurasian Patent Organization (inventions), item 2(1), last two paragraphs: the unitary procedural fee and the fee for each claim in excess of the fifth (Patent Regulations Rule 24(7), third item) are reduced by 25% (search by an International Searching Authority, Rule 40(5)) or by 40% (search by the Eurasian Office), for the inventions searched",
+          "page_updated": "2026-02-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-28"
     },
     {
       "id": "search_report_established",
       "name": "Reduction for an established international search report",
       "applies_to": [
-        "nat_procedural_fee"
+        "nat_procedural_fee",
+        "nat_claims_6_20",
+        "nat_claims_21_50",
+        "nat_claims_51"
       ],
       "pct": 25,
       "eligibility": {
@@ -862,7 +873,7 @@
       },
       "join": "all",
       "order": 2,
-      "stacks": false,
+      "stacks": true,
       "facts_needed": [
         "isa",
         "route"
@@ -873,9 +884,157 @@
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
           "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees: —25% where an international search report has been established by an Office acting as an International Searching Authority under the РСТ",
           "page_updated": "2026-11-01"
+        },
+        {
+          "url": "https://www.eapo.org/en/document/statute-on-fees-of-the-eurasian-patent-organization-for-legally-significant-and-other-actions-performed-in-relation-to-applications-for-the-grant-of-eurasian-patents-for-inventions-and-eurasian-patent/file/1/",
+          "part": "Statute on Fees of the Eurasian Patent Organization (inventions), item 2(1), last two paragraphs: the unitary procedural fee and the fee for each claim in excess of the fifth (Patent Regulations Rule 24(7), third item) are reduced by 25% (search by an International Searching Authority, Rule 40(5)) or by 40% (search by the Eurasian Office), for the inventions searched",
+          "page_updated": "2026-02-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-28"
+    },
+    {
+      "id": "member_state_individuals",
+      "name": "Reduced tariff: individuals from member states",
+      "applies_to": [
+        "nat_procedural_fee",
+        "procedural_fee",
+        "nat_claims_6_20",
+        "claims_6_20",
+        "nat_claims_21_50",
+        "claims_21_50",
+        "nat_claims_51",
+        "claims_51",
+        "exam_fee",
+        "exam_second_claim",
+        "exam_more_claims",
+        "grant_fee"
+      ],
+      "pct": 90,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "any": [
+              {
+                "fact": "applicant.nationality",
+                "in": [
+                  "AM",
+                  "AZ",
+                  "BY",
+                  "KZ",
+                  "KG",
+                  "RU",
+                  "TJ",
+                  "TM"
+                ]
+              },
+              {
+                "fact": "applicant.residence",
+                "in": [
+                  "AM",
+                  "AZ",
+                  "BY",
+                  "KZ",
+                  "KG",
+                  "RU",
+                  "TJ",
+                  "TM"
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.nationality",
+        "applicant.residence"
+      ],
+      "explain": "Every applicant is an individual who is a citizen or permanent resident of a member state of the Eurasian Patent Organization.",
+      "sources": [
+        {
+          "url": "https://www.eapo.org/en/document/statute-on-fees-of-the-eurasian-patent-organization-for-legally-significant-and-other-actions-performed-in-relation-to-applications-for-the-grant-of-eurasian-patents-for-inventions-and-eurasian-patent/file/1/",
+          "part": "Statute on Fees of the Eurasian Patent Organization (inventions), item 1(5)(i): natural persons from Contracting States pay 10% of the fees in items 2, 4, 5, 6, 7(1), 7(3), 8 and 11",
+          "page_updated": "2026-02-01"
+        },
+        {
+          "url": "https://www.eapo.org/en/document/patent-regulations-under-the-eurasian-patent-convention-part-i-inventions/file/1/",
+          "part": "Patent Regulations under the Eurasian Patent Convention, Rule 40(4): a natural person who is a citizen or has permanent residence on the territory of a Contracting State, or a legal entity from a Contracting State, pays the fees at the reduced tariff; with several applicants, only when all are entitled",
+          "page_updated": "2026-02-01"
+        }
+      ],
+      "checked_on": "2026-12-28"
+    },
+    {
+      "id": "member_state_companies",
+      "name": "Reduced tariff: legal entities from member states",
+      "applies_to": [
+        "nat_procedural_fee",
+        "procedural_fee",
+        "nat_claims_6_20",
+        "claims_6_20",
+        "nat_claims_21_50",
+        "claims_21_50",
+        "nat_claims_51",
+        "claims_51",
+        "exam_fee",
+        "exam_second_claim",
+        "exam_more_claims",
+        "grant_fee"
+      ],
+      "pct": 10,
+      "eligibility": {
+        "all": [
+          {
+            "fact": "applicant.kind",
+            "in": [
+              "company",
+              "nonprofit"
+            ]
+          },
+          {
+            "fact": "applicant.residence",
+            "in": [
+              "AM",
+              "AZ",
+              "BY",
+              "KZ",
+              "KG",
+              "RU",
+              "TJ",
+              "TM"
+            ]
+          }
+        ]
+      },
+      "join": "all",
+      "order": 1,
+      "stacks": false,
+      "facts_needed": [
+        "applicant.kind",
+        "applicant.residence"
+      ],
+      "explain": "Every applicant is a company or non-profit organization with its principal place of business in a member state of the Eurasian Patent Organization.",
+      "sources": [
+        {
+          "url": "https://www.eapo.org/en/document/statute-on-fees-of-the-eurasian-patent-organization-for-legally-significant-and-other-actions-performed-in-relation-to-applications-for-the-grant-of-eurasian-patents-for-inventions-and-eurasian-patent/file/1/",
+          "part": "Statute on Fees of the Eurasian Patent Organization (inventions), item 1(5)(iii): legal entities from Contracting States (other than state science and educational organizations) pay 90% of the fees in items 2, 4, 5, 6, 7(1), 7(3), 8 and 11",
+          "page_updated": "2026-02-01"
+        },
+        {
+          "url": "https://www.eapo.org/en/document/patent-regulations-under-the-eurasian-patent-convention-part-i-inventions/file/1/",
+          "part": "Patent Regulations under the Eurasian Patent Convention, Rule 40(4): a natural person who is a citizen or has permanent residence on the territory of a Contracting State, or a legal entity from a Contracting State, pays the fees at the reduced tariff; with several applicants, only when all are entitled",
+          "page_updated": "2026-02-01"
+        }
+      ],
+      "checked_on": "2026-12-28"
     }
   ],
   "assumptions": [
@@ -883,8 +1042,9 @@
     "Amounts: PCT Applicant's Guide, Annex EA.I, in the version valid from 1 November 2026. The Annex gives no start date per fee, so each amount is taken as in force from 1 January 2026; some may have been set later in the year.",
     "Maintenance is budgeted for ONE member state, the Russian Federation (no fee for years 1 to 5). Each member state in which the patent is kept in force adds its own yearly fee, set by that state and paid to the Eurasian Office: Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, Tajikistan and Turkmenistan.",
     "Maintenance fees are paid yearly after grant, on the anniversary of filing. Their amounts are those shown by the Office on 18 December 2026.",
-    "Not applied: 90%, 70%, 50% and 10% reductions for applicants from member states and some other states.",
+    "Reduced tariffs (Statute on Fees in force from 1 February 2026): 90% off for individuals who are citizens or permanent residents of a member state (Armenia, Azerbaijan, Belarus, Kazakhstan, Kyrgyzstan, the Russian Federation, Tajikistan, Turkmenistan), 10% off for companies and non-profit organizations with their principal place of business in a member state, on the unitary procedural, claim, examination and grant fees, when every applicant qualifies. Not applied: the reduced tariffs for universities and public research organizations of member states (70% off for state-run ones, 10% off for the others; the calculator does not ask which), 50% off for individuals from the countries on the Office's list, and any reduced tariff when the applicants fall into different groups (the Regulations apply the tariff of the person entitled to the least, which the calculator does not decide).",
+    "Search report reduction (25%, or 40% when the Eurasian Office searched) taken off the unitary procedural fee and every claim fee, assuming the international search covered all claims. With a reduced tariff, the calculator also assumes the two combine: the search report reduction is taken off the reduced amount.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
-    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
+    "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees, and the additional publication fee of 500 RUB for each sheet beyond 35."
   ]
 }

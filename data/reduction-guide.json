@@ -634,11 +634,9 @@
     {
       "saving": "90% off",
       "who": "Every applicant is an individual from a member state of the Eurasian Patent Organization.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
-        "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees",
-        "checked_on": "2026-12-18"
-      }
+      "counts": [
+        "member_state_individuals"
+      ]
     },
     {
       "saving": "70% off",
@@ -660,12 +658,10 @@
     },
     {
       "saving": "10% off",
-      "who": "Every applicant is a company based in a member state.",
-      "source": {
-        "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=EA&doc-lang=en#national_chapter",
-        "part": "PCT Applicant's Guide, National Chapter (EA), Annex EA.I, Fees",
-        "checked_on": "2026-12-18"
-      }
+      "who": "Every applicant is a company or non-profit organization with its principal place of business in a member state.",
+      "counts": [
+        "member_state_companies"
+      ]
     }
   ],
   "NAT-DE": [],
