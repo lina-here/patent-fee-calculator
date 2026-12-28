@@ -15,6 +15,10 @@
       },
       {
         "op": "lt",
+        "value": 25
+      },
+      {
+        "op": "lt",
         "value": 50
       },
       {
@@ -81,8 +85,18 @@
       }
     },
     {
-      "size": "small",
-      "label": "Small",
+      "size": "smallUnder25",
+      "label": "Small, fewer than 25 employees",
+      "facts": {
+        "applicant.employees": 24,
+        "applicant.turnover_eur": 10000000,
+        "applicant.balance_sheet_eur": 10000000,
+        "applicant.gross_income_usd": 262381
+      }
+    },
+    {
+      "size": "small25",
+      "label": "Small, 25 to 49 employees",
       "facts": {
         "applicant.employees": 49,
         "applicant.turnover_eur": 10000000,
@@ -113,6 +127,8 @@
   ],
   "labels": {
     "micro": "Micro",
+    "smallUnder25": "Small, fewer than 25 employees",
+    "small25": "Small, 25 to 49 employees",
     "small": "Small",
     "medium": "Medium",
     "large": "Large",

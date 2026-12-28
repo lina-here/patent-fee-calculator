@@ -199,6 +199,19 @@ test.describe("scenario form", () => {
     await expect.poll(async () => ((await scenarioOf(page)).applicants as Record<string, unknown>[])[0].employees).toBeUndefined();
   });
 
+  test("an old link's plain small answer stays selected with its criteria until another size is picked", async ({ page }) => {
+    const old = { kind: "company", nationality: "CH", residence: "CH", size: "small" };
+    await open(page, encode({ ...FULL_SCENARIO, offices: ["XA"], ep_states: [], ext_states: [], up_requested: false, applicants: [old] }));
+    await useAdvanced(page);
+    const size = page.locator("#applicant-0-size");
+    await expect(size).toHaveValue("small");
+    await expect(size.locator("option:checked")).toHaveText("Small");
+    await expect(page.locator("#applicant-0-size-hint")).toContainText("Small: check the offices' own rules.");
+    await size.selectOption("small25");
+    await expect.poll(async () => ((await scenarioOf(page)).applicants as Record<string, unknown>[])[0].size).toBe("small25");
+    await expect(size.locator('option[value="small"]')).toHaveCount(0);
+  });
+
   test("nationality and residence are selects with country names; stored values stay codes", async ({ page }) => {
     const person = { kind: "company", nationality: "CH", residence: "US" };
     await open(page, encode({ ...FULL_SCENARIO, offices: ["XA"], ep_states: [], ext_states: [], up_requested: false, applicants: [person] }));
@@ -228,7 +241,7 @@ test.describe("scenario form", () => {
     await page.getByLabel("Office A", { exact: true }).check();
     await expect(page.locator("#count-claims_total")).toBeVisible();
     await expect(page.locator("#override-XA-grant_counts-claims_total")).toHaveCount(0);
-    await expect(size.locator("option")).toHaveText(["Not answered", "Micro", "Small", "Medium", "Large"]);
+    await expect(size.locator("option")).toHaveText(["Not answered", "Micro", "Small, fewer than 25 employees", "Small, 25 to 49 employees", "Medium", "Large"]);
     await size.selectOption("medium");
     await expect(page.locator("#results tr.office-total .total-part[data-currency=USD]")).toHaveAttribute("data-amount", "200");
     await page.locator("#applicant-0-kind").selectOption("university");
@@ -744,16 +757,16 @@ test("office thresholds, applicant kind and filing language narrow company quest
   await expect(page.locator("#applicant-0-nationality")).toHaveCount(0);
   await expect(page.locator("#count-claims_total")).toHaveCount(0);
   await page.locator("#office-US").check();
-  expect(await values()).toEqual(["", "micro", "small", "medium", "large"]);
+  expect(await values()).toEqual(["", "micro", "smallUnder25", "small25", "medium", "large"]);
   const criteria = page.locator("#applicants .size-criteria li");
   await size.selectOption("large");
   await expect(criteria).toHaveCount(0);
   await size.selectOption("medium");
   await expect(criteria).toHaveText(["United States Patent and Trademark Office: 60% off most fees. Small entity: an individual, a non-profit, a university, or a company with up to 500 employees. The invention must not be licensed to a larger company."]);
   await expect(page.locator("#applicant-0-gross_income_usd")).toHaveCount(0); // never asked: the size choice decides
-  await expect(size.locator('option[value="small"]')).toHaveAttribute("title", /United States Patent and Trademark Office: 60% off most fees/);
+  await expect(size.locator('option[value="small25"]')).toHaveAttribute("title", /United States Patent and Trademark Office: 60% off most fees/);
   await page.locator("#office-EP").check();
-  expect(await values()).toEqual(["", "micro", "small", "medium", "large"]);
+  expect(await values()).toEqual(["", "micro", "smallUnder25", "small25", "medium", "large"]);
   await expect(size).toHaveValue("medium");
   await page.locator("#up-requested").check();
   await page.locator("#language").selectOption("es");

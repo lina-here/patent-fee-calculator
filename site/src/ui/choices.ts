@@ -371,7 +371,7 @@ export function applicantFieldsAsked(s: Scenario, data: Dataset, kind: string, s
 export const sizeAsked = (asked: Set<string>, kind: string): boolean =>
   kind === "company" && SIZE_FACTS.some((fact) => asked.has(fact.slice(APPLICANT_FACT.length)));
 
-// The four plain choices, whatever the offices (Lina 2026-12-23): no numbers asked.
+// The five plain choices, whatever the offices (Lina 2026-12-23; five since 2026-12-28): no numbers asked.
 export function sizeChoices(): CompanySize[] {
   return SIZE_CHOICES;
 }

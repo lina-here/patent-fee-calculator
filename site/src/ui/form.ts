@@ -32,7 +32,7 @@ import {
   usFavourableAsked,
 } from "./choices";
 import { feeText, offerFacts, plainName, searchOffers } from "./searchingAuthorities";
-import { type CompanySize, isCompanySize, NEVER_ASKED, SIZE_CHOICES, SIZE_LABELS, SIZE_FACTS } from "../engine/size";
+import { type CompanySize, isCompanySize, NEVER_ASKED, SIZE_CHOICES, SIZE_GROUPS, SIZE_LABELS, SIZE_FACTS, type SizeAnswer } from "../engine/size";
 import { announce } from "./live";
 import { ADVANCED, versionOf } from "./version";
 import { COUNT_FIELDS, DEFAULT_LANGUAGE, type FactDefinitions, isRealDate, isYearsInRange, RATE_BASE_CURRENCY, todayIso } from "./state";
@@ -447,16 +447,30 @@ function applicantField(s: Scenario, index: number, fact: string, context: FormC
   return textField(id, label, String(record[fact] ?? NOTHING), update, (target, v) => write(target, v || undefined));
 }
 
-// Company size: four plain choices, no numbers (engine/size.ts). Under it, and over each choice, the chosen
+// Company size: five plain choices, no numbers (engine/size.ts). Under it, and over each choice, the chosen
 // offices' own criteria for that size: the visitor checks whether they qualify.
 const criteriaText = (criteria: SizeCriterion[]): string =>
   criteria.map((item) => `${item.office}: ${item.saving}. ${item.who}`).join("\n");
 const NO_SIZE_REDUCTION = "None of the chosen offices has a reduction for this size.";
+// Old links' plain "small" (both small bands, before the split at 25 employees): its own option, kept until the
+// visitor picks another; its criteria are those of both small bands.
+const OLD_SMALL: SizeAnswer = "small";
+const shownCriteria = (s: Scenario, data: Dataset, shown: SizeAnswer): SizeCriterion[] => {
+  const seen = new Set<string>();
+  return SIZE_GROUPS[shown].flatMap((band) => sizeCriteria(s, data, band)).filter((item) => {
+    const key = criteriaText([item]);
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+};
 
 function sizeField(index: number, applicant: Applicant, s: Scenario, data: Dataset, update: Update): HTMLElement {
   const choices = sizeChoices();
   const options: Option[] = [{ value: NOTHING, text: ANSWER_TEXT.unanswered }, ...choices.map((value) => ({ value, text: SIZE_LABELS[value] }))];
-  const saved = applicant.size && selectedSize(applicant.size, choices);
+  const chosen = applicant.size && selectedSize(applicant.size, choices);
+  const saved: SizeAnswer | undefined = chosen ?? (applicant.size === OLD_SMALL ? OLD_SMALL : undefined);
+  if (saved === OLD_SMALL) options.splice(options.findIndex((option) => option.value === SIZE_GROUPS[OLD_SMALL][0]), 0, { value: OLD_SMALL, text: SIZE_LABELS[OLD_SMALL] }); // before the small bands
   const legacy = applicant.employees !== undefined || applicant.turnover_eur !== undefined || applicant.balance_sheet_eur !== undefined;
   if (legacy) options.push({ value: "saved", text: "Using saved company figures" });
   if (applicant.size && !saved) options.push({ value: "refine", text: "Choose a more specific size", disabled: true });
@@ -477,13 +491,13 @@ function sizeField(index: number, applicant: Applicant, s: Scenario, data: Datas
     option.title = criteria.length ? criteriaText(criteria) : NO_SIZE_REDUCTION; // shown on mouse-over
   }
   if (saved) {
-    const criteria = sizeCriteria(s, data, saved);
+    const criteria = shownCriteria(s, data, saved);
     const list = criteria.length
       ? element("ul", { className: "size-criteria" }, criteria.map((item) =>
         element("li", {}, [element("strong", { textContent: `${item.office}: ` }), `${item.saving}. ${item.who}`])))
       : element("p", { className: "size-criteria", textContent: NO_SIZE_REDUCTION });
     const note = element("div", { className: "hint", id: id + "-hint" }, [
-      element("p", { textContent: `${SIZE_LABELS[saved]} company: check the offices' own rules.` }), list]);
+      element("p", { textContent: `${SIZE_LABELS[saved]}: check the offices' own rules.` }), list]);
     wrapper.append(note);
     describedBy(wrapper, id + "-hint");
   }

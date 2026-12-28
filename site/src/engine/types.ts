@@ -193,7 +193,7 @@ export interface Applicant {
   kind: "natural_person" | "company" | "university" | "public_research" | "nonprofit";
   nationality: string;
   residence: string;
-  size?: "micro" | "small" | "medium" | "large" | "sme" | "mid" | "upTo500" | "nonMicro" | "nonMicroTo500" | "nonSme" | "allSme"; // company size choice (engine/size.ts; the last seven from older links): its facts replace the numbers below
+  size?: "micro" | "smallUnder25" | "small25" | "medium" | "large" | "small" | "sme" | "mid" | "upTo500" | "nonMicro" | "nonMicroTo500" | "nonSme" | "allSme"; // company size choice (engine/size.ts; the last eight from older links): its facts replace the numbers below
   employees?: number;
   turnover_eur?: number;
   balance_sheet_eur?: number;

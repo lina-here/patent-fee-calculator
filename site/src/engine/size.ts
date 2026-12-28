@@ -1,10 +1,11 @@
 import sizes from "../../../data/company-size.json" with { type: "json" };
 import type { Applicant, Facts } from "./types";
 
-// Company size: four plain choices, no numbers asked (Lina 2026-12-23). Each band stands for representative values
-// of the numeric facts the data reads; an office threshold inside a band is decided by the band's values, and the
-// office's own criteria are shown beside the choice (ui/form.ts). tests/unit/size.spec.ts pins each office's outcome.
-export type CompanySize = "micro" | "small" | "medium" | "large";
+// Company size: five plain choices, no numbers asked (Lina 2026-12-23; small split at 25 employees, Lina 2026-12-28).
+// Each band stands for representative values of the numeric facts the data reads; an office threshold inside a band
+// is decided by the band's values, and the office's own criteria are shown beside the choice (ui/form.ts).
+// tests/unit/size.spec.ts pins each office's outcome.
+export type CompanySize = "micro" | "smallUnder25" | "small25" | "medium" | "large";
 
 // gross_income_usd: US micro entity income limit, read from the band, never asked.
 export const SIZE_FACTS = ["applicant.employees", "applicant.turnover_eur", "applicant.balance_sheet_eur", "applicant.gross_income_usd"] as const;
@@ -20,14 +21,15 @@ export interface Edge {
 export const SIZE_EDGES = sizes.edges as Record<SizeFact, Edge[]>;
 export const SIZE_BANDS = sizes.bands as { size: CompanySize; label: string; facts: Record<SizeFact, number> }[];
 export const SIZE_LABELS: Record<SizeAnswer, string> = sizes.labels;
-export const SIZE_CHOICES: CompanySize[] = ["micro", "small", "medium", "large"];
+export const SIZE_CHOICES: CompanySize[] = ["micro", "smallUnder25", "small25", "medium", "large"];
 
-// Answers: the four choices, and wider answers saved by older links (each the bands it covered).
+// Answers: the five choices, and wider answers saved by older links (each the bands it covered; "small" = both small bands).
 export type SizeAnswer = NonNullable<Applicant["size"]>;
 export const SIZE_GROUPS: Record<SizeAnswer, CompanySize[]> = {
-  micro: ["micro"], small: ["small"], medium: ["medium"], large: ["large"],
-  sme: ["small", "medium"], mid: ["large"], upTo500: ["micro", "small", "medium"], nonMicro: ["small", "medium", "large"],
-  nonMicroTo500: ["small", "medium"], nonSme: ["large"], allSme: ["micro", "small", "medium"],
+  micro: ["micro"], smallUnder25: ["smallUnder25"], small25: ["small25"], medium: ["medium"], large: ["large"],
+  small: ["smallUnder25", "small25"], sme: ["smallUnder25", "small25", "medium"], mid: ["large"],
+  upTo500: ["micro", "smallUnder25", "small25", "medium"], nonMicro: ["smallUnder25", "small25", "medium", "large"],
+  nonMicroTo500: ["smallUnder25", "small25", "medium"], nonSme: ["large"], allSme: ["micro", "smallUnder25", "small25", "medium"],
 };
 export const isCompanySize = (value: unknown): value is SizeAnswer =>
   typeof value === "string" && Object.prototype.hasOwnProperty.call(SIZE_GROUPS, value);

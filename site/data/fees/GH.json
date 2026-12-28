@@ -646,7 +646,7 @@
   "reductions": [
     {
       "id": "individuals_half",
-      "name": "Reduced fee for individuals",
+      "name": "Reduced fee for individuals and small entities",
       "applies_to": [
         "nat_filing_fee",
         "filing_fee",
@@ -672,16 +672,33 @@
       ],
       "pct": 50,
       "eligibility": {
-        "fact": "applicant.kind",
-        "eq": "natural_person"
+        "any": [
+          {
+            "fact": "applicant.kind",
+            "eq": "natural_person"
+          },
+          {
+            "all": [
+              {
+                "fact": "applicant.kind",
+                "eq": "company"
+              },
+              {
+                "fact": "applicant.employees",
+                "lt": 25
+              }
+            ]
+          }
+        ]
       },
       "join": "all",
       "order": 2,
       "stacks": false,
       "facts_needed": [
-        "applicant.kind"
+        "applicant.kind",
+        "applicant.employees"
       ],
-      "explain": "Every applicant is an individual.",
+      "explain": "Every applicant is an individual or a company employing fewer than 25 persons.",
       "sources": [
         {
           "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=GH&doc-lang=en#national_chapter",
@@ -689,7 +706,7 @@
           "page_updated": "2026-01-01"
         }
       ],
-      "checked_on": "2026-12-18"
+      "checked_on": "2026-12-28"
     }
   ],
   "assumptions": [
@@ -698,7 +715,7 @@
     "No Ghanaian fee is in the total: the Guide's amounts look like old cedis printed as GHS and are held until checked with the Office.",
     "Not listed in the Guide, so not in the total: examination and grant fees (the fee annex names none).",
     "The table has 19 annual fees and payment starts with the second year (Guide, GH.09), so the first is taken as due on the first anniversary of filing.",
-    "Not applied: the same reduction for entities with fewer than 25 employees; the calculator does not ask for that staff number.",
+    "Entities: the reduced fee is applied to micro companies and small companies with fewer than 25 employees. Other entities employing fewer than 25 persons also qualify but get the full fee here.",
     "Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.",
     "Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees."
   ]

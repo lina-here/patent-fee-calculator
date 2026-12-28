@@ -3,6 +3,7 @@ import { join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { expect, test } from "@playwright/test";
 import { evaluate } from "../../site/src/engine/conditions";
+import { conditionRefusal } from "../../site/src/engine/reductions";
 import { type CompanySize, SIZE_CHOICES, SIZE_EDGES, SIZE_FACTS, SIZE_LABELS, sizeFacts, sizeOfNumbers } from "../../site/src/engine/size";
 import { decodeHash, encodeHash, type FactDefinitions } from "../../site/src/ui/state";
 import type { Condition, Facts, Scenario } from "../../site/src/engine/types";
@@ -18,27 +19,41 @@ const eligible = (code: string, id: string, size: CompanySize, extra: Facts = {}
 };
 const sizesEligible = (code: string, id: string, extra: Facts = {}) => SIZE_CHOICES.filter((size) => eligible(code, id, size, extra));
 
-test("the four choices carry no numbers", () => {
-  expect(SIZE_CHOICES.map((size) => SIZE_LABELS[size])).toEqual(["Micro", "Small", "Medium", "Large"]);
+test("the five choices; only the small split names a staff number", () => {
+  expect(SIZE_CHOICES.map((size) => SIZE_LABELS[size])).toEqual(["Micro", "Small, fewer than 25 employees", "Small, 25 to 49 employees", "Medium", "Large"]);
 });
 
 // What each choice gets, office by office: the seam visitors rely on.
 test("each size gets the reductions its offices' rules give it", () => {
-  expect(sizesEligible("CA", "small_entity_application_fee")).toEqual(["micro", "small"]);
+  expect(sizesEligible("CA", "small_entity_application_fee")).toEqual(["micro", "smallUnder25", "small25"]);
   expect(sizesEligible("NAT-NO", "individuals_filing")).toEqual(["micro"]);
-  expect(sizesEligible("NAT-FR", "individuals_half")).toEqual(["micro", "small", "medium"]);
+  expect(sizesEligible("NAT-FR", "individuals_half")).toEqual(["micro", "smallUnder25", "small25", "medium"]);
   expect(sizesEligible("NAT-FR", "reduced_6_7", { "applicant.owned_by_larger": true })).toEqual([]);
   expect(sizesEligible("CA", "small_entity_application_fee", { "applicant.owned_by_larger": true })).toEqual([]);
-  expect(sizesEligible("US", "small_entity")).toEqual(["micro", "small", "medium"]);
+  expect(sizesEligible("US", "small_entity")).toEqual(["micro", "smallUnder25", "small25", "medium"]);
   expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 4 })).toEqual(["micro"]);
   expect(sizesEligible("US", "micro_entity", { "applicant.prior_us_applications": 5 })).toEqual([]);
   expect(sizesEligible("EP", "micro_entity", { "applicant.prior_filings_ep_5y": 4 })).toEqual(["micro"]);
   expect(sizesEligible("EP", "micro_entity", { "applicant.prior_filings_ep_5y": 5 })).toEqual([]);
+  // 25 employees: Armenia 75% below, 50% from 25 to 100 (a medium company of 50 to 100 is not told apart: full fee)
+  expect(sizesEligible("AM", "small_75")).toEqual(["micro", "smallUnder25"]);
+  expect(sizesEligible("AM", "entity_50")).toEqual(["small25"]);
+  expect(sizesEligible("GH", "individuals_half")).toEqual(["micro", "smallUnder25"]);
+});
+
+test("an old link's plain small answer decides only what both small bands share", () => {
+  const applicant = { kind: "company", nationality: "CH", residence: "CH", size: "small" } as const;
+  const s = { ...scenario(applicant), offices: ["AM"] } as Scenario;
+  expect(conditionRefusal("small_75", fees("AM").reductions.find((entry) => entry.id === "small_75")!.eligibility, "all", s, {}))
+    .toMatchObject({ reason: "missing_fact", fact: "applicant.employees" });
+  expect(conditionRefusal("small", { fact: "applicant.employees", lt: 50 }, "all", s, {})).toBeNull();
 });
 
 test("old numeric answers map to the one band they fall in, else none", () => {
   expect(sizeOfNumbers({ employees: 5, turnover_eur: 1000000, balance_sheet_eur: 1000000 })).toBe("micro");
-  expect(sizeOfNumbers({ employees: 30, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBe("small");
+  expect(sizeOfNumbers({ employees: 22, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBe("smallUnder25");
+  expect(sizeOfNumbers({ employees: 15, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBeUndefined(); // Norway's 20 splits small
+  expect(sizeOfNumbers({ employees: 30, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBe("small25");
   expect(sizeOfNumbers({ employees: 200, turnover_eur: 40000000, balance_sheet_eur: 40000000 })).toBe("medium");
   expect(sizeOfNumbers({ employees: 60, turnover_eur: 5000000, balance_sheet_eur: 5000000 })).toBeUndefined(); // CA's 100 splits small/medium
   expect(sizeOfNumbers({ employees: 900 })).toBe("large");
@@ -84,8 +99,10 @@ const scenario = (applicant: Record<string, unknown>): Scenario =>
 
 test("hash round-trips size; an unknown band is refused; old numeric answers still load", () => {
   const limits = { patent_term_years: 20 };
-  const withSize = scenario({ size: "small" });
+  const withSize = scenario({ size: "smallUnder25" });
   expect(decodeHash(encodeHash(withSize), facts, limits)).toEqual(withSize);
+  const oldSmall = scenario({ size: "small" });
+  expect(decodeHash(encodeHash(oldSmall), facts, limits)).toEqual(oldSmall);
   expect(decodeHash(encodeHash(scenario({ size: "huge" })), facts, limits)).toBe("invalid");
   const old = scenario({ employees: 5, turnover_eur: 1000000, balance_sheet_eur: 1000000 });
   expect(decodeHash(encodeHash(old), facts, limits)).toEqual(old);
