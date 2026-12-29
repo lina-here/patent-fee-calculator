@@ -62,7 +62,7 @@
         },
         {
           "fee_id": "exam_fee",
-          "amount": 265.45,
+          "amount": 252.17,
           "currency": "EUR"
         },
         {
@@ -167,12 +167,12 @@
         }
       ],
       "total_by_currency": {
-        "EUR": 5971.22
+        "EUR": 5957.94
       }
     },
-    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 159.27 + claims_fee 6.65 + search_fee 265.45 + exam_fee 265.45 + grant_publication_fee 21.24 + specification_fee 39.82 + renewal_3 34.51 + renewal_4 42.47 + renewal_5 58.4 + renewal_6 74.32 + renewal_7 84.94 + renewal_8 108.83 + renewal_9 124.76 + renewal_10 159.27 + renewal_11 199.08 + renewal_12 238.9 + renewal_13 278.72 + renewal_14 305.26 + renewal_15 345.08 + renewal_16 398.17 + renewal_17 464.53 + renewal_18 610.52 + renewal_19 769.79 + renewal_20 915.79 EUR.",
+    "worked": "Direct filing on 2026-06-01. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. filing_fee 159.27 + claims_fee 6.65 + search_fee 265.45 + exam_fee 252.17 + grant_publication_fee 21.24 + specification_fee 39.82 + renewal_3 34.51 + renewal_4 42.47 + renewal_5 58.4 + renewal_6 74.32 + renewal_7 84.94 + renewal_8 108.83 + renewal_9 124.76 + renewal_10 159.27 + renewal_11 199.08 + renewal_12 238.9 + renewal_13 278.72 + renewal_14 305.26 + renewal_15 345.08 + renewal_16 398.17 + renewal_17 464.53 + renewal_18 610.52 + renewal_19 769.79 + renewal_20 915.79 EUR.",
     "author": "independent",
-    "checked_on": "2026-12-19"
+    "checked_on": "2026-12-29"
   },
   {
     "id": "NAT-HR-2",
@@ -252,7 +252,7 @@
         },
         {
           "fee_id": "exam_fee",
-          "amount": 265.45,
+          "amount": 252.17,
           "currency": "EUR"
         },
         {
@@ -358,11 +358,11 @@
       ],
       "total_by_currency": {
         "USD": 4101,
-        "EUR": 5705.77
+        "EUR": 5692.49
       }
     },
-    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 159.27 + nat_claims_fee 6.65 + exam_fee 265.45 + grant_publication_fee 21.24 + specification_fee 39.82 + renewal_3 34.51 + renewal_4 42.47 + renewal_5 58.4 + renewal_6 74.32 + renewal_7 84.94 + renewal_8 108.83 + renewal_9 124.76 + renewal_10 159.27 + renewal_11 199.08 + renewal_12 238.9 + renewal_13 278.72 + renewal_14 305.26 + renewal_15 345.08 + renewal_16 398.17 + renewal_17 464.53 + renewal_18 610.52 + renewal_19 769.79 + renewal_20 915.79 EUR.",
+    "worked": "International phase as in ZA-3. Amounts typed from the Office's published list; annual fees as checked for the European patent in the same country. nat_filing_fee 159.27 + nat_claims_fee 6.65 + exam_fee 252.17 + grant_publication_fee 21.24 + specification_fee 39.82 + renewal_3 34.51 + renewal_4 42.47 + renewal_5 58.4 + renewal_6 74.32 + renewal_7 84.94 + renewal_8 108.83 + renewal_9 124.76 + renewal_10 159.27 + renewal_11 199.08 + renewal_12 238.9 + renewal_13 278.72 + renewal_14 305.26 + renewal_15 345.08 + renewal_16 398.17 + renewal_17 464.53 + renewal_18 610.52 + renewal_19 769.79 + renewal_20 915.79 EUR.",
     "author": "independent",
-    "checked_on": "2026-12-19"
+    "checked_on": "2026-12-29"
   }
 ]

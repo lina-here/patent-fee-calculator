@@ -257,7 +257,7 @@
    "name": "Substantive examination",
    "versions": [
     {
-     "amount": 265.45,
+     "amount": 252.17,
      "currency": "EUR",
      "valid_from": "2026-01-01"
     }
@@ -268,13 +268,13 @@
    },
    "sources": [
     {
-     "url": "https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=HR&doc-lang=en#national_chapter",
-     "part": "PCT Applicant's Guide, National Chapter (HR), Annex HR.I",
-     "page_updated": "2026-12-19",
-     "amount": 265.45
+     "url": "https://www.dziv.hr/files/file/obrasci/patent/Costs-Patents_.pdf",
+     "part": "State Intellectual Property Office, costs of patents; Regulation on fees for proceedings in the field of intellectual property (Official Gazette 119/2021), Article 11(1): 1,900 kn at the fixed rate 7.53450",
+     "page_updated": "2026-12-29",
+     "amount": 252.17
     }
    ],
-   "checked_on": "2026-12-19"
+   "checked_on": "2026-12-29"
   },
   {
    "id": "grant_publication_fee",
@@ -863,7 +863,7 @@
  ],
  "assumptions": [
   "This is a national patent, filed at the national office in Croatia. It does not go through the European Patent Office.",
-  "The examination fee is 265.45 EUR in the PCT Applicant's Guide and 252.17 EUR in the Office's older list. The Guide's amount is used.",
+  "The examination fee is 252.17 EUR, as in the fee regulation (Official Gazette 119/2021, Article 11(1), 1,900 kn) and the Office's list. The PCT Applicant's Guide gives 265.45 EUR, the amount of the search report.",
   "An applicant who is also the inventor pays half the filing, search, examination, publication, patent document and annual fees (not the fees for extra pages and claims); with several applicants, every one must be an inventor. Not applied: the Office's 50% discount for online filing.",
   "A search by the European Patent Office instead of the Croatian Office costs far more. Not applied.",
   "Annual fees count from the filing date and are also due while the application is pending.",
