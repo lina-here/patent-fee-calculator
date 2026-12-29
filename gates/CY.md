@@ -1,6 +1,6 @@
 # Gate sheet: Cyprus (Department of Registrar of Companies and Intellectual Property) (CY)
 
-Generated on 2026-12-19.
+Generated on 2026-12-29.
 
 Read each part below. The office can go live only when you approve it at the end.
 Amounts in the examples are calculated as if every office with data were switched on.
@@ -30,126 +30,126 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Cyprus, 3rd year
 
-- Stage: renewal; due: renewal year 3: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 3: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 50 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 3rd year 50](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 4th year
 
-- Stage: renewal; due: renewal year 4: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 4: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 60 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 4th year 60](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 5th year
 
-- Stage: renewal; due: renewal year 5: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 5: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 80 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 5th year 80](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 6th year
 
-- Stage: renewal; due: renewal year 6: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 6: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 100 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 6th year 100](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 7th year
 
-- Stage: renewal; due: renewal year 7: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 7: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 120 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 7th year 120](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 8th year
 
-- Stage: renewal; due: renewal year 8: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 8: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 140 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 8th year 140](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 9th year
 
-- Stage: renewal; due: renewal year 9: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 9: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 160 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 9th year 160](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 10th year
 
-- Stage: renewal; due: renewal year 10: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 10: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 180 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 10th year 180](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 11th year
 
-- Stage: renewal; due: renewal year 11: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 11: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 200 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 11th year 200](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 12th year
 
-- Stage: renewal; due: renewal year 12: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 12: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 240 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 12th year 240](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 13th year
 
-- Stage: renewal; due: renewal year 13: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 13: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 280 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 13th year 280](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 14th year
 
-- Stage: renewal; due: renewal year 14: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 14: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 320 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 14th year 320](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 15th year
 
-- Stage: renewal; due: renewal year 15: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 15: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 360 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 15th year 360](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 16th year
 
-- Stage: renewal; due: renewal year 16: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 16: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 420 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 16th year 420](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 17th year
 
-- Stage: renewal; due: renewal year 17: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 17: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 480 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 17th year 480](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 18th year
 
-- Stage: renewal; due: renewal year 18: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 18: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 540 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 18th year 540](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 19th year
 
-- Stage: renewal; due: renewal year 19: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 19: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 600 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 19th year 600](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
 
 ### Renewal fee for the European patent in Cyprus, 20th year
 
-- Stage: renewal; due: renewal year 20: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 20: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 660 EUR, from 2026-01-01 until changed
 - Payable: after grant
 - Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 20th year 660](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-18
@@ -189,21 +189,21 @@ Lines the engine calculated:
 | Renewal fee for the European patent application, 5th year | 2030-06-30 (projected) | 1,050 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
 | Fee for grant including fee for publication of the European patent specification | 2030-07-01 (projected) | 1,135 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid](https://www.epo.org/en/legal/epc/2020/r71.html) |
 | Fee for the translation | 2030-10-01 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Cyprus, item 5: EUR 100](https://www.epo.org/en/legal/national-law/2026/iv/cy.html) |
-| Renewal fee for the European patent in Cyprus, 6th year | 2031-06-01 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 6th year 100](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 7th year | 2032-06-01 (projected) | 120 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 7th year 120](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 8th year | 2033-06-01 (projected) | 140 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 8th year 140](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 9th year | 2034-06-01 (projected) | 160 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 9th year 160](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 10th year | 2035-06-01 (projected) | 180 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 10th year 180](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 11th year | 2036-06-01 (projected) | 200 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 11th year 200](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 12th year | 2037-06-01 (projected) | 240 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 12th year 240](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 13th year | 2038-06-01 (projected) | 280 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 13th year 280](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 14th year | 2039-06-01 (projected) | 320 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 14th year 320](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 15th year | 2040-06-01 (projected) | 360 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 15th year 360](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 16th year | 2041-06-01 (projected) | 420 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 16th year 420](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 17th year | 2042-06-01 (projected) | 480 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 17th year 480](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 18th year | 2043-06-01 (projected) | 540 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 18th year 540](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 19th year | 2044-06-01 (projected) | 600 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 19th year 600](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 20th year | 2045-06-01 (projected) | 660 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 20th year 660](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 6th year | 2031-05-31 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 6th year 100](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 7th year | 2032-05-31 (projected) | 120 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 7th year 120](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 8th year | 2033-05-31 (projected) | 140 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 8th year 140](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 9th year | 2034-05-31 (projected) | 160 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 9th year 160](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 10th year | 2035-05-31 (projected) | 180 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 10th year 180](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 11th year | 2036-05-31 (projected) | 200 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 11th year 200](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 12th year | 2037-05-31 (projected) | 240 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 12th year 240](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 13th year | 2038-05-31 (projected) | 280 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 13th year 280](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 14th year | 2039-05-31 (projected) | 320 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 14th year 320](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 15th year | 2040-05-31 (projected) | 360 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 15th year 360](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 16th year | 2041-05-31 (projected) | 420 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 16th year 420](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 17th year | 2042-05-31 (projected) | 480 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 17th year 480](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 18th year | 2043-05-31 (projected) | 540 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 18th year 540](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 19th year | 2044-05-31 (projected) | 600 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 19th year 600](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 20th year | 2045-05-31 (projected) | 660 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 20th year 660](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
 
 Total EUR: 13,155 (due within 24 months at published rates: 5,185; projected: 7,970)  
 
@@ -246,11 +246,11 @@ Lines the engine calculated:
 | Renewal fee for the European patent application, 5th year | 2030-06-30 (projected) | 1,050 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
 | Fee for grant including fee for publication of the European patent specification | 2030-07-01 (projected) | 1,135 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid](https://www.epo.org/en/legal/epc/2020/r71.html) |
 | Fee for the translation | 2030-10-01 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Cyprus, item 5: EUR 100](https://www.epo.org/en/legal/national-law/2026/iv/cy.html) |
-| Renewal fee for the European patent in Cyprus, 6th year | 2031-06-01 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 6th year 100](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 7th year | 2032-06-01 (projected) | 120 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 7th year 120](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 8th year | 2033-06-01 (projected) | 140 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 8th year 140](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 9th year | 2034-06-01 (projected) | 160 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 9th year 160](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Cyprus, 10th year | 2035-06-01 (projected) | 180 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 10th year 180](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 6th year | 2031-05-31 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 6th year 100](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 7th year | 2032-05-31 (projected) | 120 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 7th year 120](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 8th year | 2033-05-31 (projected) | 140 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 8th year 140](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 9th year | 2034-05-31 (projected) | 160 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 9th year 160](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Cyprus, 10th year | 2035-05-31 (projected) | 180 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Cyprus: 10th year 180](https://www.epo.org/en/legal/national-law/2026/via/cy.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
 
 Total EUR: 10,590 (due within 24 months at published rates: 6,720; projected: 3,870)  
 
@@ -262,7 +262,7 @@ Engine result matches the independent example: yes
 
 No held records.
 
-## Stale records (checked more than 45 days before 2026-12-19)
+## Stale records (checked more than 45 days before 2026-12-29)
 
 No stale records.
 
@@ -286,6 +286,7 @@ Settings that apply to every office:
 - European patents validated in Cyprus; dates follow the European patent.
 - Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.
 - Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).
+- Renewal fees are due on the day before the anniversary of the filing date (EPO, National Law relating to the EPC, 2026 edition, VI.A).
 - Not included: translation costs, late payment, restoration, representatives, bank charges.
 
 Approved by: ____ Date: ____

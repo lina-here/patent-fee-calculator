@@ -1,6 +1,6 @@
 # Gate sheet: Slovenia (Slovenian Intellectual Property Office) (SI)
 
-Generated on 2026-12-19.
+Generated on 2026-12-29.
 
 Read each part below. The office can go live only when you approve it at the end.
 Amounts in the examples are calculated as if every office with data were switched on.
@@ -31,7 +31,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 3rd year
 
-- Stage: renewal; due: renewal year 3: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 3: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 30 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -39,7 +39,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 4th year
 
-- Stage: renewal; due: renewal year 4: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 4: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 34 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -47,7 +47,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 5th year
 
-- Stage: renewal; due: renewal year 5: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 5: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 42 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -55,7 +55,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 6th year
 
-- Stage: renewal; due: renewal year 6: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 6: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 50 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -63,7 +63,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 7th year
 
-- Stage: renewal; due: renewal year 7: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 7: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 60 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -71,7 +71,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 8th year
 
-- Stage: renewal; due: renewal year 8: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 8: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 70 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -79,7 +79,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 9th year
 
-- Stage: renewal; due: renewal year 9: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 9: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 80 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -87,7 +87,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 10th year
 
-- Stage: renewal; due: renewal year 10: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 10: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 110 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -95,7 +95,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 11th year
 
-- Stage: renewal; due: renewal year 11: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 11: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 154 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -103,7 +103,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 12th year
 
-- Stage: renewal; due: renewal year 12: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 12: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 200 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -111,7 +111,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 13th year
 
-- Stage: renewal; due: renewal year 13: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 13: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 234 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -119,7 +119,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 14th year
 
-- Stage: renewal; due: renewal year 14: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 14: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 274 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -127,7 +127,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 15th year
 
-- Stage: renewal; due: renewal year 15: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 15: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 310 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -135,7 +135,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 16th year
 
-- Stage: renewal; due: renewal year 16: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 16: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 390 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -143,7 +143,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 17th year
 
-- Stage: renewal; due: renewal year 17: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 17: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 510 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -151,7 +151,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 18th year
 
-- Stage: renewal; due: renewal year 18: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 18: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 654 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -159,7 +159,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 19th year
 
-- Stage: renewal; due: renewal year 19: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 19: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 870 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -167,7 +167,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Slovenia, 20th year
 
-- Stage: renewal; due: renewal year 20: due when that year starts, counted from the filing date (moved to grant if earlier)
+- Stage: renewal; due: renewal year 20: due the day before that year starts, counted from the filing date (moved to grant if earlier)
 - Amount: 1,100 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -208,21 +208,21 @@ Lines the engine calculated:
 | Renewal fee for the European patent application, 5th year | 2030-06-30 (projected) | 1,050 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
 | Fee for grant including fee for publication of the European patent specification | 2030-07-01 (projected) | 1,135 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid](https://www.epo.org/en/legal/epc/2020/r71.html) |
 | Publication fee | 2030-10-01 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Slovenia, item 5: EUR 100 (Publication fee)](https://www.epo.org/en/legal/national-law/2026/iv/si.html) |
-| Renewal fee for the European patent in Slovenia, 6th year | 2031-06-01 (projected) | 50 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 6th year 50](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 7th year | 2032-06-01 (projected) | 60 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 7th year 60](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 8th year | 2033-06-01 (projected) | 70 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 8th year 70](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 9th year | 2034-06-01 (projected) | 80 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 9th year 80](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 10th year | 2035-06-01 (projected) | 110 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 10th year 110](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 11th year | 2036-06-01 (projected) | 154 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 11th year 154](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 12th year | 2037-06-01 (projected) | 200 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 12th year 200](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 13th year | 2038-06-01 (projected) | 234 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 13th year 234](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 14th year | 2039-06-01 (projected) | 274 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 14th year 274](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 15th year | 2040-06-01 (projected) | 310 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 15th year 310](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 16th year | 2041-06-01 (projected) | 390 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 16th year 390](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 17th year | 2042-06-01 (projected) | 510 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 17th year 510](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 18th year | 2043-06-01 (projected) | 654 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 18th year 654](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 19th year | 2044-06-01 (projected) | 870 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 19th year 870](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 20th year | 2045-06-01 (projected) | 1,100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 20th year 1 100](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 6th year | 2031-05-31 (projected) | 50 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 6th year 50](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 7th year | 2032-05-31 (projected) | 60 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 7th year 60](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 8th year | 2033-05-31 (projected) | 70 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 8th year 70](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 9th year | 2034-05-31 (projected) | 80 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 9th year 80](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 10th year | 2035-05-31 (projected) | 110 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 10th year 110](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 11th year | 2036-05-31 (projected) | 154 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 11th year 154](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 12th year | 2037-05-31 (projected) | 200 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 12th year 200](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 13th year | 2038-05-31 (projected) | 234 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 13th year 234](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 14th year | 2039-05-31 (projected) | 274 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 14th year 274](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 15th year | 2040-05-31 (projected) | 310 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 15th year 310](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 16th year | 2041-05-31 (projected) | 390 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 16th year 390](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 17th year | 2042-05-31 (projected) | 510 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 17th year 510](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 18th year | 2043-05-31 (projected) | 654 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 18th year 654](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 19th year | 2044-05-31 (projected) | 870 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 19th year 870](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 20th year | 2045-05-31 (projected) | 1,100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 20th year 1 100](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
 
 Total EUR: 13,421 (due within 24 months at published rates: 5,185; projected: 8,236)  
 
@@ -265,11 +265,11 @@ Lines the engine calculated:
 | Renewal fee for the European patent application, 5th year | 2030-06-30 (projected) | 1,050 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 4, renewal fees for the European patent application, calculated from the date of filing, 5th year; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Art. 86(1): renewal fees paid to the EPO, due in respect of the third year and each subsequent year, calculated from the date of filing; Art. 86(2): obligation ends with the renewal fee for the year in which the mention of the grant is published in the European Patent Bulletin](https://www.epo.org/en/legal/epc/2020/a86.html); [EPC Rule 51(1): renewal fee for the coming year due on the last day of the month containing the anniversary of the date of filing](https://www.epo.org/en/legal/epc/2020/r51.html); [EPC Rule 159(1)(g): Euro-PCT, within 31 months, pay the renewal fee for the third year if it has fallen due earlier under Rule 51(1)](https://www.epo.org/en/legal/epc/2020/r159.html) |
 | Fee for grant including fee for publication of the European patent specification | 2030-07-01 (projected) | 1,135 EUR | Not applied: DE company does not qualify; amount held flat at the last published rate | [Decision of the Administrative Council of 11 December 2025 (CA/D 9/25), Article 2, Rules relating to Fees Art. 2(1) item 7, fee for grant including fee for publication, application filed on or after 1 April 2009; new amounts apply to payments on or after 1 April 2026 (Article 4)](https://www.epo.org/en/legal/official-journal/2026/01/a2); [EPC Rule 71(3): fee for grant and publishing paid within four months of the communication of the intended text; Rule 71(4): claims fees at grant only for claims over 15 not already paid](https://www.epo.org/en/legal/epc/2020/r71.html) |
 | Publication fee | 2030-10-01 (projected) | 100 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Slovenia, item 5: EUR 100 (Publication fee)](https://www.epo.org/en/legal/national-law/2026/iv/si.html) |
-| Renewal fee for the European patent in Slovenia, 6th year | 2031-06-01 (projected) | 50 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 6th year 50](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 7th year | 2032-06-01 (projected) | 60 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 7th year 60](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 8th year | 2033-06-01 (projected) | 70 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 8th year 70](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 9th year | 2034-06-01 (projected) | 80 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 9th year 80](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Slovenia, 10th year | 2035-06-01 (projected) | 110 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 10th year 110](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 6th year | 2031-05-31 (projected) | 50 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 6th year 50](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 7th year | 2032-05-31 (projected) | 60 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 7th year 60](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 8th year | 2033-05-31 (projected) | 70 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 8th year 70](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 9th year | 2034-05-31 (projected) | 80 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 9th year 80](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Slovenia, 10th year | 2035-05-31 (projected) | 110 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Slovenia: 10th year 110](https://www.epo.org/en/legal/national-law/2026/via/si.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
 
 Total EUR: 10,260 (due within 24 months at published rates: 6,720; projected: 3,540)  
 
@@ -281,7 +281,7 @@ Engine result matches the independent example: yes
 
 No held records.
 
-## Stale records (checked more than 45 days before 2026-12-19)
+## Stale records (checked more than 45 days before 2026-12-29)
 
 No stale records.
 
@@ -305,6 +305,7 @@ Settings that apply to every office:
 - European patents validated in Slovenia; dates follow the European patent. Lines apply only when unitary effect is not requested, as the Unitary Patent covers this state.
 - Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.
 - Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).
+- Renewal fees are due on the last day of the patent year before the one they pay for (EPO, National Law relating to the EPC, 2026 edition, VI.A).
 - Not included: translation costs, late payment, restoration, representatives, bank charges.
 
 Approved by: ____ Date: ____

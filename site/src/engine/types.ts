@@ -45,9 +45,10 @@ export interface Quantity {
 }
 
 // day: "same" (default) | "month_end" = last day of the computed date's month | "year_start" = 1 January of its year
+// | "day_before" = the day before | "month_end_before" = last day of the month holding the day before
 export type Due =
-  | { base: DateBase; months: number; day?: "same" | "month_end" | "year_start" }
-  | { renewal_year: number; base: DateBase; catch_up: "entry" | "grant" | "none"; day?: "same" | "month_end" | "year_start" };
+  | { base: DateBase; months: number; day?: "same" | "month_end" | "year_start" | "day_before" | "month_end_before" }
+  | { renewal_year: number; base: DateBase; catch_up: "entry" | "grant" | "none"; day?: "same" | "month_end" | "year_start" | "day_before" | "month_end_before" };
 
 export type Condition =
   | { all: Condition[] }

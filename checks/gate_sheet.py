@@ -139,9 +139,14 @@ def condition_in_words(condition: dict, facts: dict, join: str = "all") -> str:
 
 def due_in_words(due: dict) -> str:
     base = BASE_WORDS[due["base"]]
-    end = {"month_end": ", at the end of that month", "year_start": ", on 1 January of that year"}.get(due.get("day"), "")
+    end = {"month_end": ", at the end of that month", "year_start": ", on 1 January of that year",
+           "day_before": ", on the day before", "month_end_before": ", at the end of the month holding the day before"}.get(due.get("day"), "")
     if "renewal_year" in due:
         moved = {"entry": "moved to entry if earlier", "grant": "moved to grant if earlier", "none": "not moved"}
+        when = {"day_before": "due the day before that year starts",
+                "month_end_before": "due at the end of the month in which the year before ends"}.get(due.get("day"))
+        if when:
+            return f"renewal year {due['renewal_year']}: {when}, counted from {base} ({moved[due['catch_up']]})"
         return (f"renewal year {due['renewal_year']}: due when that year starts, counted from {base}{end} "
                 f"({moved[due['catch_up']]})")
     if due["months"] == 0:

@@ -168,7 +168,7 @@
         "EUR": 11655
       }
     },
-    "worked": "Dates as in MK-1: the EPO part is the same, 8255 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official page, not from the calculator: https://www.epo.org/en/legal/national-law/2026/via/me.html (renewals, EUR). renewal_6 70 + renewal_7 80 + renewal_8 100 + renewal_9 125 + renewal_10 150 + renewal_11 175 + renewal_12 200 + renewal_13 225 + renewal_14 250 + renewal_15 275 + renewal_16 300 + renewal_17 325 + renewal_18 350 + renewal_19 375 + renewal_20 400 = 3400 EUR; total 8255 + 3400 = 11655 EUR. The fee for publishing the claims translation is payable but the EPO page gives no amount (https://www.epo.org/en/legal/national-law/2026/iv/me.html item 5), so it is not counted. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "worked": "Direct European filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 (as in MK-1): 8255 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official page, not from the calculator: https://www.epo.org/en/legal/national-law/2026/via/me.html (renewals, EUR). renewal_6 70 + renewal_7 80 + renewal_8 100 + renewal_9 125 + renewal_10 150 + renewal_11 175 + renewal_12 200 + renewal_13 225 + renewal_14 250 + renewal_15 275 + renewal_16 300 + renewal_17 325 + renewal_18 350 + renewal_19 375 + renewal_20 400 = 3400 EUR; total 8255 + 3400 = 11655 EUR. The fee for publishing the claims translation is payable but the EPO page gives no amount (https://www.epo.org/en/legal/national-law/2026/iv/me.html item 5), so it is not counted. Amounts in force today are used for every later year. Large company: no reduction applies.",
     "author": "independent",
     "checked_on": "2026-12-29"
   },
@@ -301,7 +301,7 @@
         "EUR": 10315
       }
     },
-    "worked": "Dates as in MK-2: the EPO part is the same, 9790 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official page, not from the calculator: https://www.epo.org/en/legal/national-law/2026/via/me.html (renewals, EUR). renewal_6 70 + renewal_7 80 + renewal_8 100 + renewal_9 125 + renewal_10 150 = 525 EUR; total 9790 + 525 = 10315 EUR. The fee for publishing the claims translation is payable but the EPO page gives no amount (https://www.epo.org/en/legal/national-law/2026/iv/me.html item 5), so it is not counted. Amounts in force today are used for every later year. Large company: no reduction applies.",
+    "worked": "Direct European filing 2026-06-01, grant 2030-07-01 inside year 5, so the EPO is paid up to year 5 (as in MK-2): 9790 EUR. National renewals start with year 6 (EPC Art. 141(1)). Amounts read from the official page, not from the calculator: https://www.epo.org/en/legal/national-law/2026/via/me.html (renewals, EUR). renewal_6 70 + renewal_7 80 + renewal_8 100 + renewal_9 125 + renewal_10 150 = 525 EUR; total 9790 + 525 = 10315 EUR. The fee for publishing the claims translation is payable but the EPO page gives no amount (https://www.epo.org/en/legal/national-law/2026/iv/me.html item 5), so it is not counted. Amounts in force today are used for every later year. Large company: no reduction applies.",
     "author": "independent",
     "checked_on": "2026-12-29"
   }

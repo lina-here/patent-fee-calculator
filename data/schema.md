@@ -129,7 +129,7 @@ no other keys. `id` unique in its file.
   `priority|filing|intl_filing|entry|grant|examination_request`. Renewal year N due at base + N-1 years; `catch_up`:
   a date before entry/grant moves to it (`none`: no move); `payable` splits renewal years by year start (grant year
   = before_grant office, EPC Art. 86(2)). `day`: `same` (default) or `month_end` = last day of the
-  computed date's month (EP renewal: end of the anniversary month); `year_start` = 1 January of the computed date's year (SA). `months` whole, >= 0; `renewal_year` whole, >= 1.
+  computed date's month (EP renewal: end of the anniversary month); `year_start` = 1 January of the computed date's year (SA); `day_before` = the day before (renewal: last day of the preceding patent year: SI, CY, ME); `month_end_before` = last day of the month holding the day before (BG). `months` whole, >= 0; `renewal_year` whole, >= 1.
 - Fee due from `entry` -> `when` names the route (`entry_fees_name_their_route`): a direct filing has no entry, so split into a `pct` and a `direct` fee.
 - `payable`: `before_grant|after_grant|grant_year_and_after|grant_calendar_year_and_after|always`; months dues: before_grant = due < grant,
   after_grant = due >= grant; renewal years: by year start (start <= grant = before_grant).

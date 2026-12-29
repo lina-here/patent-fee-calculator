@@ -235,6 +235,17 @@ test.describe("due dates", () => {
     expect(dueDates(record({ base: "priority", months: 1, day: "same" }), d, s)).toEqual(["2026-02-15"]);
   });
 
+  test("day day_before is the last day of the preceding patent year; month_end_before the end of that day's month", () => {
+    const june = { priority: "2026-06-01", filing: "2026-06-01" };
+    expect(dueDates(record({ renewal_year: 6, base: "filing", catch_up: "none", day: "day_before" }), june, s)).toEqual(["2031-05-31"]);
+    expect(dueDates(record({ renewal_year: 6, base: "filing", catch_up: "none", day: "month_end_before" }), june, s)).toEqual(["2031-05-31"]);
+    expect(dueDates(record({ renewal_year: 3, base: "filing", catch_up: "none", day: "month_end_before" }), d, s)).toEqual(["2029-01-31"]);
+    // year 11 falls due inside year 10 but pays for year 11: outside a 10-year budget
+    const ten = { ...s, years_budgeted: 10 };
+    expect(dueDates(record({ renewal_year: 10, base: "filing", catch_up: "none", day: "day_before" }), june, ten)).toEqual(["2035-05-31"]);
+    expect(dueDates(record({ renewal_year: 11, base: "filing", catch_up: "none", day: "day_before" }), june, ten)).toEqual([]);
+  });
+
   test("catch_up none keeps the year's own start", () => {
     expect(dueDates(renewal(2, "none"), entry31, s)).toEqual(["2028-01-15"]);
   });

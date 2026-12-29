@@ -36,7 +36,7 @@ ROLES = {"RO", "ISA", "IPEA", "SISA", "DO"}
 STAGES = {"international", "filing", "entry", "search", "examination", "grant", "renewal", "validation", "extension", "other"}
 BASES = {"priority", "filing", "intl_filing", "entry", "grant", "examination_request"}
 CATCH_UP = {"entry", "grant", "none"}
-DUE_DAYS = {"same", "month_end", "year_start"}
+DUE_DAYS = {"same", "month_end", "year_start", "day_before", "month_end_before"}
 PAYABLE = {"before_grant", "after_grant", "grant_year_and_after", "grant_calendar_year_and_after", "always"}
 MEASURES = {
     "claims_total", "claims_independent", "claims_dependent", "claims_multiple_dependent", "pages_total", "pages_description", "sheets",

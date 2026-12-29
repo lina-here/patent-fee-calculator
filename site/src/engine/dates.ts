@@ -1,4 +1,4 @@
-import { addMonths, monthEnd } from "./calendar";
+import { addDays, addMonths, monthEnd } from "./calendar";
 import { add, exact, type Fraction, toNumber } from "./rounding";
 import type { FeeRecord, Scenario, Settings, Timing } from "./types";
 
@@ -16,12 +16,18 @@ export interface Dates {
 
 type PriorityPeriods = Pick<Settings, "priority_months" | "priority_restoration_months">;
 
-// day: month_end -> last day of the date's month; year_start -> 1 January of its year (SA Law Art. 18)
+// day: month_end -> last day of the date's month; year_start -> 1 January of its year (SA Law Art. 18);
+// day_before -> the day before (renewal year: last day of the preceding year, e.g. SI, CY, ME);
+// month_end_before -> last day of the month holding the day before (BG: month in which the preceding year expires)
 function onDay(iso: string, day: FeeRecord["due"]["day"]): string {
   if (day === "month_end") return monthEnd(iso);
+  if (day === "day_before") return addDays(iso, -1);
+  if (day === "month_end_before") return monthEnd(addDays(iso, -1));
   if (day === "year_start") return `${iso.slice(0, "yyyy".length)}-01-01`; // format
   return iso;
 }
+
+const BEFORE_YEAR_DAYS = new Set<FeeRecord["due"]["day"]>(["day_before", "month_end_before"]);
 
 function addYears(iso: string, years: number): string {
   return addMonths(iso, years * MONTHS_PER_YEAR);
@@ -101,13 +107,14 @@ export function scenarioDates(s: Scenario, office: string, timing: Timing | unde
 //   year N = calendar year of base + N - 1; years before grant's calendar year dropped, that year due at grant,
 //   later years at their start. Months dues: grant_year_and_after =
 //   after_grant (schema allows it on renewal_year dues only).
-// Budget end: due on or after filing + years_budgeted years dropped. A base or (for payable) grant date the
+// Budget end: due on or after filing + years_budgeted years dropped (day_before/month_end_before: by year start). A base or (for payable) grant date the
 //   office lacks -> [].
 export function dueDates(r: FeeRecord, d: Dates, s: Scenario): string[] {
   const base = d[r.due.base];
   if (base === undefined) return [];
   const grant = d.grant;
   let due: string;
+  let budgetDate: string | undefined;
   if ("renewal_year" in r.due) {
     const yearStart = addYears(base, r.due.renewal_year - 1);
     if (r.payable === "before_grant" && (grant === undefined || yearStart > grant)) return [];
@@ -124,8 +131,10 @@ export function dueDates(r: FeeRecord, d: Dates, s: Scenario): string[] {
       due = grant; // the year containing grant: paid at grant
     } else {
       due = onDay(yearStart, r.due.day);
+      // a fee due before its year starts still pays for that year: the budget counts it by its year start
+      if (BEFORE_YEAR_DAYS.has(r.due.day)) budgetDate = yearStart;
       const catchUp = r.due.catch_up === "none" ? undefined : d[r.due.catch_up];
-      if (catchUp !== undefined && due < catchUp) due = catchUp;
+      if (catchUp !== undefined && due < catchUp) due = budgetDate = catchUp;
     }
   } else {
     due = onDay(addMonths(base, r.due.months), r.due.day);
@@ -137,7 +146,7 @@ export function dueDates(r: FeeRecord, d: Dates, s: Scenario): string[] {
       return [];
     }
   }
-  if (due >= addYears(d.filing, s.years_budgeted)) return [];
+  if ((budgetDate ?? due) >= addYears(d.filing, s.years_budgeted)) return [];
   return [due];
 }
 

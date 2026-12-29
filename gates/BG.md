@@ -1,6 +1,6 @@
 # Gate sheet: Bulgaria (Patent Office of the Republic of Bulgaria) (BG)
 
-Generated on 2026-12-19.
+Generated on 2026-12-29.
 
 Read each part below. The office can go live only when you approve it at the end.
 Amounts in the examples are calculated as if every office with data were switched on.
@@ -46,7 +46,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 2nd year
 
-- Stage: renewal; due: renewal year 2: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 2: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 20.45 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -54,7 +54,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 3rd year
 
-- Stage: renewal; due: renewal year 3: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 3: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 20.45 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -62,16 +62,15 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 4th year
 
-- Stage: renewal; due: renewal year 4: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 4: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 22 EUR, from 2026-12-07 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
-- Source: [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 22,00](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-19
-- HELD (not used in totals): Two official pages differ: the EPO's table (updated 7 December 2026) says 22.00 EUR, the WIPO Guide (1 February 2026) says 20.45 EUR. Left out until clear.
+- Source: [Bulgarian Patent Office, tariff in force from 1 January 2026, last amended 16 October 2026, Article 1, item 16 b), 4th year](https://www.bpo.bg/uploaded/files/1942-TARIFA-ZA-TAKSITE.pdf); [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 4th year 22,00](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html); last checked 2026-12-19
 
 ### Renewal fee for the European patent in Bulgaria, 5th year
 
-- Stage: renewal; due: renewal year 5: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 5: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 71.58 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -79,7 +78,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 6th year
 
-- Stage: renewal; due: renewal year 6: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 6: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 92.03 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -87,7 +86,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 7th year
 
-- Stage: renewal; due: renewal year 7: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 7: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 112.48 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -95,7 +94,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 8th year
 
-- Stage: renewal; due: renewal year 8: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 8: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 138.05 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -103,7 +102,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 9th year
 
-- Stage: renewal; due: renewal year 9: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 9: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 194.29 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -111,7 +110,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 10th year
 
-- Stage: renewal; due: renewal year 10: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 10: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 255.65 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -119,7 +118,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 11th year
 
-- Stage: renewal; due: renewal year 11: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 11: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 306.78 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -127,7 +126,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 12th year
 
-- Stage: renewal; due: renewal year 12: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 12: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 357.90 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -135,7 +134,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 13th year
 
-- Stage: renewal; due: renewal year 13: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 13: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 409.03 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -143,7 +142,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 14th year
 
-- Stage: renewal; due: renewal year 14: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 14: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 460.16 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -151,7 +150,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 15th year
 
-- Stage: renewal; due: renewal year 15: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 15: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 511.29 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -159,7 +158,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 16th year
 
-- Stage: renewal; due: renewal year 16: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 16: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 562.42 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -167,7 +166,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 17th year
 
-- Stage: renewal; due: renewal year 17: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 17: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 613.55 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -175,7 +174,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 18th year
 
-- Stage: renewal; due: renewal year 18: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 18: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 664.68 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -183,7 +182,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 19th year
 
-- Stage: renewal; due: renewal year 19: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 19: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 766.94 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -191,7 +190,7 @@ This file has no reductions.
 
 ### Renewal fee for the European patent in Bulgaria, 20th year
 
-- Stage: renewal; due: renewal year 20: due when that year starts, counted from the filing date, at the end of that month (moved to grant if earlier)
+- Stage: renewal; due: renewal year 20: due at the end of the month in which the year before ends, counted from the filing date (moved to grant if earlier)
 - Amount: 869.20 EUR, from 2026-01-01 until changed
 - Applies when: The unitary effect requested is no.
 - Payable: after grant
@@ -234,21 +233,21 @@ Lines the engine calculated:
 | Publication of the mention of the translation | 2030-10-01 (projected) | 23.01 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 23,01 effective from 01.01.2026](https://www.epo.org/en/legal/national-law/2026/iv/bg.html) |
 | Fee for publishing the translation | 2030-10-01 (projected) | 40.90 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 40,90 effective from 01.01.2026](https://www.epo.org/en/legal/national-law/2026/iv/bg.html) |
 | Fee for publishing the translation, for each page in excess of 10 | 2030-10-01 (projected) | 102.20 EUR | quantity 20; amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 5,11 effective from 01.01.2026](https://www.epo.org/en/legal/national-law/2026/iv/bg.html) |
-| Renewal fee for the European patent in Bulgaria, 6th year | 2031-06-30 (projected) | 92.03 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 7th year | 2032-06-30 (projected) | 112.48 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 8th year | 2033-06-30 (projected) | 138.05 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 9th year | 2034-06-30 (projected) | 194.29 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 10th year | 2035-06-30 (projected) | 255.65 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 11th year | 2036-06-30 (projected) | 306.78 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 11th year 306,78](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 12th year | 2037-06-30 (projected) | 357.90 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 12th year 357,90](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 13th year | 2038-06-30 (projected) | 409.03 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 13th year 409,03](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 14th year | 2039-06-30 (projected) | 460.16 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 14th year 460,16](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 15th year | 2040-06-30 (projected) | 511.29 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 15th year 511,29](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 16th year | 2041-06-30 (projected) | 562.42 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 16th year 562,42](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 17th year | 2042-06-30 (projected) | 613.55 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 17th year 613,55](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 18th year | 2043-06-30 (projected) | 664.68 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 18th year 664,68](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 19th year | 2044-06-30 (projected) | 766.94 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 19th year 766,94](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 20th year | 2045-06-30 (projected) | 869.20 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 20th year 869,20](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 6th year | 2031-05-31 (projected) | 92.03 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 7th year | 2032-05-31 (projected) | 112.48 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 8th year | 2033-05-31 (projected) | 138.05 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 9th year | 2034-05-31 (projected) | 194.29 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 10th year | 2035-05-31 (projected) | 255.65 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 11th year | 2036-05-31 (projected) | 306.78 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 11th year 306,78](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 12th year | 2037-05-31 (projected) | 357.90 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 12th year 357,90](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 13th year | 2038-05-31 (projected) | 409.03 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 13th year 409,03](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 14th year | 2039-05-31 (projected) | 460.16 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 14th year 460,16](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 15th year | 2040-05-31 (projected) | 511.29 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 15th year 511,29](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 16th year | 2041-05-31 (projected) | 562.42 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 16th year 562,42](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 17th year | 2042-05-31 (projected) | 613.55 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 17th year 613,55](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 18th year | 2043-05-31 (projected) | 664.68 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 18th year 664,68](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 19th year | 2044-05-31 (projected) | 766.94 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 19th year 766,94](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 20th year | 2045-05-31 (projected) | 869.20 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 20th year 869,20](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
 
 Total EUR: 14,735.56 (due within 24 months at published rates: 5,185; projected: 9,550.56)  
 
@@ -293,11 +292,11 @@ Lines the engine calculated:
 | Publication of the mention of the translation | 2030-10-01 (projected) | 23.01 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 23,01 effective from 01.01.2026](https://www.epo.org/en/legal/national-law/2026/iv/bg.html) |
 | Fee for publishing the translation | 2030-10-01 (projected) | 40.90 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 40,90 effective from 01.01.2026](https://www.epo.org/en/legal/national-law/2026/iv/bg.html) |
 | Fee for publishing the translation, for each page in excess of 10 | 2030-10-01 (projected) | 153.30 EUR | quantity 30; amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), IV Translation requirements after grant, Bulgaria, item 5: EUR 5,11 effective from 01.01.2026](https://www.epo.org/en/legal/national-law/2026/iv/bg.html) |
-| Renewal fee for the European patent in Bulgaria, 6th year | 2031-06-30 (projected) | 92.03 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 7th year | 2032-06-30 (projected) | 112.48 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 8th year | 2033-06-30 (projected) | 138.05 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 9th year | 2034-06-30 (projected) | 194.29 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
-| Renewal fee for the European patent in Bulgaria, 10th year | 2035-06-30 (projected) | 255.65 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 6th year | 2031-05-31 (projected) | 92.03 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 6th year 92,03](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 7th year | 2032-05-31 (projected) | 112.48 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 7th year 112,48](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 8th year | 2033-05-31 (projected) | 138.05 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 8th year 138,05](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 9th year | 2034-05-31 (projected) | 194.29 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 9th year 194,29](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
+| Renewal fee for the European patent in Bulgaria, 10th year | 2035-05-31 (projected) | 255.65 EUR | amount held flat at the last published rate | [National Law relating to the EPC (2026 edition), VI.A Payment of renewal fees, Bulgaria: 10th year 255,65](https://www.epo.org/en/legal/national-law/2026/via/bg.html); [EPC Art. 141(1): national renewal fees only for the years following the year in which the mention of grant is published](https://www.epo.org/en/legal/epc/2020/a141.html) |
 
 Total EUR: 10,799.71 (due within 24 months at published rates: 6,720; projected: 4,079.71)  
 
@@ -307,9 +306,9 @@ Engine result matches the independent example: yes
 
 ## Held records (not used in totals)
 
-- Renewal fee for the European patent in Bulgaria, 4th year: Two official pages differ: the EPO's table (updated 7 December 2026) says 22.00 EUR, the WIPO Guide (1 February 2026) says 20.45 EUR. Left out until clear.
+No held records.
 
-## Stale records (checked more than 45 days before 2026-12-19)
+## Stale records (checked more than 45 days before 2026-12-29)
 
 No stale records.
 
@@ -334,7 +333,8 @@ Settings that apply to every office:
 - Renewal fees are the euro amounts in force from 1 January 2026.
 - Pages of the translation are taken as the pages of the application.
 - Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.
-- Amounts: EPO, National Law relating to the EPC, 2026 edition; renewal fees as updated on 7 December 2026. The WIPO Guide lists the same renewal fees, except for the 4th year, which is left out.
+- Amounts: EPO, National Law relating to the EPC, 2026 edition; renewal fees as updated on 7 December 2026. The WIPO Guide lists the same renewal fees, except for the 4th year, where the Bulgarian Patent Office's own tariff (22.00 EUR) is used.
+- Renewal fees are due on the last day of the month in which the previous patent year ends (EPO, National Law relating to the EPC, 2026 edition, VI.A).
 - Not included: translation costs, late payment, restoration, representatives, bank charges.
 
 Approved by: ____ Date: ____

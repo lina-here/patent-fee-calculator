@@ -29,7 +29,8 @@
       "due": {
         "renewal_year": 3,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -61,7 +62,8 @@
       "due": {
         "renewal_year": 4,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -93,7 +95,8 @@
       "due": {
         "renewal_year": 5,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -125,7 +128,8 @@
       "due": {
         "renewal_year": 6,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -157,7 +161,8 @@
       "due": {
         "renewal_year": 7,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -189,7 +194,8 @@
       "due": {
         "renewal_year": 8,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -221,7 +227,8 @@
       "due": {
         "renewal_year": 9,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -253,7 +260,8 @@
       "due": {
         "renewal_year": 10,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -285,7 +293,8 @@
       "due": {
         "renewal_year": 11,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -317,7 +326,8 @@
       "due": {
         "renewal_year": 12,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -349,7 +359,8 @@
       "due": {
         "renewal_year": 13,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -381,7 +392,8 @@
       "due": {
         "renewal_year": 14,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -413,7 +425,8 @@
       "due": {
         "renewal_year": 15,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -445,7 +458,8 @@
       "due": {
         "renewal_year": 16,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -477,7 +491,8 @@
       "due": {
         "renewal_year": 17,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -509,7 +524,8 @@
       "due": {
         "renewal_year": 18,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -541,7 +557,8 @@
       "due": {
         "renewal_year": 19,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -573,7 +590,8 @@
       "due": {
         "renewal_year": 20,
         "base": "filing",
-        "catch_up": "grant"
+        "catch_up": "grant",
+        "day": "day_before"
       },
       "payable": "after_grant",
       "sources": [
@@ -598,6 +616,7 @@
     "Not listed on the EPO page, so not in the total: the costs of publishing the translation (the EPO page says fees are payable but gives no amount).",
     "Renewal fees only for the years after the year of grant (EPC Art. 141(1)); that year and earlier ones are paid to the EPO.",
     "Amounts: EPO, National Law relating to the EPC, 2026 edition (situation in January 2026).",
+    "Renewal fees are due on the last day of the patent year before the one they pay for (EPO, National Law relating to the EPC, 2026 edition, VI.A).",
     "Not included: translation costs, late payment, restoration, representatives, bank charges."
   ]
 }
