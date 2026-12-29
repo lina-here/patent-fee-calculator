@@ -1,0 +1,513 @@
+[
+  {
+    "id": "KN-1",
+    "title": "PCT national phase Saint Kitts and Nevis, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "kn-1",
+      "label": "PCT national phase Saint Kitts and Nevis, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "KN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "XCD": 1950
+      }
+    },
+    "worked": "International phase lines as in CR-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (KN), Annex KN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#national_chapter), not from the calculator. 20 claims. nat_filing_fee 400 + publication_fee 50 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 300 + renewal_5 300 + renewal_6 300 + renewal_7 300 = 1950 XCD. The k-th annual fee is due at the start of year k+1, counted from the filing date. The 14th and later annual fees (printed as 50 XCD, which looks wrong) are left out. No examination or grant fee is listed. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "KN-2",
+    "title": "PCT national phase Saint Kitts and Nevis, RO/US, ISA US, US large company, 25 claims, 20 years",
+    "scenario": {
+      "id": "kn-2",
+      "label": "PCT national phase Saint Kitts and Nevis, RO/US, ISA US, US large company, 25 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "KN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 350,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 350,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 400,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "XCD": 4250
+      }
+    },
+    "worked": "International phase lines as in CR-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (KN), Annex KN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#national_chapter), not from the calculator. 25 claims. nat_filing_fee 400 + publication_fee 50 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 300 + renewal_5 300 + renewal_6 300 + renewal_7 300 + renewal_8 350 + renewal_9 350 + renewal_10 400 + renewal_11 400 + renewal_12 400 + renewal_13 400 = 4250 XCD. The k-th annual fee is due at the start of year k+1, counted from the filing date. The 14th and later annual fees (printed as 50 XCD, which looks wrong) are left out. No examination or grant fee is listed. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "KN-3",
+    "title": "Direct filing Saint Kitts and Nevis, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "kn-3",
+      "label": "Direct filing Saint Kitts and Nevis, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "KN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "KN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 350,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 350,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 400,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "XCD": 4250
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (KN), Annex KN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#national_chapter), not from the calculator. 15 claims. filing_fee 400 + publication_fee 50 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 300 + renewal_5 300 + renewal_6 300 + renewal_7 300 + renewal_8 350 + renewal_9 350 + renewal_10 400 + renewal_11 400 + renewal_12 400 + renewal_13 400 = 4250 XCD. The k-th annual fee is due at the start of year k+1, counted from the filing date. The 14th and later annual fees (printed as 50 XCD, which looks wrong) are left out. No examination or grant fee is listed. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "KN-4",
+    "title": "Direct filing Saint Kitts and Nevis, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "kn-4",
+      "label": "Direct filing Saint Kitts and Nevis, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "KN",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US inventor",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US"
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "KN"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_1",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 350,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 350,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "XCD": 2650
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (KN), Annex KN.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=KN&doc-lang=en#national_chapter), not from the calculator. 15 claims. filing_fee 400 + publication_fee 50 + renewal_1 100 + renewal_2 100 + renewal_3 100 + renewal_4 300 + renewal_5 300 + renewal_6 300 + renewal_7 300 + renewal_8 350 + renewal_9 350 = 2650 XCD. The k-th annual fee is due at the start of year k+1, counted from the filing date. The 14th and later annual fees (printed as 50 XCD, which looks wrong) are left out. No examination or grant fee is listed. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  }
+]

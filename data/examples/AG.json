@@ -1,0 +1,618 @@
+[
+  {
+    "id": "AG-1",
+    "title": "PCT national phase Antigua and Barbuda, RO/US, ISA US, US large company, 20 claims, 8 years",
+    "scenario": {
+      "id": "ag-1",
+      "label": "PCT national phase Antigua and Barbuda, RO/US, ISA US, US large company, 20 claims, 8 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 20,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 8,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 75,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_publication",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "XCD": 5425
+      }
+    },
+    "worked": "International phase lines as in CR-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (AG), Annex AG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AG&doc-lang=en#national_chapter), not from the calculator. 20 claims. nat_filing_fee 800 + nat_publication_fee 75 + grant_fee 1000 + grant_publication 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 = 5425 XCD. Annual fees for years 2-8, counted from the filing date; years before entry paid at entry. No examination fee amount is given in the annex, so none is counted. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "AG-2",
+    "title": "PCT national phase Antigua and Barbuda, RO/US, ISA US, US large company, 25 claims, 20 years",
+    "scenario": {
+      "id": "ag-2",
+      "label": "PCT national phase Antigua and Barbuda, RO/US, ISA US, US large company, 25 claims, 20 years",
+      "route": "pct",
+      "ro": "US",
+      "isa": "US",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "intl_filing_date": "2027-06-01",
+      "applicants": [
+        {
+          "name": "US large company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000,
+          "gross_income_usd": 50000000,
+          "prior_us_applications": 50,
+          "licensed_to_large": false
+        }
+      ],
+      "counts": {
+        "claims_total": 25,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 1
+      },
+      "offices": [
+        "AG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "transmittal_fee",
+          "amount": 285,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "intl_filing_fee",
+          "amount": 1416,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "search_fee_USD",
+          "amount": 2400,
+          "currency": "USD"
+        },
+        {
+          "fee_id": "nat_filing_fee",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "nat_claims_fee",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "nat_publication_fee",
+          "amount": 75,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_publication",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 900,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1000,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1200,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1500,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1600,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1700,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1900,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2000,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "USD": 4101,
+        "XCD": 22875
+      }
+    },
+    "worked": "International phase lines as in CR-1 (same facts): 285 + 1,416 + 2,400 = 4,101 USD. Amounts read from the PCT Applicant's Guide, National Chapter (AG), Annex AG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AG&doc-lang=en#national_chapter), not from the calculator. 25 claims. nat_filing_fee 800 + nat_claims_fee 50 + nat_publication_fee 75 + grant_fee 1000 + grant_publication 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 + renewal_9 900 + renewal_10 1000 + renewal_11 1100 + renewal_12 1200 + renewal_13 1300 + renewal_14 1400 + renewal_15 1500 + renewal_16 1600 + renewal_17 1700 + renewal_18 1800 + renewal_19 1900 + renewal_20 2000 = 22875 XCD. Annual fees for years 2-20, counted from the filing date; years before entry paid at entry. No examination fee amount is given in the annex, so none is counted. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "AG-3",
+    "title": "Direct filing Antigua and Barbuda, no priority, US company, 15 claims, 20 years",
+    "scenario": {
+      "id": "ag-3",
+      "label": "Direct filing Antigua and Barbuda, no priority, US company, 15 claims, 20 years",
+      "route": "direct",
+      "ro": "AG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US company",
+          "kind": "company",
+          "nationality": "US",
+          "residence": "US",
+          "employees": 1000
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 20,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 75,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_publication",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 900,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1000,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_11",
+          "amount": 1100,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_12",
+          "amount": 1200,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_13",
+          "amount": 1300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_14",
+          "amount": 1400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_15",
+          "amount": 1500,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_16",
+          "amount": 1600,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_17",
+          "amount": 1700,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_18",
+          "amount": 1800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_19",
+          "amount": 1900,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_20",
+          "amount": 2000,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "XCD": 22825
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (AG), Annex AG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AG&doc-lang=en#national_chapter), not from the calculator. 15 claims. filing_fee 800 + publication_fee 75 + grant_fee 1000 + grant_publication 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 + renewal_9 900 + renewal_10 1000 + renewal_11 1100 + renewal_12 1200 + renewal_13 1300 + renewal_14 1400 + renewal_15 1500 + renewal_16 1600 + renewal_17 1700 + renewal_18 1800 + renewal_19 1900 + renewal_20 2000 = 22825 XCD. Annual fees for years 2-20, counted from the filing date; years before entry paid at entry. No examination fee amount is given in the annex, so none is counted. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  },
+  {
+    "id": "AG-4",
+    "title": "Direct filing Antigua and Barbuda, no priority, US natural person, 15 claims, 10 years",
+    "scenario": {
+      "id": "ag-4",
+      "label": "Direct filing Antigua and Barbuda, no priority, US natural person, 15 claims, 10 years",
+      "route": "direct",
+      "ro": "AG",
+      "chapter2": false,
+      "filing_format": "xml",
+      "language": "en",
+      "priority_date": "2026-06-01",
+      "applicants": [
+        {
+          "name": "US inventor",
+          "kind": "natural_person",
+          "nationality": "US",
+          "residence": "US"
+        }
+      ],
+      "counts": {
+        "claims_total": 15,
+        "claims_independent": 2,
+        "claims_multiple_dependent": 0,
+        "pages_total": 30,
+        "pages_description": 19,
+        "sheets": 30,
+        "drawings_sheets": 5,
+        "priority_claims": 0
+      },
+      "offices": [
+        "AG"
+      ],
+      "ep_states": [],
+      "ext_states": [],
+      "up_requested": false,
+      "entry_extended": {},
+      "years_budgeted": 10,
+      "include_renewals": true,
+      "display_currency": "USD",
+      "overrides": {}
+    },
+    "today": "2026-12-29",
+    "expected": {
+      "lines": [
+        {
+          "fee_id": "filing_fee",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "publication_fee",
+          "amount": 75,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_fee",
+          "amount": 1000,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "grant_publication",
+          "amount": 50,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_2",
+          "amount": 200,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_3",
+          "amount": 300,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_4",
+          "amount": 400,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_5",
+          "amount": 500,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_6",
+          "amount": 600,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_7",
+          "amount": 700,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_8",
+          "amount": 800,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_9",
+          "amount": 900,
+          "currency": "XCD"
+        },
+        {
+          "fee_id": "renewal_10",
+          "amount": 1000,
+          "currency": "XCD"
+        }
+      ],
+      "total_by_currency": {
+        "XCD": 7325
+      }
+    },
+    "worked": "Direct filing on 2026-06-01, no international phase. Amounts read from the PCT Applicant's Guide, National Chapter (AG), Annex AG.I (https://pctlegal.wipo.int/eGuide/view-doc.xhtml?doc-code=AG&doc-lang=en#national_chapter), not from the calculator. 15 claims. filing_fee 800 + publication_fee 75 + grant_fee 1000 + grant_publication 50 + renewal_2 200 + renewal_3 300 + renewal_4 400 + renewal_5 500 + renewal_6 600 + renewal_7 700 + renewal_8 800 + renewal_9 900 + renewal_10 1000 = 7325 XCD. Annual fees for years 2-10, counted from the filing date; years before entry paid at entry. No examination fee amount is given in the annex, so none is counted. No reductions exist. Today's amounts are used for every later year.",
+    "author": "independent",
+    "checked_on": "2026-12-29"
+  }
+]
