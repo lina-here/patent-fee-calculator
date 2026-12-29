@@ -965,5 +965,21 @@
     }
   ],
   "SC": [],
-  "JM": []
+  "JM": [],
+  "AM": [
+    {
+      "saving": "75% off the national fees",
+      "who": "Every applicant is an individual or a company with fewer than 25 employees.",
+      "counts": [
+        "small_75"
+      ]
+    },
+    {
+      "saving": "50% off the national fees",
+      "who": "Every applicant is a company with 25 to 100 employees. Companies with 50 to 100 employees qualify too, but the calculator charges them the full fee: check with the Office.",
+      "counts": [
+        "entity_50"
+      ]
+    }
+  ]
 }
