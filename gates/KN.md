@@ -387,7 +387,7 @@ Settings that apply to every office:
 - Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.
 - Amounts: PCT Applicant's Guide, Annex KN.I, in the version valid from 13 March 2025. The Annex gives no start date per fee, so each amount is taken as in force from that date.
 - Not listed in the Guide, so not in the total: examination and grant fees (the fee annex names none).
-- Not listed in the Guide, so not in the total: the annual fees of the 14th year and later, held because the printed amount looks wrong.
+- Not in the total: the annual fees of the 14th year and later. The Guide prints 50 XCD a year for them, after 400 XCD for the 10th to the 13th; this looks like a misprint, so they are left out until checked with the Office.
 - Grant assumed 24 months after national phase entry (PCT) or filing (direct): WIPO's statistical country profiles give no grant delay for this Office, so this is the calculator's own assumption. You can change this under the office's assumptions.
 - Not included: late payment, extensions of time, restoration, amendments, oppositions, appeals, translations, attorney fees.
 

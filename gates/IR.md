@@ -1,6 +1,6 @@
 # Gate sheet: Iran (Islamic Republic of) (IR)
 
-Generated on 2026-12-23.
+Generated on 2026-12-29.
 
 Read each part below. The office can go live only when you approve it at the end.
 Amounts in the examples are calculated as if every office with data were switched on.
@@ -354,7 +354,7 @@ Engine result matches the independent example: yes
 
 No held records.
 
-## Stale records (checked more than 45 days before 2026-12-23)
+## Stale records (checked more than 45 days before 2026-12-29)
 
 No stale records.
 
@@ -379,7 +379,7 @@ Settings that apply to every office:
 ## Assumptions
 
 - Two routes: PCT national phase and direct filing. The Guide's fee annex lists the Office's fees for the national phase; the same amounts are taken for a direct filing.
-- Amounts: PCT Applicant's Guide, Annex IR.I, in the version valid from 1 January 2026. The Annex gives no start date per fee, so each amount is taken as in force from that date.
+- Amounts: PCT Applicant's Guide, Annex IR.I, in the version valid from 24 December 2026 (its amounts are the same as in the version of 1 January 2026). The Annex gives no start date per fee, so each amount is taken as in force from that date.
 - Not listed in the Guide, so not in the total: any examination fee.
 - The first annual fee is payable two years after filing (Guide, IR.05).
 - Grant assumed 5 months after national phase entry (PCT) or filing (direct): the Office's average grant delay of 5.0 months (WIPO statistical country profile 2025), rounded up. You can change this under the office's assumptions.
