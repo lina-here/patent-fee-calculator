@@ -108,10 +108,12 @@ test("fee reductions and the costs left out are in Advanced only; no included/ex
   );
   await page.locator("#toggle-attorney-and-agent-fees").click();
   await page.locator("#attorney-on").check();
-  await expect(note).toHaveText(
-    "Attorney and agent fees are incomplete: some work has no published price. " +
-      "Not considered in the calculation: translation costs, late fees, office action costs beyond one reply, bank and payment charges, and currency conversion costs.",
-  );
+  const leftOut = "Not considered in the calculation: translation costs, late fees, office action costs beyond one reply, bank and payment charges, and currency conversion costs.";
+  // the United States has a published price for every step; Peru for none
+  await expect(note).toHaveText(`Attorney and agent fees are an estimate, shown apart from the official fees. ${leftOut}`);
+  await page.locator("#office-filter").fill("Peru");
+  await page.locator("#office-PE").check();
+  await expect(note).toHaveText(`Attorney and agent fees are incomplete: some work has no published price. ${leftOut}`);
 });
 
 test("Basic opens every section, Advanced only the offices; a section folded by hand stays folded", async ({ page }) => {
