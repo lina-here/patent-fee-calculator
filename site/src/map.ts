@@ -422,27 +422,30 @@ async function startMap(root: HTMLElement): Promise<void> {
   });
   // ARIPO members with fees of their own here are drawn with their national patent
   const ownPatent = (data.offices.find((office) => office.code === "AP")?.member_states ?? []).filter((code) => codes.includes(code));
+  price(); // first pricing: the notes name the countries whose figures include a reduction
+  const reduced = listed.filter((code) => costs.get(code)?.reduced).map(nameOf);
+  const reducedText = reduced.length ? `, except ones open to every applicant, such as a lower fee for filing online, in ${listText(reduced)}` : "";
   const notes = [
-    `Each country shows one patent filed directly at each country's own office, with one claim, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no reductions, late fees or translations.`,
+    `Each country shows one patent filed directly at each country's own office, with one claim and no fees for pages, kept for ${data.settings.patent_term_years} years. Standard fees at today's amounts: no late fees or translations, and no reductions${reducedText}.`,
     ...(codes.includes("OA") ? ["One OAPI patent covers all its member countries in Africa, so the total is for all of them together."] : []),
     ...(codes.includes("AP") ? [`In the countries of ARIPO, the African regional office, the cost is an ARIPO patent kept in that one country. ${listText(ownPatent.map((code) => countryOf(code) ?? code))} show their own national patent.`] : []),
     "Regional patents are in each country's card, the bar chart and the table: the Unitary Patent covers the EU countries taking part; the Eurasian patent counts yearly fees for Russia only; the ARIPO patent is kept in all its member countries; other European countries show a European patent taking effect in that country alone. A regional patent covers several countries, so its total is for all of them together. Where no national patent is priced, the country is coloured by its regional patent. Cabo Verde, Comoros, Mauritius and Sao Tome and Principe are too small to draw: see the table.",
-    "Each European country in colour shows a national patent, filed and renewed at that country's own office. Not every office examines it fully: some, such as the Netherlands and Lithuania, grant it without checking that the invention is new. Montenegro is not included yet.",
+    "Each European country in colour shows a national patent, filed and renewed at that country's own office. Not every office examines it fully: some, such as the Netherlands and Lithuania, grant it without checking that the invention is new. Montenegro has no national patent here yet: it is coloured by its European patent.",
     "Agent fees are known for national patents only: regional patents show official fees.",
-    "Agent fees are left out unless you add them. They are the middle of the prices that law firms publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
-    "Colours show official fees only, so every country is compared on the same basis. If you add agent fees, countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
+    "Agent fees are left out unless you add them. They are the midpoint of the range of prices that law firms and universities publish. Few firms publish prices, so these amounts are not accurate: use them as a rough guide only. They cover the work listed under each country, with one office action, and leave out writing the application, because you pay for it once.",
+    "Colours show official fees, so every country is compared on the same basis. If you add agent fees, the colours include them, so countries with a published price look dearer than those without one. Each kind of fee has its own colour scale.",
     "Some offices charge one fee for several stages, or nothing at a stage. Those countries are pale yellow when you show that stage alone.",
     ...(data.rates ? [`Converted at ${ratesText(data, data.rates.date, codes.flatMap((code) => (data.files[code]?.fees ?? []).map((fee) => fee.versions[0].currency)))}.`] : []),
     CREDIT,
   ];
-  price();
   root.replaceChildren(
     element("div", { className: "map-controls" }, [
       element("div", { className: "field" }, [element("label", { htmlFor: "map-currency", textContent: "Show amounts in" }), currencySelect]),
       agentsField,
     ]),
     element("section", { className: "map-card" }, [mapTitle, layerGroup, agentsNote, frame, legend, bars, figures]),
-    element("section", { className: "map-notes" }, [element("h2", { textContent: "How this is worked out" }), element("ul", {}, notes.map((text) => element("li", { textContent: text })))]),
+    // folded: the notes are for checking, the map comes first (Lina 2026-12-30)
+    element("details", { className: "map-notes" }, [element("summary", { textContent: "How this is worked out" }), element("ul", {}, notes.map((text) => element("li", { textContent: text })))]),
   );
   draw();
   root.dataset.ready = "true";

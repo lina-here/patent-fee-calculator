@@ -15,6 +15,7 @@ export interface CountryCost {
   official: number; // everything this country alone costs
   agent: number | null; // middle of the published range; null: none published, or no upper end
   agentDetail: OfficeEstimate | null;
+  reduced: boolean; // a reduction applied: the Basic version keeps those open to every applicant (online filing, first filing)
 }
 
 // standard(office): that office's scenario (direct filing there). null: the office's currency has no rate.
@@ -33,6 +34,7 @@ export function countryCost(office: string, standard: Scenario, data: Dataset, t
   const range = agentDetail?.total ?? null;
   return {
     office, parts, agentDetail,
+    reduced: lines.some((line) => line.reductions.length > 0),
     official: sumParts(parts),
     agent: range && range.high !== null ? (range.low + range.high) / 2 : null, // unit: middle of two
   };
