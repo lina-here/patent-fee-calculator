@@ -1,0 +1,124 @@
+{
+ "office": "NAT-CH",
+ "figures": [
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 3500,
+   "high": 7000,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Attorney fees for writing the patent specification.",
+   "source": {
+    "publisher": "Swiss Federal Institute of Intellectual Property (IPI/IGE)",
+    "kind": "office",
+    "url": "https://www.ige.ch/en/blog/blog-article/price-check-how-much-does-a-patent-cost",
+    "published": "2019-09-04",
+    "checked_on": "2026-12-30",
+    "quote": "Attorney fees for the patent specification – 3500 to 7000 Swiss francs"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 5000,
+   "high": 12000,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Professional drafting and filing of a patent application (firm FAQ, not limited to the Swiss route; official fees quoted separately).",
+   "source": {
+    "publisher": "Rentsch Partner",
+    "kind": "law_firm",
+    "url": "https://www.rentschpartner.ch/patent-law/faq/wieviel-kostet-eine-patentanmeldung",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Für die professionelle Ausarbeitung und Hinterlegung einer Patentanmeldung muss typischerweise mit Kosten zwischen CHF 5'000.– und CHF 12'000.– gerechnet werden. [professional drafting and filing typically costs between CHF 5,000 and 12,000]"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 4000,
+   "high": 5000,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Patent attorney drafting the application from the inventor's information.",
+   "source": {
+    "publisher": "Hochschule Luzern Smart-up (U. Grueter, E. Zwick)",
+    "kind": "university",
+    "url": "https://digilaw.ch/wp-content/uploads/2020/11/HSLU-Smart-up-Grueter-Zwick-Der-sichere-und-guenstige-Wege-zum-Patentschutz.pdf",
+    "published": "2018-02-18",
+    "checked_on": "2026-12-30",
+    "quote": "Dies kostet in den meisten Fällen rund CHF 4'000 bis 5'000. [preceding sentence: the application is written by a patent attorney; this usually costs about CHF 4,000 to 5,000]"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 1200,
+   "high": 1200,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Filing a Swiss application; drafting charged separately; CHF 220 clerical flat fee extra.",
+   "source": {
+    "publisher": "P&TS SA",
+    "kind": "law_firm",
+    "url": "https://www.patentattorneys.ch/wp-content/uploads/2026/06/Tarifs-brevets-designs-marques-EN-2026.pdf",
+    "published": "2026-06",
+    "checked_on": "2026-12-30",
+    "quote": "CH060-2 Filing a Swiss Patent Application CHF 200.00 CHF 1200.00 [columns: official fees CHF 200.00, internal fees CHF 1,200.00]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 140,
+   "high": 280,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Paying one annual fee: CHF 140 with consolidated reminder, CHF 280 with individual reminder; official fee extra.",
+   "source": {
+    "publisher": "P&TS SA",
+    "kind": "law_firm",
+    "url": "https://www.patentattorneys.ch/wp-content/uploads/2026/06/Tarifs-brevets-designs-marques-EN-2026.pdf",
+    "published": "2026-06",
+    "checked_on": "2026-12-30",
+    "quote": "CH320-21 Payment of renewal fees: CHF 140.00 ... CH320-22 Payment of renewal fees: individual CHF 280.00"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 800,
+   "high": 800,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Minimum fee to file a Swiss application; covers usual administrative work only, attorney work and VAT extra.",
+   "source": {
+    "publisher": "Bohest",
+    "kind": "law_firm",
+    "url": "https://de.cdn-website.com/d3a059f39fd845e78c2d0c70cb783dd6/files/uploaded/TARIF-D.pdf",
+    "published": "2026-07",
+    "checked_on": "2026-12-30",
+    "quote": "1. Einreichung der Patentanmeldung 200.-- 800.-- [filing the application: official fee 200, fee 800]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 150,
+   "high": 150,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Minimum fee to pay one Swiss annual fee; official fee and VAT extra.",
+   "source": {
+    "publisher": "Bohest",
+    "kind": "law_firm",
+    "url": "https://de.cdn-website.com/d3a059f39fd845e78c2d0c70cb783dd6/files/uploaded/TARIF-D.pdf",
+    "published": "2026-07",
+    "checked_on": "2026-12-30",
+    "quote": "14. a. Zahlung von Jahresgebühren ... für das 4. Jahr 100.-- 150.-- [paying annual fees, year 4: official 100, fee 150; same 150 fee for years 4 to 20]"
+   }
+  }
+ ]
+}

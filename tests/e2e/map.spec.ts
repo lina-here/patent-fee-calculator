@@ -144,8 +144,8 @@ test("agent fees are off until added; then they change the colours, the card and
   expect(await brazil.getAttribute("data-band")).toBe(unpriced);
   const cells = (await row(page, "India").locator("td").allTextContents()).map(number);
   expect(Math.abs(cells[officialCell] + cells[officialCell + 1] - cells[officialCell + 2])).toBeLessThanOrEqual(1);
-  await expect(row(page, "China")).toContainText(/from [\d,]+ EUR/); // a starting price is named as one, never added
-  await expect(row(page, "China")).toContainText("Official fees only");
+  await expect(row(page, "Singapore")).toContainText(/from [\d,]+ EUR/); // a starting price is named as one, never added
+  await expect(row(page, "Singapore")).toContainText("Official fees only");
   await india.click();
   await expect(page.locator(".map-tip")).toContainText("Together");
   await page.reload();
@@ -181,7 +181,7 @@ test("all countries in a bar chart: folded at first, follows the layer and the a
   const before = await figure("IN");
   await page.locator("#map-agents").check();
   expect(await figure("IN")).toBeGreaterThan(before);
-  await expect(bars.locator('li[data-office="BR"]')).toContainText("Official fees only.");
+  await expect(bars.locator('li[data-office="PE"]')).toContainText("Official fees only.");
   await page.locator('.layer-choice input[value="examination"]').check();
   await expect(bars.locator(".bar-list")).toBeVisible();
   await expect(bars.locator(".bar-legend li")).toHaveText(["Search and examination"]);

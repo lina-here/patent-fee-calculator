@@ -1,0 +1,124 @@
+{
+  "office": "NAT-NL",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 4000,
+      "high": 7000,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Patent attorney's average fee for drafting the patent application.",
+      "source": {
+        "publisher": "DOGIO IP",
+        "kind": "law_firm",
+        "url": "https://dogiopatents.nl/wat-kost-het-inhuren-van-een-octrooigemachtigde/",
+        "published": "2026-08-07",
+        "checked_on": "2026-12-30",
+        "quote": "Het inhuren van een octrooigemachtigde kost gemiddeld tussen de circa 4.000 en 7.000 euro voor het opstellen van de octrooiaanvraag. [Hiring a patent attorney costs on average between about 4,000 and 7,000 euros for drafting the patent application.]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 10000,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Patent attorney's writing of a Dutch application, on top of the office fees.",
+      "source": {
+        "publisher": "Octrooicentrum Nederland (brochure 'Ondernemen met octrooien')",
+        "kind": "office",
+        "url": "https://www.octrooicentrum.nl/sites/default/files/2025-12/Brochure%20-%20Ondernemen%20met%20octrooien.pdf",
+        "published": "2024-09",
+        "checked_on": "2026-12-30",
+        "quote": "Het schrijven kost tussen de € 5.000 en € 10.000, afhankelijk van het tarief van de octrooigemachtigde en de complexiteit van de uitvinding. [The writing costs between EUR 5,000 and EUR 10,000, depending on the patent attorney's rate and the complexity of the invention.]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 6500,
+      "high": 8500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney writes the Dutch application, follows filing procedures and advises; filing fees and search are separate rows.",
+      "source": {
+        "publisher": "EP&C Patent Attorneys",
+        "kind": "law_firm",
+        "url": "https://www.epc.nl/en/patent-application",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Costs of engaging a patent attorney | € 6,500 to € 8,500 | Writing a patent application"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5800,
+      "high": 5800,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Fixed price for writing the patent application, excluding VAT; filing is charged separately.",
+      "source": {
+        "publisher": "Inaday Patent",
+        "kind": "law_firm",
+        "url": "https://inaday.eu/nl/patenten/tarieven",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "3. Schrijven van de patentaanvraag (€ 5.800,- excl. btw) [3. Writing the patent application (EUR 5,800 excl. VAT)]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1000,
+      "high": 1500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney's advice on the novelty search report (the Dutch national patent has no substantive examination).",
+      "source": {
+        "publisher": "EP&C Patent Attorneys",
+        "kind": "law_firm",
+        "url": "https://www.epc.nl/en/patent-application",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Advice novelty report | €1,000 to €1,500"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1400,
+      "high": 1400,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Fixed price for advice on the outcome of the official novelty search, excluding VAT.",
+      "source": {
+        "publisher": "Inaday Patent",
+        "kind": "law_firm",
+        "url": "https://inaday.eu/nl/patenten/tarieven",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Wanneer de uitkomst van het officiële internationale nieuwheidsonderzoek binnen is adviseren wij u voor € 1.400,- exclusief btw over de uitkomst van dit onderzoek. [When the result of the official international novelty search is in, we advise you on it for EUR 1,400 excl. VAT.]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "hour",
+      "low": 98,
+      "high": 138,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Hourly rate excluding 21% VAT, depending on the size of the client.",
+      "source": {
+        "publisher": "BudgetPatent",
+        "kind": "law_firm",
+        "url": "https://budgetpatent.nl/wat-kost-een-octrooi/",
+        "published": "2026-09-07",
+        "checked_on": "2026-12-30",
+        "quote": "Mijn uurtarief (excl. 21% btw) is €98 voor particulieren, €118 voor ondernemingen met 1 – 5 medewerkers, en €138 voor ondernemingen met meer dan 5 medewerkers. [My hourly rate (excl. 21% VAT) is EUR 98 for private persons, EUR 118 for firms with 1-5 staff, EUR 138 for firms with more than 5 staff.]"
+      }
+    }
+  ]
+}

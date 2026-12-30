@@ -1,0 +1,158 @@
+{
+  "office": "NAT-GB",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2000,
+      "high": 6000,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing a UK patent application, plus VAT; official fees stated separately.",
+      "source": {
+        "publisher": "Patent Outsourcing Limited",
+        "kind": "law_firm",
+        "url": "https://patentoutsourcing.com/ip-costs",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Our professional fees for preparing and filing a UK patent application\nare typically between £2,000 and £6,000 plus VAT."
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1000,
+      "high": 2000,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Preparation of specification and filing of a UK application of average length and complexity, plus VAT.",
+      "source": {
+        "publisher": "IP-Active.com Ltd",
+        "kind": "law_firm",
+        "url": "https://ip-active.com/about-ip-active/patent-applications-costs.php",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Preparation of specification and filing of UK patent\napplication | £1000 to £2000 plus VAT"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1000,
+      "high": 10000,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing a patent application; official filing and search fees added on top.",
+      "source": {
+        "publisher": "Panoramix IP",
+        "kind": "law_firm",
+        "url": "https://panoramixip.co.uk/how-much-does-a-patent-application-cost-uk/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Prepare and file a patent application – £1,000 – 10,000"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 1105,
+      "high": 1105,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Fixed fee for UKIPO national phase entry of a PCT application; official fees listed separately.",
+      "source": {
+        "publisher": "Gill Jennings & Every LLP",
+        "kind": "law_firm",
+        "url": "https://www.gje.com/wp-content/uploads/2026/03/GJE-Master-Fee-Schedule.pdf",
+        "published": "2026-01",
+        "checked_on": "2026-12-30",
+        "quote": "UKIPO national phase entry of a PCT application ... Filing application at UKIPO, includes: paying filing, search and examination 1105 250 [GBP; GJE fee 1105, official fees 250 in the next column]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 300,
+      "high": 1500,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Reviewing, reporting and responding to an examination report.",
+      "source": {
+        "publisher": "Panoramix IP",
+        "kind": "law_firm",
+        "url": "https://panoramixip.co.uk/how-much-does-a-patent-application-cost-uk/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Review, report, and respond to examination report – £300 – 1,500 (there may be several rounds of examination)"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 290,
+      "high": null,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Reporting and responding to a further examination report; 290 plus time charges.",
+      "source": {
+        "publisher": "Gill Jennings & Every LLP",
+        "kind": "law_firm",
+        "url": "https://www.gje.com/wp-content/uploads/2026/03/GJE-Master-Fee-Schedule.pdf",
+        "published": "2026-01",
+        "checked_on": "2026-12-30",
+        "quote": "Reporting and responding to further examination report 290 + time [GBP]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 225,
+      "high": 225,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Reviewing the grant document and reporting it.",
+      "source": {
+        "publisher": "Panoramix IP",
+        "kind": "law_firm",
+        "url": "https://panoramixip.co.uk/how-much-does-a-patent-application-cost-uk/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Review grant document and report – £225"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 290,
+      "high": 290,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Docketing and reporting grant and forwarding the certificate (also covers acting as address for service).",
+      "source": {
+        "publisher": "Gill Jennings & Every LLP",
+        "kind": "law_firm",
+        "url": "https://www.gje.com/wp-content/uploads/2026/03/GJE-Master-Fee-Schedule.pdf",
+        "published": "2026-01",
+        "checked_on": "2026-12-30",
+        "quote": "Docketing and reporting grant, forwarding grant certificate and acting as 290 [GBP]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 250,
+      "high": 250,
+      "currency": "GBP",
+      "excludes_official_fees": true,
+      "basis": "Yearly renewal handling fee, charged on top of the official renewal fee.",
+      "source": {
+        "publisher": "Panoramix IP",
+        "kind": "law_firm",
+        "url": "https://panoramixip.co.uk/how-much-does-a-patent-application-cost-uk/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Renewal fees – £250 per year + official maintenance fees"
+      }
+    }
+  ]
+}

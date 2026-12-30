@@ -1,0 +1,175 @@
+{
+  "office": "MX",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 12000,
+      "high": null,
+      "currency": "MXN",
+      "excludes_official_fees": true,
+      "basis": "From price incl. VAT: interview, description, claims, drawings, documents and filing; IMPI fees, substantive replies, grant and annuities extra.",
+      "source": {
+        "publisher": "DATSO",
+        "kind": "law_firm",
+        "url": "https://www.datso.com.mx/invenciones-1/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Patente de invención [...] Desde $12,000 MXN [...] Honorarios con IVA · Derechos IMPI aparte [From MXN 12,000, VAT included, IMPI fees separate]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 10000,
+      "high": 30000,
+      "currency": "MXN",
+      "excludes_official_fees": true,
+      "basis": "Firm article estimate of professional fees for registering a patent (not limited to drafting); official fees listed separately.",
+      "source": {
+        "publisher": "Yaregistrala",
+        "kind": "law_firm",
+        "url": "https://yaregistrala.net/registro-de-patentes-en-mexico-en-que-consiste/",
+        "published": "2025-09-30",
+        "checked_on": "2026-12-30",
+        "quote": "Honorarios profesionales: entre $10,000 y $30,000 MXN, dependiendo del despacho o consultor. [Professional fees MXN 10,000 to 30,000]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 6500,
+      "high": 6500,
+      "currency": "MXN",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for filing a patent application or PCT national stage entry (Chapter I or II) at IMPI; minimum fee, 16% VAT extra.",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/honorarios/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Entrada a la Fase Nacional de acuerdo al Capítulo I [...] $6,500 [National phase entry, Chapter I]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 700,
+      "high": 750,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Same firm's USD schedule for foreign clients: PCT national stage entry (Chapter I or II) $700, direct patent filing $750; official fees listed in a separate column, VAT extra.",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/fees/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing before the Mexican Institute of Industrial Property (IMPI) a patent application (including substantive examination) [...] $750 [...] Entering into the National Stage in accordance with Chapter I of PCT [...] $700"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 4500,
+      "high": null,
+      "currency": "MXN",
+      "excludes_official_fees": true,
+      "basis": "Minimum fee for preparing and filing amendments or a reply to an office action (analysing and reporting the action is a further $3,500 minimum); VAT extra.",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/honorarios/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Preparación y presentación de enmiendas, ya sean voluntarias o en respuesta a acciones oficiales del IMPI [...] $4,500 mínimo [Amendments or response to official actions]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 330,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Minimum fee for preparing and filing amendments or a response to an official action (reporting the action is a further $275 minimum).",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/fees/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Preparing and filing amendments, either voluntary or in response to official actions [...] $330 minimum"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 1500,
+      "high": 1500,
+      "currency": "MXN",
+      "excludes_official_fees": true,
+      "basis": "Reviewing and paying final fees to obtain the patent; VAT extra.",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/honorarios/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Revisión y pago de derechos finales para obtener una patente [...] $1,500 [Grant formalities]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100,
+      "high": 100,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Revision and payment of the notice of allowance.",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/fees/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Revision and payment of notice of allowance [...] $100"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 800,
+      "high": 800,
+      "currency": "MXN",
+      "excludes_official_fees": true,
+      "basis": "Fee for each annuity payment; VAT extra.",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/honorarios/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Por cada pago de anualidad [...] $800 [Each annuity payment]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 300,
+      "high": 300,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Fee for each annuity payment as printed on the USD page (much higher than the firm's MXN page).",
+      "source": {
+        "publisher": "Mendez+Cortes, S.C.",
+        "kind": "law_firm",
+        "url": "https://mencort.mx/pagina/fees/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "For each annuity payment [...] $300"
+      }
+    }
+  ]
+}

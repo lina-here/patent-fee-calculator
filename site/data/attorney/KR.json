@@ -2,71 +2,275 @@
   "office": "KR",
   "figures": [
     {
+      "service": "drafting",
+      "unit": "case",
+      "low": 800000,
+      "high": 4000000,
+      "currency": "KRW",
+      "excludes_official_fees": true,
+      "basis": "Market range the firm states for one domestic filing (specification and filing), not its own price list (800,000 to 4,000,000 won).",
+      "source": {
+        "publisher": "특허법률사무소 도아 (Doa IP Law)",
+        "kind": "law_firm",
+        "url": "https://doahip.com/patent-costs/",
+        "published": "2026-12-23",
+        "checked_on": "2026-12-30",
+        "quote": "국내 특허출원 1건의 대리인 수수료는 통상 80만원대에서 400만원대 사이에서 형성됩니다."
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1500000,
+      "high": 2500000,
+      "currency": "KRW",
+      "excludes_official_fees": true,
+      "basis": "Typical attorney fee at the filing stage, as the firm states it (1,500,000 to 2,500,000 won).",
+      "source": {
+        "publisher": "하앤유특허법률사무소 (Ha & Yoo Patent Law Firm)",
+        "kind": "law_firm",
+        "url": "https://ha-yoo.com/intellectual-property-information/%ED%8A%B9%ED%97%88%EC%B6%9C%EC%9B%90%C2%B7%EB%93%B1%EB%A1%9D%EB%B9%84%EC%9A%A9-%ED%8A%B9%ED%97%88%EC%B6%9C%EC%9B%90%EB%B6%80%ED%84%B0-%EB%93%B1%EB%A1%9D%EA%B9%8C%EC%A7%80-%EB%8B%A8%EA%B3%84%EB%B3%84-%EB%B9%84%EC%9A%A9-%EA%B5%AC%EC%A1%B0-%EB%B6%84%EC%84%9D-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC",
+        "published": "2025-10-14",
+        "checked_on": "2026-12-30",
+        "quote": "통상적으로 출원단계에서 150~250만 원 내외,"
+      }
+    },
+    {
       "service": "entry",
       "unit": "case",
-      "low": 850,
+      "low": 800,
+      "high": 800,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "PCT national phase entry or filing; Korean specification preparation charged extra from US$200.",
+      "source": {
+        "publisher": "DONGCHEON IP LAW FIRM",
+        "kind": "law_firm",
+        "url": "https://dongcheon.online/eng/fees/",
+        "published": "2026-11",
+        "checked_on": "2026-12-30",
+        "quote": "Application for patent (incl. PCT national phase entry) ... | 800 | 46,000 | 33"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "PCT national phase entry or Paris-route filing; translation extra.",
+      "source": {
+        "publisher": "Lnbip (Korean patent attorney Taeyoung Lee)",
+        "kind": "law_firm",
+        "url": "https://www.lnbip.com/en/for-ip-firms/",
+        "published": "2026-10-13",
+        "checked_on": "2026-12-30",
+        "quote": "PCT national phase entry, or a direct (Paris route) patent or utility model filing ... $450"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 520,
+      "high": 640,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for national phase entry; translation extra.",
+      "source": {
+        "publisher": "Koreaiplaw.com (Korean patent attorneys)",
+        "kind": "law_firm",
+        "url": "https://koreaiplaw.com/guides/pct-national-phase-entry-korea",
+        "published": "2026-11",
+        "checked_on": "2026-12-30",
+        "quote": "Attorney fee — national phase entry (our published band) | USD 520–640"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 637.5,
       "high": 850,
       "currency": "USD",
       "excludes_official_fees": true,
-      "basis": "Filing an application in Korea. Translation into Korean is charged per word.",
+      "basis": "Representing an application, including PCT national phase: standard US$850, US$637.5 with the stated 25% discount.",
       "source": {
-        "publisher": "Kiyul",
+        "publisher": "Meta Intellectual Property",
         "kind": "law_firm",
-        "url": "https://kiyul.co.kr/en/korean_patent_application",
-        "published": "2026-11-24",
-        "checked_on": "2026-12-18",
-        "quote": "The base fee for filing a patent application is USD 910, including legal fees of USD 850 and official fees of USD 60"
+        "url": "https://img.metaip.co.kr/resources/fee_schedule.php",
+        "published": "2026-03-01",
+        "checked_on": "2026-12-30",
+        "quote": "Representing an application before the 850 35.38 ... 637.5"
       }
     },
     {
       "service": "prosecution",
-      "unit": "case",
-      "low": 250,
-      "high": 250,
+      "unit": "office_action",
+      "low": 400,
+      "high": 800,
       "currency": "USD",
       "excludes_official_fees": true,
-      "basis": "Managing the examination until grant.",
+      "basis": "Flat fee per office action response; 400 when only clarity objections, 800 otherwise.",
       "source": {
-        "publisher": "Kiyul",
+        "publisher": "DONGCHEON IP LAW FIRM",
         "kind": "law_firm",
-        "url": "https://kiyul.co.kr/en/korean_patent_application",
-        "published": "2026-11-24",
-        "checked_on": "2026-12-18",
-        "quote": "Upon entering the examination phase, we charge USD 250 for legal fees to manage the prosecution process until the grant"
+        "url": "https://dongcheon.online/eng/fees/",
+        "published": "2026-11",
+        "checked_on": "2026-12-30",
+        "quote": "Response to an Office Action (argument and/or amendment) — flat fee per response 50% (US$400) when the Office Action raises description/clarity formality objections only, with no prior-art rejection. | 800"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 800,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Response to a preliminary rejection or amendment for a patent or utility model.",
+      "source": {
+        "publisher": "Meta Intellectual Property",
+        "kind": "law_firm",
+        "url": "https://img.metaip.co.kr/resources/fee_schedule.php",
+        "published": "2026-03-01",
+        "checked_on": "2026-12-30",
+        "quote": "For Patent or Utility Model Application 800 or higher"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 300000,
+      "high": 600000,
+      "currency": "KRW",
+      "excludes_official_fees": true,
+      "basis": "Usual fee per office action as the firm states it (page also says 300,000-500,000) (300,000 to 600,000 won).",
+      "source": {
+        "publisher": "특허법률사무소 도아 (Doa IP Law)",
+        "kind": "law_firm",
+        "url": "https://doahip.com/patent-costs/",
+        "published": "2026-12-23",
+        "checked_on": "2026-12-30",
+        "quote": "통상 건당 30~60만원 선이며 ... 통상 건당 30~50만원 수준입니다."
       }
     },
     {
       "service": "grant",
       "unit": "case",
-      "low": 480,
-      "high": 480,
+      "low": 400,
+      "high": 400,
       "currency": "USD",
       "excludes_official_fees": true,
-      "basis": "Registering the patent.",
+      "basis": "Registration and reporting including 1st-3rd year annuity payment.",
       "source": {
-        "publisher": "Kiyul",
+        "publisher": "DONGCHEON IP LAW FIRM",
         "kind": "law_firm",
-        "url": "https://kiyul.co.kr/en/korean_patent_application",
-        "published": "2026-11-24",
-        "checked_on": "2026-12-18",
-        "quote": "Upon registration, we charge a legal fee of USD 480"
+        "url": "https://dongcheon.online/eng/fees/",
+        "published": "2026-11",
+        "checked_on": "2026-12-30",
+        "quote": "Registration and reporting (1st–3rd year annuities, incl. forwarding of the registration certificate) | 400"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 80,
+      "high": 80,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Registration fee payment on allowance, report and certificate included.",
+      "source": {
+        "publisher": "Lnbip (Korean patent attorney Taeyoung Lee)",
+        "kind": "law_firm",
+        "url": "https://www.lnbip.com/en/for-ip-firms/",
+        "published": "2026-10-13",
+        "checked_on": "2026-12-30",
+        "quote": "Registration fee payment on allowance (patents, utility models, designs)Report and electronic certificate included | $80"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 127.5,
+      "high": 170,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Registration (years 1-3): standard US$170, US$127.5 with the stated 25% discount.",
+      "source": {
+        "publisher": "Meta Intellectual Property",
+        "kind": "law_firm",
+        "url": "https://img.metaip.co.kr/resources/fee_schedule.php",
+        "published": "2026-03-01",
+        "checked_on": "2026-12-30",
+        "quote": "Patent (1 to 3 years; in a lump 170 57.69 ... 127.5"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 1000000,
+      "high": 1500000,
+      "currency": "KRW",
+      "excludes_official_fees": true,
+      "basis": "Typical attorney fee at the registration stage (1,000,000 to 1,500,000 won).",
+      "source": {
+        "publisher": "하앤유특허법률사무소 (Ha & Yoo Patent Law Firm)",
+        "kind": "law_firm",
+        "url": "https://ha-yoo.com/intellectual-property-information/%ED%8A%B9%ED%97%88%EC%B6%9C%EC%9B%90%C2%B7%EB%93%B1%EB%A1%9D%EB%B9%84%EC%9A%A9-%ED%8A%B9%ED%97%88%EC%B6%9C%EC%9B%90%EB%B6%80%ED%84%B0-%EB%93%B1%EB%A1%9D%EA%B9%8C%EC%A7%80-%EB%8B%A8%EA%B3%84%EB%B3%84-%EB%B9%84%EC%9A%A9-%EA%B5%AC%EC%A1%B0-%EB%B6%84%EC%84%9D-%EC%99%84%EB%B2%BD-%EC%A0%95%EB%A6%AC",
+        "published": "2025-10-14",
+        "checked_on": "2026-12-30",
+        "quote": "등록단계에서 100~150만원 수준이 일반적입니다."
       }
     },
     {
       "service": "renewal",
       "unit": "annuity",
-      "low": 150,
-      "high": 150,
+      "low": 100,
+      "high": 100,
       "currency": "USD",
       "excludes_official_fees": true,
-      "basis": "Paying one maintenance fee.",
+      "basis": "Attorney fee per annuity, years 4-20.",
       "source": {
-        "publisher": "Kiyul",
+        "publisher": "DONGCHEON IP LAW FIRM",
         "kind": "law_firm",
-        "url": "https://kiyul.co.kr/en/korean_patent_application",
-        "published": "2026-11-24",
-        "checked_on": "2026-12-18",
-        "quote": "For paying the maintenance fee for a patent, a service fee of USD 150 is required"
+        "url": "https://dongcheon.online/eng/fees/",
+        "published": "2026-11",
+        "checked_on": "2026-12-30",
+        "quote": "Annuities per year: 4th–6th / 7th–9th / 10th–12th / 13th–20th (basic + per claim) | 100"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 40,
+      "high": 40,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Annuity payment, first year paid; each further year paid at once adds US$20.",
+      "source": {
+        "publisher": "Lnbip (Korean patent attorney Taeyoung Lee)",
+        "kind": "law_firm",
+        "url": "https://www.lnbip.com/en/for-ip-firms/",
+        "published": "2026-10-13",
+        "checked_on": "2026-12-30",
+        "quote": "$40 + $20 per further year"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 100,
+      "high": 120,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee per annuity, from years 4-6 (100) to years 13-25 (120).",
+      "source": {
+        "publisher": "Meta Intellectual Property",
+        "kind": "law_firm",
+        "url": "https://img.metaip.co.kr/resources/fee_schedule.php",
+        "published": "2026-03-01",
+        "checked_on": "2026-12-30",
+        "quote": "(4th to 6th years; for each year) 100 43.08 ... (13th to 25th years; for each year) 120 286.92"
       }
     }
   ]

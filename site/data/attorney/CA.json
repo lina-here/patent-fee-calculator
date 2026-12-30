@@ -19,6 +19,40 @@
       }
     },
     {
+      "service": "entry",
+      "unit": "case",
+      "low": 995,
+      "high": 995,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Filing a Canadian patent application from existing text, including reporting the filing and certificate; official fees extra.",
+      "source": {
+        "publisher": "Brunet & Co",
+        "kind": "law_firm",
+        "url": "https://brunetco.com/patent-fee-schedule/",
+        "published": "2026-11-06",
+        "checked_on": "2026-12-30",
+        "quote": "For filing a Canadian patent application, our quotation is $995 professional fees plus $595 official fees"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 700,
+      "high": 700,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Filing a prepared Canadian application or PCT national phase entry, service fee only (2019 schedule).",
+      "source": {
+        "publisher": "Miltons IP Professional Corporation",
+        "kind": "law_firm",
+        "url": "https://miltonsip.com/wp-content/uploads/2019/10/CA-Intellectual-Property-Services-Fee-Schedule-miltons-IP-2019.pdf",
+        "published": "2019-01",
+        "checked_on": "2026-12-30",
+        "quote": "Filing Prepared Canadian Patent Application or PCT $700 $200 $400 $900 $1100 National Phase Entry Application"
+      }
+    },
+    {
       "service": "prosecution",
       "unit": "case",
       "low": 1000,
@@ -33,6 +67,108 @@
         "published": "2019-10-24",
         "checked_on": "2026-12-18",
         "quote": "prosecution costs may be as little as $1,000 or less. Much more typically, prosecution costs run to $5,000 or even $10,000 or more for particularly lengthy or complex"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 950,
+      "high": 1500,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Response to a simple (950) or moderately complex (1500) office action; complex ones are billed on time.",
+      "source": {
+        "publisher": "Brunet & Co",
+        "kind": "law_firm",
+        "url": "https://brunetco.com/patent-fee-schedule/",
+        "published": "2026-11-06",
+        "checked_on": "2026-12-30",
+        "quote": "Generally, a simple response costs $950, a moderately complex response costs $1500 and a complex response depends on estimated time."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 350,
+      "high": null,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Firm fee for responding to an office action, from-price.",
+      "source": {
+        "publisher": "Miltons IP Professional Corporation",
+        "kind": "law_firm",
+        "url": "https://miltonsip.com/wp-content/uploads/2024/07/2024-06-26-Canadian-Patents-APG.pdf",
+        "published": "2024-06-26",
+        "checked_on": "2026-12-30",
+        "quote": "Responding to an Office Action $350+"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Paying the final fee and forwarding the granted patent; official fees extra.",
+      "source": {
+        "publisher": "Brunet & Co",
+        "kind": "law_firm",
+        "url": "https://brunetco.com/patent-fee-schedule/",
+        "published": "2026-11-06",
+        "checked_on": "2026-12-30",
+        "quote": "Payment of the final fee for grant and forwarding a copy of the granted patent is $450 professional fees plus $446 official fees"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 550,
+      "high": 550,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Firm fee for handling allowance; government fee listed separately.",
+      "source": {
+        "publisher": "Miltons IP Professional Corporation",
+        "kind": "law_firm",
+        "url": "https://miltonsip.com/wp-content/uploads/2024/07/2024-06-26-Canadian-Patents-APG.pdf",
+        "published": "2024-06-26",
+        "checked_on": "2026-12-30",
+        "quote": "Allowance $550"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 200,
+      "high": 200,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Firm fee per annual maintenance fee (150 when paid at national entry); official fee extra.",
+      "source": {
+        "publisher": "Brunet & Co",
+        "kind": "law_firm",
+        "url": "https://brunetco.com/patent-fee-schedule/",
+        "published": "2026-11-06",
+        "checked_on": "2026-12-30",
+        "quote": "Our fee for maintenance is $200 and the official fee is $134 ($60 for a small entity)."
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 220,
+      "high": 220,
+      "currency": "CAD",
+      "excludes_official_fees": true,
+      "basis": "Firm service fee per maintenance fee for an individual application; government fee extra.",
+      "source": {
+        "publisher": "Miltons IP Professional Corporation",
+        "kind": "law_firm",
+        "url": "https://miltonsip.com/wp-content/uploads/2024/07/2024-06-26-Canadian-Patents-APG.pdf",
+        "published": "2024-06-26",
+        "checked_on": "2026-12-30",
+        "quote": "our current services fees are $220 CAD per maintenance fee for individual applications."
       }
     }
   ]

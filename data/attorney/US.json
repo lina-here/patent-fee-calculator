@@ -22,17 +22,68 @@
       "service": "drafting",
       "unit": "case",
       "low": 6800,
-      "high": 12000,
+      "high": null,
       "currency": "USD",
       "excludes_official_fees": true,
-      "basis": "Flat fee to write and file an application, from low to high complexity; each is a starting price.",
+      "basis": "Flat fee for a utility application of low complexity, plus USPTO and vendor fees; medium starts at 8900 and high at 12000.",
       "source": {
-        "publisher": "Innovation Capital Law Group",
+        "publisher": "Innovation Capital Law Group (Vic Lin)",
         "kind": "law_firm",
         "url": "https://patenttrademarkblog.com/costs",
-        "published": null,
-        "checked_on": "2026-12-18",
-        "quote": "Low complexity: Flat fee starting at $6,800 plus USPTO and vendor fees … High complexity: Flat fee starting at $12,000 plus USPTO and vendor fees"
+        "published": "2026-10-30",
+        "checked_on": "2026-12-30",
+        "quote": "Low complexity: Flat fee starting at $6,800 plus USPTO and vendor fees"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 6500,
+      "high": 8500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat fee for a utility application (general 6500-7500, software and AI 7500-8500); USPTO fees added.",
+      "source": {
+        "publisher": "Feigin & Fridman",
+        "kind": "law_firm",
+        "url": "https://patentlawny.com/patent-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "Utility (non-provisional) application $6,500–$7,500 Utility application, software and AI $7,500–$8,500"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 8500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat attorney fee for drafting and filing a utility application, by complexity.",
+      "source": {
+        "publisher": "Hahn & Associates PLLC",
+        "kind": "law_firm",
+        "url": "https://www.hahnpatent.com/guides/patent-prosecution-costs-2026",
+        "published": "2026-02-25",
+        "checked_on": "2026-12-30",
+        "quote": "At Hahn & Associates, a utility patent costs $5,000–$8,500 flat fee for drafting and filing (depending on complexity)"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2000,
+      "high": 5000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "The firm's fee for drafting a non-provisional application, by technical complexity.",
+      "source": {
+        "publisher": "IP Boutique Law",
+        "kind": "law_firm",
+        "url": "https://ipboutiquelaw.com/non-provisional-patent-application-cost-2026-usa-dc/",
+        "published": "2026-03-09",
+        "checked_on": "2026-12-30",
+        "quote": "our fees for drafting a non-provisional patent application range from $2,000 to $5,000"
       }
     },
     {
@@ -53,6 +104,23 @@
       }
     },
     {
+      "service": "entry",
+      "unit": "case",
+      "low": 650,
+      "high": 650,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat rate for initial filing of a US national stage application from a PCT application; IDS (220) and preliminary amendment are charged separately.",
+      "source": {
+        "publisher": "Innovation Capital Law Group (Vic Lin)",
+        "kind": "law_firm",
+        "url": "https://patenttrademarkblog.com/costs",
+        "published": "2026-10-30",
+        "checked_on": "2026-12-30",
+        "quote": "Includes our $650 initial filing flat rate, $220 IDS fee and $724 USPTO fee (not including Preliminary Amendment)."
+      }
+    },
+    {
       "service": "prosecution",
       "unit": "office_action",
       "low": 1800,
@@ -67,6 +135,176 @@
         "published": null,
         "checked_on": "2026-12-18",
         "quote": "$1,800 to $3,000 at our firm, not including USPTO fees"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 2500,
+      "high": 3500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat fee per office action response.",
+      "source": {
+        "publisher": "Rapacke Law Group",
+        "kind": "law_firm",
+        "url": "https://arapackelaw.com/pricing/",
+        "published": "2026-10-28",
+        "checked_on": "2026-12-30",
+        "quote": "Office action response During examination $2,500 to $3,500 per response"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 900,
+      "high": 1500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Formal written response to an office action; analysis and examiner interview are priced separately (1350-1800).",
+      "source": {
+        "publisher": "Feigin & Fridman",
+        "kind": "law_firm",
+        "url": "https://patentlawny.com/patent-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "Office Action: formal written response $900–$1,500"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1500,
+      "high": 1500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat attorney fee per office action response (non-final or final).",
+      "source": {
+        "publisher": "Hahn & Associates PLLC",
+        "kind": "law_firm",
+        "url": "https://www.hahnpatent.com/guides/patent-prosecution-costs-2026",
+        "published": "2026-02-25",
+        "checked_on": "2026-12-30",
+        "quote": "with Office Action responses at $1,500 flat each"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1500,
+      "high": 4000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat fees per office action response that the page says many Orlando patent attorneys quote.",
+      "source": {
+        "publisher": "Daniel Law Offices, P.A.",
+        "kind": "law_firm",
+        "url": "https://danielpatents.com/how-much-does-a-patent-rejection-attorney-in-orlando-fl-cost-pricing-what-to-expect/",
+        "published": "2026-05-30",
+        "checked_on": "2026-12-30",
+        "quote": "Many Orlando patent attorneys quote flat fees specifically for Office Action responses, typically ranging from $1,500 to $4,000 per response"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 2000,
+      "high": 4000,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Attorney fees typically charged for one substantive office action response.",
+      "source": {
+        "publisher": "IP Boutique Law",
+        "kind": "law_firm",
+        "url": "https://ipboutiquelaw.com/non-provisional-patent-application-cost-2026-usa-dc/",
+        "published": "2026-03-09",
+        "checked_on": "2026-12-30",
+        "quote": "A substantive office action response typically costs $2,000 to $4,000 in attorney fees, depending on the complexity of the rejections."
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 560,
+      "high": 560,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying the issue fee, sending the patent certificate and docketing maintenance deadlines (2018 schedule).",
+      "source": {
+        "publisher": "Innovation Capital Law Group (Vic Lin)",
+        "kind": "law_firm",
+        "url": "https://www.icaplaw.com/sites/default/files/ICLG%20Fee%20Schedule%20Patent.pdf",
+        "published": "2018-01-11",
+        "checked_on": "2026-12-30",
+        "quote": "Paying issue fee, sending Patent Certificate, and $560"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Issue fee payment once allowed; USPTO fees added.",
+      "source": {
+        "publisher": "Feigin & Fridman",
+        "kind": "law_firm",
+        "url": "https://patentlawny.com/patent-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "Issue fee payment, once the patent is allowed $450"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 750,
+      "high": 750,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Issue fee review and processing, professional fee only.",
+      "source": {
+        "publisher": "Hahn & Associates PLLC",
+        "kind": "law_firm",
+        "url": "https://www.hahnpatent.com/guides/patent-prosecution-costs-2026",
+        "published": "2026-02-25",
+        "checked_on": "2026-12-30",
+        "quote": "Issue Fee Review & Processing $750"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 400,
+      "high": 400,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one US maintenance fee (due at 3.5, 7.5 or 11.5 years, not annual), 2018 schedule.",
+      "source": {
+        "publisher": "Innovation Capital Law Group (Vic Lin)",
+        "kind": "law_firm",
+        "url": "https://www.icaplaw.com/sites/default/files/ICLG%20Fee%20Schedule%20Patent.pdf",
+        "published": "2018-01-11",
+        "checked_on": "2026-12-30",
+        "quote": "Paying 1st maintenance fee (3 ½ years) $400"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 450,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Each US maintenance fee payment (not annual); USPTO fees added.",
+      "source": {
+        "publisher": "Feigin & Fridman",
+        "kind": "law_firm",
+        "url": "https://patentlawny.com/patent-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "Maintenance fee payment, each $450"
       }
     }
   ]

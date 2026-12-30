@@ -1,0 +1,148 @@
+{
+ "office": "PH",
+ "figures": [
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 640,
+   "high": 640,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for filing, first 5 claims included.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/philippines-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Filing fee (covering first 5 claims) | 95 | 640"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 610,
+   "high": 610,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for one response to an office action.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/philippines-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Response to Office Action | N/A | 610"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 460,
+   "high": 460,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for obtaining and forwarding the Letters Patent.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/philippines-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Obtaining and Forwarding Letters Patent Certificate/Certificate of Registration | 25 | 460"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 120,
+   "high": 120,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Flat professional fee per annuity.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/philippines-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Annual Fee 5th year | 71 | 120"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 545,
+   "high": 545,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for filing an invention application (excess claims and pages extra).",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/philippines/patent/",
+    "published": "2025-01-31",
+    "checked_on": "2026-12-30",
+    "quote": "Filing an Invention – Each claim in excess of 5 – USD 12 – Each sheet in excess of 30 – USD 1.30 | 96 | 545"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 168,
+   "high": 168,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for issuance (publication of the granted patent is a separate fee of the same amount).",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/philippines/patent/",
+    "published": "2025-01-31",
+    "checked_on": "2026-12-30",
+    "quote": "Issuance fee | 40 | 168"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 220,
+   "high": 220,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee per annuity.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/philippines/patent/",
+    "published": "2025-01-31",
+    "checked_on": "2026-12-30",
+    "quote": "5th annuity | 2700 | 220"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 10000,
+   "high": 25000,
+   "currency": "PHP",
+   "excludes_official_fees": true,
+   "basis": "Drafting only, patent or utility model, by complexity.",
+   "source": {
+    "publisher": "Accolade IP",
+    "kind": "law_firm",
+    "url": "https://www.accoladeip.com/ph/?p=2933",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "For drafting only, our price ranges from PHP10,000 to PHP25,000 depending on the complexity of the patent/utility model."
+   }
+  }
+ ]
+}

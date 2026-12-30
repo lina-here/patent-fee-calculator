@@ -1,0 +1,148 @@
+{
+ "office": "TH",
+ "figures": [
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 480,
+   "high": 480,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for filing an invention patent application.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/thailand-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Invention Patent Application | 16.50 | 480"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 350,
+   "high": null,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Minimum professional fee for filing a response to an office action.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/thailand-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Filing response to Office Action (minimum) | 1.65 | 350"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 250,
+   "high": 250,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for paying the grant fee.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/thailand-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Paying grant fee | 16.50 | 250"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 250,
+   "high": 250,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for paying one annuity.",
+   "country_of_firm": "IN",
+   "source": {
+    "publisher": "anovIP",
+    "kind": "law_firm",
+    "url": "https://www.anovip.com/articles/thailand-patent-reference-guide-fee-schedule",
+    "published": "2026-06-19",
+    "checked_on": "2026-12-30",
+    "quote": "Paying annuity fee (5 th year) | 33 | 250"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 570,
+   "high": 570,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for filing an application; Thai translation charged separately.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/thailand/patent/",
+    "published": "2024-08-08",
+    "checked_on": "2026-12-30",
+    "quote": "Filing an Application | 17 | 570"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 200,
+   "high": 200,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for handling grant.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/thailand/patent/",
+    "published": "2024-08-08",
+    "checked_on": "2026-12-30",
+    "quote": "Grant Fee | 17 | 200"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 220,
+   "high": 220,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee per annual maintenance fee.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/thailand/patent/",
+    "published": "2024-08-08",
+    "checked_on": "2026-12-30",
+    "quote": "5th year | 1000 | 220"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 14000,
+   "high": null,
+   "currency": "THB",
+   "excludes_official_fees": true,
+   "basis": "Drafting the description of the invention, from 14,000; registration service fee (5,900) charged separately.",
+   "source": {
+    "publisher": "IP-Thailand",
+    "kind": "law_firm",
+    "url": "https://ip-thailand.com/services/patent/",
+    "published": "2025-02-19",
+    "checked_on": "2026-12-30",
+    "quote": "ค่าร่างรายละเอียดการประดิษฐ์ เริ่มต้นที่ 14,000 ฿"
+   }
+  }
+ ]
+}

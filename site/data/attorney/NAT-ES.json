@@ -1,0 +1,107 @@
+{
+ "office": "NAT-ES",
+ "figures": [
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 400,
+   "high": 400,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Agent fee to file a Spanish patent application or enter the Spanish national phase of a PCT application; drafting and translation not included; report of the search report EUR 250 extra.",
+   "source": {
+    "publisher": "ZBM Patents (Zea, Barlocci & Markvardsen)",
+    "kind": "law_firm",
+    "url": "https://www.zbm-patents.eu/pdf/Fees_ES.pdf",
+    "published": "2026-04",
+    "checked_on": "2026-12-30",
+    "quote": "Presentación de una patente española o entrada en fase nacional en 400 1081 ... España de una solicitud PCT [columns: official fees, ZBM fees, total; ZBM fee 400, total 1081]"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 150,
+   "high": 150,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Agent fee to request the grant certificate.",
+   "source": {
+    "publisher": "ZBM Patents (Zea, Barlocci & Markvardsen)",
+    "kind": "law_firm",
+    "url": "https://www.zbm-patents.eu/pdf/Fees_ES.pdf",
+    "published": "2026-04",
+    "checked_on": "2026-12-30",
+    "quote": "Solicitud del certificado de concesión3 28 150 178 [request for grant certificate: official 28, ZBM fee 150, total 178]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 80,
+   "high": 100,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Agent fee to pay one Spanish annuity: 80 for years 3-8, 100 for years 9-20; official fee extra.",
+   "source": {
+    "publisher": "ZBM Patents (Zea, Barlocci & Markvardsen)",
+    "kind": "law_firm",
+    "url": "https://www.zbm-patents.eu/pdf/Fees_ES.pdf",
+    "published": "2026-04",
+    "checked_on": "2026-12-30",
+    "quote": "- De la 3ª a la 8ª 80 ... - De la 9ª a la 20ª ** 100 [annuity payment fee: years 3 to 8 EUR 80, years 9 to 20 EUR 100]"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 900,
+   "high": 3000,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Agency fees for a Spanish application, including drafting the specification and drawings, filing and follow-up (page first published 2013, updated 2026).",
+   "source": {
+    "publisher": "Protectia",
+    "kind": "law_firm",
+    "url": "https://www.protectia.eu/cuanto-cuesta-patentar-en-espana/",
+    "published": "2026-03-13",
+    "checked_on": "2026-12-30",
+    "quote": "los honorarios profesionales que pueden oscilar entre los 900 y 3.000 € ... Estos costes incluyen la elaboración de la memoria descriptiva por técnicos especializados y unos planos o figuras si es preciso [professional fees may range from EUR 900 to 3,000; they include drafting the specification and drawings]"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 30,
+   "high": 30,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Maximum unit fee (excl. VAT) in a university foundation tender for handling the grant payment of a Spanish patent.",
+   "source": {
+    "publisher": "Fundacion de la Universidad Autonoma de Madrid (FUAM)",
+    "kind": "university",
+    "url": "https://fuam.es/wp-content/uploads/2025/03/Pliego-clausulas.pdf",
+    "published": "2025-03",
+    "checked_on": "2026-12-30",
+    "quote": "Honorarios por tramitación de pago de concesión de una solicitud de patente española | 6 | 30 [fee for handling payment of grant of a Spanish patent application: quantity 6, maximum unit amount excl. VAT 30; table is an image in the PDF]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 30,
+   "high": 30,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Maximum unit fee (excl. VAT) in a university foundation tender for handling maintenance of a granted Spanish patent.",
+   "source": {
+    "publisher": "Fundacion de la Universidad Autonoma de Madrid (FUAM)",
+    "kind": "university",
+    "url": "https://fuam.es/wp-content/uploads/2025/03/Pliego-clausulas.pdf",
+    "published": "2025-03",
+    "checked_on": "2026-12-30",
+    "quote": "Honorarios por tramitación de mantenimiento de patente española concedida | 17 | 30 [fee for handling maintenance of a granted Spanish patent: quantity 17, maximum unit amount excl. VAT 30; table is an image in the PDF]"
+   }
+  }
+ ]
+}

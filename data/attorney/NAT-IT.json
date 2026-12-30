@@ -1,0 +1,161 @@
+{
+ "office": "NAT-IT",
+ "figures": [
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 2500,
+   "high": 2500,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Consultation, drafting and filing of an Italian invention patent application, English translation of claims included; before 4% CNA and VAT.",
+   "source": {
+    "publisher": "Studio Marchi e Brevetti Maiello",
+    "kind": "law_firm",
+    "url": "https://www.studiomarchiebrevetti.it/quanto-costa-brevettare/",
+    "published": "2026-10-28",
+    "checked_on": "2026-12-30",
+    "quote": "Lo studio Maiello offre consulenza, stesura e deposito di una domanda di brevetto per invenzione o per modello di utilità in Italia a € 2.500 [the firm drafts and files an Italian patent or utility model application for EUR 2,500 plus legal add-ons]"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 905,
+   "high": 3500,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Minimum and maximum fee a public hospital allows its IP consultants to prepare and file an Italian application of about 20 pages and 10 claims; fees only.",
+   "source": {
+    "publisher": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico di Milano",
+    "kind": "office",
+    "url": "https://www.policlinico.mi.it/uploads/fom/attachments/concorsi/concorsi_m/1334/files/allegati/3429/tabella_tariffario_elenco_min_max_maggiore.pdf",
+    "published": "2022-01",
+    "checked_on": "2026-12-30",
+    "quote": "PREPARAZIONE E DEPOSITO DI UN DOMANDA ... € 905,00 € 3.500,00 ... DI BREVETTO ITALIANO [general costs and fees to prepare and file an Italian patent application: EUR 905.00 to 3,500.00; columns headed \"solo competenze, escluse tasse e agenti esteri\" = fees only]"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 350,
+   "high": 1650,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Preparing and filing a reply to the Italian search report (public hospital min and max fee).",
+   "source": {
+    "publisher": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico di Milano",
+    "kind": "office",
+    "url": "https://www.policlinico.mi.it/uploads/fom/attachments/concorsi/concorsi_m/1334/files/allegati/3429/tabella_tariffario_elenco_min_max_maggiore.pdf",
+    "published": "2022-01",
+    "checked_on": "2026-12-30",
+    "quote": "PREPARAZIONE E DEPOSITO DI UNA REPLICA ... € 350,00 € 1.650,00 ... AL RAPPORTO DI RICERCA [preparing and filing a reply to the search report: EUR 350.00 to 1,650.00]"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 90,
+   "high": 200,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Sending the grant notice and certificate (public hospital min and max fee).",
+   "source": {
+    "publisher": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico di Milano",
+    "kind": "office",
+    "url": "https://www.policlinico.mi.it/uploads/fom/attachments/concorsi/concorsi_m/1334/files/allegati/3429/tabella_tariffario_elenco_min_max_maggiore.pdf",
+    "published": "2022-01",
+    "checked_on": "2026-12-30",
+    "quote": "INVIO NOTIFICA E ATTESTATO DI ... € 90,00 € 200,00 ... CONCESSIONE [sending notice and certificate of grant: EUR 90.00 to 200.00]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 40,
+   "high": 170,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Fixed fee per annuity (public hospital min and max fee; row is not tied to one country).",
+   "source": {
+    "publisher": "Fondazione IRCCS Ca' Granda Ospedale Maggiore Policlinico di Milano",
+    "kind": "office",
+    "url": "https://www.policlinico.mi.it/uploads/fom/attachments/concorsi/concorsi_m/1334/files/allegati/3429/tabella_tariffario_elenco_min_max_maggiore.pdf",
+    "published": "2022-01",
+    "checked_on": "2026-12-30",
+    "quote": "TARIFFA FISSA PER OGNI ANNUALITA' ... € 40,00 € 170,00 [fixed fee for each annuity: EUR 40.00 to 170.00]"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 50,
+   "high": 900,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Cost of answering the examination of an Italian application, from nearly allowed to complex.",
+   "source": {
+    "publisher": "Lunati & Mazzoni",
+    "kind": "law_firm",
+    "url": "https://www.lunati-mazzoni.com/costi-brevetti/",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Essi sono in genere compresi tra circa 50€ ... se il brevetto è già sostanzialmente concesso, a circa 900€ ... se l’esame risulta più complesso [costs of replying to the examination are generally between about EUR 50 and about EUR 900]"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 1400,
+   "high": 1400,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "PCT national phase entry in Italy (same fee for filing a national application from a ready text); drafting not included; CHF 220 clerical flat fee extra.",
+   "country_of_firm": "CH",
+   "source": {
+    "publisher": "P&TS SA",
+    "kind": "law_firm",
+    "url": "https://www.patentattorneys.ch/wp-content/uploads/2026/06/Tarifs-brevets-designs-marques-EN-2026.pdf",
+    "published": "2026-06",
+    "checked_on": "2026-12-30",
+    "quote": "IT060-4 Entry into national phase of a PCT ... € 50.00 CHF 1'400.00 ... application in Italy [columns: official fees EUR 50.00, internal fees CHF 1,400.00]"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 850,
+   "high": 850,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Listed firm fee for paying the registration, grant and publication fees in Italy.",
+   "country_of_firm": "CH",
+   "source": {
+    "publisher": "P&TS SA",
+    "kind": "law_firm",
+    "url": "https://www.patentattorneys.ch/wp-content/uploads/2026/06/Tarifs-brevets-designs-marques-EN-2026.pdf",
+    "published": "2026-06",
+    "checked_on": "2026-12-30",
+    "quote": "IT170-2 Payment of the registration/grant CHF 850.00 ... and publication fees"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 140,
+   "high": 280,
+   "currency": "CHF",
+   "excludes_official_fees": true,
+   "basis": "Paying one Italian annuity: CHF 140 with consolidated reminder, CHF 280 with individual reminder; official fee extra.",
+   "country_of_firm": "CH",
+   "source": {
+    "publisher": "P&TS SA",
+    "kind": "law_firm",
+    "url": "https://www.patentattorneys.ch/wp-content/uploads/2026/06/Tarifs-brevets-designs-marques-EN-2026.pdf",
+    "published": "2026-06",
+    "checked_on": "2026-12-30",
+    "quote": "IT320-21 Payment of an annuity: consolidated CHF 140.00 ... IT320-22 Payment of an annuity: individual € 18.00 CHF 280.00"
+   }
+  }
+ ]
+}

@@ -38,7 +38,7 @@ test("a European patent with unitary effect: the Unitary Patent is chosen, anoth
 for (const route of ["direct", "pct"] as const) {
   test(`bars (${route}): parts add up to each row, rows to the total`, async () => {
     const data = await load();
-    const chosen = ["US", "DE", "FR", "KR", "CN"].reduce((s, code) => withCountry(s, code, data), blank(data));
+    const chosen = ["US", "DE", "FR", "KR", "SG"].reduce((s, code) => withCountry(s, code, data), blank(data));
     const scenario = { ...chosen, route, ...(route === "pct" ? { ro: blank(data).ro, isa: blank(data).isa } : {}), attorney: { quotes: {} } };
     const result = calculate(scenario, data, TODAY);
     const bars = countryBars(result, data, scenario);
@@ -49,8 +49,8 @@ for (const route of ["direct", "pct"] as const) {
     }
     expect(Math.abs(bars.reduce((sum, bar) => sum + bar.estimate, 0) - estimateTotal(result.totals.display!))).toBeLessThan(0.1);
     expect(bars.find((bar) => bar.code === "KR")!.parts.agent).toBeGreaterThan(0);
-    const china = bars.find((bar) => bar.code === "CN")!; // only starting prices: named, no length
-    expect(china.parts.agent).toBeUndefined();
-    expect(china.agentText).toMatch(/from/);
+    const singapore = bars.find((bar) => bar.code === "SG")!; // office action: a starting price only, so named, no length
+    expect(singapore.parts.agent).toBeUndefined();
+    expect(singapore.agentText).toMatch(/from/);
   });
 }

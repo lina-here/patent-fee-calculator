@@ -1,0 +1,107 @@
+{
+  "office": "NAT-FR",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 3000,
+      "high": 8500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Drafting a French application, simple to complex, excluding VAT; filing formalities and INPI fees extra.",
+      "source": {
+        "publisher": "InnovaPI",
+        "kind": "law_firm",
+        "url": "https://innovapi.fr/methode-tarifs/",
+        "published": "2026-12-18",
+        "checked_on": "2026-12-30",
+        "quote": "Simple — 3 000 à 4 800 € HT ... Complexe — 4 900 à 8 500 € HT [simple 3,000-4,800, complex 4,900-8,500 euros excl. VAT]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2000,
+      "high": 6000,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Indicative IP attorney fee for drafting a full application, excluding VAT.",
+      "source": {
+        "publisher": "Klarc (deposer-brevet.com)",
+        "kind": "law_firm",
+        "url": "https://deposer-brevet.com/guides/couts/",
+        "published": "2026-12-23",
+        "checked_on": "2026-12-30",
+        "quote": "Rédaction demande complète | 2 000 € | 6 000 € [drafting a full application: low 2,000, high 6,000]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 600,
+      "high": 600,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Administrative filing formalities for a first French filing, drafting priced separately, excluding VAT.",
+      "source": {
+        "publisher": "InnovaPI",
+        "kind": "law_firm",
+        "url": "https://innovapi.fr/methode-tarifs/",
+        "published": "2026-12-18",
+        "checked_on": "2026-12-30",
+        "quote": "Pour un premier dépôt en France, ajoutez environ 600 € HT de formalités administratives [about 600 euros excl. VAT of filing formalities]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 300,
+      "high": 800,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Indicative fee for filing and administrative formalities, excluding VAT.",
+      "source": {
+        "publisher": "Klarc (deposer-brevet.com)",
+        "kind": "law_firm",
+        "url": "https://deposer-brevet.com/guides/couts/",
+        "published": "2026-12-23",
+        "checked_on": "2026-12-30",
+        "quote": "Dépôt et formalités administratives | 300 € | 800 € [filing and formalities: 300 to 800]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 500,
+      "high": 1500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Indicative fee for replying to an INPI notification, excluding VAT.",
+      "source": {
+        "publisher": "Klarc (deposer-brevet.com)",
+        "kind": "law_firm",
+        "url": "https://deposer-brevet.com/guides/couts/",
+        "published": "2026-12-23",
+        "checked_on": "2026-12-30",
+        "quote": "Réponse à notification INPI | 500 € | 1 500 € [reply to an INPI notification: 500 to 1,500]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 50,
+      "high": 200,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Indicative yearly annuity follow-up fee (depends on portfolio), excluding VAT.",
+      "source": {
+        "publisher": "Klarc (deposer-brevet.com)",
+        "kind": "law_firm",
+        "url": "https://deposer-brevet.com/guides/couts/",
+        "published": "2026-12-23",
+        "checked_on": "2026-12-30",
+        "quote": "Suivi annuel (annuités) | 50 € | 200 € [yearly annuity follow-up: 50 to 200]"
+      }
+    }
+  ]
+}

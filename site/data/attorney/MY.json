@@ -1,0 +1,161 @@
+{
+  "office": "MY",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 560,
+      "high": 560,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for invention patent registration or PCT national phase entry, first 10 claims (table columns: official 120 USD, professional 560 USD).",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/malaysia-patent-filing-requirements-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Invention Patent registration / PCT national phase entry (first 10 claims) ... 120 560 [table columns Amount (USD), Professional (USD)]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 530,
+      "high": 1170,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for reporting and responding to a substantive examination report.",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/malaysia-patent-filing-requirements-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Reporting and responding to substantive examination report | | 530 - 1170"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 248,
+      "high": 248,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for paying one annuity.",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/malaysia-patent-filing-requirements-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Paying annuity fee (2 nd year) | 76 | 248"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 270,
+      "high": 270,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for filing a patent application (excess claims extra).",
+      "source": {
+        "publisher": "Pintas IP",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/malaysia/patent/",
+        "published": "2025-08-11",
+        "checked_on": "2026-12-30",
+        "quote": "Filing Patent Application – each claim in excess of 10 claims – USD 7 | 150 | 270"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100,
+      "high": 100,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for issuance.",
+      "source": {
+        "publisher": "Pintas IP",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/malaysia/patent/",
+        "published": "2025-08-11",
+        "checked_on": "2026-12-30",
+        "quote": "Issuance Fee | 50 | 100"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 140,
+      "high": 190,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee per annuity, rising with patent year.",
+      "source": {
+        "publisher": "Pintas IP",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/malaysia/patent/",
+        "published": "2025-08-11",
+        "checked_on": "2026-12-30",
+        "quote": "2nd annuity | 100 | 140 ... 20th annuity | 900 | 190"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 10000,
+      "currency": "MYR",
+      "excludes_official_fees": true,
+      "basis": "Drafting an English patent specification (invention or utility innovation).",
+      "source": {
+        "publisher": "Accolade IP",
+        "kind": "law_firm",
+        "url": "https://www.accoladeip.com/my/en/patent-fee-schedule/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Drafting an English Patent Specification (PS) of Invention Patent or Utility Innovation Patent | 5,000-10,000"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 10000,
+      "currency": "MYR",
+      "excludes_official_fees": true,
+      "basis": "Drafting a patent specification, typical cost by complexity.",
+      "source": {
+        "publisher": "L&S IP House",
+        "kind": "law_firm",
+        "url": "https://lsiphouse.com/patent-costs-in-malaysia/",
+        "published": "2023-10-02",
+        "checked_on": "2026-12-30",
+        "quote": "The cost of drafting a patent specification in Malaysia typically ranges from RM5,000 to RM10,000."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 600,
+      "high": 3000,
+      "currency": "MYR",
+      "excludes_official_fees": true,
+      "basis": "Additional cost of responding to an office action.",
+      "source": {
+        "publisher": "L&S IP House",
+        "kind": "law_firm",
+        "url": "https://lsiphouse.com/patent-costs-in-malaysia/",
+        "published": "2023-10-02",
+        "checked_on": "2026-12-30",
+        "quote": "Responding to these actions can incur additional costs, ranging from RM600 to RM3,000, depending on the complexity of the objections raised."
+      }
+    }
+  ]
+}

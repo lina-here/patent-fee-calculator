@@ -1,0 +1,56 @@
+{
+ "office": "NAT-TR",
+ "figures": [
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 7808,
+   "high": 7808,
+   "currency": "TRY",
+   "excludes_official_fees": true,
+   "basis": "Agent service fee (before VAT) to file the patent application; drafting of description and claims is quoted separately.",
+   "source": {
+    "publisher": "Etkin Patent",
+    "kind": "law_firm",
+    "url": "https://etkinpatent.com/patent-ucretleri/",
+    "published": "2026-12-23",
+    "checked_on": "2026-12-30",
+    "quote": "Patent Başvuru Ücreti 620 TL (KDV DAHİL) 7.808 TL 9.990 TL (KDV DAHİL) [columns: TURKPATENT fee incl. VAT, service fee (+VAT), total incl. VAT; patent application: service fee TL 7,808]"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 3500,
+   "high": 3500,
+   "currency": "TRY",
+   "excludes_official_fees": true,
+   "basis": "Agent service fee (before VAT) for issuing the patent certificate.",
+   "source": {
+    "publisher": "Etkin Patent",
+    "kind": "law_firm",
+    "url": "https://etkinpatent.com/patent-ucretleri/",
+    "published": "2026-12-23",
+    "checked_on": "2026-12-30",
+    "quote": "Patent Belgesi Düzenleme Ücreti 3.800 TL (KDV DAHİL) 3.500 TL 8.000 TL (KDV DAHİL) [patent certificate issue: service fee TL 3,500 plus VAT]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 3000,
+   "high": 3000,
+   "currency": "TRY",
+   "excludes_official_fees": true,
+   "basis": "Agent service fee (before VAT) per annual fee, same for years 3 to 20.",
+   "source": {
+    "publisher": "Etkin Patent",
+    "kind": "law_firm",
+    "url": "https://etkinpatent.com/patent-ucretleri/",
+    "published": "2026-12-23",
+    "checked_on": "2026-12-30",
+    "quote": "3. Yıl Patent Sicil Kayıt 3.800 TL (KDV DAHİL) 3.000 TL 7.400 TL (KDV DAHİL) [3rd year patent register fee: service fee TL 3,000 plus VAT]"
+   }
+  }
+ ]
+}

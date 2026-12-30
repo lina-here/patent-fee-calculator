@@ -1,0 +1,56 @@
+{
+  "office": "NAT-SE",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 50000,
+      "high": null,
+      "currency": "SEK",
+      "excludes_official_fees": true,
+      "basis": "Professional help drafting a patent application, on top of the official fees.",
+      "source": {
+        "publisher": "Karolinska Institutet (staff pages)",
+        "kind": "university",
+        "url": "https://medarbetare.ki.se/forskarstod/hur-skyddar-jag-min-ide",
+        "published": "2026-05-07",
+        "checked_on": "2026-12-30",
+        "quote": "Professionellt stöd för utarbetande av en patentansökan kostar från cirka 50 000 kronor. Detta är utöver de officiella avgifterna för ansökan (cirka 3 000-15 000 SEK). [Professional support for preparing a patent application costs from about SEK 50,000, on top of the official application fees.]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 40000,
+      "high": 70000,
+      "currency": "SEK",
+      "excludes_official_fees": true,
+      "basis": "Usual cost of getting an application filed at PRV, driven by the patent adviser's time.",
+      "source": {
+        "publisher": "AWA (patent adviser interviewed in Ingenjören)",
+        "kind": "law_firm",
+        "url": "https://ingenjoren.se/2019/04/08/funderar-du-pa-att-soka-patent-sa-undviker-du-vanliga-misstag/",
+        "published": "2019-04-08",
+        "checked_on": "2026-12-30",
+        "quote": "Kostnaden för att få in en ansökan ligger vanligtvis mellan 40 000 – 70 000 kronor men det kan vara både högre och lägre. Det beror på hur mycket tid som krävs av patentrådgivaren. [The cost of getting an application in is usually SEK 40,000-70,000, though it can be higher or lower; it depends on the time the patent adviser needs.]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 30000,
+      "high": 50000,
+      "currency": "SEK",
+      "excludes_official_fees": true,
+      "basis": "Patent agent helps write the application and file it at a patent office.",
+      "source": {
+        "publisher": "Patentest (patent search firm)",
+        "kind": "law_firm",
+        "url": "https://patentest.com/sv/patentsokning-for-uppfinnare/",
+        "published": "2020-06-30",
+        "checked_on": "2026-12-30",
+        "quote": "Du kommer att behöva kontakta ett patentombud som hjälper dig skriva en patentansökan och lämna in den till ett patentverk. Det kostar omkring SEK 30 000 – 50 000 beroende på vilken typ av uppfinning och teknologi det rör sig om. [You will need a patent agent to help you write and file the application; it costs about SEK 30,000-50,000 depending on the invention.]"
+      }
+    }
+  ]
+}

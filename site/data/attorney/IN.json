@@ -2,6 +2,91 @@
   "office": "IN",
   "figures": [
     {
+      "service": "drafting",
+      "unit": "case",
+      "low": 14800,
+      "high": 14800,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Empanelled firms' rate: search, drafting, drawings and filing of a complete specification; government fee and GST extra.",
+      "source": {
+        "publisher": "Jamia Hamdard (IP Management Cell)",
+        "kind": "university",
+        "url": "https://www.jamiahamdard.ac.in/uploads/files/Empanelled_IP_Firms_Attorneys_Feb_25_to_Jan_29.pdf",
+        "published": "2025-02-06",
+        "checked_on": "2026-12-30",
+        "quote": "Draft and file the application with complete specifications in the first instant along with all necessary forms (Inclusive of Patentability Searching, Drafting Specification, making drawings/illustrations, preparing and filing form 14800"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 20000,
+      "high": 20000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Empanelled patent agent: drafting a provisional or complete specification, filing of forms free; GST included, official fees extra.",
+      "source": {
+        "publisher": "Dr YS Parmar University of Horticulture and Forestry",
+        "kind": "university",
+        "url": "https://www.uhf.ac.in/pdf/SalesRate/DR.pdf",
+        "published": "2024",
+        "checked_on": "2026-12-30",
+        "quote": "Drafting of Patent Specification (Provisional/ Complete) 20,000/-"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 40000,
+      "high": 40000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Drafting the complete specification; filing the forms is charged separately; GST extra.",
+      "source": {
+        "publisher": "Legismith Partners LLP",
+        "kind": "law_firm",
+        "url": "https://patentfilingcost.com/",
+        "published": "2026-12-24",
+        "checked_on": "2026-12-30",
+        "quote": "Complete specification, drafting | ₹40,000"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 30000,
+      "high": 50000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Drafting a complete application, India only (low) or India plus international (high).",
+      "source": {
+        "publisher": "Patent Attorney Worldwide Pvt Ltd",
+        "kind": "law_firm",
+        "url": "https://patentattorneyworldwide.com/in/cost-of-filing-patent-in-india-by-normal-route/",
+        "published": "2026-08-02",
+        "checked_on": "2026-12-30",
+        "quote": "The attorney fee for patent drafting is ₹30,000 (only India) – ₹50,000 (India+ International)"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 400,
+      "high": 400,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Drafting of the complete specification only.",
+      "source": {
+        "publisher": "Bhagnari & Co",
+        "kind": "law_firm",
+        "url": "https://www.bhagnari.com/pct-national-phase-patent-in-india-fee-calculator/",
+        "published": "2025-10-08",
+        "checked_on": "2026-12-30",
+        "quote": "Drafting of Complete Specification | 400 |"
+      }
+    },
+    {
       "service": "entry",
       "unit": "case",
       "low": 600,
@@ -19,6 +104,57 @@
       }
     },
     {
+      "service": "entry",
+      "unit": "case",
+      "low": 150,
+      "high": 350,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "National phase entry with the examination request (Form 1 and Form 18); the low price applies if the client's firm prepares the forms; GST extra.",
+      "source": {
+        "publisher": "Legismith Partners LLP",
+        "kind": "law_firm",
+        "url": "https://patentfilingcost.com/pct-national-phase-cost-india/",
+        "published": "2026-12-02",
+        "checked_on": "2026-12-30",
+        "quote": "National phase entry (Form 1 + Form 18 filed together) | US$350 US$150 if your firm prepares the forms"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 400,
+      "high": 400,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a ready-to-file application of up to 30 pages and 10 claims.",
+      "source": {
+        "publisher": "Bhagnari & Co",
+        "kind": "law_firm",
+        "url": "https://www.bhagnari.com/pct-national-phase-patent-in-india-fee-calculator/",
+        "published": "2025-10-08",
+        "checked_on": "2026-12-30",
+        "quote": "Attorney fee for Filing a READY TO FILE application (30 Pages/10 Claims) | 400 |"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 800,
+      "high": 800,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Fixed fee for national phase entry with the examination request and supporting forms; official fees and any translation charged at cost.",
+      "source": {
+        "publisher": "Lex Praxis",
+        "kind": "law_firm",
+        "url": "https://www.lexpraxis.org/pct-national-phase-india/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-30",
+        "quote": "Our professional fee: fixed US$800"
+      }
+    },
+    {
       "service": "prosecution",
       "unit": "office_action",
       "low": 550,
@@ -33,6 +169,108 @@
         "published": null,
         "checked_on": "2026-12-18",
         "quote": "Drafting and Filing response to the First Examination Report (FER) (mandatory) ... Approx 550-750 Euros"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 500,
+      "high": 500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Reply to the First Examination Report, rate for foreign applicants; GST extra.",
+      "source": {
+        "publisher": "Legismith Partners LLP",
+        "kind": "law_firm",
+        "url": "https://patentfilingcost.com/pct-national-phase-cost-india/",
+        "published": "2026-12-02",
+        "checked_on": "2026-12-30",
+        "quote": "Reply to the First Examination Report | US$500 | No fee"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 20000,
+      "high": 20000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Reply to the First Examination Report, general (rupee) rate; GST extra.",
+      "source": {
+        "publisher": "Legismith Partners LLP",
+        "kind": "law_firm",
+        "url": "https://patentfilingcost.com/",
+        "published": "2026-12-24",
+        "checked_on": "2026-12-30",
+        "quote": "Reply to the First Examination Report | ₹20,000"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 175,
+      "high": 175,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Prosecution at the Patent Office, price per response.",
+      "source": {
+        "publisher": "Bhagnari & Co",
+        "kind": "law_firm",
+        "url": "https://www.bhagnari.com/pct-national-phase-patent-in-india-fee-calculator/",
+        "published": "2025-10-08",
+        "checked_on": "2026-12-30",
+        "quote": "Attorney fee for prosecuting an application at the Patent Office | 175 per response |"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 15000,
+      "high": 15000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Drafting and filing a response to the First Examination Report.",
+      "source": {
+        "publisher": "Patent Attorney Worldwide Pvt Ltd",
+        "kind": "law_firm",
+        "url": "https://patentattorneyworldwide.com/in/cost-of-filing-patent-in-india-by-normal-route/",
+        "published": "2026-08-02",
+        "checked_on": "2026-12-30",
+        "quote": "The patent agent /attorney’s professional fee to respond to objections is ₹15,000 or (USD 170)."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 8000,
+      "high": 8000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Empanelled firms' rate for drafting the response to the examination report; government fee and GST extra.",
+      "source": {
+        "publisher": "Jamia Hamdard (IP Management Cell)",
+        "kind": "university",
+        "url": "https://www.jamiahamdard.ac.in/uploads/files/Empanelled_IP_Firms_Attorneys_Feb_25_to_Jan_29.pdf",
+        "published": "2025-02-06",
+        "checked_on": "2026-12-30",
+        "quote": "Drafting response to FER 8000"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 15000,
+      "high": 15000,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Empanelled patent agent: response to the examination report or office action; GST included, official fees extra.",
+      "source": {
+        "publisher": "Dr YS Parmar University of Horticulture and Forestry",
+        "kind": "university",
+        "url": "https://www.uhf.ac.in/pdf/SalesRate/DR.pdf",
+        "published": "2024",
+        "checked_on": "2026-12-30",
+        "quote": "Response to FER/ Office Action 15,000/-"
       }
     },
     {
@@ -67,6 +305,23 @@
         "published": null,
         "checked_on": "2026-12-18",
         "quote": "Total annuity/renewal fees for first 5 years | Approx 39 Euros/ per annum | Approx 120-150 Euros/ per annum"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 500,
+      "high": 500,
+      "currency": "INR",
+      "excludes_official_fees": true,
+      "basis": "Empanelled patent agent: filing one yearly renewal; GST included, official fees extra.",
+      "source": {
+        "publisher": "Dr YS Parmar University of Horticulture and Forestry",
+        "kind": "university",
+        "url": "https://www.uhf.ac.in/pdf/SalesRate/DR.pdf",
+        "published": "2024",
+        "checked_on": "2026-12-30",
+        "quote": "Annual Patent Renewal / Annuity Filing 500/- per year"
       }
     }
   ]

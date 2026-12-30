@@ -1,0 +1,56 @@
+{
+  "office": "ZA",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 8000,
+      "high": 25000,
+      "currency": "ZAR",
+      "excludes_official_fees": true,
+      "basis": "Attorney professional fee for a provisional application (CIPC fee listed separately).",
+      "source": {
+        "publisher": "Burger Huyser Attorneys",
+        "kind": "law_firm",
+        "url": "https://www.burgerhuyserattorneys.co.za/patent-attorney-cost-how-much-to-register-a-patent-in-south-africa/",
+        "published": "2025-02-10",
+        "checked_on": "2026-12-30",
+        "quote": "Attorney professional fee [...] R 8,000–R 25,000"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 25000,
+      "high": 80000,
+      "currency": "ZAR",
+      "excludes_official_fees": true,
+      "basis": "Attorney professional fee for a complete application, simple mechanical up to complex biotech/software/chemistry ('R 80,000+').",
+      "source": {
+        "publisher": "Burger Huyser Attorneys",
+        "kind": "law_firm",
+        "url": "https://www.burgerhuyserattorneys.co.za/patent-attorney-cost-how-much-to-register-a-patent-in-south-africa/",
+        "published": "2025-02-10",
+        "checked_on": "2026-12-30",
+        "quote": "Attorney professional fees for a complete patent typically run from R 25,000 for a straightforward mechanical invention up to R 80,000+"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "hour",
+      "low": 473,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Hourly charge for drafting, litigation and consultations: qualified practitioner 473, 10+ years from 579.",
+      "source": {
+        "publisher": "Hahn & Hahn Inc.",
+        "kind": "law_firm",
+        "url": "https://hahn.co.za/south-africa/patent-tariffs",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Professional time charge (per hour) [...] 6.5.1 qualified practitioner [...] 473"
+      }
+    }
+  ]
+}

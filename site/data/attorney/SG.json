@@ -1,0 +1,90 @@
+{
+  "office": "SG",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 4990,
+      "high": null,
+      "currency": "SGD",
+      "excludes_official_fees": true,
+      "basis": "Drafting only (about 15 pages, 10 claims, up to 3 drawings), ready to file at IPOS; filing not included; plus GST; \"starts at\" price.",
+      "source": {
+        "publisher": "Sprint Patents (Schweiger & Partners, Singapore)",
+        "kind": "law_firm",
+        "url": "https://sprint-patents.com/flat-fee/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Get A Ready-to-file Patent In Only 10 Days, starts at just S$4,990"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 630,
+      "high": 630,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a PCT national phase entry application (same 630 for a direct national filing, drafting excluded); disbursements extra.",
+      "source": {
+        "publisher": "PINTAS IP Group (Pintas-IPhouse Pte Ltd, Singapore)",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/singapore/patent/",
+        "published": "2025-11-10",
+        "checked_on": "2026-12-30",
+        "quote": "1.2 Filing a PCT national phase entry application | 180 | 630 [columns: ITEMS | OFFICIAL FEES (USD) | PROFESSIONAL FEES (USD)]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 350,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Responding to a Written Opinion, \"350 onwards\".",
+      "source": {
+        "publisher": "PINTAS IP Group (Pintas-IPhouse Pte Ltd, Singapore)",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/singapore/patent/",
+        "published": "2025-11-10",
+        "checked_on": "2026-12-30",
+        "quote": "7. Responding to Written Opinion – Each claim in excess of 15 claims (taking effect from 1 April 2026 and applicable for examination request filed after 1 September 2025) | – 65 | 350 onwards [columns: ITEMS | OFFICIAL FEES (USD) | PROFESSIONAL FEES (USD)]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 380,
+      "high": 380,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Requesting the certificate of grant and forwarding it.",
+      "source": {
+        "publisher": "PINTAS IP Group (Pintas-IPhouse Pte Ltd, Singapore)",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/singapore/patent/",
+        "published": "2025-11-10",
+        "checked_on": "2026-12-30",
+        "quote": "9. Filing request for issuance of Certificate of Grant and forwarding certificate – Each claim in excess of 20 claims (if not paid during Search and Examination stage) | 180 34 | 380 [columns: ITEMS | OFFICIAL FEES (USD) | PROFESSIONAL FEES (USD)]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 200,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity, years 5 to 20 (400 after year 20).",
+      "source": {
+        "publisher": "PINTAS IP Group (Pintas-IPhouse Pte Ltd, Singapore)",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/singapore/patent/",
+        "published": "2025-11-10",
+        "checked_on": "2026-12-30",
+        "quote": "Before end of 5th anniversary | 145 | 200 [...] Before end of 20th anniversary | 1000 | 250 [columns: ITEMS | OFFICIAL FEES (USD) | PROFESSIONAL FEES (USD)]"
+      }
+    }
+  ]
+}

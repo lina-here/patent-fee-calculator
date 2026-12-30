@@ -1,0 +1,401 @@
+{
+  "office": "EP",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 6995,
+      "high": 6995,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Drafting a European application (fixed price); filing is charged separately (EUR 995).",
+      "country_of_firm": "IE",
+      "source": {
+        "publisher": "Inventorship",
+        "kind": "law_firm",
+        "url": "https://inventorship.eu/patent-price-list/",
+        "published": "2026-05-03",
+        "checked_on": "2026-12-30",
+        "quote": "OUR SERVICE CHARGE\nPatent Drafting €6,995"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1580,
+      "high": null,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Drafting and filing a European application: drafting from EUR 600 plus EUR 980 representation fee; \"from\" price.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "Anwaltskanzlei Dr. Limbeck",
+        "kind": "law_firm",
+        "url": "https://www.patentcreator.de/europaeisches-patent-anmelden/",
+        "published": "2026-10-25",
+        "checked_on": "2026-12-30",
+        "quote": "Europäische Patentanmeldung\nab €1.580"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1900,
+      "high": null,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Flat fee to prepare and file a European application in German: EUR 1900 (up to 3 claims), 2900 (up to 7), from 3400 (up to 15); not for biology or chemistry; net of VAT.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "Flatrate IP (patent law firm)",
+        "kind": "law_firm",
+        "url": "https://www.flatrateip.com/en/patent-protection-europe-european-patent-application-fixed-price-patent-attorney-patent-registration/",
+        "published": "2023-04-05",
+        "checked_on": "2026-12-30",
+        "quote": "1,900 € for a short application with up to 3 claims (additional claims upon request) and one figure / drawing in German language\n2,900 € for an application with up to 7 claims (additional claims upon request) and up to 5 figures / drawings in German language\nFrom 3,400 € for an application with up to 15 claims and up to 10 figures / drawings in German language"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 1236,
+      "high": 1236,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Filing a European application and taking over representation; fee net of VAT.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "Einreichen einer Anmeldung (mit Übernahme der Vertretung) 1.236,00 [BRP fee column; filing an application incl. taking over representation]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 667,
+      "high": null,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Entering the European regional phase from a PCT application; \"from\" price, net of VAT.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "Regionalisierung EP ab 667,00 [BRP fee column; EP regional phase, from]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 1250,
+      "high": 1250,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Euro-PCT regional phase entry, page's typical total: filing act (EUR 800) plus examination request handling (EUR 450); indicative rate.",
+      "country_of_firm": "GB",
+      "source": {
+        "publisher": "Karel Bauer, European Patent Attorney",
+        "kind": "law_firm",
+        "url": "https://bauerip.com/services/european-patent-costs-for-us-companies",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Typical entry with a 15-claim set and no supplementary search: €3,095 official + €1,250 attorney."
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 800,
+      "high": 800,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for filing a direct European application; indicative rate.",
+      "country_of_firm": "GB",
+      "source": {
+        "publisher": "Karel Bauer, European Patent Attorney",
+        "kind": "law_firm",
+        "url": "https://bauerip.com/services/european-patent-costs-for-us-companies",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Direct EP filing | €135 | €800 | Alternative to the PCT route |"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 995,
+      "high": 995,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Filing a European application, incl. docketing, address for service and forwarding the search report.",
+      "country_of_firm": "IE",
+      "source": {
+        "publisher": "Inventorship",
+        "kind": "law_firm",
+        "url": "https://inventorship.eu/patent-price-list/",
+        "published": "2026-05-03",
+        "checked_on": "2026-12-30",
+        "quote": "OUR SERVICE CHARGE\nFiling €995"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 860,
+      "high": 860,
+      "currency": "CHF",
+      "excludes_official_fees": true,
+      "basis": "Internal fee for filing a European application (first generation or divisional).",
+      "country_of_firm": "CH",
+      "source": {
+        "publisher": "P&TS SA",
+        "kind": "law_firm",
+        "url": "https://www.patentattorneys.ch/wp-content/uploads/2025/10/Tarifs-ALL-EN-2025-v3.pdf",
+        "published": "2025",
+        "checked_on": "2026-12-30",
+        "quote": "EP060-2 Filing an application or a divisional € 135.00 CHF 860.00 application of first generation"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1500,
+      "high": 3500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Full response to one EPO examination communication, built up per objection; indicative.",
+      "country_of_firm": "GB",
+      "source": {
+        "publisher": "Karel Bauer, European Patent Attorney",
+        "kind": "law_firm",
+        "url": "https://bauerip.com/services/european-patent-costs-for-us-companies",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "A full response usually lands between €1,500 and €3,500."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1605,
+      "high": 3745,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing a response to an examination report (fixed charge EUR 266 plus time), plus VAT; advice on the report is billed separately.",
+      "country_of_firm": "GB",
+      "source": {
+        "publisher": "Forresters IP LLP",
+        "kind": "law_firm",
+        "url": "https://forresters-ip.com/wp-content/uploads/2024/10/European-Patents-Cost-Guide-October-2024.I8cpOM7glQgx.pdf",
+        "published": "2024-10",
+        "checked_on": "2026-12-30",
+        "quote": "Preparing and filing a response to an examination report. [...] €1,605 to €3,745 [...] fixed charge of [...] €266, and a remainder of professional"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 1875,
+      "high": 3250,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Full response to one examination report: low without new prior art, high with new prior art.",
+      "country_of_firm": "IE",
+      "source": {
+        "publisher": "Inventorship",
+        "kind": "law_firm",
+        "url": "https://inventorship.eu/patent-price-list/",
+        "published": "2026-05-03",
+        "checked_on": "2026-12-30",
+        "quote": "Full OA response, new prior art €3,250\nThe preparation of a full response which includes a review of one or more new prior art documents\nFull OA response, no new prior art €1,875"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "hour",
+      "low": 200,
+      "high": 200,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Hourly rate; page says an examination communication and its reply usually take 2-5 hours.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "Anwaltskanzlei Dr. Limbeck",
+        "kind": "law_firm",
+        "url": "https://www.patentcreator.de/europaeisches-patent-anmelden/",
+        "published": "2026-10-25",
+        "checked_on": "2026-12-30",
+        "quote": "Erfahrungsgemäß beläuft sich der Zeitaufwand für die Zusendung eines Prüfungsbescheides sowie deren Erwiderung auf jeweils 2-5 Stunden á 200,00 Euro"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 527,
+      "high": 527,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Preparing grant (checking the claim translations); a separate EUR 307 line for grant and representation until validation is not included.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "Vorbereiten der Erteilung (Druckkosten, Prüfung der [...] 527,00 [...] Anspruchsübersetzungen) [BRP fee column; preparing grant]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for grant and printing stage, claim translations not included.",
+      "country_of_firm": "GB",
+      "source": {
+        "publisher": "Karel Bauer, European Patent Attorney",
+        "kind": "law_firm",
+        "url": "https://bauerip.com/services/european-patent-costs-for-us-companies",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Grant and printing | €1,135 | €450 | Plus claim translations into French and German |"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 995,
+      "high": 995,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attending to grant formalities; claim translation costs extra.",
+      "country_of_firm": "IE",
+      "source": {
+        "publisher": "Inventorship",
+        "kind": "law_firm",
+        "url": "https://inventorship.eu/patent-price-list/",
+        "published": "2026-05-03",
+        "checked_on": "2026-12-30",
+        "quote": "Attending to grant formalities €995"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 600,
+      "high": 600,
+      "currency": "CHF",
+      "excludes_official_fees": true,
+      "basis": "Internal fee on grant and printing; translating the claims is charged separately.",
+      "country_of_firm": "CH",
+      "source": {
+        "publisher": "P&TS SA",
+        "kind": "law_firm",
+        "url": "https://www.patentattorneys.ch/wp-content/uploads/2025/10/Tarifs-ALL-EN-2025-v3.pdf",
+        "published": "2025",
+        "checked_on": "2026-12-30",
+        "quote": "EP170-2 Fees for grant + printing € 1’080.00 CHF 600.00"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 150,
+      "high": 150,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Flat fee for checking the grant notifications and patent certificate.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "Flatrate IP (patent law firm)",
+        "kind": "law_firm",
+        "url": "https://www.flatrateip.com/en/patent-protection-europe-european-patent-application-fixed-price-patent-attorney-patent-registration/",
+        "published": "2023-04-05",
+        "checked_on": "2026-12-30",
+        "quote": "Once the patent is ready for granting, we will check the granting notifications as well as the patent certificate for a flat fee of 150 €."
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 160,
+      "high": 202,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Paying a European renewal fee, 3rd to 10th year.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "160,00 (3. J.) bis [...] Verlängerung der Schutzdauer [...] 202,00 (10. J.) [BRP fee column; renewal, 3rd to 10th year]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 270,
+      "high": 270,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for the year 3 renewal.",
+      "country_of_firm": "GB",
+      "source": {
+        "publisher": "Karel Bauer, European Patent Attorney",
+        "kind": "law_firm",
+        "url": "https://bauerip.com/services/european-patent-costs-for-us-companies",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Renewal fee, year 3 | €725 | €270 | Rises each year while pending |"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 150,
+      "high": 150,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Service charge per renewal.",
+      "country_of_firm": "IE",
+      "source": {
+        "publisher": "Inventorship",
+        "kind": "law_firm",
+        "url": "https://inventorship.eu/patent-price-list/",
+        "published": "2026-05-03",
+        "checked_on": "2026-12-30",
+        "quote": "Renewal service charge €150"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 140,
+      "high": 280,
+      "currency": "CHF",
+      "excludes_official_fees": true,
+      "basis": "Internal fee per renewal payment: CHF 140 with consolidated reminder, CHF 280 with individual reminder.",
+      "country_of_firm": "CH",
+      "source": {
+        "publisher": "P&TS SA",
+        "kind": "law_firm",
+        "url": "https://www.patentattorneys.ch/wp-content/uploads/2025/10/Tarifs-ALL-EN-2025-v3.pdf",
+        "published": "2025",
+        "checked_on": "2026-12-30",
+        "quote": "EP320-21 Payment of renewal fees: CHF 140.00 consolidated reminder [...] EP320-22 Payment of renewal fees: individual CHF 280.00 reminder"
+      }
+    }
+  ]
+}

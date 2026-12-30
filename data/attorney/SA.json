@@ -1,0 +1,94 @@
+{
+  "office": "SA",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 600,
+      "high": 600,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a convention, non-convention or PCT national phase application (individual or company); translation separate (firm's fee column: 600 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/saudi-arabia/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Official fee Our fee Total ... Filing a Convention/ Non-Convention/ National Phase of a PCT application 215 600 815 [columns: official fee, our (professional) fee, total; company row]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 250,
+      "high": 550,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Response to formal examination (250 individual, 300 company) or to an examination report without drafting (550).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/saudi-arabia/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a response to formal examination 30 250 280 ... Filing a Response to Examination Report (no drafting included) 30 550 580 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Handling the grant fee step; publication (400) and forwarding the letters patent (300) are priced separately (firm's fee column: 450 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/saudi-arabia/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Grant fee 135 450 585 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 250,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity, years 1-20 (firm's fee column: 250 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/saudi-arabia/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "1st annuity 70 250 320 ... 20th annuity 1,335 250 1,585 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 2500,
+      "high": 2500,
+      "currency": "SAR",
+      "excludes_official_fees": true,
+      "basis": "Preparing the reply to the first substantive examination report, incl. claim amendments (2500 SAR, written in Arabic digits on the page); official fees not included.",
+      "source": {
+        "publisher": "SAIPEXE (سايبكس), Wilix company",
+        "kind": "law_firm",
+        "url": "https://saipexe.com/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "إعداد الرد على الفحص الموضوعي ... ٢,٥٠٠ ريال مرة واحدة لكل براءة اختراع ... هذه الخدمات لا تشمل الرسوم الحكومية [Preparing the reply to substantive examination: 2,500 SAR once per patent (2500); these services do not include government fees]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "office": "EG",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 750,
+      "high": 750,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing an application or entering PCT national phase, incl. formalities, drawings, assignments and formal examination; translation separate (10 per 200 words) (firm's fee column: 750 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/egypt/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a patent application (PCT – Non-PCT) All activities related to the filing of an application in Egypt or the entering into the national phase for a PCT application ... 5 750 755 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Handling the grant fees step (firm's fee column: 450 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/egypt/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Grant fees 0 450 450 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 249,
+      "high": 718,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity; rises with patent year (years 2-20) (firm's fee column: 249 to 718 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/egypt/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Payment of the annuity for the 2nd year 1 249 250 ... Payment of the annuity for the 20th year 32 718 750 [official fee, our fee, total]"
+      }
+    }
+  ]
+}

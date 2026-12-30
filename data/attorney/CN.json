@@ -2,6 +2,108 @@
   "office": "CN",
   "figures": [
     {
+      "service": "drafting",
+      "unit": "case",
+      "low": 3000,
+      "high": 8000,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Reference agency fee for an invention patent, official fees listed separately.",
+      "source": {
+        "publisher": "重庆律知诚专利代理事务所 (Chongqing Lvzhicheng Patent Agency)",
+        "kind": "law_firm",
+        "url": "https://www.lawcheng.cn/article/%E4%B8%93%E5%88%A9%E4%BB%A3%E7%90%86%E8%B4%B9%E7%94%A8.html",
+        "published": "2026-06-22",
+        "checked_on": "2026-12-30",
+        "quote": "发明专利 | 3000-8000元 | 900+2500元"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 15000,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Reference agency fee for an invention patent (same firm as its 3000-8000 article), official fees separate.",
+      "source": {
+        "publisher": "重庆律知诚专利代理事务所 (Chongqing Lvzhicheng Patent Agency)",
+        "kind": "law_firm",
+        "url": "https://www.lawcheng.cn/price.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "代理费（参考） | 5,000-15,000元"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000,
+      "high": 15000,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Typical agency fee for patent drafting for foreign applicants; translation and filing separate.",
+      "source": {
+        "publisher": "Yucheng IP Law",
+        "kind": "law_firm",
+        "url": "https://yciplaw.com/patent-filing-in-china-what-every-foreign-innovator-must-know/",
+        "published": "2025-12-08",
+        "checked_on": "2026-12-30",
+        "quote": "Patent drafting: CNY 5,000-15,000 depending on technical complexity"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2400,
+      "high": 3300,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Winning tender agency fees per domestic invention application (volume contract, several agencies).",
+      "source": {
+        "publisher": "南京林业大学 (Nanjing Forestry University), tender award notice",
+        "kind": "university",
+        "url": "https://gzc.njfu.edu.cn/DFS//file/2024/01/11/202401110913398573mx596.pdf",
+        "published": "2024-01-10",
+        "checked_on": "2026-12-30",
+        "quote": "国内发明专利申请代理费：2400元/件 ... 国内发明专利申请代理费：3200元/件 ... 国内发明专利申请代理费：3300元/件"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2800,
+      "high": 3300,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Winning tender agency fees per invention application including substantive examination work (volume contract).",
+      "source": {
+        "publisher": "无锡科技职业学院 (Wuxi Vocational College of Science and Technology), tender award notice",
+        "kind": "university",
+        "url": "https://www.wxstc.cn/info/1011/11724.htm",
+        "published": "2026-12-07",
+        "checked_on": "2026-12-30",
+        "quote": "发明专利申请费、实质审查代理费：2800元 ... 发明专利申请费、实质审查代理费：3000元 ... 发明专利申请费、实质审查代理费：3300元"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1500,
+      "high": 1500,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Tender ceiling agency fee per invention filing, excluding official fees; a 2800 yuan bonus on grant is extra.",
+      "source": {
+        "publisher": "南通大学 (Nantong University), tender notice",
+        "kind": "university",
+        "url": "https://ztb.ntu.edu.cn/cgxxfw/7175.chtml",
+        "published": "2024-11-19",
+        "checked_on": "2026-12-30",
+        "quote": "（1）发明专利申请费人民币每项壹仟伍佰元整（1500元/项），授权补贴费人民币每项贰仟捌佰元整（2800元/项） ... 采购预算价为最高限价,不含官费。"
+      }
+    },
+    {
       "service": "entry",
       "unit": "case",
       "low": 500,
@@ -21,18 +123,120 @@
     {
       "service": "entry",
       "unit": "case",
-      "low": 630,
+      "low": 1000,
+      "high": 3000,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Filing and formalities handling for foreign applicants (submissions and communications); translation separate.",
+      "source": {
+        "publisher": "Yucheng IP Law",
+        "kind": "law_firm",
+        "url": "https://yciplaw.com/patent-filing-in-china-what-every-foreign-innovator-must-know/",
+        "published": "2025-12-08",
+        "checked_on": "2026-12-30",
+        "quote": "Filing and formalities: CNY 1,000-3,000 for handling submissions and communications"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 3000,
+      "high": 10000,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Office action response, per response.",
+      "source": {
+        "publisher": "Yucheng IP Law",
+        "kind": "law_firm",
+        "url": "https://yciplaw.com/patent-filing-in-china-what-every-foreign-innovator-must-know/",
+        "published": "2025-12-08",
+        "checked_on": "2026-12-30",
+        "quote": "Office action responses: CNY 3,000-10,000 per response, depending on complexity"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 100,
       "high": null,
       "currency": "USD",
       "excludes_official_fees": true,
-      "basis": "Filing an invention patent application directly in China; a starting price.",
+      "basis": "Starting professional fee per office action response.",
       "source": {
-        "publisher": "China IP Gateway",
+        "publisher": "China IP Pro",
         "kind": "law_firm",
-        "url": "https://www.chinaipgateway.com/pricing",
-        "published": "2026-12",
-        "checked_on": "2026-12-18",
-        "quote": "Direct Invention Filing from $630 attorney service fee"
+        "url": "https://chinaippro.com/pricing",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "China patent office action response ... $100+ ... Professional fee starts at $100 per response."
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 2800,
+      "high": 2800,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Tender ceiling bonus paid to the agency when an invention patent is granted.",
+      "source": {
+        "publisher": "南通大学 (Nantong University), tender notice",
+        "kind": "university",
+        "url": "https://ztb.ntu.edu.cn/cgxxfw/7175.chtml",
+        "published": "2024-11-19",
+        "checked_on": "2026-12-30",
+        "quote": "授权补贴费人民币每项贰仟捌佰元整（2800元/项）"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 500,
+      "high": 1000,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Handling annuity payments, per year.",
+      "source": {
+        "publisher": "Yucheng IP Law",
+        "kind": "law_firm",
+        "url": "https://yciplaw.com/patent-filing-in-china-what-every-foreign-innovator-must-know/",
+        "published": "2025-12-08",
+        "checked_on": "2026-12-30",
+        "quote": "Annual maintenance: CNY 500-1,000 per year for handling annuity payments"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 40,
+      "high": 40,
+      "currency": "CNY",
+      "excludes_official_fees": true,
+      "basis": "Tender ceiling handling fee per annuity payment.",
+      "source": {
+        "publisher": "南通大学 (Nantong University), tender notice",
+        "kind": "university",
+        "url": "https://ztb.ntu.edu.cn/cgxxfw/7175.chtml",
+        "published": "2024-11-19",
+        "checked_on": "2026-12-30",
+        "quote": "（5）年费代缴手续费人民币每项肆拾元整（40元/项）。"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 20,
+      "high": 30,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Annuity monitoring and payment service fee per patent.",
+      "source": {
+        "publisher": "China IP Pro",
+        "kind": "law_firm",
+        "url": "https://chinaippro.com/pricing",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Patent annuity monitoring & payment ... $20–$30 ... Service fee per patent, based on portfolio size."
       }
     }
   ]

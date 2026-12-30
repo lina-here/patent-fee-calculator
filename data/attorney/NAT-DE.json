@@ -1,0 +1,175 @@
+{
+  "office": "NAT-DE",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 3000,
+      "high": 5500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing a German application of medium size and difficulty, net, plus official fees and expenses.",
+      "source": {
+        "publisher": "SPARING Patentanwälte",
+        "kind": "law_firm",
+        "url": "https://sparing.de/kanzlei/kosten/",
+        "published": "2022-07-18",
+        "checked_on": "2026-12-30",
+        "quote": "Das Honorar für die Anmeldung eines deutschen Patents mittleren Umfangs und mittlerer Schwierigkeit zwischen ca. 3.000 und ca. 5.500 Euro (netto, zuzüglich Amtsgebühren und Auslagen). [fee for filing a German patent of medium scope and difficulty about 3,000 to 5,500 euros net, plus official fees]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 4000,
+      "high": 6000,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Taking on the matter, drafting and filing a patent or utility model application (example: mechanical invention).",
+      "source": {
+        "publisher": "EZN Patentanwälte",
+        "kind": "law_firm",
+        "url": "https://www.ezn.de/blog/nur-60-euro-das-kosten-patente-und-gebrauchsmuster-wirklich/",
+        "published": "2025-08-30",
+        "checked_on": "2026-12-30",
+        "quote": "für die Übernahme des Mandats und die Ausarbeitung und Einreichung einer Anmeldeschrift für eine Gebrauchsmuster- oder Patentanmeldung, beispielsweise für eine mechanische Erfindung, mit einem patentanwaltlichen Honorar im Bereich von 4.000 € bis 6.000 € gerechnet werden. [drafting and filing, mechanical invention: attorney fee 4,000 to 6,000 euros]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1500,
+      "high": null,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Flat-rate preparation and filing by claim and figure count (1500 short, 2500, from 3000); net of VAT and official fees.",
+      "source": {
+        "publisher": "flatrateip (patent law firm)",
+        "kind": "law_firm",
+        "url": "https://www.flatrateip.com/patentschutz-deutschland-deutsches-patent-anmelden-festpreis-deutscher-patentanwalt-patentregistrierung/",
+        "published": "2023-03-27",
+        "checked_on": "2026-12-30",
+        "quote": "1.500 € für eine Kurzanmeldung mit bis zu 3 Ansprüchen (Angebot für weitere Ansprüche auf Anfrage) und einer Figur / Zeichnung ... Ab 3.000 € für eine Anmeldung mit bis zu 10 Ansprüchen und bis zu 10 Figuren / Zeichnungen [1,500 euros for a short application up to 3 claims; from 3,000 euros up to 10 claims]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 870,
+      "high": null,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Fixed-price packages for drafting and filing a complete application by size (XS 870, S 1800, M 2400, L from 3500), net, for businesses.",
+      "source": {
+        "publisher": "mw-patent (IP-RECHT)",
+        "kind": "law_firm",
+        "url": "https://www.mw-patent.de/patentrecht/kosten-einer-patentanmeldung.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Patentanmeldung XS | ab 870 € ... Patentanmeldung L | ab 3.500 € [complete patent application from 870 up to from 3,500 euros net]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 792,
+      "high": 792,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Filing a German application and taking over representation; drafting is charged separately by time. Plus VAT.",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "Einreichen einer Anmeldung (mit Übernahme der Vertretung) 792,00 40,00 [filing an application incl. taking over representation: firm 792.00, DPMA 40.00]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "case",
+      "low": 225,
+      "high": 925,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney costs of the whole examination procedure in two worked sample cases, net; official examination fee extra.",
+      "source": {
+        "publisher": "mw-patent (IP-RECHT)",
+        "kind": "law_firm",
+        "url": "https://www.mw-patent.de/patentrecht/kosten-einer-patentanmeldung.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Prüfung S 225 € (netto)* ... Prüfung M 925 € (netto)* [examination, sample S 225 euros, sample M 925 euros net]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 180,
+      "high": 180,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Handling the decision to grant, plus VAT.",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "Abwicklung des Erteilungsbeschlusses 180,00"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100,
+      "high": 100,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Flat fee to check the documents for grant and the patent certificate, net.",
+      "source": {
+        "publisher": "flatrateip (patent law firm)",
+        "kind": "law_firm",
+        "url": "https://www.flatrateip.com/patentschutz-deutschland-deutsches-patent-anmelden-festpreis-deutscher-patentanwalt-patentregistrierung/",
+        "published": "2023-03-27",
+        "checked_on": "2026-12-30",
+        "quote": "Die zur Erteilung vorgesehenen Unterlagen sowie die Patenturkunde werden von uns für eine Pauschale von 100 € geprüft. [documents for grant and certificate checked for a flat 100 euros]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 80,
+      "high": 126,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Term renewal including a prior reminder, firm fee for years 3 to 20, plus VAT; DPMA fee separate.",
+      "source": {
+        "publisher": "BRP Renaud und Partner mbB",
+        "kind": "law_firm",
+        "url": "https://brp.de/wp-content/uploads/2025/01/2025-01-Gebuehrenuebersicht_DE-Patente.pdf",
+        "published": "2025-01",
+        "checked_on": "2026-12-30",
+        "quote": "80,00 (3. J.) 70,00 (3. J.) ... bis 126,00 (20. J.) 2.030,00 (20. J.) [row \"Verlängerung der Schutzdauer (mit vorheriger Erinnerung)\": firm 80.00 year 3 to 126.00 year 20; second column is DPMA]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 10,
+      "high": 300,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Monitoring, asking the client and paying the annual fee, years 3 to 20, net; a separate 50 per year representation fee is also listed.",
+      "source": {
+        "publisher": "Weber & Seidel (RPWS)",
+        "kind": "law_firm",
+        "url": "https://rpws.de/info/Info-Patent.pdf",
+        "published": "2022-07",
+        "checked_on": "2026-12-30",
+        "quote": "Honorar1 für Jahresgebühren-\nüberwachung, Nachfrage beim ... 3 50,- 10,- 70,- ... 20 50,- 300,- 2.030,- [annual-fee monitoring and payment fee: 10 in year 3, 300 in year 20; last column is the official fee]"
+      }
+    }
+  ]
+}

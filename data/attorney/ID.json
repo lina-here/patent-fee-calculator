@@ -1,0 +1,216 @@
+{
+  "office": "ID",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 435,
+      "high": 435,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for filing an application, up to 10 claims.",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/indonesia-patent-filing-process-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Application (maximum 10 claims per application) | 135 | 435"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 250,
+      "high": 400,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for responding to the examination report.",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/indonesia-patent-filing-process-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Responding to the examiner's examination report | N/A | 250 to 400"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 250,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for the notice of grant (a registration fee of the same amount is listed separately).",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/indonesia-patent-filing-process-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Notice of Grant | N/A | 250"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 248,
+      "high": 248,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for paying one annuity.",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/indonesia-patent-filing-process-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Paying annuity fee (5 th year) | 146 | 248"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 595,
+      "high": 595,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for filing an application (excess claims and drawings extra); translation charged separately.",
+      "country_of_firm": "MY",
+      "source": {
+        "publisher": "Pintas IP",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/indonesia/patent/",
+        "published": "2024-08-08",
+        "checked_on": "2026-12-30",
+        "quote": "Filing an Application – Each additional claim over 10 claims – USD 26 – Preparing and Filing Formal Drawings per sheet – USD 26 | 75 | 595"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 350,
+      "high": 350,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for grant.",
+      "country_of_firm": "MY",
+      "source": {
+        "publisher": "Pintas IP",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/indonesia/patent/",
+        "published": "2024-08-08",
+        "checked_on": "2026-12-30",
+        "quote": "Grant Fee | 50 | 350"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 284,
+      "high": 448,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee per annual maintenance fee (up to 10 claims), rising with patent year.",
+      "country_of_firm": "MY",
+      "source": {
+        "publisher": "Pintas IP",
+        "kind": "law_firm",
+        "url": "https://pintas-ip.com/indonesia/patent/",
+        "published": "2024-08-08",
+        "checked_on": "2026-12-30",
+        "quote": "1st to 3rd year (each year) – Addition fee per claim (excess 10) | 95 10 | 284 3 ... 11th to 20th year (each year) – Addition fee per claim (excess 10) | 625 38 | 448 12"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 750,
+      "high": 750,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Service fee for filing a patent application; translation charged per 100 words.",
+      "source": {
+        "publisher": "Hakindah International",
+        "kind": "law_firm",
+        "url": "https://www.hakindah.co.id/english-fee-indonesia.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing an application for Patent | Rp.1.250.000 | US$750"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 490,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Minimum service fee for a substantive response to the examiner's objection.",
+      "source": {
+        "publisher": "Hakindah International",
+        "kind": "law_firm",
+        "url": "https://www.hakindah.co.id/english-fee-indonesia.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Preparing and filing a substantive response to Examiner's Objection | | Min US$490"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 300,
+      "high": 300,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Service fee for obtaining the letter of grant (certificate forwarding charged separately).",
+      "source": {
+        "publisher": "Hakindah International",
+        "kind": "law_firm",
+        "url": "https://www.hakindah.co.id/english-fee-indonesia.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Obtaining Letter of Grant | | US$300"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 180,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Basic service charge per annuity payment, plus US$25 per annual fee paid.",
+      "source": {
+        "publisher": "Hakindah International",
+        "kind": "law_firm",
+        "url": "https://www.hakindah.co.id/english-fee-indonesia.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Each payment basic charge: US$180 +Individual Annual charge US$25/year"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 5000000,
+      "high": null,
+      "currency": "IDR",
+      "excludes_official_fees": true,
+      "basis": "Drafting a patent application by technology complexity, from 5 million rupiah (5,000,000) to more than 75 million for complex technology; official fees generally not included.",
+      "source": {
+        "publisher": "Nobile Bureau",
+        "kind": "law_firm",
+        "url": "https://nobilebureau.com/jasa-drafting-paten-untuk-perlindungan-invensi/",
+        "published": "2026-06-21",
+        "checked_on": "2026-12-30",
+        "quote": "Secara umum, biaya drafting berkisar mulai dari Rp5 juta hingga lebih dari Rp75 juta untuk teknologi yang kompleks."
+      }
+    }
+  ]
+}

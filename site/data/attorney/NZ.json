@@ -1,0 +1,22 @@
+{
+  "office": "NZ",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2000,
+      "high": 12000,
+      "currency": "NZD",
+      "excludes_official_fees": true,
+      "basis": "New Zealand complete specification, typical example that may be higher (\"+\"); GST not included, official fee listed separately.",
+      "source": {
+        "publisher": "P.L. Berry & Associates",
+        "kind": "law_firm",
+        "url": "https://plberry.co.nz/wp-content/uploads/2018/04/PLB-Notes-on-Intellectual-Property.pdf",
+        "published": "2018-01-05",
+        "checked_on": "2026-12-30",
+        "quote": "New Zealand Complete Specification $2000 - $12000 +"
+      }
+    }
+  ]
+}

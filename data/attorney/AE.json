@@ -1,0 +1,95 @@
+{
+  "office": "AE",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 300,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a convention, non-convention or PCT national phase application: 300 for individuals and SMEs, 450 for large entities; translation separate.",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/uae/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a convention/ non-convention/ PCT national phase application 274 300 574 ... Filing a convention/ non-convention/ PCT national phase application 549 450 999 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 250,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a response to an examination report, without redrafting specification or claims; reporting the report is 200 extra (firm's fee column: 250 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/uae/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a response to examination report (excluding redrafting of specification/claims) 0 250 250 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 250,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Receiving and forwarding the letters patent; publication (200) is priced separately (firm's fee column: 250 USD).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/uae/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Receiving and forwarding the letters patent 0 250 250 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 225,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity; rises with patent year and entity size (225-300 individuals and SMEs, 250-450 large).",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/uae/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "From 2 nd annuity until 5 th annuity (per year) 28 225 253 ... From 16 th annuity until 20 th annuity (per year) 1,098 450 1,548 [official fee, our fee, total]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 2120,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Minimum price for a national patent application filed in the UAE, incl. 5% VAT; official fees not included.",
+      "country_of_firm": "RU",
+      "source": {
+        "publisher": "Зуйков и партнёры (Zuykov and Partners)",
+        "kind": "law_firm",
+        "url": "https://zuykov.com/patents/mezhdunarodnaya-registraciya-patenta/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "ОАЭ ... от 2 120 $ ... *Выше указана минимальная стоимость наших услуг, включая НДС 5%. ... Если для оказания услуги необходима оплата пошлины, то она не включена в стоимость. [National application, UAE: from $2,120; price incl. 5% VAT; official fees not included]"
+      }
+    }
+  ]
+}

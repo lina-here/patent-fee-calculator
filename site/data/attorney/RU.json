@@ -1,0 +1,226 @@
+{
+  "office": "RU",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 150000,
+      "high": 250000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing an invention or utility model application in Russia; official fees and 5% VAT not included.",
+      "source": {
+        "publisher": "PATENTUS patent bureau",
+        "kind": "law_firm",
+        "url": "https://patentus.ru/sroki-i-tzeny/patentovanie/",
+        "published": "2026-08-11",
+        "checked_on": "2026-12-30",
+        "quote": "Подготовка и подача заявки на изобретение/полезную модель РФ. ... 150 000 ₽ руб. - 250 000 ₽ руб. ... В зависимости от объема и качества исходных документов, не включая пошлины. [Preparing and filing an invention/utility model application, RF: 150,000-250,000 RUB, depending on source documents, fees not included]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 75000,
+      "high": 75000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Writing the description, abstract and claims from scratch; filing is priced separately (component line of a package).",
+      "source": {
+        "publisher": "Патентное бюро «Первоисток» (Pervoistok patent bureau)",
+        "kind": "law_firm",
+        "url": "https://xn--b1afkisbcjmk.xn--p1ai/01-tseny",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "- Составление патентной документации (описание, реферат, формула) \"с нуля\" ... 75 000 [Drawing up patent documentation (description, abstract, claims) from scratch: 75 000]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 60000,
+      "high": 60000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Writing the description from the client's oral account; filing not stated as included.",
+      "source": {
+        "publisher": "Проф-патент (Prof-patent)",
+        "kind": "law_firm",
+        "url": "https://prof-patent.ru/stoimost-uslug-patentnogo-poverennogo.html",
+        "published": "2025",
+        "checked_on": "2026-12-30",
+        "quote": "Составление описания со слов заказчика (без предоставления текстового описания) ... 10 раб дней ... 60 000 [Drafting the description from the client's words (no written description provided), 10 working days: 60 000]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 49900,
+      "high": 49900,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Filing an application at Rospatent (or EAPO, or a PCT filing) from materials the applicant supplies ready; 5% VAT extra. Not specific to PCT national phase.",
+      "source": {
+        "publisher": "PATENTUS patent bureau",
+        "kind": "law_firm",
+        "url": "https://patentus.ru/sroki-i-tzeny/patentovanie/",
+        "published": "2026-08-11",
+        "checked_on": "2026-12-30",
+        "quote": "Материалы заявки предоставляются заявителем в виде ссылки на уже поданную заявку или в объеме и форме, которые достаточны для подачи заявки в патентное ведомство. ... Подача заявки на изобретение, полезную модель в Роспатент ... 49 900 ₽ руб. [Applicant supplies the materials; filing an invention/utility model application at Rospatent: 49,900 RUB]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 400,
+      "high": 400,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "National phase entry for an invention (filing the national application, including claiming priority); translation billed separately.",
+      "source": {
+        "publisher": "Julia Karpitskaya, Russian patent attorney No. 2167",
+        "kind": "law_firm",
+        "url": "https://nskpatent.com/wp-content/uploads/2024/09/Karpitskaya-full-fee-schedule_2024_after_Oct-5.pdf",
+        "published": "2024-09",
+        "checked_on": "2026-12-30",
+        "quote": "Invention National phase ... 400 EUR [table row: Invention National phase entry (filing national application), including claiming priority | professional fee 400 EUR | official fee 38.6 EUR]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 630,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Minimum price for a national patent application in Russia, incl. 5% VAT; official fees not included.",
+      "source": {
+        "publisher": "Зуйков и партнёры (Zuykov and Partners)",
+        "kind": "law_firm",
+        "url": "https://zuykov.com/patents/mezhdunarodnaya-registraciya-patenta/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Россия ... от 630 $ ... *Выше указана минимальная стоимость наших услуг, включая НДС 5%. ... Если для оказания услуги необходима оплата пошлины, то она не включена в стоимость. [National application, Russia: from $630; minimum price of our services incl. 5% VAT; any official fee is not included]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "hour",
+      "low": 18000,
+      "high": 18000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Correspondence with Rospatent examination, per hour.",
+      "source": {
+        "publisher": "PATENTUS patent bureau",
+        "kind": "law_firm",
+        "url": "https://patentus.ru/sroki-i-tzeny/patentovanie/",
+        "published": "2026-08-11",
+        "checked_on": "2026-12-30",
+        "quote": "Переписка с экспертизой Роспатента. ... 18 000 ₽ руб. в час [Correspondence with Rospatent examination: 18,000 RUB per hour]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 15000,
+      "high": 45000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Reply to a formal examination request (15,000) or a substantive examination request (45,000); page says both are included when the firm handles the whole registration.",
+      "source": {
+        "publisher": "Патентное бюро «Первоисток» (Pervoistok patent bureau)",
+        "kind": "law_firm",
+        "url": "https://xn--b1afkisbcjmk.xn--p1ai/01-tseny",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Подготовка ответа на запрос формальной экспертизы по патентованию, направленного Роспатентом ... 15000; входит в стоимость сопровождения регистрации ... Подготовка ответа на запрос экспертизы по существу по патентованию, направленного Роспатентом ... 45000; входит в стоимость сопровождения регистрации [Reply to formal examination request: 15000; to substantive examination request: 45000; included in registration support]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 16000,
+      "high": 32000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Reply to a formal examination request (16,000) or a substantive examination request (32,000).",
+      "source": {
+        "publisher": "Проф-патент (Prof-patent)",
+        "kind": "law_firm",
+        "url": "https://prof-patent.ru/stoimost-uslug-patentnogo-poverennogo.html",
+        "published": "2025",
+        "checked_on": "2026-12-30",
+        "quote": "Ответ на запрос формальной экспертизы ... 16 000 ... Ответ на запрос экспертизы по существу ... 32 000 [Reply to formal examination request: 16,000; to substantive examination request: 32,000]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "hour",
+      "low": 150,
+      "high": 150,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing a response to an office action in Russian, per hour, capped at 600 EUR per response.",
+      "source": {
+        "publisher": "Julia Karpitskaya, Russian patent attorney No. 2167",
+        "kind": "law_firm",
+        "url": "https://nskpatent.com/wp-content/uploads/2024/09/Karpitskaya-full-fee-schedule_2024_after_Oct-5.pdf",
+        "published": "2024-09",
+        "checked_on": "2026-12-30",
+        "quote": "150 EUR per hour, max. ... 600 EUR per response [row: Preparing and filing response to Office action (in Russian)]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 55,
+      "high": 55,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Requesting registration and publication of the patent, including annuity payments for years 1-5.",
+      "source": {
+        "publisher": "Julia Karpitskaya, Russian patent attorney No. 2167",
+        "kind": "law_firm",
+        "url": "https://nskpatent.com/wp-content/uploads/2024/09/Karpitskaya-full-fee-schedule_2024_after_Oct-5.pdf",
+        "published": "2024-09",
+        "checked_on": "2026-12-30",
+        "quote": "Request for Patent ... registration and publishing, ... 55 EUR 97 EUR 152 EUR ... including annuity payments ... for 1-5 years [professional fee 55 EUR, official 97 EUR, total 152 EUR]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 6000,
+      "high": 6000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Keeping an invention or utility model patent in force; page says the official fee is paid for 5 years at a time.",
+      "source": {
+        "publisher": "Патентное бюро «Первоисток» (Pervoistok patent bureau)",
+        "kind": "law_firm",
+        "url": "https://xn--b1afkisbcjmk.xn--p1ai/01-tseny",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Поддержание патента в силе ( продление патента ) на изобретение, полезную модель ... 6000 ... зависит от года продления и вида объекта, оплачивается за 5 лет [Maintaining an invention/utility model patent: 6000; official fee depends on year, paid for 5 years]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 12000,
+      "high": 12000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Keeping an invention or utility model patent in force; official fee separate and paid for 5 years at a time.",
+      "source": {
+        "publisher": "Проф-патент (Prof-patent)",
+        "kind": "law_firm",
+        "url": "https://prof-patent.ru/stoimost-uslug-patentnogo-poverennogo.html",
+        "published": "2025",
+        "checked_on": "2026-12-30",
+        "quote": "Поддержание патента в силе на изобретение или полезную модель ... 12 000 ... Госпошлины: зависит от года продления и вида объекта, оплачивается за 5 лет [Maintaining an invention or utility model patent: 12 000; official fees separate, paid for 5 years]"
+      }
+    }
+  ]
+}

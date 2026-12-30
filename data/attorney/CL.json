@@ -1,0 +1,8 @@
+{"office": "CL", "figures": [
+ {"service": "entry", "unit": "case", "low": 1150, "high": 1265, "currency": "USD",
+  "excludes_official_fees": true,
+  "basis": "Attorney's fee column, official fee listed separately (339): 1150 for filing a Chilean patent application, 1265 for PCT national phase.",
+  "country_of_firm": "US",
+  "source": {"publisher": "The Patent Filing Company (TPFC, a brand of Sagacious IP)", "kind": "law_firm", "url": "https://thepatentfilingcompany.com/chile/",
+             "published": "2022-10-14", "checked_on": "2026-12-30",
+             "quote": "PCT national phase ( ten-year period fee ) | Chilean patent application ( ten-year period fee ) | Attorney's Fee 1265 1150 | * All the fees mentioned here is in US Dollars"}}]}

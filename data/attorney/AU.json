@@ -17,6 +17,125 @@
         "checked_on": "2026-12-18",
         "quote": "As a guide, most applicants find it costs somewhere between $4,000 and $7,000 to draft your specification"
       }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 8000,
+      "high": 15000,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing the complete specification after a provisional; GST extra, official fees listed separately on the page.",
+      "source": {
+        "publisher": "IP Guardian",
+        "kind": "law_firm",
+        "url": "https://ipguardian.law/how-much-do-patents-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "The cost of preparing and filing the complete specification is typically around $8,000 + GST up to $15,000."
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 3000,
+      "high": 8000,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for the standard (complete) application that follows a provisional; GST extra.",
+      "source": {
+        "publisher": "Ascot Martin",
+        "kind": "law_firm",
+        "url": "https://ascotmartin.com.au/how-much-does-a-patent-cost-in-australia-a-realistic-guide-for-2026/",
+        "published": "2026-06-05",
+        "checked_on": "2026-12-30",
+        "quote": "Standard (complete) patent application: $3,000–$8,000 + GST."
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 4000,
+      "high": null,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for preparing a provisional application; the official filing fee is listed separately (from 4,000 AUD).",
+      "source": {
+        "publisher": "Cooper IP",
+        "kind": "law_firm",
+        "url": "https://cooperip.com/how-much-does-a-patent-cost/",
+        "published": "2024-04-09",
+        "checked_on": "2026-12-30",
+        "quote": "Attorney fee: $4K+"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 1395,
+      "high": 1395,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "The firm's own fee for national phase entry, including case management until the first renewal or examination request is due; the page does not mention the official fee.",
+      "source": {
+        "publisher": "Caska IP",
+        "kind": "law_firm",
+        "url": "https://www.caskaip.com.au/patents/au-national-phase-entry-australia/",
+        "published": "2023-01-15",
+        "checked_on": "2026-12-30",
+        "quote": "Our fee for National phase entry into Australia is $1,395 AUD"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "case",
+      "low": 3500,
+      "high": 6600,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "All prosecution after objections, depending on the objections and the number of examination reports; GST extra.",
+      "source": {
+        "publisher": "IP Guardian",
+        "kind": "law_firm",
+        "url": "https://ipguardian.law/how-much-do-patents-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "This process, known as “prosecution”, typically involves costs of the order of $3,500 to $6,600 + GST, depending upon the nature of the objections raised and the number of examination reports issued."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "case",
+      "low": 2000,
+      "high": 10000,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "Attorney fees for examination and prosecution together; GST extra.",
+      "source": {
+        "publisher": "Ascot Martin",
+        "kind": "law_firm",
+        "url": "https://ascotmartin.com.au/how-much-does-a-patent-cost-in-australia-a-realistic-guide-for-2026/",
+        "published": "2026-06-05",
+        "checked_on": "2026-12-30",
+        "quote": "Examination and prosecution: $2,000–$10,000 + GST."
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 1000,
+      "high": 1500,
+      "currency": "AUD",
+      "excludes_official_fees": true,
+      "basis": "Acceptance to grant; GST and government fees are extra.",
+      "source": {
+        "publisher": "IP Guardian",
+        "kind": "law_firm",
+        "url": "https://ipguardian.law/how-much-do-patents-cost/",
+        "published": "2026-11-16",
+        "checked_on": "2026-12-30",
+        "quote": "If no opposition is lodged, your application proceeds to grant whereupon an additional $1,000 to $1,500 + GST plus government fees are payable."
+      }
     }
   ]
 }

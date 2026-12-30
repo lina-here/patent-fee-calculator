@@ -1,0 +1,73 @@
+{
+  "office": "NAT-DK",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 26500,
+      "high": 26500,
+      "currency": "DKK",
+      "excludes_official_fees": true,
+      "basis": "Fixed price for preparing a Danish patent application (description, claims, abstract, drawings); official application fee and VAT listed separately.",
+      "source": {
+        "publisher": "Otello Advokatfirma (Rettigheder.dk)",
+        "kind": "law_firm",
+        "url": "https://www.rettigheder.dk/bestil/dansk-patentansoegning",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Dansk patentansøgning | 26.500,00 kr. | Ansøgningsgebyr | 3.000,00 kr. | Moms [gloss: Danish patent application DKK 26,500; application fee 3,000; VAT]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 27000,
+      "high": null,
+      "currency": "DKK",
+      "excludes_official_fees": true,
+      "basis": "Complete Danish patent application, fixed price 'from'; official fees to the Danish office come on top.",
+      "source": {
+        "publisher": "PatentKontor (VIICE Innovation ApS)",
+        "kind": "law_firm",
+        "url": "https://patentkontor.dk/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "En komplet dansk patentansøgning koster fra 27.000 DKK hos PatentKontor. Hertil kommer officielle gebyrer til Patent- og Varemærkestyrelsen. [gloss: A complete Danish patent application costs from DKK 27,000; official fees are added]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 40000,
+      "high": 70000,
+      "currency": "DKK",
+      "excludes_official_fees": true,
+      "basis": "Rule-of-thumb price for preparing a patent application (filing fee listed by the page as a separate cost item).",
+      "source": {
+        "publisher": "Kanved Patent Consulting",
+        "kind": "law_firm",
+        "url": "https://kanved.dk/en/hvad-koster-et-patent/",
+        "published": "2026-02-16",
+        "checked_on": "2026-12-30",
+        "quote": "Som tommelfingerregel ligger prisen for udarbejdelsen af en patentansøgning ofte i niveauet 40.000 – 70.000 kr., afhængigt af sagens omfang og tekniske kompleksitet. [gloss: As a rule of thumb, preparing a patent application often costs DKK 40,000-70,000 depending on scope and complexity]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 5000,
+      "high": 5000,
+      "currency": "DKK",
+      "excludes_official_fees": true,
+      "basis": "Indicative fee for filing a Danish patent application; preparation or adaptation of the text, official fees and VAT extra.",
+      "source": {
+        "publisher": "VALUA (Værdi fra Viden)",
+        "kind": "law_firm",
+        "url": "https://valua.dk/om-os/priser/",
+        "published": "2026-04-10",
+        "checked_on": "2026-12-30",
+        "quote": "Bemærk at officielle gebyrer samt arbejde i forbindelse med udarbejdelse eller tilpasning af ansøgningen kommer i tillæg til vort honorar | Vort honorar (vejledende) for indlevering af en patentansøgning | Dansk patentansøgning | 5.000 [gloss: Official fees and drafting or adaptation work are additional to our fee; indicative fee for filing a patent application: Danish application DKK 5,000]"
+      }
+    }
+  ]
+}

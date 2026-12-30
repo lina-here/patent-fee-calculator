@@ -34,6 +34,74 @@
         "checked_on": "2026-12-18",
         "quote": "The professional cost of responding to an Office Action may range from no additional cost in a simple case to approximately USD 5,000 or more in a complex case."
       }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 11000,
+      "high": 16000,
+      "currency": "ILS",
+      "excludes_official_fees": true,
+      "basis": "Preparing a patent application: fast track 11,000, regular 13,000, computer-implemented methods 16,000; VAT and official fees extra.",
+      "source": {
+        "publisher": "Meir Dahan Law Office (patent attorneys)",
+        "kind": "law_firm",
+        "url": "https://mdpatent.co.il/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%9e%d7%a4%d7%95%d7%a8%d7%98/",
+        "published": "2026-09-01",
+        "checked_on": "2026-12-30",
+        "quote": "עריכה של בקשה לפטנט 13,000 ₪ | עריכה של בקשה לפטנט במסלול מהיר* 11,000 ₪ | עריכה של בקשה לפטנט על שיטות מחשב 16,000 ₪ | לכל הסכומים יש להוסיף מע\"מ כחוק. הלקוח משלם אגרות ממשלתיות [gloss: Drafting a patent application 13,000; fast track 11,000; computer methods 16,000] [gloss: VAT must be added to all amounts; the client pays government fees]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 2700,
+      "high": 5400,
+      "currency": "ILS",
+      "excludes_official_fees": true,
+      "basis": "Reply to one examination report: technical 2,700, substantive 5,400; VAT and official fees extra.",
+      "source": {
+        "publisher": "Meir Dahan Law Office (patent attorneys)",
+        "kind": "law_firm",
+        "url": "https://mdpatent.co.il/%d7%9e%d7%97%d7%99%d7%a8%d7%95%d7%9f-%d7%9e%d7%a4%d7%95%d7%a8%d7%98/",
+        "published": "2026-09-01",
+        "checked_on": "2026-12-30",
+        "quote": "תגובה לדוח בחינה מהותי 5,400 ₪ | תגובה לדוח בחינה טכני 2,700 ₪ | לכל הסכומים יש להוסיף מע\"מ כחוק. הלקוח משלם אגרות ממשלתיות [gloss: Reply to substantive examination report 5,400; reply to technical examination report 2,700] [gloss: VAT must be added to all amounts; the client pays government fees]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 950,
+      "high": 950,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional charge listed for 'Patent Application' (filing); official fee listed separately in NIS; drafting not mentioned.",
+      "source": {
+        "publisher": "Sanford T. Colb & Co.",
+        "kind": "law_firm",
+        "url": "https://assets.website-files.com/5d5e508daa3dfe3aa7a5c77e/61d2c190d4527d1ac8f2736b_schedule%20of%20charges%202022.pdf",
+        "published": "2022-01",
+        "checked_on": "2026-12-30",
+        "quote": "SCHEDULE OF CHARGES EFFECTIVE JANUARY 1, 2022 | Patent Application 950 2,077"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 400,
+      "high": 400,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional charge for 'Payment of grant fee'; official fee listed separately (forwarding Letters Patent is a further 100) (firm's fee column: 400 USD).",
+      "source": {
+        "publisher": "Sanford T. Colb & Co.",
+        "kind": "law_firm",
+        "url": "https://assets.website-files.com/5d5e508daa3dfe3aa7a5c77e/61d2c190d4527d1ac8f2736b_schedule%20of%20charges%202022.pdf",
+        "published": "2022-01",
+        "checked_on": "2026-12-30",
+        "quote": "Payment of grant fee 400 727"
+      }
     }
   ]
 }

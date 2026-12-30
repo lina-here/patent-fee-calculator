@@ -1,0 +1,58 @@
+{
+  "office": "NAT-PL",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 6000,
+      "high": null,
+      "currency": "PLN",
+      "excludes_official_fees": true,
+      "basis": "Preparing and filing an invention application at UPRP, including replies to formal requests; typical case, net of VAT and official fees.",
+      "source": {
+        "publisher": "Thinkpat (Polish patent attorneys)",
+        "kind": "law_firm",
+        "url": "https://thinkpat.pl/ile-kosztuje-ochrona/",
+        "published": "2026-12-01",
+        "checked_on": "2026-12-30",
+        "quote": "Opracowanie i dokonanie zgłoszenia wynalazku w UPRP: opis, zastrzeżenia i rysunki, zgłoszenie, odpowiedzi na formalne wezwania urzędu | godzinowo | typowa sprawa od 6000 zł [Preparing and filing an invention application at the Polish office: description, claims, drawings, filing, replies to formal requests; hourly; typical case from PLN 6,000]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 450,
+      "high": 450,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee for filing the PCT application into the Polish national phase (Chapter I or II); translation is charged separately.",
+      "country_of_firm": "US",
+      "source": {
+        "publisher": "The Patent Filing Company (TPFC)",
+        "kind": "law_firm",
+        "url": "https://thepatentfilingcompany.com/poland/",
+        "published": "2022-08-18",
+        "checked_on": "2026-12-30",
+        "quote": "Filing a PCT Application Chapter I | 550 | 147 | 450 (columns: Official fees (PLN) | Official fees (EUR) | Attorney's fee (EUR))"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 50,
+      "high": 100,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Attorney fee per renewal payment for Polish patents and European patents validated in Poland.",
+      "country_of_firm": "US",
+      "source": {
+        "publisher": "The Patent Filing Company (TPFC)",
+        "kind": "law_firm",
+        "url": "https://thepatentfilingcompany.com/poland/",
+        "published": "2022-08-18",
+        "checked_on": "2026-12-30",
+        "quote": "Renewal fees for polish & european patents validated in poland ... Attorney’s fee (EUR): 100 (1st), 50 (3rd), 100 (4th to 20th)"
+      }
+    }
+  ]
+}

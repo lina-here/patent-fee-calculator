@@ -1,0 +1,232 @@
+{
+ "office": "VN",
+ "figures": [
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 380,
+   "high": 380,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for filing an application with one independent claim; translation charged separately.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/vietnam/patent/",
+    "published": "2024-08-08",
+    "checked_on": "2026-12-30",
+    "quote": "Filing an Application with one independent claim – Each further independent claim – USD 79 – Each page in excess of 5 pages – USD 3 | 10.3 | 380"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 153,
+   "high": 153,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee for acceptance and grant.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/vietnam/patent/",
+    "published": "2024-08-08",
+    "checked_on": "2026-12-30",
+    "quote": "Acceptance & Grant Fee – Each independent claim in excess of one- USD 12 – Drawing in excess of one – USD 9 | 13.8 | 153"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 170,
+   "high": 220,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Professional fee per annual maintenance fee, one independent claim, rising with patent year.",
+   "country_of_firm": "MY",
+   "source": {
+    "publisher": "Pintas IP",
+    "kind": "law_firm",
+    "url": "https://pintas-ip.com/vietnam/patent/",
+    "published": "2024-08-08",
+    "checked_on": "2026-12-30",
+    "quote": "1st to 2nd year (each year) – Each additional Independent claim | 17.2 17.2 | 170 25 ... 17th to 20th year (each year) – Each additional Independent claim | 240.3 240.3 | 220 70"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 3000000,
+   "high": 7000000,
+   "currency": "VND",
+   "excludes_official_fees": true,
+   "basis": "Drafting the description and claims, by technical complexity (3,000,000-7,000,000 dong).",
+   "source": {
+    "publisher": "Luật Thiên Mã",
+    "kind": "law_firm",
+    "url": "https://luatthienma.com.vn/van-bang-bao-ho-sang-che-huong-dan-chi-tiet-xin-cap-tai-luat-thien-ma/",
+    "published": "2026-03-18",
+    "checked_on": "2026-12-30",
+    "quote": "Phí soạn bản mô tả sáng chế và yêu cầu bảo hộ : từ 3 – 7 triệu đồng tùy độ phức tạp kỹ thuật."
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 2000000,
+   "high": 5000000,
+   "currency": "VND",
+   "excludes_official_fees": true,
+   "basis": "Following the application and replying to the examiner, per time (2,000,000-5,000,000 dong).",
+   "source": {
+    "publisher": "Luật Thiên Mã",
+    "kind": "law_firm",
+    "url": "https://luatthienma.com.vn/van-bang-bao-ho-sang-che-huong-dan-chi-tiet-xin-cap-tai-luat-thien-ma/",
+    "published": "2026-03-18",
+    "checked_on": "2026-12-30",
+    "quote": "Phí theo dõi tiến trình, phản hồi thẩm định viên : từ 2 – 5 triệu đồng/lần."
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 2500000,
+   "high": 2500000,
+   "currency": "VND",
+   "excludes_official_fees": true,
+   "basis": "Service fee per maintenance filing for one independent claim, official annual fee paid on top.",
+   "source": {
+    "publisher": "Monday VietNam",
+    "kind": "law_firm",
+    "url": "https://patentvietnam.com/bao-phi/",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Đơn chỉ có 1 điểm yêu cầu bảo hộ độc lập: 2.500.000/đơn + phí duy trì theo năm nộp cho Cục SHTT"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "case",
+   "low": 2500000,
+   "high": null,
+   "currency": "VND",
+   "excludes_official_fees": true,
+   "basis": "Monitoring a filed application, technical explanations to the office and delivering the result, from 2,500,000 dong.",
+   "source": {
+    "publisher": "Monday VietNam",
+    "kind": "law_firm",
+    "url": "https://patentvietnam.com/bao-phi/",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Theo dõi tình trạng đơn, giải trình chuyên môn và trả kết quả | Từ 2.500.000"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 130,
+   "high": 130,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Agency fee for filing a national phase application, one independent claim, up to 5 pages; translation 7.50 per 100 words separate.",
+   "source": {
+    "publisher": "SBLAW",
+    "kind": "law_firm",
+    "url": "https://lawyer24h.net/quotation-patent-registration-2/",
+    "published": "2025-01-17",
+    "checked_on": "2026-12-30",
+    "quote": "Filing an application for invention/utility solution (with one independent claim and not exceed 5 pages of specification) | 20.00 | 130.00"
+   }
+  },
+  {
+   "service": "grant",
+   "unit": "case",
+   "low": 70,
+   "high": 70,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Agency fee for grant, including registration and publication.",
+   "source": {
+    "publisher": "SBLAW",
+    "kind": "law_firm",
+    "url": "https://lawyer24h.net/quotation-patent-registration-2/",
+    "published": "2025-01-17",
+    "checked_on": "2026-12-30",
+    "quote": "Granting patent for invention/utility solution (including Register and Publication) | 22.00 | 70.00"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 50,
+   "high": 50,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Agency fee for the first-year annuity, first independent claim.",
+   "source": {
+    "publisher": "SBLAW",
+    "kind": "law_firm",
+    "url": "https://lawyer24h.net/quotation-patent-registration-2/",
+    "published": "2025-01-17",
+    "checked_on": "2026-12-30",
+    "quote": "Annuity fee for the 1 st year for the 1 st independent claim | 35.04 | 50.00"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 700,
+   "high": 1200,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Agent fees for PCT national phase entry; translation separate.",
+   "country_of_firm": "JP",
+   "source": {
+    "publisher": "EVORIX Intellectual Property Law Firm",
+    "kind": "law_firm",
+    "url": "https://www.evorix.jp/en/blog/vietnam-patent-system-guide",
+    "published": "2026-05-23",
+    "checked_on": "2026-12-30",
+    "quote": "PCT National Phase | USD 700–1,200"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 600,
+   "high": 1500,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Agent fees for one office action response, standard to complex.",
+   "country_of_firm": "JP",
+   "source": {
+    "publisher": "EVORIX Intellectual Property Law Firm",
+    "kind": "law_firm",
+    "url": "https://www.evorix.jp/en/blog/vietnam-patent-system-guide",
+    "published": "2026-05-23",
+    "checked_on": "2026-12-30",
+    "quote": "Response to Office Action (Standard to Complex) | USD 600–1,500"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 50,
+   "high": 150,
+   "currency": "USD",
+   "excludes_official_fees": true,
+   "basis": "Agent fees for patent maintenance per year.",
+   "country_of_firm": "JP",
+   "source": {
+    "publisher": "EVORIX Intellectual Property Law Firm",
+    "kind": "law_firm",
+    "url": "https://www.evorix.jp/en/blog/vietnam-patent-system-guide",
+    "published": "2026-05-23",
+    "checked_on": "2026-12-30",
+    "quote": "PATENT MAINTENANCE / YEAR | USD 50–150"
+   }
+  }
+ ]
+}

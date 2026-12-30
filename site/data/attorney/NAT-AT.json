@@ -1,0 +1,23 @@
+{
+  "office": "NAT-AT",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 990,
+      "high": 4900,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Fixed price for drafting and filing an Austrian application at the Austrian Patent Office, excluding VAT and official fees.",
+      "country_of_firm": "DE",
+      "source": {
+        "publisher": "Misselhorn (mw-patent.de), German patent attorney",
+        "kind": "law_firm",
+        "url": "https://www.mw-patent.de/patentrecht/kosten-oesterreichische-patentanmeldung.html",
+        "published": "2026-10-25",
+        "checked_on": "2026-12-30",
+        "quote": "Die Kosten für eine österreichische Patentanmeldung beim ÖPA betragen bei mir ohne MwSt. zwischen 990 € bis 4.900 €, zzgl. Amtsgebühren des ÖPA in Höhe von 346 €, jeweils als Festpreis. Umfasst sind Ausarbeitung und Einreichung der Patentanmeldung in Österreich. [With me an Austrian application at the Austrian office costs EUR 990 to 4,900 without VAT, plus office fees of EUR 346, as a fixed price, covering drafting and filing.]"
+      }
+    }
+  ]
+}

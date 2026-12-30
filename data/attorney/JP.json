@@ -19,6 +19,125 @@
       }
     },
     {
+      "service": "drafting",
+      "unit": "case",
+      "low": 232000,
+      "high": 232000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Model case (3 claims, 4-page specification, 3 drawings), excluding consumption tax and the filing stamp fee.",
+      "source": {
+        "publisher": "ボングゥー特許商標事務所 (Bon Gout Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://www.bon-gout-pat.jp/price/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "モデルケース ... （請求項数3、明細書4頁、図面数3の場合） ... ￥232,000（税別）"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 275000,
+      "high": 275000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Filing fee including tax, up to 8 specification pages and 5 drawings; extra pages and drawings charged (275,000 yen).",
+      "source": {
+        "publisher": "うはら特許事務所 (Uhara Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.uhara-po.com/%E6%96%99%E9%87%91%E8%AA%AC%E6%98%8E/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "事務所料金：27５,000円（税込）"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 280000,
+      "high": null,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Document preparation and filing, from price, excluding consumption tax.",
+      "source": {
+        "publisher": "スカイ特許事務所 (Sky Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.skypatent.com/price_pat.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "印紙代 | 手数料 | 消費税 | 合計料金 | 14,000円 | 280,000円～ | 28,000円～ | 322,000円～"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 140000,
+      "high": 140000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Base filing fee with prior-art search, up to 3 claims and 3 drawing pages, excluding tax; extra claims and pages charged.",
+      "source": {
+        "publisher": "さがみ岡田特許商標事務所 (Sagami Okada Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://sagami-okada.jp/fee_1/fee_1.html",
+        "published": "2023-11-15",
+        "checked_on": "2026-12-30",
+        "quote": "特許出願(先行技術調査、願書・明細書・クレーム3項・図面3頁・要約書を含む) (*1) | 140,000円 | 14,000円"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 100000,
+      "high": 100000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Basic fee for PCT national phase entry; Japanese translation charged separately.",
+      "source": {
+        "publisher": "IPStart",
+        "kind": "law_firm",
+        "url": "https://ipstart.jp/en/schedule-of-fees-for-international-clients/",
+        "published": "2026-08-25",
+        "checked_on": "2026-12-30",
+        "quote": "Basic fee for entry into PCT national phase | ¥100,000 | ¥14,000"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 60000,
+      "high": 120000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Basic national phase entry handling for foreign counsel; translation charged per word.",
+      "source": {
+        "publisher": "Intellectual Property Law Firm EVORIX",
+        "kind": "law_firm",
+        "url": "https://www.evorix.jp/en/blog/pct-national-phase-entry-japan",
+        "published": "2026-05-23",
+        "checked_on": "2026-12-30",
+        "quote": "National phase entry handling (basic) | 60,000–120,000 | $400–800"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 300,
+      "high": 300,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Flat PCT national phase entry fee; JPO fees and translation separate.",
+      "source": {
+        "publisher": "Origami International Patent Firm",
+        "kind": "law_firm",
+        "url": "https://origamipatentfirm.com/2025/07/16/how-much-are-patent-attorney-fees-in-japan/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-30",
+        "quote": "For PCT national phase entry, we charge USD 300. The survey average is USD 600. JPO fees and translation are separate."
+      }
+    },
+    {
       "service": "prosecution",
       "unit": "office_action",
       "low": 100000,
@@ -36,6 +155,125 @@
       }
     },
     {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 55000,
+      "high": null,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Written opinion from this price; a written amendment is a further fee from the same amount; excluding tax.",
+      "source": {
+        "publisher": "ボングゥー特許商標事務所 (Bon Gout Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://www.bon-gout-pat.jp/price/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "意見書作成料 | ￥55,000～ | 補正書作成料 | ￥55,000～"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 55000,
+      "high": 55000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Reply to a notice of reasons for refusal (opinion and amendment), including tax; simple cases cheaper.",
+      "source": {
+        "publisher": "うはら特許事務所 (Uhara Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.uhara-po.com/%E6%96%99%E9%87%91%E8%AA%AC%E6%98%8E/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "拒絶理由対応時 ... 事務所料金：55000円（税込）"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 60000,
+      "high": null,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Written opinion from this price, amendment a further fee from the same amount; 1 claim example, excluding tax.",
+      "source": {
+        "publisher": "スカイ特許事務所 (Sky Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.skypatent.com/price_pat.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "意見書 | 60,000円～ | 6,000円～ | 66,000円～ | 手続補正書 | 60,000円～ | 6,000円～ | 66,000円～"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 35000,
+      "high": 35000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Opinion plus amendment replying to a refusal notice, excluding tax; 7,000 yen per added claim.",
+      "source": {
+        "publisher": "さがみ岡田特許商標事務所 (Sagami Okada Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://sagami-okada.jp/fee_1/fee_1.html",
+        "published": "2023-11-15",
+        "checked_on": "2026-12-30",
+        "quote": "意見書＋手続補正書 (拒絶理由通知に対する応答) | 35,000円"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 120000,
+      "high": 280000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Office action response, per office action, for foreign counsel.",
+      "source": {
+        "publisher": "Intellectual Property Law Firm EVORIX",
+        "kind": "law_firm",
+        "url": "https://www.evorix.jp/en/blog/pct-national-phase-entry-japan",
+        "published": "2026-05-23",
+        "checked_on": "2026-12-30",
+        "quote": "Office Action response (per OA) | 120,000–280,000 | $800–1,870"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 275,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Office action response by workload class A (275) up to class E (from 1,285).",
+      "source": {
+        "publisher": "Origami International Patent Firm",
+        "kind": "law_firm",
+        "url": "https://origamipatentfirm.com/2025/07/16/how-much-are-patent-attorney-fees-in-japan/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-30",
+        "quote": "Response to an office action (*3) ... USD 1,400 or more ... Workload A: USD 275 (*4) ... Workload E: from USD 1,285 (*4)"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "hour",
+      "low": 20000,
+      "high": 25000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Hourly rate for preparing an office action response; reporting the action is a separate fee.",
+      "source": {
+        "publisher": "IPStart",
+        "kind": "law_firm",
+        "url": "https://ipstart.jp/en/schedule-of-fees-for-international-clients/",
+        "published": "2026-08-25",
+        "checked_on": "2026-12-30",
+        "quote": "Responding to an office action | Hourly charges ... ¥20,000-¥25,000/hr."
+      }
+    },
+    {
       "service": "grant",
       "unit": "case",
       "low": 150000,
@@ -50,6 +288,193 @@
         "published": null,
         "checked_on": "2026-12-18",
         "quote": "特許登録料 弁理士費用 15万円程度 (about 150,000 yen)"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100000,
+      "high": 100000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Success fee on allowance, excluding tax; a 20,000 yen registration payment fee is charged in addition.",
+      "source": {
+        "publisher": "ボングゥー特許商標事務所 (Bon Gout Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://www.bon-gout-pat.jp/price/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "出願成功謝金 | ￥100,000 | | 登録料納付手数料 | ￥20,000"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 66000,
+      "high": 66000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Success fee including tax; an 11,000 yen registration payment fee is charged in addition.",
+      "source": {
+        "publisher": "うはら特許事務所 (Uhara Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.uhara-po.com/%E6%96%99%E9%87%91%E8%AA%AC%E6%98%8E/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "事務所料金：納付手数料 11,000円（税込） ... 成功謝金 66,000 円（税込）"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 100000,
+      "high": 100000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Success fee excluding tax; a 22,000 yen registration handling fee is charged in addition.",
+      "source": {
+        "publisher": "スカイ特許事務所 (Sky Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.skypatent.com/price_pat.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "印紙代 | 成功謝金 | 手数料 | 消費税 | 合計料金 | 4,600円～ | 100,000円 | 22,000円 | 12,200円 | 138,800円"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 40000,
+      "high": 40000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Success fee on the decision to grant, excluding tax; a 1,000 yen registration payment filing is charged in addition.",
+      "source": {
+        "publisher": "さがみ岡田特許商標事務所 (Sagami Okada Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://sagami-okada.jp/fee_1/fee_1.html",
+        "published": "2023-11-15",
+        "checked_on": "2026-12-30",
+        "quote": "成功報酬 (*3)(*4) | 40,000円"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 50000,
+      "high": 50000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Reporting allowance, paying registration fees and sending the certificate.",
+      "source": {
+        "publisher": "IPStart",
+        "kind": "law_firm",
+        "url": "https://ipstart.jp/en/schedule-of-fees-for-international-clients/",
+        "published": "2026-08-25",
+        "checked_on": "2026-12-30",
+        "quote": "Reporting a notice of allowance, paying ... registration fees, and sending a patent certificate | ¥50,000"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 50000,
+      "high": 80000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Patent registration and first annuity payment, attorney fee.",
+      "source": {
+        "publisher": "Intellectual Property Law Firm EVORIX",
+        "kind": "law_firm",
+        "url": "https://www.evorix.jp/en/blog/pct-national-phase-entry-japan",
+        "published": "2026-05-23",
+        "checked_on": "2026-12-30",
+        "quote": "Patent registration & first annuity | 50,000–80,000 | $335–535"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 200,
+      "high": 200,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Reporting allowance and paying the first three years of patent fees.",
+      "source": {
+        "publisher": "Origami International Patent Firm",
+        "kind": "law_firm",
+        "url": "https://origamipatentfirm.com/2025/07/16/how-much-are-patent-attorney-fees-in-japan/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-30",
+        "quote": "Reporting allowance and paying the first three years of patent fees ... USD 350 ... USD 200"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 22000,
+      "high": 22000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Handling fee per annual payment (years 4 onward), excluding tax.",
+      "source": {
+        "publisher": "スカイ特許事務所 (Sky Patent Office)",
+        "kind": "law_firm",
+        "url": "https://www.skypatent.com/price_pat.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "4～6年度 | 11,000円～／年 | 22,000円 | 2,200円 | 35,200円～／年"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 2000,
+      "high": 2000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Filing one annuity payment form, excluding tax.",
+      "source": {
+        "publisher": "さがみ岡田特許商標事務所 (Sagami Okada Patent & Trademark Office)",
+        "kind": "law_firm",
+        "url": "https://sagami-okada.jp/fee_1/fee_1.html",
+        "published": "2023-11-15",
+        "checked_on": "2026-12-30",
+        "quote": "特許料納付書 (*1) | 2,000円"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 15000,
+      "high": 15000,
+      "currency": "JPY",
+      "excludes_official_fees": true,
+      "basis": "Payment and management of an annuity, each year.",
+      "source": {
+        "publisher": "IPStart",
+        "kind": "law_firm",
+        "url": "https://ipstart.jp/en/schedule-of-fees-for-international-clients/",
+        "published": "2026-08-25",
+        "checked_on": "2026-12-30",
+        "quote": "annuity (each year) | ¥15,000"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 49,
+      "high": 49,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Annual fee payment service.",
+      "source": {
+        "publisher": "Origami International Patent Firm",
+        "kind": "law_firm",
+        "url": "https://origamipatentfirm.com/2025/07/16/how-much-are-patent-attorney-fees-in-japan/",
+        "published": "2026-12-13",
+        "checked_on": "2026-12-30",
+        "quote": "Annual fee payment ... USD 49"
       }
     }
   ]
