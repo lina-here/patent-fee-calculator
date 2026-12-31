@@ -59,13 +59,17 @@ test("a European country is its national patent: no European Patent Office fee, 
   expect(withCountry(european, "NAT-DE", data)).toMatchObject({ offices: ["EP", "NAT-DE"], ep_states: ["DE"] });
 });
 
-test("the agent fee is the middle of a closed range; an open or missing one is left out", async () => {
+test("the agent fee is the middle of a closed range for every step; an open, partial or missing one is left out", async () => {
   const data = await load();
   const scenario = standard(data, "US");
-  const figure = (high: number | null) => ({ service: "entry", unit: "case", low: 500, high, currency: "EUR" });
-  const withPrice = (high: number | null) => ({ ...data, attorney: { US: { office: "US", figures: [figure(high)] } } }) as unknown as Dataset;
-  expect(countryCost("US", scenario, withPrice(900), TODAY)!.agent).toBe(700);
-  expect(countryCost("US", scenario, withPrice(null), TODAY)!.agent).toBeNull();
+  const figure = (service: string, unit: string, low: number, high: number | null) => ({ service, unit, low, high, currency: "EUR" });
+  const withFigures = (figures: object[]) => ({ ...data, attorney: { US: { office: "US", figures } } }) as unknown as Dataset;
+  const others = [figure("prosecution", "office_action", 200, 400), figure("grant", "case", 100, 100), figure("renewal", "annuity", 50, 50)];
+  const full = countryCost("US", scenario, withFigures([figure("entry", "case", 500, 900), ...others]), TODAY)!;
+  expect(full.agentDetail!.missing).toEqual([]);
+  expect(full.agent).toBe((full.agentDetail!.total!.low + full.agentDetail!.total!.high!) / 2);
+  expect(countryCost("US", scenario, withFigures([figure("entry", "case", 500, null), ...others]), TODAY)!.agent).toBeNull();
+  expect(countryCost("US", scenario, withFigures([figure("entry", "case", 500, 900)]), TODAY)!.agent).toBeNull(); // other steps unpriced: a lower bound only
   expect(countryCost("US", scenario, { ...data, attorney: {} }, TODAY)!.agent).toBeNull();
 });
 

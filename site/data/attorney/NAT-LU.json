@@ -1,0 +1,57 @@
+{
+  "office": "NAT-LU",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1500,
+      "high": 2500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Budget for a patent attorney to draft and file a Luxembourg application; the search fee is stated as extra.",
+      "source": {
+        "publisher": "Office de la propriété intellectuelle, Ministry of the Economy (Luxembourg)",
+        "kind": "office",
+        "url": "https://patent.public.lu/bpp-portal/sites/default/files/2026-04/Guide%20Brevet%20EN.pdf",
+        "published": "2026-04",
+        "checked_on": "2026-12-30",
+        "quote": "To have a Luxembourg patent application drafted and filed by a patent attorney, you must normally anticipate a budget from 1,500 EUR to 2,500 EUR."
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 3000,
+      "high": 8000,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Drafting a 20-year Luxembourg first filing; filing is priced separately (that price includes the official fee, so it is not recorded).",
+      "source": {
+        "publisher": "Dennemeyer & Associates",
+        "kind": "law_firm",
+        "url": "https://go.dennemeyer.com/hubfs/_D/Law_firm_services/Luxembourg_filing_strategies.pdf",
+        "published": "2024-01",
+        "checked_on": "2026-12-30",
+        "quote": "Drafting: between €3,000 to 8,000"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 650,
+      "high": null,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "'From' professional fee for the request for grant, filing, search request and early publication; no drafting listed (650 EUR).",
+      "country_of_firm": "CZ",
+      "source": {
+        "publisher": "Bauer-IP",
+        "kind": "law_firm",
+        "url": "https://www.bauerip.eu/en/patent-protection-in-luxembourg/",
+        "published": "2026-04-22",
+        "checked_on": "2026-12-30",
+        "quote": "From 40,- EUR Official fee + 650,- EUR Professional fee"
+      }
+    }
+  ]
+}

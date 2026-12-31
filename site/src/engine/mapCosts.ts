@@ -36,7 +36,8 @@ export function countryCost(office: string, standard: Scenario, data: Dataset, t
     office, parts, agentDetail,
     reduced: lines.some((line) => line.reductions.length > 0),
     official: sumParts(parts),
-    agent: range && range.high !== null ? (range.low + range.high) / 2 : null, // unit: middle of two
+    // a step with no published price makes the sum a lower bound: shown as "from", left out of the colour
+    agent: range && range.high !== null && agentDetail?.missing.length === 0 ? (range.low + range.high) / 2 : null, // unit: middle of two
   };
 }
 

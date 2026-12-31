@@ -1,0 +1,77 @@
+{
+  "office": "QA",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 750,
+      "high": 800,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a convention, non-convention or PCT national phase application including the substantive examination fee step; translation separate. (firm's fee column: 750 USD individual, 800 USD company)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/qatar/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a convention/ non-convention/ national phase of a PCT application and Substantive examination fees 688 750 1,438 ... Filing a convention/ non-convention/ national phase of a PCT application and Substantive examination fees 1,375 800 2,175 [official fee, our fee, total; individual rows before company rows]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 200,
+      "high": 200,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a response to an examination report, no drafting. (firm's fee column: 200 USD)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/qatar/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a Response to Examination Report (no drafting included) 0 200 200 [official fee, our fee, total; individual rows before company rows]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 450,
+      "high": 550,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Publication and grant; receiving and forwarding the letters patent is priced separately. (firm's fee column: 450 USD individual, 550 USD company)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/qatar/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Publication and Grant fees 220 450 670 ... Publication and Grant fees 440 550 990 [official fee, our fee, total; individual rows before company rows]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 250,
+      "high": 250,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity, any year from 2 to 20. (firm's fee column: 250 USD)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/qatar/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "2nd annuity 55 250 305 ... 20th annuity 274 250 524 ... 2nd annuity 110 250 360 ... 20th annuity 548 250 798 [official fee, our fee, total; individual rows before company rows]"
+      }
+    }
+  ]
+}

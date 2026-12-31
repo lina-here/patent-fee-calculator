@@ -1,0 +1,90 @@
+{
+  "office": "UA",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 30000,
+      "high": 30000,
+      "currency": "UAH",
+      "excludes_official_fees": true,
+      "basis": "Preparing the application documents for an invention patent; base price, state fees listed separately (30000 UAH).",
+      "source": {
+        "publisher": "UkrPat agency (patent.ua)",
+        "kind": "law_firm",
+        "url": "https://patent.ua/price.php",
+        "published": "2020-01-15",
+        "checked_on": "2026-12-30",
+        "quote": "Оформление заявочной документации на получение патента на изобретение (заявки на патент): | 30.000 грн ... Цены действительны с 15.01.2020 г. [Preparation of application documents for an invention patent: UAH 30,000. Prices valid from 15.01.2020.]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 500,
+      "high": 500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Company charge for filing the application in a PCT national phase entry, up to 3 claims; translation not listed (firm's fee column: 500 USD).",
+      "source": {
+        "publisher": "Inventa",
+        "kind": "law_firm",
+        "url": "https://www.inventa-ua.com/en/patenting-inventions-utility-models-in-ukraine/filing-an-international-pct-application-in-ukraine/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Company services, USD ... 1. Filing the application: ... if the invention has no more than 3 claims ... 500.00"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 150,
+      "high": null,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Drafting a response to an office inquiry or decision during substantive examination, minimum (firm's fee column: 150 USD).",
+      "source": {
+        "publisher": "Inventa",
+        "kind": "law_firm",
+        "url": "https://www.inventa-ua.com/en/patenting-inventions-utility-models-in-ukraine/filing-an-international-pct-application-in-ukraine/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "8. Drafting a response to an inquiry or decision of the Patent Office of Ukraine during the qualifying examination | | | min 150.00"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 125,
+      "high": 125,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Company charge for patent granting: publication and issue of the original patent (firm's fee column: 125 USD).",
+      "source": {
+        "publisher": "Inventa",
+        "kind": "law_firm",
+        "url": "https://www.inventa-ua.com/en/patenting-inventions-utility-models-in-ukraine/filing-an-international-pct-application-in-ukraine/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "11. Patent granting: ... issuing the original of the invention (utility model) patent ... 125.00"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 35,
+      "high": 45,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Company charge per maintenance year of an invention patent: 35 USD for years 1-8, 45 USD for years 9-20 (firm's fee column: 35 to 45 USD).",
+      "source": {
+        "publisher": "Inventa",
+        "kind": "law_firm",
+        "url": "https://www.inventa-ua.com/en/patenting-inventions-utility-models-in-ukraine/maintaining-a-patent-of-ukraine-for-an-invention-and-utility-model/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Governmental fee, USD | Company services, USD ... 1. 1st year | 1.00 | 12.00 | 35.00 ... 9. 9th year | 5.00 | 85.00 | 45.00"
+      }
+    }
+  ]
+}

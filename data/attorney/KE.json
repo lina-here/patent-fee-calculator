@@ -1,0 +1,39 @@
+{
+  "office": "KE",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 200000,
+      "high": null,
+      "currency": "KES",
+      "excludes_official_fees": true,
+      "basis": "Professional fees for drafting patent specifications, from 200000 KES; the page gives 200,000 to 500,000+ KES.",
+      "source": {
+        "publisher": "Mwenda Njagi & Co. Advocates",
+        "kind": "law_firm",
+        "url": "https://mwendanjagilaw.co.ke/resources//intellectual-property/intellectual-property-protection-for-foreign-companies-kenya/",
+        "published": "2026-06-11",
+        "checked_on": "2026-12-30",
+        "quote": "professional fees for drafting comprehensive specifications often range from KES 200,000 to KES 500,000+."
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 200,
+      "high": 400,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee per annuity year: 200 USD (years 2-8), 250 (9-10), 300 (11-15), 350 (16), 400 (17-20); disbursements, courier and VAT extra (firm's fee column: 200 to 400 USD).",
+      "source": {
+        "publisher": "Thinkly Intellectual Property",
+        "kind": "law_firm",
+        "url": "https://www.africanlaw.africa/lawyer/thinkly-intellectual-property-thinklyip",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Annuity for 2nd to 8th Year including agent appointment fee of USD 50. ... Official Fees$ 350.00 ... Professional Fees ... $ 200.00 ... Annuity for 20th Year including agent appointment fee of USD 50. ... $ 400.00"
+      }
+    }
+  ]
+}

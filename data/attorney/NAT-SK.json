@@ -1,0 +1,22 @@
+{
+  "office": "NAT-SK",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 1200,
+      "high": 2500,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Legal preparation of the patent application; official filing fee listed on a separate line",
+      "source": {
+        "publisher": "FORBRAND LEGAL",
+        "kind": "law_firm",
+        "url": "https://www.forbrand.sk/cennik",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "právna príprava patentovej prihlášky: 1 200 € – 2 500 € [legal preparation of the patent application]"
+      }
+    }
+  ]
+}

@@ -30,7 +30,9 @@ export function countryBars(result: Result, data: Dataset, scenario: Scenario): 
   if (!currency) return [];
   const authorities = internationalCodes(data.offices);
   const partOf = (line: Line): BarPart => (isInternationalLine(line, authorities) ? "international" : (PART_OF[line.stage] ?? "filing"));
-  const agents = new Map((attorneyEstimate(scenario, data, result.lines)?.offices ?? []).map((office) => [office.office, office.total]));
+  // a step with no published price: the sum is only a lower bound ("from"), not drawn in the bar
+  const agents = new Map((attorneyEstimate(scenario, data, result.lines)?.offices ?? []).map((office) =>
+    [office.office, office.total && office.missing.length > 0 ? { low: office.total.low, high: null } : office.total]));
   const lines = new Map(officeLines(result, data, scenario).map((group) => [group.code, group.lines]));
   return officeRows(result, data, scenario).flatMap((row): CountryBar[] => {
     if (row.estimate === null) return []; // no exchange rate: named under the total already

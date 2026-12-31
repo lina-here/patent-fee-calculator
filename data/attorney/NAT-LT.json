@@ -1,0 +1,73 @@
+{
+  "office": "NAT-LT",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 380,
+      "high": 380,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Filing the application when description and claims are already prepared, excl. VAT (firm's fee column: 380 EUR).",
+      "source": {
+        "publisher": "METIDA",
+        "kind": "law_firm",
+        "url": "https://metida.lt/patentas-kaina/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-30",
+        "quote": "kai aprašymas ir apibrėžtis jau paruošti ... Paraiškos padavimas | 86 € | 380 € | 466 € [when description and claims are already prepared ... Application filing | state fee 86 | METIDA fee 380 | total 466, excl. VAT]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 240,
+      "high": 240,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Patent grant handling, excl. VAT (firm's fee column: 240 EUR); obtaining and forwarding the certificate is a separate 100 EUR line.",
+      "source": {
+        "publisher": "METIDA",
+        "kind": "law_firm",
+        "url": "https://metida.lt/patentas-kaina/",
+        "published": "2026-12-16",
+        "checked_on": "2026-12-30",
+        "quote": "Patento išdavimas | 52 € | 240 € | 292 € [Patent grant | state fee 52 | METIDA fee 240 | total 292, excl. VAT]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 80,
+      "high": 80,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Firm's service fee for each Lithuanian annuity payment.",
+      "source": {
+        "publisher": "METIDA",
+        "kind": "law_firm",
+        "url": "https://metida.com/how-much-does-a-patent-cost/",
+        "published": "2026-12-21",
+        "checked_on": "2026-12-30",
+        "quote": "METIDA is an IP law firm in the Baltics and charges €80 for each annuity payment."
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "hour",
+      "low": 200,
+      "high": 200,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Hourly rate for responding to official actions (information only).",
+      "source": {
+        "publisher": "METIDA",
+        "kind": "law_firm",
+        "url": "https://metida.com/how-much-does-a-patent-cost/",
+        "published": "2026-12-21",
+        "checked_on": "2026-12-30",
+        "quote": "a response to an official action costs €200 per hour"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "office": "NAT-CZ",
+ "figures": [
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 20000,
+   "high": 40000,
+   "currency": "CZK",
+   "excludes_official_fees": true,
+   "basis": "Preparing a Czech invention application of up to 6 description pages and 10 claims; extra pages, extra claims and representation are priced separately; indicative price.",
+   "source": {
+    "publisher": "Ing. Jaroslav Potužník, patentový zástupce",
+    "kind": "law_firm",
+    "url": "https://www.potuznik.cz/patenty/cenik.php",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "zpracování přihlášky vynálezu s max. 6 stranami popisu s max. deseti patentovými nároky od 20 000 do 40 000 Kč [preparing an invention application with max. 6 pages of description and max. ten patent claims from 20,000 to 40,000 CZK]"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 40000,
+   "high": 70000,
+   "currency": "CZK",
+   "excludes_official_fees": true,
+   "basis": "Typical cost of preparing a patent application, by complexity, without VAT; filing is quoted separately.",
+   "source": {
+    "publisher": "Patentová kancelář Musil Dobroslav",
+    "kind": "law_firm",
+    "url": "https://www.patent-musil.cz/patenty-uzitne-vzory/",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Typické náklady na vypracování „patentové“ přihlášky jsou dle náročnosti 40.000,- až 70.000,- Kč bez DPH [typical costs of preparing a patent application are, by complexity, 40,000 to 70,000 CZK without VAT]"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 6900,
+   "high": 6900,
+   "currency": "CZK",
+   "excludes_official_fees": true,
+   "basis": "Filing a Czech invention application; substantive work on the text is billed separately by the hour; without VAT (firm's fee column: 6900 CZK).",
+   "source": {
+    "publisher": "artpatent, advokátní kancelář, s.r.o.",
+    "kind": "law_firm",
+    "url": "https://www.artpatent.eu/cs/cenik",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Podání přihlášky vynálezu pro ČR *) 600,- Kč / 1.200,- Kč 6.900,- Kč ... *) práce na věcném zpracování účtovány zvlášť podle hodinové sazby patentového zástupce [Filing an invention application for CZ; official fee 600 / 1,200 CZK; fee 6,900 CZK; substantive work charged separately at the patent attorney's hourly rate]"
+   }
+  }
+ ]
+}

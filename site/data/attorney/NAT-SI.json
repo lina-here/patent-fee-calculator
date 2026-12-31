@@ -1,0 +1,39 @@
+{
+  "office": "NAT-SI",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 2000,
+      "high": 4000,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Patent attorney's cost of preparing a patent application: about 2000 EUR on average (low), usually up to 4000 EUR (high)",
+      "source": {
+        "publisher": "KTT technology transfer consortium brochure (Jozef Stefan Institute, KIS, universities)",
+        "kind": "university",
+        "url": "https://www.kis.si/wp-content/uploads/2026/01/Brosura_KTT_29.01.2021_splet.pdf",
+        "published": "2021-01",
+        "checked_on": "2026-12-30",
+        "quote": "za pripravo patentne prijave strošek navadno znaša do 4.000 EUR – v povprečju cca. 2.000 EUR [preparing a patent application usually costs up to 4,000 EUR, about 2,000 EUR on average]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 340,
+      "high": 340,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Filing a patent application in Slovenia through a Slovenian patent attorney; preparation priced separately, official fees listed separately",
+      "source": {
+        "publisher": "KTT technology transfer consortium brochure (Jozef Stefan Institute, KIS, universities)",
+        "kind": "university",
+        "url": "https://www.kis.si/wp-content/uploads/2026/01/Brosura_KTT_29.01.2021_splet.pdf",
+        "published": "2021-01",
+        "checked_on": "2026-12-30",
+        "quote": "preko slovenskega patentnega zastopnika i. v Sloveniji 340 EUR [through a Slovenian patent attorney, in Slovenia 340 EUR]"
+      }
+    }
+  ]
+}

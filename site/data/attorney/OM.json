@@ -1,0 +1,77 @@
+{
+  "office": "OM",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 400,
+      "high": 450,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a convention, non-convention or PCT national phase application; translation separate. (firm's fee column: 450 USD individual, 400 USD company)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/oman/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a convention/ non-convention/ National Phase of a PCT application 572 450 1,022 ... Filing a convention/ non-convention/ National Phase of a PCT application 845 400 1,245 [official fee, our fee, total; individual rows before company rows]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 200,
+      "high": 300,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing a response to an office action, drafting not included. (firm's fee column: 200 USD individual, 300 USD company)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/oman/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Filing a response to an office action (drafting not included) 263 200 463 ... Filing a response to an office action (drafting not included) 263 300 563 [official fee, our fee, total; individual rows before company rows]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 200,
+      "high": 500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Handling the grant fee; publication before grant and receiving the letters patent are priced separately. (firm's fee column: 200 USD individual, 500 USD company)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/oman/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Grant fee 1,302 200 1,502 ... Grant fee 2,604 500 3,104 [official fee, our fee, total; individual rows before company rows]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 150,
+      "high": 500,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity; rises with patent year, years 2 to 20. (firm's fee column: 150 to 500 USD)",
+      "country_of_firm": "MA",
+      "source": {
+        "publisher": "My IP Global",
+        "kind": "law_firm",
+        "url": "https://myipglobal.com/fees/oman/patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "2 nd annuity 263 150 413 ... 20 th annuity 2,604 500 3,104 ... 2 nd annuity 521 150 671 ... 20 th annuity 5,208 500 5,708 [official fee, our fee, total; individual rows before company rows]"
+      }
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+ "office": "NAT-RO",
+ "figures": [
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 700,
+   "high": 1200,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Drafting the description and claims; indicative fee without VAT; filing is priced separately.",
+   "source": {
+    "publisher": "Weizmann Ariana & Partners",
+    "kind": "law_firm",
+    "url": "https://inregistrare-marci.ro/cat-costa-inregistrarea-unui-brevet.php",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "redactarea descrierii și revendicărilor 700–1.200 euro [drafting the description and claims 700-1,200 euros]"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 150,
+   "high": 250,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Filing and formalities of a patent application at OSIM, text drafted separately; indicative fee without VAT.",
+   "source": {
+    "publisher": "Weizmann Ariana & Partners",
+    "kind": "law_firm",
+    "url": "https://inregistrare-marci.ro/cat-costa-inregistrarea-unui-brevet.php",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "depunere și formalități 150–250 euro [filing and formalities 150-250 euros]"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 200,
+   "high": 400,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Reply to one technical notification (office action); indicative fee without VAT.",
+   "source": {
+    "publisher": "Weizmann Ariana & Partners",
+    "kind": "law_firm",
+    "url": "https://inregistrare-marci.ro/cat-costa-inregistrarea-unui-brevet.php",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "răspuns la o notificare tehnică 200–400 euro [reply to a technical notification 200-400 euros]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 50,
+   "high": 100,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Administering annuities, fee per year, without VAT and separate from the OSIM fee.",
+   "source": {
+    "publisher": "Weizmann Ariana & Partners",
+    "kind": "law_firm",
+    "url": "https://inregistrare-marci.ro/cat-costa-inregistrarea-unui-brevet.php",
+    "published": null,
+    "checked_on": "2026-12-30",
+    "quote": "Administrarea anuităților poate presupune un onorariu de 50–100 euro/an, fără TVA, separat de taxa OSIM. [Administering annuities may involve a fee of 50-100 euros per year, without VAT, separate from the OSIM fee.]"
+   }
+  }
+ ]
+}

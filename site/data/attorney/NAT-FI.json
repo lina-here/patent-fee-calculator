@@ -1,0 +1,124 @@
+{
+ "office": "NAT-FI",
+ "figures": [
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 1500,
+   "high": 4000,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Preparing and submitting a Finnish patent application, simple to technically more complex; official fees, drawings and translations extra; 'challenging inventions' are listed separately from 3500 EUR with no upper end.",
+   "source": {
+    "publisher": "Väisänen IP Oy",
+    "kind": "law_firm",
+    "url": "https://vais-ip.fi/en/costs/",
+    "published": "2025-04-17",
+    "checked_on": "2026-12-30",
+    "quote": "Simple Finnish patent application €1,500-2,500 €1,882.50-3,137.50 / Technically more complex patent application €2,200-4,000 €2,761-5,020"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 3000,
+   "high": 8000,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Typical cost of drafting a patent application; official filing fees come on top; demanding cases can be considerably higher.",
+   "source": {
+    "publisher": "Berggren",
+    "kind": "law_firm",
+    "url": "https://www.berggren.eu/blogi/mita-patentointi-maksaa-ja-mista-kustannukset-syntyvat",
+    "published": "2025-05-16",
+    "checked_on": "2026-12-30",
+    "quote": "Kustannukset hakemuksen laadinnalle vaihtelevat tyypillisesti 3000-8000 euron välillä [Drafting costs for an application typically vary between 3000 and 8000 euros]"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 3500,
+   "high": 6500,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Usual price of drafting a patent application, often including a meeting with the patent attorney.",
+   "source": {
+    "publisher": "Boco IP",
+    "kind": "law_firm",
+    "url": "https://www.bocoip.com/patentin-hakeminen/",
+    "published": "2021-02-24",
+    "checked_on": "2026-12-30",
+    "quote": "patenttihakemuksen laatimisen hinta on yleensä 3500 € – 6500 € [the price of drafting a patent application is usually 3500 to 6500 euros]"
+   }
+  },
+  {
+   "service": "drafting",
+   "unit": "case",
+   "low": 4000,
+   "high": 6000,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Drafting and filing a Finnish patent application through a patent firm, plus VAT.",
+   "source": {
+    "publisher": "Patenttitoimisto Kespat",
+    "kind": "law_firm",
+    "url": "https://www.kespat.fi/blogi/voiko-idean-patentoida/",
+    "published": "2025-01-13",
+    "checked_on": "2026-12-30",
+    "quote": "Patenttitoimiston kautta hoidettuna suomalainen patenttihakemus kustantaa patenttihakemuksen laadinnan ja sisäänjätön osalta 4000 – 6000 € + alv [Through a patent firm, drafting and filing a Finnish patent application costs 4000 to 6000 euros + VAT]"
+   }
+  },
+  {
+   "service": "entry",
+   "unit": "case",
+   "low": 484,
+   "high": 484,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Flat fee (VAT 0%) for filing an already prepared patent or utility model application with an authority; drafting, official fees and translations extra; not stated as specific to PCT entry.",
+   "source": {
+    "publisher": "Väisänen IP Oy",
+    "kind": "law_firm",
+    "url": "https://vais-ip.fi/wp-content/uploads/2025/06/Price-list-and-service-contents-for-the-fixed-fee-services-20250423.pdf",
+    "published": "2025-04-23",
+    "checked_on": "2026-12-30",
+    "quote": "Filing a patent or utility model application with an authority 1 (ks. 484 € 607,42 €"
+   }
+  },
+  {
+   "service": "prosecution",
+   "unit": "office_action",
+   "low": 500,
+   "high": 2500,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "One office-action round for a Finnish or European patent application, from receipt to reporting the response; demanding cases can exceed it.",
+   "source": {
+    "publisher": "Berggren",
+    "kind": "law_firm",
+    "url": "https://www.berggren.eu/blogi/mita-patentointi-maksaa-ja-mista-kustannukset-syntyvat",
+    "published": "2025-05-16",
+    "checked_on": "2026-12-30",
+    "quote": "Yhden suomalaisen tai eurooppapatenttihakemuksen välipäätöskierroksen, alkaen välipäätöksen saamisesta ja loppuen välipäätösvastineen raportointiin, kustannukset vaihtelevat tyypillisesti 500-2500 euron välillä [One office-action round of a Finnish or European application, from receipt to reporting the reply, typically costs 500 to 2500 euros]"
+   }
+  },
+  {
+   "service": "renewal",
+   "unit": "annuity",
+   "low": 84,
+   "high": 124,
+   "currency": "EUR",
+   "excludes_official_fees": true,
+   "basis": "Firm's service fee per case for monitoring and handling a maintenance-fee payment instruction (124 EUR single; 84 EUR when several are instructed together), VAT 0%; official annuity extra.",
+   "source": {
+    "publisher": "Väisänen IP Oy",
+    "kind": "law_firm",
+    "url": "https://vais-ip.fi/wp-content/uploads/2025/06/Price-list-and-service-contents-for-the-fixed-fee-services-20250423.pdf",
+    "published": "2025-04-23",
+    "checked_on": "2026-12-30",
+    "quote": "Monitoring maintenance fees and handling of 124 € / case ... payment instructions of patent applications, patents, ... Portfolio, including several renewal 84 € / case"
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+  "office": "PK",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 480,
+      "high": 480,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Filing an application with complete specification (text already written); extra pages and claims extra (firm's fee column: 480 USD).",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/pakistan-patent-reference-guide-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Professional Fee (USD) | Filing a Patent Application accompanied by Complete Specification | 28.00 | 480"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 350,
+      "high": 350,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Replying to an objection (firm's fee column: 350 USD).",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/pakistan-patent-reference-guide-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Replying to objection | 5 | 350"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 300,
+      "high": 300,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Request for sealing (grant) of the patent (firm's fee column: 300 USD).",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/pakistan-patent-reference-guide-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Sealing of Patent | Request for sealing | 28 | 300"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 175,
+      "high": 175,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Paying one annuity, same firm fee for years 5 to 20 (firm's fee column: 175 USD).",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/pakistan-patent-reference-guide-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Payments of Annuities | Before 4th year in respect of 5th year | 55 | 175"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 25000,
+      "high": 25000,
+      "currency": "PKR",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for handling the initial patent filing stage; drafting not stated as included (25000 PKR).",
+      "source": {
+        "publisher": "Zumar Law Firm",
+        "kind": "law_firm",
+        "url": "https://zumarlawfirm.com/services/patent-registration",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Zumar Law Firm's professional fee for handling the initial patent filing stage is PKR 25,000"
+      }
+    }
+  ]
+}

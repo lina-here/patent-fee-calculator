@@ -1,0 +1,124 @@
+{
+  "office": "KZ",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 200000,
+      "high": 200000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Bureau fee for preparing and filing the application, including an analogue search (firm's fee column: 200000 KZT).",
+      "source": {
+        "publisher": "Patent bureau Dialog",
+        "kind": "law_firm",
+        "url": "https://dialog-kz.com/ru/services/izobreteniya-0/poluchenie-patenta-respubliki-kazakhstan",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Гонорар бюро, тенге, для юр. лиц ... Подготовка и подача заявки ... 200 000 [Bureau fee, tenge; preparation and filing of the application: 200,000]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "case",
+      "low": 20000,
+      "high": 20000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Bureau fee for the substantive examination stage (one independent claim); the page lists replies to examiner requests as included (firm's fee column: 20000 KZT).",
+      "source": {
+        "publisher": "Patent bureau Dialog",
+        "kind": "law_firm",
+        "url": "https://dialog-kz.com/ru/services/izobreteniya-0/poluchenie-patenta-respubliki-kazakhstan",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Экспертиза по существу в отношении 1-го независимого пункта формулы изобретения** ... 20 000 ... подготовка и подача ответов на запросы экспертизы по существу [Substantive examination for the 1st independent claim: 20,000; included: preparing and filing replies to examination requests]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 40000,
+      "high": 40000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Bureau fee for the patent grant stage (firm's fee column: 40000 KZT).",
+      "source": {
+        "publisher": "Patent bureau Dialog",
+        "kind": "law_firm",
+        "url": "https://dialog-kz.com/ru/services/izobreteniya-0/poluchenie-patenta-respubliki-kazakhstan",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Выдача патента | 10 рабочих дней с даты оплаты пошлины за выдачу охранного документа | 40 000 [Grant of patent: 40,000]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 250000,
+      "high": 250000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Drafting the application from the applicant's materials; filing priced separately (firm's fee column: 250000 KZT).",
+      "source": {
+        "publisher": "VostokPatent",
+        "kind": "law_firm",
+        "url": "https://vostokpatent.com/p99711179-potsedura-uskorennoj-ekspertizy.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Услуги патентного поверенного, тенге ... Составление заявки на основе материалов Заявителя | - | 250 000 [Patent attorney services, tenge; drafting the application from the applicant's materials: 250,000]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 150000,
+      "high": 150000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Registering (filing) the application and handling formal examination, ready text; quoted for legal entities (firm's fee column: 150000 KZT).",
+      "source": {
+        "publisher": "VostokPatent",
+        "kind": "law_firm",
+        "url": "https://vostokpatent.com/p99711179-potsedura-uskorennoj-ekspertizy.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Регистрация заявки и формальная экспертиза | 20 321 | 150 000 [Registration of the application and formal examination: official 20,321, attorney 150,000]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 89000,
+      "high": 89000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Replying to examination requests; the service page speaks of both patent and trademark applications (89000 KZT).",
+      "source": {
+        "publisher": "VostokPatent",
+        "kind": "law_firm",
+        "url": "https://vostokpatent.com/p95335680-otvet-zaprosy-ekspertizy.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "ОТВЕТ НА ЗАПРОСЫ ЭКСПЕРТИЗЫ ... 89 000 ₸ [Reply to examination requests: KZT 89,000]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 20000,
+      "high": 20000,
+      "currency": "KZT",
+      "excludes_official_fees": true,
+      "basis": "Preparing grant documents and publication of the grant (firm's fee column: 20000 KZT).",
+      "source": {
+        "publisher": "VostokPatent",
+        "kind": "law_firm",
+        "url": "https://vostokpatent.com/p99711179-potsedura-uskorennoj-ekspertizy.html",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Подготовка документов для выдачи патента и публикация информации о выдаче патента | 33 254 | 20 000 [Preparing documents for grant and publication of grant information: official 33,254, attorney 20,000]"
+      }
+    }
+  ]
+}

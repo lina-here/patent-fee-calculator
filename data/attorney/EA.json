@@ -1,0 +1,113 @@
+{
+  "office": "EA",
+  "figures": [
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 48000,
+      "high": 68000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Preparing the Eurasian application; filing the ready application is priced separately (20000 RUB).",
+      "country_of_firm": "RU",
+      "source": {
+        "publisher": "Старт-Патент (start-patent.ru)",
+        "kind": "law_firm",
+        "url": "https://start-patent.ru/eurasian-patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Подготовка евразийской заявки от 48 000 до 68 000 ₽ ... Пошлины Евразийской патентной организации оплачиваются отдельно. [EAPO fees are paid separately.] [Preparation of a Eurasian application from 48,000 to 68,000 RUB]"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 20000,
+      "high": 20000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Filing a ready Eurasian application (text already written); examination follow-up and grant are priced separately.",
+      "country_of_firm": "RU",
+      "source": {
+        "publisher": "Старт-Патент (start-patent.ru)",
+        "kind": "law_firm",
+        "url": "https://start-patent.ru/eurasian-patent",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Подача готовой евразийской заявки 20 000 ₽ ... Пошлины Евразийской патентной организации оплачиваются отдельно. [EAPO fees are paid separately.] [Filing a ready Eurasian application 20,000 RUB]"
+      }
+    },
+    {
+      "service": "drafting",
+      "unit": "case",
+      "low": 60000,
+      "high": null,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Writing and filing the invention application; from 80000 RUB for medicine, chemistry and IT. Official tariffs are a separate column.",
+      "country_of_firm": "RU",
+      "source": {
+        "publisher": "Патентное бюро «Ваш Патент»",
+        "kind": "law_firm",
+        "url": "https://vashpatent.ru/izobreteniya-i-poleznye-modeli/evraziyskiy-patent/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Составление и подача заявки на патент на изобретение от 60 000 медицина, химия, IT - от 80 000 по тарифам ведомства [Drafting and filing an invention patent application from 60,000; medicine, chemistry, IT from 80,000; official fees per the office tariffs]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 10000,
+      "high": null,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Drafting a reasoned reply to an examination request or notification.",
+      "country_of_firm": "RU",
+      "source": {
+        "publisher": "Патентное бюро «Ваш Патент»",
+        "kind": "law_firm",
+        "url": "https://vashpatent.ru/izobreteniya-i-poleznye-modeli/evraziyskiy-patent/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Составление мотивированного ответа на запрос или уведомление экспертизы от 10 000 [Drafting a reasoned reply to an examination request or notification from 10,000]"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 10000,
+      "high": 10000,
+      "currency": "RUB",
+      "excludes_official_fees": true,
+      "basis": "Obtaining the patent; official tariffs are a separate column.",
+      "country_of_firm": "RU",
+      "source": {
+        "publisher": "Патентное бюро «Ваш Патент»",
+        "kind": "law_firm",
+        "url": "https://vashpatent.ru/izobreteniya-i-poleznye-modeli/evraziyskiy-patent/",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Получение патента 10 000 по тарифам ведомства [Obtaining the patent 10,000; official fees per the office tariffs]"
+      }
+    },
+    {
+      "service": "prosecution",
+      "unit": "hour",
+      "low": 100,
+      "high": 150,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Attorney's hourly rate for professional work, consultations and amendments (information only).",
+      "country_of_firm": "BY",
+      "source": {
+        "publisher": "E-PAG: Eurasian Patent Attorneys Group",
+        "kind": "law_firm",
+        "url": "https://e-pag.com/pag/schedule_of_fees1.htm",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "Professional work, receiving any materials, consultations, making amendments, other professional work, per hour 100 - 150 (according to the skill of an attorney)"
+      }
+    }
+  ]
+}

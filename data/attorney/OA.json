@@ -1,0 +1,113 @@
+{
+  "office": "OA",
+  "figures": [
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 810,
+      "high": 810,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for filing the application at OAPI; search, examination and publication are priced separately. (firm's fee column: 810 EUR)",
+      "country_of_firm": "CM",
+      "source": {
+        "publisher": "Nico Halle & Co Law Firm (listing on AfricanLaw)",
+        "kind": "law_firm",
+        "url": "https://africanlaw.africa/shop/vanessa-halle-hallelaw-oapi-patent-registration-82/view",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "b. Professional fee - Application fee: EUR 810"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 185,
+      "high": 185,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for registration of the patent; publication of the registration is a further separate line. (firm's fee column: 185 EUR)",
+      "country_of_firm": "CM",
+      "source": {
+        "publisher": "Nico Halle & Co Law Firm (listing on AfricanLaw)",
+        "kind": "law_firm",
+        "url": "https://africanlaw.africa/shop/vanessa-halle-hallelaw-oapi-patent-registration-82/view",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "b. Professional fee ... - Registration of the Patent: EUR 185"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 185,
+      "high": 213,
+      "currency": "EUR",
+      "excludes_official_fees": true,
+      "basis": "Professional fee per annuity: years 2-10 185 EUR, years 11-20 213 EUR. (firm's fee column: 185-213 EUR)",
+      "country_of_firm": "CM",
+      "source": {
+        "publisher": "Nico Halle & Co Law Firm (listing on AfricanLaw)",
+        "kind": "law_firm",
+        "url": "https://africanlaw.africa/shop/vanessa-halle-hallelaw-oapi-patent-annuities-83/view",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "b. Professional fee - 2nd to the 5th year: EUR 185 - 6th to the 10th year: EUR 185 - 11th to the 15th year: EUR 213 - 16th to the 20th year: EUR 213"
+      }
+    },
+    {
+      "service": "entry",
+      "unit": "case",
+      "low": 650.03,
+      "high": 650.03,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for filing the application at OAPI. (firm's fee column: 650.03 USD)",
+      "country_of_firm": "CM",
+      "source": {
+        "publisher": "Kedi & Associates (listing on AfricanLaw)",
+        "kind": "law_firm",
+        "url": "https://africanlaw.africa/shop/kedi-associates-gmail-oapi-patent-registration-90/view",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "b. Professional fee a. OAPI official fee - Application fee: USD 650.03"
+      }
+    },
+    {
+      "service": "grant",
+      "unit": "case",
+      "low": 170,
+      "high": 170,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for publication of the patent. (firm's fee column: 170 USD)",
+      "country_of_firm": "CM",
+      "source": {
+        "publisher": "Kedi & Associates (listing on AfricanLaw)",
+        "kind": "law_firm",
+        "url": "https://africanlaw.africa/shop/kedi-associates-gmail-oapi-patent-registration-90/view",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "b. Professional fee ... - Publication of the patent: USD 170"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 162,
+      "high": 185,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee per annuity: years 2-10 162 USD, years 11-20 185 USD. (firm's fee column: 162-185 USD)",
+      "country_of_firm": "CM",
+      "source": {
+        "publisher": "Kedi & Associates (listing on AfricanLaw)",
+        "kind": "law_firm",
+        "url": "https://africanlaw.africa/shop/kedi-associates-gmail-oapi-patent-annuities-91/view",
+        "published": null,
+        "checked_on": "2026-12-30",
+        "quote": "b. Professional fee - 2nd to the 5th year: USD 162 - 6th to the 10th year: USD 162 - 11th to the 15th year: USD 185 - 16th to the 20th year: USD 185"
+      }
+    }
+  ]
+}

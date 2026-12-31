@@ -1,0 +1,23 @@
+{
+  "office": "LK",
+  "figures": [
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 300,
+      "high": 300,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Handling an office action and drafting the response; the same row also covers hearings and third-party oppositions. (firm's fee column: 300 USD)",
+      "country_of_firm": "IN",
+      "source": {
+        "publisher": "anovIP",
+        "kind": "law_firm",
+        "url": "https://www.anovip.com/articles/sri-lanka-patent-reference-guide-fee-schedule",
+        "published": "2026-06-19",
+        "checked_on": "2026-12-30",
+        "quote": "Attending hearings, oppositions from third parties, handling office action, drafting and filling responses to office actions including affidavits and written submissions 10 300 [Particulars, Official Fee (USD), Professional Fee (USD)]"
+      }
+    }
+  ]
+}

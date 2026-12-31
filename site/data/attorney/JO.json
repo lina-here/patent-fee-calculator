@@ -1,0 +1,39 @@
+{
+  "office": "JO",
+  "figures": [
+    {
+      "service": "prosecution",
+      "unit": "office_action",
+      "low": 25,
+      "high": 25,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for responding to an official action. (firm's fee column: 25 USD)",
+      "source": {
+        "publisher": "Law Gate Attorneys (lawgate)",
+        "kind": "law_firm",
+        "url": "https://lawgate.com.jo/index.php/patent/",
+        "published": "2018-08-07",
+        "checked_on": "2026-12-30",
+        "quote": "Responding to an official action. 15 25 40 [Off.Fees(US$), Pro.Fees(US$), Total Fees(US$)]"
+      }
+    },
+    {
+      "service": "renewal",
+      "unit": "annuity",
+      "low": 55,
+      "high": 55,
+      "currency": "USD",
+      "excludes_official_fees": true,
+      "basis": "Professional fee for one annuity payment per year. (firm's fee column: 55 USD)",
+      "source": {
+        "publisher": "Law Gate Attorneys (lawgate)",
+        "kind": "law_firm",
+        "url": "https://lawgate.com.jo/index.php/patent/",
+        "published": "2018-08-07",
+        "checked_on": "2026-12-30",
+        "quote": "Annuity payment / per year. 75 55 130 [Off.Fees(US$), Pro.Fees(US$), Total Fees(US$)]"
+      }
+    }
+  ]
+}
